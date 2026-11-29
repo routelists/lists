@@ -1,16 +1,14 @@
-# Domains blocked in KH per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 account.proton.me
-amnesty.org
 amp.cloudflare.com
+ananzi.co.za
 banthis.tv
-bcc.chat
 cambodiadaily.com
 camnews.org
 cdn.fbsbx.com
 change.org
 creativecommons.org
-cyberghostvpn.com
 cyncambodia.org
 ddosecrets.com
 deepseek.ai
@@ -19,12 +17,10 @@ dit.whatsapp.net
 dl.acm.org
 doh-fi.blahdns.com
 dtn7.com
-ecequality.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 engenderhealth.org
 english.cambodiadaily.com
-expressvpn.com
 foursquare.com
 freemuse.org
 freespeechdebate.com
@@ -42,6 +38,7 @@ ihrc.org.uk
 inetprivacy.com
 instagram.fsaw1-13.fna.fbcdn.net
 ipvanish.com
+isscr.org
 ivpn.net
 justassociates.org
 justicewomen.com
@@ -50,6 +47,7 @@ khmernote.com
 knapsackforhope.org
 lookaside.facebook.com
 madre.org
+mailinator.com
 mariestopes.org.uk
 megaproxy.com
 messenger.com
@@ -71,24 +69,18 @@ pflag.org
 pinknews.co.uk
 presearch.org
 pridemedia.com
-prism-break.org
 privateinternetaccess.com
 privatevpn.com
 proton.me
-protonvpn.com
-psiphon.ca
 purevpn.com
 qph.fs.quoracdn.net
 refugeesinternational.org
-reproductiverights.org
 reprolegalhelpline.org
 resurj.org
 rfa.org
-safervpn.com
 savethechildren.net
 sbs.com.au
 securevpn.com
-securevpn.im
 sexandu.ca
 signal.org
 spys.one
@@ -106,12 +98,12 @@ transequality.org
 transgendermap.com
 tunnelbear.com
 ultimate-anonymity.com
-ultravpn.com
 unfe.org
 vodenglish.news
 vodhotnews.com
 vodkhmer.news
 vpngate.net
+vpnunlimited.com
 web.facebook.com
 whatsapp.com
 wluml.org

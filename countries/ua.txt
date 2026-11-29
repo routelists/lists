@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1prime.ru
@@ -9,7 +9,6 @@
 5-tv.ru
 7ya.ru
 888casino.com
-abpr2.railfan.net
 aeroflot.ru
 afisha.yandex.ru
 aif.ru
@@ -82,7 +81,6 @@ gazetacrimea.ru
 genocid.net
 glazev.ru
 government.ru
-granma.cu
 gtrklnr.com
 hateit.ru
 hosting.rbc.ru
@@ -245,6 +243,7 @@ tv.rbc.ru
 tvc.ru
 tvzvezda.ru
 ukraina.ru
+use-application-dns.net
 vesti.ru
 video-preview.s3.yandex.net
 vk.com

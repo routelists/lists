@@ -1,5 +1,6 @@
-# Domains blocked in NO per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 888casino.com
+8kun.top
 abpr2.railfan.net
 adultfriendfinder.com
 amp.cloudflare.com
@@ -43,6 +44,7 @@ sexetc.org
 shia.org
 socom.mil
 speeddater.co.uk
+sportsinteraction.com
 start.ubuntu.com
 surfeasy.com
 thepiratebay.org

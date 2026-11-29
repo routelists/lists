@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -19,7 +19,6 @@ brave.com
 bridges.torproject.org
 browsec.com
 buscadorprimaria2023.com
-cambiodesiglo.net
 cantv.net
 capitoliotv.com
 caraotadigital.news
@@ -32,7 +31,6 @@ d1zjwmfdso4x7i.cloudfront.net
 d3l0kqj5h9z9zs.cloudfront.net
 ddosecrets.com
 demacedoniaconamor.com
-diariometropolitano.com.ve
 dnsleaktest.com
 doh-fi.blahdns.com
 doh-jp.blahdns.com
@@ -44,7 +42,6 @@ dollar.nu
 drugsense.org
 ectaco.com
 elecciones2024venezuela.com
-elnorte.com.ve
 es.statista.com
 evtv.online
 excite.com
@@ -68,7 +65,6 @@ hugocarvajal.com
 icbf.gov.co
 ifedec.com
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 infob.ae
 infobae.com
@@ -117,6 +113,7 @@ ooni.cloudflare-dns.com
 pandavpnpro.com
 panties.com
 pbs.org
+pdv.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com

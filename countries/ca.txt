@@ -1,4 +1,4 @@
-# Domains blocked in CA per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
@@ -35,7 +35,6 @@ justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.lc
-libgen.life
 libgen.rs
 libgen.st
 limetorrents.pro
@@ -61,6 +60,7 @@ secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
+sportsinteraction.com
 surfeasy.com
 wluml.org
 xxx.lanl.gov

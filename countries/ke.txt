@@ -1,4 +1,4 @@
-# Domains blocked in KE per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 3wishes.com
 888casino.com
 abpr2.railfan.net
@@ -12,6 +12,7 @@ badoo.com
 bcc.chat
 beeg.com
 bogus.d2a8n1.rootcanary.net
+bravoporn.com
 buydutchseeds.com
 casino.com
 cervezas.com
@@ -25,14 +26,12 @@ feedtheminds.org
 fidh.org
 forum.mhut.org
 freespeechdebate.com
-friendfinder.com
 gambling.com
-gayegypt.com
+gaylifekenya.blogspot.com
 gayscape.com
 goldenpalace.com
 hightimes.com
 hizb-ut-tahrir.org
-hustler.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
@@ -48,6 +47,7 @@ libgen.st
 limetorrents.pro
 lingo.com
 lovoo.com
+lushstories.com
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -65,6 +65,7 @@ pornhub.com
 premaritalsex.info
 presearch.org
 qhnews.com
+rargb.to
 samesexmarriage.ca
 secfirst.org
 sfsi.org
@@ -76,7 +77,6 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 teenhealthfx.com
-thegaykenyan.blogspot.com
 time.com
 vanguardnewsnetwork.com
 vibeweekly.com

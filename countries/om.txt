@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1oman.com
 2600.com
 4chan.org
@@ -51,7 +51,6 @@ darknet.org.uk
 dns.google
 doh-fi.blahdns.com
 doh.opendns.com
-douyin.com
 drugsdata.org
 ebaumsworld.com
 element.io
@@ -102,6 +101,7 @@ ikhwan.net
 ilga-europe.org
 ilga.org
 im0-tub-com.yandex.net
+imo.im
 inetprivacy.com
 instinctmagazine.com
 ipredator.se
@@ -138,7 +138,6 @@ meetme.com
 megaproxy.com
 mnr.gov.cn
 mod.gov.il
-moderndrunkardmagazine.com
 monacogoldcasino.com
 mossad.gov.il
 mousematrix.com

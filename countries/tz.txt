@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -35,12 +35,14 @@ discord.com
 doh-fi.blahdns.com
 dweb.link
 easypdfcombine.com
+ebaumsworld.com
 eharmony.com
 excite.com
 f-list.net
 familyequality.org
 fark.com
 feedtheminds.org
+feeld.co
 fordfoundation.org
 forum.mhut.org
 freespeechdebate.com
@@ -158,7 +160,6 @@ tx.me
 upload.twitter.com
 video.twimg.com
 wluml.org
-worldofwarcraft.com
 x.com
 xhamster.com
 xnxx.com

@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1koreannews.com
 4shared.com
 88square.com
@@ -92,6 +92,7 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+lingo.com
 lizardirc.org
 lxnetworks.co.kr
 ma.gov.kp

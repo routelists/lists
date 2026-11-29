@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
@@ -38,6 +38,7 @@ excite.com
 exodusforvietnam.wordpress.com
 eztv.re
 forum.mhut.org
+freemuse.org
 freespeechdebate.com
 hanhtinhtitanic.org
 huynhngocchenh.blogspot.com
@@ -58,6 +59,7 @@ libgen.rs
 libgen.st
 limetorrents.lol
 lingo.com
+linkedin.com
 luatkhoa.com
 mec.org.vn
 medium.com

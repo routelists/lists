@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -78,7 +78,9 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
+antivigilancia.org
 aop.gov.af
+api.protonvpn.ch
 apis.google.com
 app.element.io
 app.wire.com
@@ -178,6 +180,7 @@ camsoda.com
 cannaweed.com
 cappuccinomag.com
 casino.com
+casinotropez.com
 catbox.moe
 cbsnews.com
 ccel.org
@@ -199,7 +202,6 @@ cia.gov
 cirp.org
 clipseksi.com
 cloudflare-dns.com
-cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
@@ -274,7 +276,6 @@ edaalat.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
-efe.com
 eharmony.com
 ehda.sbmu.ac.ir
 element.io
@@ -359,7 +360,6 @@ geti2p.net
 getlantern.org
 getoutline.org
 getsession.org
-ghoghnoos.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
@@ -380,6 +380,7 @@ greennet.org.uk
 grindr.com
 grindr.mobi
 groups.google.com
+guardster.com
 guerrillagirls.com
 haalvsh.org
 haaretz.com
@@ -629,7 +630,9 @@ mideastyouth.com
 mihan.net
 mihanblog.com
 milfhunter.com
+mirfetros.com
 miro.medium.com
+mirror.cyberbits.eu
 mizankhabar.net
 mmg.whatsapp.net
 mmoeeni14.blogspot.com
@@ -675,10 +678,10 @@ news.gooya.com
 nex1music.ir
 niacouncil.org
 nifty.org
-nmap.org
 nmrc.org
 noblogs.org
 nordvpn.com
+norml.org
 nourizadeh.com
 novayapolsha.pl
 nshrs.com
@@ -691,7 +694,6 @@ ohmynews.com
 oikoumene.org
 okcupid.com
 omidnameh.com
-online-dating.org
 onlinegambling.com
 onlybingo.com
 onlyfans.com
@@ -928,6 +930,7 @@ thegailygrind.com
 theonion.com
 thepiratebay.org
 thepolygon.ca
+thereisnoearthb.org
 thetehrantimes.com
 thetrevorproject.org
 theworld.org
@@ -956,7 +959,6 @@ tourjan.com
 towleroad.com
 transsexual.org
 trashy.com
-trendsmap.com
 tribunezamaneh.com
 truecaller.com
 trustvpn.me
@@ -1000,7 +1002,6 @@ video-preview.s3.yandex.net
 video.cdninstagram.com
 video.twimg.com
 videochums.com
-videolan.org
 vimeo.com
 vk.com
 voanews.com

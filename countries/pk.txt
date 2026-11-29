@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -55,7 +55,6 @@ btguard.com
 budweiser.com
 cannaweed.com
 casino.com
-cc.bingj.com
 cdns.grindr.com
 cerveja.com
 cervezas.com
@@ -147,7 +146,6 @@ islam-watch.org
 islaminstitut.de
 jalsasalana.org
 jamatdawa.org
-jihadwatch.org
 justicewomen.com
 khabrain.com
 khyber.org
@@ -166,6 +164,7 @@ mail.ru
 mashaalradio.com
 megaproxy.com
 michellemalkin.com
+mirror.cyberbits.eu
 mnr.gov.cn
 moderndrunkardmagazine.com
 moeedpirzada.pk

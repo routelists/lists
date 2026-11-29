@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -35,7 +35,6 @@ betfair.com
 betindi.com
 betway.com
 beyondexgay.com
-bglad.com
 bigo.tv
 bigwinner.in
 binance.com
@@ -55,7 +54,6 @@ cmcm.com
 coinmarketcap.com
 collegehumor.com
 com.cy
-comdotgame.com
 cpimlnd.org
 cricfree.be
 crickethighlights.cricket
@@ -63,7 +61,6 @@ currentaffairspk.com
 cyberhunter.game
 dailytimes.com.pk
 dalporn.com
-date.com
 dawn.com
 ddosecrets.com
 deendar.org
@@ -75,6 +72,7 @@ du-recorder.com
 dubai2020.us
 dunyanews.tv
 dzen.ru
+eng.mod.gov.cn
 environicsindia.in
 envis.nic.in
 estrongs.com
@@ -86,8 +84,10 @@ feedtheminds.org
 flirthookup.com
 forum.mhut.org
 freespeechdebate.com
-fuckingfreemovies.com
+fteproxy.org
+gayegypt.com
 gayscape.com
+gaytoday.com
 geo.tv
 gnnhd.tv
 go-text.me
@@ -98,10 +98,10 @@ helo-app.com
 heroes.99.com
 hindutvawatch.org
 hotgaylist.com
+http-tunnel.com
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
-imgbox.com
 imqq.com
 indiahatelab.com
 inetprivacy.com
@@ -123,7 +123,6 @@ kraken.com
 ksczma.karnataka.gov.in
 kwai.com
 lalamove.com
-lesbiansubmission.com
 libgen.is
 libgen.lc
 libgen.li
@@ -252,7 +251,6 @@ weibo.com
 weiyun.com
 wemeet.net
 wluml.org
-worldcoalition.org
 ww25.desi52.club
 x-art.com
 x1337x.eu

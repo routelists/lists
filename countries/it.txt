@@ -1,6 +1,7 @@
-# Domains blocked in IT per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 123movies.is
 123movies.to
+123savemp3.net
 1337x.st
 1337x.to
 aliez.tv
@@ -8,6 +9,7 @@ altadefinizione.black
 altadefinizione.blue
 altadefinizione.cafe
 altadefinizione.cc
+altadefinizione.gratis
 altadefinizione.io
 altadefinizione.love
 altadefinizione.onl
@@ -40,6 +42,7 @@ cineblog01.name
 cineblog01.online
 cineblog01.top
 cineblog01hd.net
+cinemano.info
 cinemasubito.com
 conexaomp3.com
 cricfree.sc
@@ -240,8 +243,8 @@ solarmovie.is
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
+sportp2p.com
 sportsinteraction.com
-sputniknews.cn
 sputniknews.com
 stardelcinema.org
 streamblog.tv

@@ -1,4 +1,5 @@
-# Domains blocked in TW per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TW per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 aec.gov.tw
 alibaba-tw.com
 amp.cloudflare.com
@@ -28,7 +29,6 @@ justicewomen.com
 kairos.news
 kcna.kp
 knapsackforhope.org
-lens.google.com
 libgen.is
 libgen.lc
 libgen.rs

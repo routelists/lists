@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 af.mil
 alliancecanadahk.com
 amp.cloudflare.com
@@ -71,7 +71,6 @@ socom.mil
 southcom.mil
 speeddater.co.uk
 spinpalace.com
-sportingbet.com
 sscem.org
 stratcom.mil
 substack.com
@@ -79,6 +78,7 @@ surfeasy.com
 surfychinaz.com
 tgr.org.hk
 thisav.com
+torproject.org
 usafa.af.mil
 viber.com
 web.ttm.org.hk

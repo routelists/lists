@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -20,7 +20,6 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-friendfinder.com
 gayscape.com
 hoodonline.org
 im0-tub-com.yandex.net
@@ -34,6 +33,7 @@ libgen.fun
 libgen.is
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 mailinator.com
 maxmam.net

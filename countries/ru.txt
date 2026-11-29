@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -17,6 +17,7 @@
 abc.go.com
 abcunderwear.com
 abortionno.org
+abortoinfosegura.com
 abpr2.railfan.net
 abs.twimg.com
 access-unlocked.org
@@ -55,7 +56,6 @@ animedub.ru
 animelib.me
 animevost.tv
 anonymouse.org
-anonymox.net
 antikor.com.ua
 antivigilancia.org
 antizapret.prostovpn.org
@@ -122,7 +122,6 @@ blackseatv.com
 blancvpn.com
 blogs.voanews.com
 bluehost.com
-bme.com
 boingboing.net
 bok-o-bok.com
 bok-o-bok.ru
@@ -165,6 +164,7 @@ christians4peace.com
 chronicles.media
 church.ua
 cia.gov
+circumcision.org
 citizenlab.ca
 climaterealityproject.org
 cnews.fr
@@ -210,7 +210,6 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
-digital.globalclimatestrike.net
 digitalocean.com
 disabilityrightsfund.org
 discord.com
@@ -412,7 +411,6 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
-iico.org
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -443,6 +441,7 @@ islam.plus
 islameyat.com
 istories.media
 itarmy.com.ua
+itch.io
 itgetsbetter.org
 itopvpn.com
 itsmycity.ru
@@ -491,7 +490,6 @@ lantern.io
 lastampa.it
 latimes.com
 lb.ua
-lbry.com
 lbry.org
 lemonde.fr
 lentachel.ru
@@ -589,7 +587,6 @@ mnr.gov.cn
 mombian.com
 moz.gov.ua
 mp3.com
-msf.org
 msn.com
 mstdn.io
 mstdn.jp
@@ -637,6 +634,7 @@ nos.nl
 notvpn.io
 nova24.si
 nova24tv.si
+novascotia.ca
 novaya.no
 novayagazeta.ee
 novayagazeta.eu
@@ -663,9 +661,9 @@ oe24.at
 omct.org
 omsk.com
 omvesti.ru
+ongehoordnederland.tv
 onlinegambling.com
 ooni.torproject.org
-oovoo.com
 open.substack.com
 openmedia.io
 openrussia.org
@@ -729,6 +727,7 @@ privacytools.io
 privateinternetaccess.com
 privatevpn.com
 proekt.media
+professionali.ru
 projectbaseline.com
 projectveritas.com
 prolife.com
@@ -758,7 +757,6 @@ quantico.marines.mil
 queerty.com
 quora.com
 radiofrance.fr
-radiofreetexas.com
 radiomarsho.com
 radiosvoboda.org
 rai.it
@@ -951,7 +949,6 @@ transequality.org
 transgendermap.com
 transparency.org
 transparency.org.ru
-trashy.com
 trendsmap.com
 trisquel.info
 trust.zone
@@ -983,6 +980,7 @@ ultravpn.com
 unfe.org
 unian.info
 unian.net
+unicef.org
 uniongang.net
 unn.com.ua
 unseen.online
@@ -1064,10 +1062,10 @@ xnxx.com
 xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
+yellowhammerfund.org
 yle.fi
 yola.com
 youporn.com
-yourls.org
 youtu.be
 youtube.com
 yt3.ggpht.com

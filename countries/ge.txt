@@ -1,4 +1,4 @@
-# Domains blocked in GE per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 ddosecrets.com
 doh-fi.blahdns.com
@@ -19,7 +19,6 @@ ntc.party
 palitratv.ge
 presearch.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rosguard.gov.ru
 silktv.ge
 spinpalace.com

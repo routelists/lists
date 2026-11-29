@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -68,7 +68,6 @@ hunafa.com
 hushmail.com
 ikhwanonline.com
 im0-tub-com.yandex.net
-inetprivacy.com
 ipvanish.com
 iskcon.org
 jahforum.org
@@ -79,7 +78,6 @@ jmarshall.com
 justicewomen.com
 kavkazcenter.com
 khilafah.net
-knapsackforhope.org
 kraken.com
 krishna.com
 kucoin.com

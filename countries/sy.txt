@@ -1,4 +1,4 @@
-# Domains blocked in SY per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
@@ -22,8 +22,9 @@ freespeechdebate.com
 giyus.org
 godhatesfags.com
 h-alali.net
+handjobhub.com
 haririfoundationusa.org
-hide.me
+heart2heart.com
 ikhwanonline.org
 ikhwanpress.com
 im0-tub-com.yandex.net
@@ -38,6 +39,7 @@ libgen.st
 mailinator.com
 megaproxy.com
 metacrawler.com
+metaporn.com
 mnr.gov.cn
 mp3.com
 nedaa-sy.com
@@ -46,6 +48,7 @@ ntc.party
 panoramasouria.net
 persga.org
 pnf.org.sy
+pornhub.com
 premaritalsex.info
 presearch.org
 rok-online.com
@@ -61,8 +64,8 @@ surfeasy.com
 sx-education.org
 textra.me
 topfreepornvideos.com
-wahdatalnimr.com
 washingtonpost.com
+xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 ypsyria.com

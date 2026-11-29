@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -32,6 +32,7 @@ asianbookie.com
 asumsi.co
 axiooqq.online
 balipost.co.id
+bbm.com
 bcc.chat
 beeg.com
 beer.com
@@ -88,7 +89,6 @@ cyberthreat.id
 date.com
 ddosecrets.com
 delicates.co.uk
-denypagetests.netsweeper.com
 dewabioskop21.org
 disdukcapil.kutaikartanegarakab.go.id
 doh-fi.blahdns.com
@@ -249,7 +249,6 @@ penthouse.com
 persiankitty.com
 ph-store.com
 pikobar.jabarprov.go.id
-pingomatic.com
 planetromeo.com
 playboy.com
 pof.com

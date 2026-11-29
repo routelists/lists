@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-10-29..2026-11-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -55,7 +55,6 @@ anonymizer.secuser.com
 anonymouse.org
 ansarallah.net
 ansarh.com
-ansarweb.net
 answering-islam.org
 appzplanet.com
 aqaed.com
@@ -209,6 +208,7 @@ libgen.is
 libgen.rs
 libgen.st
 light-of-life.com
+limetorrents.pro
 lingo.com
 literotica.com
 luckynugget.com
