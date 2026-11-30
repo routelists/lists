@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -144,6 +144,7 @@ pastebin.com
 patreon.com
 peacefire.org
 peta.xxx
+planetromeo.com
 playboy.com
 poker.com
 pop-iraq.org

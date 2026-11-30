@@ -1,7 +1,6 @@
-# Domains blocked in UG per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 beeg.com
-bros4bros.com
 cityoflove.com
 ddosecrets.com
 doh-fi.blahdns.com
@@ -26,6 +25,7 @@ ntc.party
 pornhub.com
 presearch.org
 proggie.ug
+secfirst.org
 selectanescort.com
 spinpalace.com
 static.xx.fbcdn.net

@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 amp.cloudflare.com
 bcc.chat
@@ -33,7 +33,6 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 mask-h2.icloud.com
 mask.icloud.com
@@ -81,6 +80,7 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtarabic.com
+rtde.site
 samidoun.net
 secfirst.org
 serienjunkies.biz
@@ -96,6 +96,7 @@ stikeout.im
 strategic-culture.su
 surfeasy.com
 tennis.stream
+vgtrk.ru
 vipleague.ws
 wluml.org
 xxx.lanl.gov

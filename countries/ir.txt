@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -132,8 +132,10 @@ beer.com
 beerinfo.com
 beers.com
 bellebound.com
+benarnews.org
 betfair.com
 betternet.co
+beyondexgay.com
 bglad.com
 bi.org
 bia2.com
@@ -213,7 +215,6 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
-coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
@@ -412,7 +413,6 @@ hornet.com
 hosseinsanapour.blogfa.com
 hotbot.com
 hotgaylist.com
-hoticle.com
 hotkerio.com
 hotspotshield.com
 howtogrowmarijuana.com
@@ -452,6 +452,7 @@ independentpersian.com
 indiatimes.com
 indiewatch.net
 inetprivacy.com
+inminds.co.uk
 insecure.org
 instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
@@ -678,10 +679,10 @@ news.gooya.com
 nex1music.ir
 niacouncil.org
 nifty.org
+nmap.org
 nmrc.org
 noblogs.org
 nordvpn.com
-norml.org
 nourizadeh.com
 novayapolsha.pl
 nshrs.com
@@ -694,6 +695,7 @@ ohmynews.com
 oikoumene.org
 okcupid.com
 omidnameh.com
+online-dating.org
 onlinegambling.com
 onlybingo.com
 onlyfans.com
@@ -768,6 +770,7 @@ protothema.gr
 proxify.com
 proxy.org
 psiphon.ca
+pubg.com
 purevpn.com
 pyknet.net
 qombol.com
@@ -858,7 +861,7 @@ shahvani.com
 shahvani.site
 shahvatsaraa.com
 shazam.com
-shetabdehi.com
+sheida.com
 shia.org
 shoe.org
 shroomery.org
@@ -1002,6 +1005,7 @@ video-preview.s3.yandex.net
 video.cdninstagram.com
 video.twimg.com
 videochums.com
+videolan.org
 vimeo.com
 vk.com
 voanews.com

@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -27,6 +27,7 @@ alt.com
 altamkeen.net
 althawrah.ye
 amp.cloudflare.com
+ansarweb.net
 answering-islam.org
 anti-cair-net.org
 api.protonvpn.ch
@@ -46,7 +47,6 @@ bahai-books.org
 bahai-devotions.org
 bahai-readings.org
 bahai-writings.org
-bcc.chat
 beeg.com
 belqees.tv
 betfair.com
@@ -56,7 +56,6 @@ bip.com
 bitchute.com
 bitmask.net
 blackjackinfo.com
-boycottuae.com
 bravoporn.com
 bridges.torproject.org
 bumble.com
@@ -68,6 +67,7 @@ cbs.gov.il
 cdns.grindr.com
 change.org
 churchofeuthanasia.org
+cima4u.tv
 cocaine.org
 cyberghostvpn.com
 dawnmena.org
@@ -80,7 +80,6 @@ emirati-affairs.com
 emiratiaffairs.com
 expressvpn.com
 eztv.ag
-eztv.re
 farfeshplus.com
 feedtheminds.org
 feeld.co
@@ -168,6 +167,7 @@ riverbelle.com
 royalvegas.com
 safervpn.com
 samesexmarriage.ca
+sasapost.com
 scruff.com
 secfirst.org
 secure.hi5.com
@@ -214,7 +214,6 @@ wluml.org
 xhamster.com
 xnxx.com
 xvideos.com
-xxx.lanl.gov
 yamanyoon.com
 youporn.com
 yts.lt

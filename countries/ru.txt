@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -17,7 +17,6 @@
 abc.go.com
 abcunderwear.com
 abortionno.org
-abortoinfosegura.com
 abpr2.railfan.net
 abs.twimg.com
 access-unlocked.org
@@ -158,13 +157,11 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
-christianity.com
 christianitytoday.com
 christians4peace.com
 chronicles.media
 church.ua
 cia.gov
-circumcision.org
 citizenlab.ca
 climaterealityproject.org
 cnews.fr
@@ -182,7 +179,6 @@ cseindia.org
 csmonitor.com
 current-time.gitlab.io
 currenttime.tv
-cwtch.im
 cyberghostvpn.com
 cyprus-mail.com
 cyprustimes.com
@@ -210,6 +206,7 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
+digital.globalclimatestrike.net
 digitalocean.com
 disabilityrightsfund.org
 discord.com
@@ -322,7 +319,6 @@ ftchinese.com
 fuckingfreemovies.com
 gagadget.com
 gambling.com
-gawker.com
 gaycity.love
 gazeta.ua
 genderdysphoria.fyi
@@ -370,7 +366,7 @@ groups.msn.com
 gsc-game.com
 guardster.com
 gubernia.media
-haqqin.az
+hateit.ru
 helpdesk.media
 hetzner.com
 hide.me
@@ -382,7 +378,6 @@ hleb.asia
 hochuzhit.com
 hola.org
 holod.media
-honduras.com
 hootsuite.com
 hornet.com
 hostgator.com
@@ -403,6 +398,7 @@ i.instagram.com
 i.ytimg.com
 i2pd.website
 iaffe.org
+iarf.net
 iaru.org
 ichkeria.info
 icij.org
@@ -410,7 +406,6 @@ icj.org
 idea.int
 idelreal.org
 iditelesom.org
-ifacetimeapp.com
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -490,6 +485,7 @@ lantern.io
 lastampa.it
 latimes.com
 lb.ua
+lbry.com
 lbry.org
 lemonde.fr
 lentachel.ru
@@ -595,7 +591,6 @@ musalaha.org
 musixmatch.com
 mv.ecuo.org
 myc.news
-mydarling.ru
 namba.kz
 nash-sever.info
 nashaniva.com
@@ -605,7 +600,6 @@ navalny.com
 navi.gg
 navy.mil
 nazarene.org
-nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
@@ -620,6 +614,7 @@ news.google.com
 news.liga.net
 newsmaker.md
 newsru.com
+newsweek.com
 newtime.ua
 newtimes.ru
 nextmail.ru
@@ -645,7 +640,6 @@ novayapolsha.pl
 npr.org
 nr2.com.ua
 nrc.nl
-nsw2u.com
 ntc.party
 nthlink.com
 nuntiare.org
@@ -727,7 +721,6 @@ privacytools.io
 privateinternetaccess.com
 privatevpn.com
 proekt.media
-professionali.ru
 projectbaseline.com
 projectveritas.com
 prolife.com
@@ -752,6 +745,7 @@ put.io
 putin-itogi.ru
 putinbog.wordpress.com
 qha.com.ua
+qhnews.com
 qsbr.fs.quoracdn.net
 quantico.marines.mil
 queerty.com
@@ -817,7 +811,6 @@ safe2choose.org
 sakharov.world
 samesexmarriage.ca
 samizdatonline.org
-satp.org
 saverudata.online
 sbs.com.au
 scarleteen.com
@@ -973,6 +966,7 @@ ua.krymr.com
 ua.tribuna.com
 uacrisis.org
 uainfo.org
+uber.com
 udikov.com
 ukrinform.ua
 ultrasurf.us
@@ -980,7 +974,6 @@ ultravpn.com
 unfe.org
 unian.info
 unian.net
-unicef.org
 uniongang.net
 unn.com.ua
 unseen.online
@@ -1026,7 +1019,6 @@ web.facebook.com
 wedo.org
 weedmaps.com
 wfrtds.org
-wftucentral.org
 whatsapp.com
 wickr.com
 wikianime.club
@@ -1062,9 +1054,7 @@ xnxx.com
 xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
-yellowhammerfund.org
 yle.fi
-yola.com
 youporn.com
 youtu.be
 youtube.com
@@ -1072,12 +1062,10 @@ yt3.ggpht.com
 yt4.ggpht.com
 yubo.live
 yummyanime.org
-z.zcatt.net
 zagony.ru
 zaprava.ru
 zaxid.net
 zeit.de
-zekovnet.ru
 zenvpn.net
 zhurnal.lib.ru
 zona.media

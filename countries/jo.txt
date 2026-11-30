@@ -1,5 +1,6 @@
-# Domains blocked in JO per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 alhudood.net
+clubhouse.pubnub.com
 elections.rasedjo.org
 freespeechdebate.com
 ikhwanonline.com
@@ -9,6 +10,7 @@ jordanopensource.org
 jordanword.com
 m.tiktok.com
 nordvpn.com
+ntc.party
 presearch.org
 qanouniyat.org
 raseef22.net

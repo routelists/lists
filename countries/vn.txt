@@ -1,7 +1,8 @@
-# Domains blocked in VN per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
+amnesty.org
 amp.cloudflare.com
 anhbasam.wordpress.com
 anhemdanchu.org
@@ -40,6 +41,7 @@ eztv.re
 forum.mhut.org
 freemuse.org
 freespeechdebate.com
+haingoaiphiemdam.com
 hanhtinhtitanic.org
 huynhngocchenh.blogspot.com
 im0-tub-com.yandex.net
@@ -70,6 +72,7 @@ mstdn.jp
 newosin.wordpress.com
 nghiathuc.com
 nguoi-viet.com
+nguoidan.net
 nhatnguyet2014.wordpress.com
 noblogs.org
 nsdapao.info
@@ -154,3 +157,4 @@ xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 ydan.org
+youporn.com

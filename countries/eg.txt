@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 26sep.net
 2fastsurfer.com
 4online-gambling.com
@@ -20,6 +20,7 @@ akhbaralaalam.net
 akhbaralsabah.com
 akhbarturkiya.com
 al-ahaly.com
+al-gornal.com
 al-jamaa.org
 al-maqal.com
 al-sharq.com
@@ -47,7 +48,6 @@ almayadeen.net
 almesryoon.com
 almodon.com
 almogaz.com
-almohafezeen.com
 alsayeda.net
 alscene.com
 alshaab.com
@@ -92,6 +92,7 @@ auduboninternational.org
 baheyya.blogspot.com
 balkans.aljazeera.net
 bcc.chat
+bel-ahmar.net
 benaaparty.com
 beyondexgay.com
 bglad.com
@@ -99,8 +100,11 @@ bicommunitynews.co.uk
 bitcomet.com
 biz.ly
 blackhat.be
+blackjackinfo.com
 blogeasy.com
 blogmarks.net
+bo7a.blogsome.com
+boomproxy.com
 budweiser.com
 cairoportal.com
 cairoscene.com
@@ -110,17 +114,19 @@ cencos.org
 centcom.mil
 cesr.org
 cexx.org
-cima4up.co
+chantelle.com
 cirp.org
 clients3.google.com
 cluw.org
 collegehumor.com
+com.cy
 connectivitycheck.android.com
 coptic-cairo.com
 coptic-history.org
 coptic.net
 copticedu.org
 copts-united.com
+coquette.com
 coverme.ws
 culturewheel.com
 cwgl.rutgers.edu
@@ -128,6 +134,7 @@ cyberdust.com
 cyberghostvpn.com
 dailysabah.com
 date.com
+debate.org.uk
 delicates.co.uk
 detectportal.firefox.com
 dit-inc.us
@@ -184,6 +191,7 @@ fj-p.com
 fjponline.com
 formercatholic.com
 forum.mhut.org
+fotolog.com
 free-proxyserver.com
 freearabsexx.com
 freedns.afraid.org
@@ -196,7 +204,6 @@ freeproxylists.net
 freeservers.com
 freespeechdebate.com
 freevpn.pw
-freewebspace.com
 freshpair.com
 fri-gate.org
 ftchinese.com
@@ -222,6 +229,7 @@ globalr2p.org
 gmhc.org
 godalone.org
 goldenfrog.com
+gotgayporn.com
 granma.cu
 greennet.org.uk
 gsrc-mena.org
@@ -233,6 +241,7 @@ hackhull.com
 hanes.com
 harmees.com
 hayaparty.org
+hayatouki.com
 hebdo.ahram.org.eg
 hide.me
 hidebuzz.us
@@ -249,7 +258,6 @@ hotgaylist.com
 hotspotshield.com
 hrc.org
 hrcap.org
-hrdoegypt.org
 hrea.org
 hrlibrary.umn.edu
 hsje.org
@@ -271,7 +279,6 @@ iea.org
 ifge.org
 ifj.org
 ihr.org
-iico.org
 ikhwan.net
 ikhwanpress.com
 ikhwantube.com
@@ -289,14 +296,12 @@ ipjetable.net
 ipvanish.com
 irna.ir
 isiswomen.org
-islameyat.com
 ispunblock.com
 jackdaniels.com
 jadaliyya.com
 jesussaves.cc
 jhr.ca
 judaism.com
-judaismconversion.org
 justicewomen.com
 kcna.kp
 keptprivate.com
@@ -312,12 +317,14 @@ kremlin.ru
 kwirmedia.com
 laborrightsnow.org
 lambdalegal.org
+lasenza.com
 latimes.com
 lbry.com
 lchr-eg.org
 learning.aljazeera.net
 learningpartnership.org
 legal-agenda.com
+lemonde.fr
 lesbiansubmission.com
 letsencrypt.org
 lgbtarabic.com
@@ -359,6 +366,7 @@ meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
+metal-archives.com
 microsofttranslator.com
 middleeasteye.net
 miniprox.com
@@ -380,6 +388,7 @@ nanoproxy.de
 nato.int
 navy.mil
 nclrights.org
+neonjoint.com
 networkcheck.kde.org
 newipnow.com
 newnownext.com
@@ -390,6 +399,7 @@ no-ip.com
 noblogs.org
 noonpost.org
 nordvpn.com
+novayapolsha.pl
 ntc.party
 nvpn.net
 nwrcegypt.org
@@ -421,6 +431,7 @@ photobucket.com
 ping.archlinux.org
 piratpartiet.se
 pof.com
+poker.com
 pokerstars.com
 premaritalsex.info
 premiumproxy.net
@@ -457,6 +468,7 @@ relakks.com
 reporter-ohne-grenzen.de
 repubblica.com
 revolution25january.com
+rfi.fr
 riftgame.com
 righttodie.ca
 riverbelle.com
@@ -466,13 +478,14 @@ rockstargames.com
 rollitup.org
 royalvegas.com
 rsf.org
+runescape.com
 russia.tv
 saadahpress.net
 sakhr.com
 samesexmarriage.ca
 sandmonkey.org
 sasapost.com
-scarleteen.com
+satp.org
 sealswcc.com
 searchindia.com
 secfirst.org
@@ -481,12 +494,14 @@ securenym.net
 securevpn.com
 sehha.com
 series4watch.online
+sex.com
 sexandu.ca
 shadowsocks.org
 shahid4.com
 shamash.org
 shbabmisr.com
 shia.org
+shinto.org
 siecus.org
 silence.im
 sina.com.cn
@@ -494,12 +509,14 @@ site2unblock.com
 siyassa.org.eg
 slideshare.net
 slotland.com
+slsknet.org
 socom.mil
 soutalmasreyeen.org
 southcom.mil
 speeddater.co.uk
 speedify.com
 spinpalace.com
+sportingbet.com
 spysurfing.com
 square-enix.com
 start.ubuntu.com
@@ -511,9 +528,9 @@ supervpn.net
 surfbouncer.com
 surfeasy.com
 surfshark.com
-survive.org.uk
 talkyou.me
 tango.me
+tanzil.net
 teenhealthfx.com
 teensource.org
 templeinstitute.org
@@ -540,6 +557,7 @@ tunnelguru.com
 turk.life
 turkpress.co
 tv.series4watch.online
+tvmnews.mt
 typepad.com
 u4.no
 ukproxyserver.org
@@ -559,9 +577,12 @@ uproxy.org
 usafa.af.mil
 uscg.mil
 uswebproxy.com
+vanguardnewsnetwork.com
+vibe.com
 videounblocker.net
 vidproxy.com
 vload.net
+voanews.com
 voxer.com
 vpn-api.proton.me
 vpn.ht
@@ -593,7 +614,6 @@ xxlmag.com
 xxx.lanl.gov
 yanairgate.net
 yandexwebcache.net
-ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com
@@ -601,3 +621,4 @@ zeit.de
 zendproxy.com
 zenvpn.net
 zeronet.io
+zzn.com

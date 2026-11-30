@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -6,6 +6,7 @@ al-manara.net
 al-naba.net
 aletejahtv.com
 almeshkat.net
+altnmiapress.com
 amp.cloudflare.com
 bcc.chat
 bglad.com
@@ -25,6 +26,7 @@ hoodonline.org
 im0-tub-com.yandex.net
 inetprivacy.com
 instaview.me
+investinyemen.org
 ipna.gov.ye
 irinn.ir
 justicewomen.com
@@ -41,6 +43,7 @@ megaproxy.com
 mnr.gov.cn
 mofa.gov.ye
 moi.gov.sa
+moit.gov.ye
 mot.gov.ye
 mp3.com
 mwe.gov.ye

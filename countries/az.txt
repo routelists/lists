@@ -1,4 +1,4 @@
-# Domains blocked in AZ per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
@@ -12,7 +12,6 @@ azerbaycanrealligi.com
 azerbaycansaati.tv
 baku365.com
 bcc.chat
-betfair.com
 betternet.co
 bogus.d2a8n1.rootcanary.net
 cloudflare-dns.com
@@ -82,7 +81,6 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-sportingbet.com
 sputnik.az
 strongvpn.com
 surfeasy.com

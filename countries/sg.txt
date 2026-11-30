@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 123tvnow.com
 1xsinga.com
 22bets.me
@@ -32,7 +32,6 @@ forum.mhut.org
 freedns.afraid.org
 freespeechdebate.com
 goldenpalace.com
-hizb-ut-tahrir.org
 ifj.org
 im0-tub-com.yandex.net
 implantinfo.com

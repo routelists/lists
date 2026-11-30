@@ -1,4 +1,4 @@
-# Domains blocked in PL per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PL per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 188bet.com
 1xbet.com
 888casino.com
@@ -40,11 +40,9 @@ justicewomen.com
 kat.am
 kc.gov.by
 knapsackforhope.org
-lens.google.com
 lenta.ru
 libgen.is
 libgen.lc
-libgen.life
 libgen.rs
 libgen.st
 limetorrents.pro
@@ -74,12 +72,12 @@ rivalo.com
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 royalvegas.com
+rt.com
 rtr-planeta.com
 russian.rt.com
 sbobet.com
 secfirst.org
 shia.org
-slam.art.pl
 slotland.com
 smarkets.com
 socom.mil

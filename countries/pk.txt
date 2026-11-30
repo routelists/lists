@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -33,7 +33,6 @@ balochunitedfront.org
 balochvoice.com
 balochwarna.com
 balochwarna.org
-balouch.blogspot.com
 baluch.com
 baluchsarmachar.wordpress.com
 bcc.chat
@@ -78,13 +77,13 @@ deviantart.com
 dikhawa.pk
 doh-fi.blahdns.com
 doordarshan.gov.in
+drugsense.org
 ebaumsworld.com
 egoods.pk
 embassies.mofa.gov.sa
 equal-eyes.org
 excite.com
 expressvpn.com
-eztv.ag
 face-of-muhammed.blogspot.com
 factfocus.com
 faithfreedom.org
@@ -101,6 +100,7 @@ freespeechdebate.com
 freshpair.com
 frontlinedefenders.org
 fuckingfreemovies.com
+gayegypt.com
 gayguide.net
 gayscape.com
 gaytoday.com
@@ -172,6 +172,7 @@ mp3.com
 mullvad.net
 muslim.org
 myspace.com
+mywebtunnel.com
 nazarene.org
 ndtv.com
 newindianexpress.com
@@ -188,6 +189,7 @@ pakistanporntube.net
 panties.com
 pastebin.com
 perlproxy.com
+peta.xxx
 pinkcupid.com
 planetromeo.com
 playboy.com
@@ -229,7 +231,6 @@ sfsi.org
 shia.org
 shoe.org
 siasat.pk
-siraiki.blogspot.com
 slotland.com
 socom.mil
 speeddater.co.uk
@@ -249,7 +250,6 @@ telegram.org
 thefeministani.com
 thefrontierpost.com
 thegailygrind.com
-thehindu.com
 theprint.in
 thewire.in
 threema.ch
@@ -260,6 +260,7 @@ tinder.com
 tmz.com
 transsexual.org
 trashy.com
+truecaller.com
 tumblr.com
 tunnelbear.com
 turbobit.net

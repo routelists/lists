@@ -1,6 +1,5 @@
-# Domains blocked in IL per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IL per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 aljazeera.com
-almayadeen.net
 alqassam.ps
 amp.cloudflare.com
 aqsatv.ps
@@ -9,6 +8,7 @@ bogus.d2a8n1.rootcanary.net
 ddosecrets.com
 dnsleaktest.com
 doh-fi.blahdns.com
+doubleclick.net
 excite.com
 forum.mhut.org
 freespeechdebate.com

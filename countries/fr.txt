@@ -1,6 +1,5 @@
-# Domains blocked in FR per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 1337x.st
-1337x.to
 1red.com
 1red2.com
 1red24.com
@@ -26,7 +25,6 @@ fifostream.tv
 forum.mhut.org
 francais.rt.com
 freespeechdebate.com
-hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
 iz.ru
@@ -39,13 +37,11 @@ lat.rt.rs
 lens.google.com
 leon.bet
 leoncasino.fr
-libgen.fun
 libgen.is
 libgen.lc
 libgen.li
 libgen.rs
 libgen.st
-libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
@@ -59,11 +55,9 @@ noblogs.org
 ntc.party
 ntv.ru
 pacom.mil
-panties.com
 polymarket.com
 premaritalsex.info
 presearch.org
-qbet.com
 quantico.marines.mil
 rapidgator.net
 ren.tv
@@ -102,7 +96,7 @@ watchpeopledie.tv
 win-ma-chance.casino
 wluml.org
 x1337x.eu
-xxx.lanl.gov
 yandexwebcache.net
 ygg.re
+yonibet.com
 yonibet3.io

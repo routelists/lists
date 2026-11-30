@@ -1,4 +1,4 @@
-# Domains blocked in ZA per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZA per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -10,7 +10,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 justicewomen.com
 knapsackforhope.org

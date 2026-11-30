@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -6,13 +6,12 @@ airtm.com
 airtm.io
 airvpn.org
 alekboyd.blogspot.co.uk
+alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
-apusb.usb.ve
 armando.info
 asambleanacional.gob.ve
 baidu.com
-bcc.chat
 betfair.com
 betternet.co
 brave.com
@@ -40,12 +39,13 @@ dolartoday.info
 dolartoday.org
 dollar.nu
 drugsense.org
-ectaco.com
 elecciones2024venezuela.com
+elinformador.com.ve
 es.statista.com
 evtv.online
 excite.com
 expressvpn.com
+fardin.net
 feedtheminds.org
 flujotv.co
 flujotv.la
@@ -55,7 +55,6 @@ forum.mhut.org
 freedns.afraid.org
 freespeechdebate.com
 fundacionlasalle.org.ve
-fvmaestros.org
 ganovzla.com
 gaytoday.com
 hide.me
@@ -64,8 +63,6 @@ hotspotshield.com
 hugocarvajal.com
 icbf.gov.co
 ifedec.com
-im0-tub-com.yandex.net
-inetprivacy.com
 infob.ae
 infobae.com
 infodio.com
@@ -78,7 +75,6 @@ itopvpn.com
 ivpn.net
 jp.tiar.app
 justicewomen.com
-knapsackforhope.org
 lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
@@ -95,7 +91,6 @@ magistv.pro
 magistvmexico.net
 mailinator.com
 me.gob.ve
-megaproxy.com
 miconvive.com
 moondash.co.in
 mullvad.net
@@ -110,6 +105,7 @@ ntn24.com
 ntn24america.com
 observatorio-arendt.org
 ooni.cloudflare-dns.com
+ooni.torproject.org
 pandavpnpro.com
 panties.com
 pbs.org
@@ -131,10 +127,7 @@ quelacreo.com
 regionales.macedoniadelnorte.com
 resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 search.brave.com
-secfirst.org
 shia.org
 speedify.com
 spinpalace.com
@@ -153,14 +146,15 @@ torproject.org
 tuneloso.com
 tunnelbear.com
 ultravpn.com
-upatadigital.com.ve
 urban-vpn.com
 vcrisis.com
 vdebate.blogspot.com
 vendata.org
 venezuelaaidlive.com
 venezuelaaldia.com
+ventevenezuela.org
 vpitv.com
+vpn-api.proton.me
 walmart.com
 web.wechat.com
 windscribe.com

@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -114,7 +114,6 @@ dardarkom.tv
 date.com
 delicates.co.uk
 dextroverse.org
-dnsleaktest.com
 doh-fi.blahdns.com
 drugsdata.org
 drugsense.org
@@ -155,7 +154,6 @@ hdpornvideo.xxx
 helem.net
 heroin.org
 hightimes.com
-hizb-ut-tahrir.org
 hola.org
 hornet.com
 hotgaylist.com
@@ -264,7 +262,6 @@ rargb.to
 rassd.com
 riverbelle.com
 rollitup.org
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rxmarijuana.com
 saadahpress.net

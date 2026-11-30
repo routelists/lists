@@ -1,5 +1,6 @@
-# Domains blocked in JM per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JM per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 bcc.chat
+excite.com
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -12,3 +13,4 @@ secfirst.org
 surfeasy.com
 wluml.org
 xxx.lanl.gov
+yandexwebcache.net

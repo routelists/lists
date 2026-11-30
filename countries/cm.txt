@@ -1,4 +1,4 @@
-# Domains blocked in CM per OONI measurements 2026-10-30..2026-11-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CM per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
 agcfreeambazonia.org
 ambaland.com
 amp.cloudflare.com
@@ -8,6 +8,7 @@ bogus.d2a8n1.rootcanary.net
 cameroonvoice.com
 dailynewscameroon.com
 ddosecrets.com
+dnsleaktest.com
 doh-fi.blahdns.com
 dweb.link
 ectaco.com
@@ -42,7 +43,6 @@ presearch.org
 pridesource.com
 privacidade.digital
 ransbiz.com
-sakhr.com
 secfirst.org
 shia.org
 socom.mil
@@ -55,4 +55,3 @@ wluml.org
 xxx.lanl.gov
 yandexwebcache.net
 yggdrasil-network.github.io
-yola.com
