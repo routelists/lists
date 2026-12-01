@@ -1,6 +1,6 @@
-# Domains blocked in NP per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NP per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 afterellen.com
-amp.cloudflare.com
+com.cy
 ebaumsworld.com
 fark.com
 freespeechdebate.com
@@ -8,10 +8,10 @@ gayscape.com
 gaytoday.com
 implantinfo.com
 justicewomen.com
+megaproxy.com
 newnownext.com
 scarleteen.com
 siecus.org
 teenhealthfx.com
-thegailygrind.com
 transsexual.org
 xxx.lanl.gov

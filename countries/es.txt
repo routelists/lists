@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -72,7 +72,6 @@ motoresearch-uva.es
 mp3.com
 newalbumreleases.net
 noblogs.org
-nosololinux.es
 nsw2u.com
 ntc.party
 openlibro.com
@@ -98,11 +97,11 @@ revistacloud.com
 ria.ru
 rifty.lol
 rojadirectaenvivo.es
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rss.2lopez.es
 rt.com
 sansat.net
 savefrom.net
+search-net.eu
 secfirst.org
 selvatik.es
 shia.org

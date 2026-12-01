@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -17,6 +17,7 @@
 abc.go.com
 abcunderwear.com
 abortionno.org
+abortoinfosegura.com
 abpr2.railfan.net
 abs.twimg.com
 access-unlocked.org
@@ -95,7 +96,6 @@ bbm.com
 bcc.chat
 bccdc.ca
 beeg.com
-beer.com
 beers.com
 bellingcat.com
 belsat.eu
@@ -157,6 +157,7 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
+christianity.com
 christianitytoday.com
 christians4peace.com
 chronicles.media
@@ -206,7 +207,6 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
-digital.globalclimatestrike.net
 digitalocean.com
 disabilityrightsfund.org
 discord.com
@@ -300,7 +300,6 @@ fortanga.org
 forum.mhut.org
 forum.torproject.net
 forum.torproject.org
-fotolog.com
 francemediasmonde.com
 frant.me
 frc.org
@@ -328,7 +327,6 @@ geo.orthodoxy.ru
 getdrupe.com
 getlantern.org
 getoutline.org
-getsession.org
 gijn.org
 girlsnotbrides.org
 glaad.org
@@ -398,7 +396,6 @@ i.instagram.com
 i.ytimg.com
 i2pd.website
 iaffe.org
-iarf.net
 iaru.org
 ichkeria.info
 icij.org
@@ -406,6 +403,7 @@ icj.org
 idea.int
 idelreal.org
 iditelesom.org
+ifacetimeapp.com
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -442,6 +440,7 @@ itopvpn.com
 itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
+jainworld.com
 jami.net
 jhr.ca
 journlab.online
@@ -485,8 +484,6 @@ lantern.io
 lastampa.it
 latimes.com
 lb.ua
-lbry.com
-lbry.org
 lemonde.fr
 lentachel.ru
 leonidvolkov.ru
@@ -581,6 +578,7 @@ mirror.cyberbits.eu
 mmg.whatsapp.net
 mnr.gov.cn
 mombian.com
+motor1.com
 moz.gov.ua
 mp3.com
 msn.com
@@ -591,6 +589,7 @@ musalaha.org
 musixmatch.com
 mv.ecuo.org
 myc.news
+mydarling.ru
 namba.kz
 nash-sever.info
 nashaniva.com
@@ -658,6 +657,7 @@ omvesti.ru
 ongehoordnederland.tv
 onlinegambling.com
 ooni.torproject.org
+oovoo.com
 open.substack.com
 openmedia.io
 openrussia.org
@@ -745,7 +745,6 @@ put.io
 putin-itogi.ru
 putinbog.wordpress.com
 qha.com.ua
-qhnews.com
 qsbr.fs.quoracdn.net
 quantico.marines.mil
 queerty.com
@@ -944,6 +943,7 @@ transparency.org
 transparency.org.ru
 trendsmap.com
 trisquel.info
+truecaller.com
 trust.zone
 truthnet.org
 trv-science.org
@@ -1020,6 +1020,7 @@ wedo.org
 weedmaps.com
 wfrtds.org
 whatsapp.com
+whitepages.com
 wickr.com
 wikianime.club
 witness.org
@@ -1043,7 +1044,6 @@ wpengine.com
 write.as
 wsjournal.ru
 wsws.org
-wupj.org
 wwf.panda.org
 x.com
 xanga.com

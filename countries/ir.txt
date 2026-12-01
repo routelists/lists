@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -78,6 +78,7 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
+ansar.org
 antivigilancia.org
 aop.gov.af
 api.protonvpn.ch
@@ -196,7 +197,6 @@ cervezas.com
 ceskatelevize.cz
 ch1.cc
 chantelle.com
-chekhabar.com
 chinatimes.com
 christianity.com
 christianitytoday.com
@@ -204,6 +204,7 @@ cia.gov
 cirp.org
 clipseksi.com
 cloudflare-dns.com
+cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
@@ -236,6 +237,7 @@ datpiff.com
 dd-sunnah.net
 ddosecrets.com
 deathmetal.org
+deepseek.ai
 dehnamaki.blogfa.com
 delbara.com
 delfi.ee
@@ -406,7 +408,6 @@ hinge.co
 hivpn.in
 hizb-ut-tahrir.org
 hola.org
-homa.org
 homayounshajarian.blogfa.com
 honduras.com
 hornet.com
@@ -495,7 +496,6 @@ iranpresswatch.org
 iranrevival.com
 iranrights.org
 iranshahrnewsagency.com
-iransocialforum.org
 iranwire.com
 iranx.net
 irarz.com
@@ -656,6 +656,7 @@ msmagazine.com
 mubi.com
 muhammadanism.com
 mullvad.net
+multiproxy.org
 music.youtube.com
 musicema.com
 musixmatch.com
@@ -683,12 +684,10 @@ nmap.org
 nmrc.org
 noblogs.org
 nordvpn.com
-nourizadeh.com
 novayapolsha.pl
 nshrs.com
 ntc.party
 nurizad.info
-o0.ingest.sentry.io
 observers.rfi.fr
 oe24.at
 ohmynews.com
@@ -729,8 +728,8 @@ pastebin.com
 pay.ir
 pbs.twimg.com
 pcusa.org
+pdki.org
 peace-mark.org
-peacefire.org
 persecution.org
 persian.kamangir.net
 persianbahaimedia.org
@@ -761,6 +760,7 @@ pps.whatsapp.net
 premaritalsex.info
 presearch.org
 pri.org
+pridesource.com
 prism-break.org
 private.canadianshield.cira.ca
 privateinternetaccess.com
@@ -769,6 +769,7 @@ protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
+proxytools.sourceforge.net
 psiphon.ca
 pubg.com
 purevpn.com
@@ -844,6 +845,7 @@ secondlife.com
 secure.avaaz.org
 secure.hi5.com
 securevpn.com
+securevpn.im
 securityinabox.org
 senario.net
 sex.com
@@ -855,6 +857,7 @@ sexiranian.party
 seyedmojtaba-vahedi.blogspot.com
 sfsi.org
 shabnamefekr.blogspot.com
+shadowsocks.org
 shahrvand-yar.com
 shahrvand.com
 shahvani.com
@@ -862,6 +865,7 @@ shahvani.site
 shahvatsaraa.com
 shazam.com
 sheida.com
+shetabdehi.com
 shia.org
 shoe.org
 shroomery.org
@@ -984,6 +988,7 @@ umc.org
 unicef.com
 unico-org.com
 united4iran.org
+unpo.org
 unsplash.com
 upinja.com
 upload.twitter.com
@@ -996,6 +1001,7 @@ vaislamah.com
 vanguardnewsnetwork.com
 venus.com
 veoh.com
+veracrypt.fr
 vibe.com
 viber.com
 vice.com

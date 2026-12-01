@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1oman.com
 2600.com
 4chan.org
@@ -36,6 +36,7 @@ bi.org
 bicommunitynews.co.uk
 bip.com
 blackjackinfo.com
+blogs.albawaba.com
 bogus.d2a8n1.rootcanary.net
 bravoporn.com
 bridges.torproject.org
@@ -51,6 +52,7 @@ darknet.org.uk
 dns.google
 doh-fi.blahdns.com
 doh.opendns.com
+douyin.com
 drugsdata.org
 ebaumsworld.com
 element.io
@@ -59,6 +61,7 @@ erowid.org
 excite.com
 exploit-db.com
 expressvpn.com
+faithfreedom.org
 familyequality.org
 fanfiction.net
 forum.grasscity.com

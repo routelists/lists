@@ -1,4 +1,4 @@
-# Domains blocked in DK per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DK per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 amp.cloudflare.com
@@ -7,6 +7,7 @@ ddosecrets.com
 doh-fi.blahdns.com
 eztv.ag
 eztv.re
+freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
@@ -17,13 +18,11 @@ limetorrents.lol
 lingo.com
 noblogs.org
 ntc.party
-ntv.ru
 premaritalsex.info
 presearch.org
 rargb.to
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rt.com
 rtarabic.com
 socom.mil
 speeddater.co.uk

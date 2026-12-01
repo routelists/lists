@@ -1,4 +1,5 @@
-# Domains blocked in NL per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+1337x.to
 abpr2.railfan.net
 agenceurope.eu
 agentura.ru
@@ -6,6 +7,7 @@ agora.legal
 alice-vpn.com
 allrus.news
 amp.cloudflare.com
+banthis.tv
 bcc.chat
 cia.gov
 community.odido.nl
@@ -19,25 +21,22 @@ feedtheminds.org
 forum.mhut.org
 forum.torproject.org
 freespeechdebate.com
-globalvoices.org
 hightimes.com
 im0-tub-com.yandex.net
 imrussia.org
 inetprivacy.com
 justicewomen.com
-kasparovru.com
-khilafah.net
+katcr.to
 knapsackforhope.org
 lens.google.com
-liberal.ru
 liberation.fr
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.lol
 limetorrents.pro
 lingo.com
-lp-russia.org
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -46,6 +45,7 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+partypoker.com
 premaritalsex.info
 presearch.org
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net

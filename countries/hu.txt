@@ -1,7 +1,6 @@
-# Domains blocked in HU per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 com.cy
 doh-fi.blahdns.com
@@ -12,7 +11,7 @@ feedtheminds.org
 fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
-guardster.com
+i2pgit.org
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
@@ -41,6 +40,7 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportsinteraction.com
 sputniknews.com
 surfeasy.com
 teologusnok.hu

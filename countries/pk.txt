@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -6,10 +6,10 @@
 9gag.com
 abcunderwear.com
 absinth.com
+account.proton.me
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
-ahmadiyya-islam.org
 ahmadiyya.ca
 ahmadiyya.org.au
 ahmadiyya.us
@@ -20,6 +20,7 @@ allthefallen.moe
 alqalamonline.com
 alt.com
 amp.cloudflare.com
+anonymizer.nntime.com
 anonymouse.org
 anonymouse.ws
 api.protonvpn.ch
@@ -78,12 +79,14 @@ dikhawa.pk
 doh-fi.blahdns.com
 doordarshan.gov.in
 drugsense.org
+dw.com
 ebaumsworld.com
 egoods.pk
 embassies.mofa.gov.sa
 equal-eyes.org
 excite.com
 expressvpn.com
+eztv.ag
 face-of-muhammed.blogspot.com
 factfocus.com
 faithfreedom.org
@@ -100,10 +103,10 @@ freespeechdebate.com
 freshpair.com
 frontlinedefenders.org
 fuckingfreemovies.com
-gayegypt.com
 gayguide.net
 gayscape.com
 gaytoday.com
+getsession.org
 globalgayz.com
 globalvillagespace.com
 goaskalice.columbia.edu
@@ -147,6 +150,7 @@ islaminstitut.de
 jalsasalana.org
 jamatdawa.org
 justicewomen.com
+kcna.kp
 khabrain.com
 khyber.org
 knapsackforhope.org
@@ -215,6 +219,8 @@ raftar.com
 rangonoor.com
 recircle.life
 republicworld.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
 samaa.tv
@@ -275,13 +281,13 @@ utorrent.com
 vk.com
 voadeewanews.com
 vpn-api.proton.me
+vpnunlimited.com
 vtunnel.com
+vyprvpn.com
 westernunion.com
 wikimapia.org
 wluml.org
-worldsindhicongress.org
 worldsingles.com
-xhamster.com
 xnxx.com
 xvideos.com
 xxlmag.com

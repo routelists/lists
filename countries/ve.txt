@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -43,7 +43,6 @@ elecciones2024venezuela.com
 elinformador.com.ve
 es.statista.com
 evtv.online
-excite.com
 expressvpn.com
 fardin.net
 feedtheminds.org
@@ -51,7 +50,6 @@ flujotv.co
 flujotv.la
 flujotvapp.app
 flujotvoficial.net
-forum.mhut.org
 freedns.afraid.org
 freespeechdebate.com
 fundacionlasalle.org.ve
@@ -78,10 +76,7 @@ justicewomen.com
 lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
-libgen.is
 libgen.lc
-libgen.rs
-libgen.st
 lingo.com
 macedoniadelnorte.com
 maduradas.com
@@ -90,7 +85,6 @@ magistv.info
 magistv.pro
 magistvmexico.net
 mailinator.com
-me.gob.ve
 miconvive.com
 moondash.co.in
 mullvad.net
@@ -113,7 +107,6 @@ pdv.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com
-premaritalsex.info
 presearch.org
 presidenciave.com
 primerinforme.com
@@ -140,6 +133,7 @@ surfeasy.com
 surfshark.com
 teenhealthfx.com
 thunder.free-signal.com
+tiny.cc
 tor.calyxinstitute.org
 torguard.net
 torproject.org
@@ -164,7 +158,6 @@ xhamster.com
 xvideos.com
 xxx.lanl.gov
 yadio.io
-youporn.com
 zello.com
 zenvpn.net
 zoogvpn.com

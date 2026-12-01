@@ -1,5 +1,6 @@
-# Domains blocked in ZM per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZM per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+anonymouse.org
 bcc.chat
 bogus.d2a8n1.rootcanary.net
 doh-fi.blahdns.com
@@ -10,7 +11,6 @@ freedns.afraid.org
 freespeechdebate.com
 hh-zambia.com
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 islaminstitut.de
 justicewomen.com

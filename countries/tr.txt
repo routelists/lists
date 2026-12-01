@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 100suzler.org
 2600.com
 306bets10.com
@@ -31,6 +31,7 @@ bcc.chat
 beeg.com
 bet-at-home.com
 betfair.com
+bglad.com
 bit.ly
 bitly.com
 blackjackinfo.com
@@ -43,7 +44,6 @@ catachamber.org
 cdns.grindr.com
 charliehebdo.fr
 cherrycasino.com
-churchofeuthanasia.org
 cinselsiddetlemucadele.org
 coinex.com
 com.cy
@@ -75,7 +75,6 @@ freespeechdebate.com
 fuckingfreemovies.com
 gabile.com
 gambling.com
-gayegypt.com
 gayscape.com
 gazetepatika11.com
 genclgbti.org
@@ -115,12 +114,14 @@ jackdaniels.com
 jackpotcitycasino1.com
 justicewomen.com
 justusboys.com
+kamusaati.com
 kaosgl.org
 kaosgldernegi.org
 kasaum.ankara.edu.tr
 kitapokuyorum.org
 knapsackforhope.org
 kurdishdailynews.org
+kurdishherald.com
 kurdishrights.org
 lambdaistanbul.org
 lehighdialogue.org
@@ -136,6 +137,7 @@ libgen.st
 libgen.xyz
 lingo.com
 literotica.com
+livestream.com
 liveuamap.com
 lobicilik.com
 luckynugget.com
@@ -150,6 +152,7 @@ mezopotamyaajansi35.com
 mnr.gov.cn
 mp3.com
 mta-sts.proton.me
+mustafaakyol.org
 nazarene.org
 nerinaazad.org
 niagarafoundation.org
@@ -170,11 +173,9 @@ partypoker.com
 pastebin.com
 pembehayat.org
 periscope.tv
-pinkcupid.com
 pkkonline.com
 planetromeo.com
 playboy.com
-pmi.com
 pogo.com
 poker.com
 pokerstars.com
@@ -182,12 +183,14 @@ pornhub.com
 premaritalsex.info
 presearch.org
 privateinternetaccess.com
+proton.me
 protonvpn.com
 psiphon.ca
 purevpn.com
 riverbelle.com
 roblox.com
 romhaber.com
+royalhoneysepeti.com
 royalvegas.com
 rumiforum.org
 rutube.ru
@@ -218,6 +221,8 @@ t24.com.tr
 tango.me
 tccnh.org
 teenhealthfx.com
+thepiratebay.org
+transsexual.org
 trendsmap.com
 trisquel.info
 tunnelbear.com

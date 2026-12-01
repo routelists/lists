@@ -1,4 +1,4 @@
-# Domains blocked in AZ per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
@@ -45,7 +45,6 @@ imo.im
 inetprivacy.com
 ipfs.io
 ipvanish.com
-islaminstitut.de
 justicewomen.com
 kanal13.tv
 knapsackforhope.org
@@ -75,12 +74,12 @@ protonvpn.com
 ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-safervpn.com
 secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
 sputnik.az
 strongvpn.com
 surfeasy.com

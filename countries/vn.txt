@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
@@ -41,12 +41,12 @@ eztv.re
 forum.mhut.org
 freemuse.org
 freespeechdebate.com
+fxstreet-vn.com
 haingoaiphiemdam.com
 hanhtinhtitanic.org
 huynhngocchenh.blogspot.com
 im0-tub-com.yandex.net
 imp.free.fr
-implantinfo.com
 inetprivacy.com
 ipfs.io
 islaminstitut.de
@@ -112,11 +112,13 @@ spinpalace.com
 store.steampowered.com
 surfeasy.com
 tamtay.vn
+taz.de
 tdngonluan.com
 the88project.org
 thefunkyball.com
 thevietnamese.org
 thoibao.com
+thongluan.blog
 tiengnoidanchu.wordpress.com
 topbet1.com
 tqlcvn.org
@@ -130,6 +132,7 @@ vietfederation.ca
 vietinfo.eu
 vietnamdaily.com
 vietnamhumanrights.net
+vietnamrightnow.com
 vietnamthoibao.org
 vietnamvoice.org
 vietquoc.com

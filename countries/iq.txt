@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -12,11 +12,9 @@ aflamsexhd.com
 afterellen.com
 ahlualhaq.com
 al-daawa.org
-al-nnas.com
 al-shia.blog.ir
 albadeeliraq.com
 albasrah.net
-allthefallen.moe
 alt.com
 altaakhipress.com
 americannaziparty.com
@@ -75,6 +73,7 @@ grindr.com
 grindr.mobi
 herdict.org
 hidemyass.com
+hizb-ut-tahrir.org
 hornet.com
 hotgaylist.com
 hustler.com

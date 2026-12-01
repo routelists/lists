@@ -1,7 +1,8 @@
-# Domains blocked in BE per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 888casino.com
+abpr2.railfan.net
 adultfriendfinder.com
 amnesty.org
 amp.cloudflare.com
@@ -16,7 +17,6 @@ casinotropez.com
 ddosecrets.com
 dit.whatsapp.net
 doh-fi.blahdns.com
-doh.dns.sb
 doubleclick.net
 excite.com
 feedtheminds.org

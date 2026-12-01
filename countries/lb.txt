@@ -1,2 +1,2 @@
-# Domains blocked in LB per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LB per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 ntc.party

@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-10-31..2026-11-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -32,7 +32,6 @@ asianbookie.com
 asumsi.co
 axiooqq.online
 balipost.co.id
-bbm.com
 bcc.chat
 beeg.com
 beer.com
@@ -81,6 +80,7 @@ chantelle.com
 climateone.blogspot.co.id
 coinbase.com
 coinex.com
+com.cy
 coquette.com
 corona.jogjaprov.go.id
 crito.jw.lt
@@ -89,6 +89,7 @@ cyberthreat.id
 date.com
 ddosecrets.com
 delicates.co.uk
+denypagetests.netsweeper.com
 dewabioskop21.org
 disdukcapil.kutaikartanegarakab.go.id
 doh-fi.blahdns.com
@@ -119,7 +120,6 @@ freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
 freewestpapua.org
-friendfinder.com
 fuckingfreemovies.com
 g5.com
 gambling.com
@@ -151,7 +151,6 @@ hrwg.org
 human-rights-for-all.org
 hustler.com
 hypixel.net
-id.yahoo.com
 idxx1.cam
 ifge.org
 ilga-europe.org
@@ -248,6 +247,7 @@ penthouse.com
 persiankitty.com
 ph-store.com
 pikobar.jabarprov.go.id
+pingomatic.com
 planetromeo.com
 playboy.com
 pof.com
@@ -324,6 +324,7 @@ trashy.com
 trulyislam.blogspot.com
 tse1.explicit.bing.net
 tubev.sex
+tvmnews.mt
 ulmwp.org
 ultimate-anonymity.com
 uphold.com
