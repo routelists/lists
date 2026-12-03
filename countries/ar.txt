@@ -1,4 +1,4 @@
-# Domains blocked in AR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -9,6 +9,7 @@ banthis.tv
 bcc.chat
 betfair.com
 casino.com
+casinotropez.com
 ddosecrets.com
 diarioextra.com.ar
 diariolareforma.com.ar
@@ -27,9 +28,9 @@ inbox.com
 inetprivacy.com
 infojusnoticias.gov.ar
 islaminstitut.de
-justicewomen.com
 knapsackforhope.org
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 limetorrents.pro

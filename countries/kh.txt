@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 account.proton.me
 amp.cloudflare.com
@@ -7,7 +7,6 @@ banthis.tv
 cambodiadaily.com
 camnews.org
 cdn.fbsbx.com
-creativecommons.org
 cyncambodia.org
 ddosecrets.com
 deepseek.ai
@@ -26,17 +25,24 @@ glsen.org
 hide.me
 humanrightsinasean.info
 icrw.org
+imgur.com
 instagram.fsaw1-13.fna.fbcdn.net
 isscr.org
 justassociates.org
-justicewomen.com
 kamnotra.io
 khmernote.com
+kick.com
 lookaside.facebook.com
+mail.proton.me
 mailinator.com
 mariestopes.org.uk
+media-arn2-1.cdn.whatsapp.net
+media.fevn1-1.fna.whatsapp.net
 messenger.com
 metacrawler.com
+mizzima.com
+mmg.whatsapp.net
+msh.org
 msichoices.org
 noblogs.org
 nordvpn.com
@@ -45,6 +51,7 @@ omct.org
 ooni.org
 ooni.torproject.org
 openvpn.net
+opera.com
 pbs.twimg.com
 pflag.org
 presearch.org

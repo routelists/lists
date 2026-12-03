@@ -1,4 +1,4 @@
-# Domains blocked in NG per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 ablhingo.org
 abpr2.railfan.net
 adultfriendfinder.com
@@ -10,7 +10,6 @@ binance.com
 blockchain.com
 coinbase.com
 coinex.com
-ddosecrets.com
 doh-fi.blahdns.com
 drugsense.org
 excite.com
@@ -24,7 +23,6 @@ granma.cu
 im0-tub-com.yandex.net
 inetprivacy.com
 ipob.org
-justicewomen.com
 knapsackforhope.org
 kraken.com
 kucoin.com

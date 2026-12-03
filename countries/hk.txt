@@ -1,22 +1,24 @@
-# Domains blocked in HK per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 af.mil
 alliancecanadahk.com
 amp.cloudflare.com
+army.mil
+banthis.tv
 bcc.chat
-blockedbyhk.com
 bogus.d2a8n1.rootcanary.net
 bridges.torproject.org
 buddhistmantra.hk
 canna.to
+centcom.mil
 civicparty.hk
 darknet.org.uk
 darpa.mil
 ddosecrets.com
 demosisto.hk
+dia.mil
 diaoyuislands.org
 doh-fi.blahdns.com
 earth.org.hk
-edge-chat.instagram.com
 excite.com
 fbl.itb.gov.hk
 feedtheminds.org
@@ -30,16 +32,14 @@ hkdc.us
 hkimperium.com
 hola.org
 hongkonglit.com
-i.instagram.com
 ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
 jsf.mil
-justicewomen.com
 kaleidoscopetrust.com
-khilafah.net
 knapsackforhope.org
 labour.org.hk
+left21.hk
 lgbt.foundation
 libgen.is
 libgen.rs
@@ -47,6 +47,7 @@ libgen.st
 lingo.com
 megaproxy.com
 mensluxe.hk01.com
+metrodaily.hk
 mp3.com
 navy.mil
 nazarene.org
@@ -58,12 +59,10 @@ pacom.mil
 plug-mirror.rcac.purdue.edu
 premaritalsex.info
 presearch.org
-proxify.com
-proxy.org
 quantico.marines.mil
 retaas.hkpc.org
 satp.org
-scontent-vie1-1.cdninstagram.com
+scontent-ams4-1.cdninstagram.com
 secfirst.org
 sexandu.ca
 shia.org
@@ -74,10 +73,8 @@ southcom.mil
 speeddater.co.uk
 spinpalace.com
 sscem.org
-static.xx.fbcdn.net
 staticxx.facebook.com
 stratcom.mil
-substack.com
 surfeasy.com
 surfychinaz.com
 tgr.org.hk
@@ -86,8 +83,6 @@ torproject.org
 usafa.af.mil
 uscg.mil
 viber.com
-video.cdninstagram.com
-web.facebook.com
 web.ttm.org.hk
 winemaster.com.hk
 wluml.org

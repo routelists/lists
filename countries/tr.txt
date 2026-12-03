@@ -1,6 +1,5 @@
-# Domains blocked in TR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 100suzler.org
-2600.com
 306bets10.com
 307bets10.com
 4chan.org
@@ -8,6 +7,7 @@
 888casino.com
 8kun.top
 90min.com
+abpr2.railfan.net
 adultfriendfinder.com
 afsv.org
 ahvalnews.com
@@ -112,7 +112,6 @@ istanbulculturalcenter.org
 istanbullgbti.org
 jackdaniels.com
 jackpotcitycasino1.com
-justicewomen.com
 justusboys.com
 kamusaati.com
 kaosgl.org
@@ -228,7 +227,6 @@ trisquel.info
 tunnelbear.com
 turkeypurge.com
 turkishdirect.com
-tvmnews.mt
 umutgazetesi42.org
 vpn-api.proton.me
 weedmaps.com
@@ -237,6 +235,7 @@ wluml.org
 womenonwaves.org
 womenonweb.org
 womenwarpeace.org
+xanga.com
 xhamster.com
 xnxx.com
 xvideos.com

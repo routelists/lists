@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -195,8 +195,10 @@ centcom.mil
 cerveja.com
 cervezas.com
 ceskatelevize.cz
+cesr.org
 ch1.cc
 chantelle.com
+chekhabar.com
 chinatimes.com
 christianity.com
 christianitytoday.com
@@ -283,6 +285,7 @@ eharmony.com
 ehda.sbmu.ac.ir
 element.io
 emruznews.com
+en.miui.com
 ente.io
 episcopalchurch.org
 etsy.com
@@ -325,6 +328,7 @@ filtershekanha.com
 finasterideblog.com
 fitnets.net
 flickr.com
+fnoor.com
 footballitarin.com
 fordfoundation.org
 foroughs.blogspot.com
@@ -344,7 +348,6 @@ freespeechdebate.com
 freshpair.com
 friendfinder.com
 frontend.pri.org
-fronterafundrgv.org
 frontlinedefenders.org
 fuckingfreemovies.com
 gambling.com
@@ -406,6 +409,7 @@ hidemyass.com
 hightimes.com
 hinge.co
 hivpn.in
+hivsti.com
 hizb-ut-tahrir.org
 hola.org
 homayounshajarian.blogfa.com
@@ -442,6 +446,7 @@ ifacetimeapp.com
 ifge.org
 ikwro.org.uk
 ilga-europe.org
+ilga.org
 ilkeicgiyim.com
 iltalehti.fi
 im0-tub-com.yandex.net
@@ -486,7 +491,6 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
-iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -526,8 +530,8 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
+judaismconversion.org
 justice4iran.org
-justicewomen.com
 jw.org
 kadivar.maktuob.net
 kala724.net
@@ -647,7 +651,6 @@ mojahedin.org
 mombian.com
 montazeri.com
 montazeri.ws
-mormon.org
 movie30t.co
 movie4k.to
 mozilla.cloudflare-dns.com
@@ -714,7 +717,6 @@ overdrive.com
 ow.ly
 oxfam.org
 pa.azadiradio.com
-paltalk.com
 pandora.com
 parsi.euronews.com
 parsijoo.ir
@@ -1037,7 +1039,6 @@ wikileaks.org
 wikimapia.org
 winespectator.com
 wire.com
-wix.com
 wluml.org
 women.ncr-iran.org
 womenforafghanwomen.org

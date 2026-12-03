@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1red.com
@@ -15,7 +15,6 @@ bcc.chat
 betflip.io
 centcom.mil
 copwatch.org
-cuscocasino.com
 ddosecrets.com
 doh-fi.blahdns.com
 excite.com
@@ -30,7 +29,6 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 iz.ru
-justicewomen.com
 katcr.to
 katehon.com
 kickasstorrents.to
@@ -39,11 +37,13 @@ lat.rt.rs
 lens.google.com
 leon.bet
 leoncasino.fr
+libgen.fun
 libgen.is
 libgen.lc
 libgen.li
 libgen.rs
 libgen.st
+libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
@@ -60,6 +60,7 @@ pacom.mil
 polymarket.com
 premaritalsex.info
 presearch.org
+qbet.com
 qhnews.com
 quantico.marines.mil
 rapidgator.net
@@ -70,30 +71,31 @@ rivieracasino.fr
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
-russia.tv
+sci-hub.ee
+sci-hub.shop
 sci-hub.wf
 secfirst.org
 shia.org
 sloterman.co
-smotrim.ru
 socom.mil
 southcom.mil
 speeddater.co.uk
 spinpalace.com
 sportnews.to
 sputnikglobe.com
+sputniknews.com
 stake.com
 stratcom.mil
 surfeasy.com
 thepiratebay.org
 tsargrad.tv
+turbobit.net
 tvc.ru
 usafa.af.mil
 uscg.mil
 vave.com
 venus.com
 vesti.ru
-vgtrk.ru
 watchpeopledie.tv
 win-ma-chance.casino
 wluml.org

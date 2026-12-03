@@ -1,4 +1,4 @@
-# Domains blocked in MX per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MX per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 astalavista.box.sk
@@ -7,10 +7,8 @@ bogus.d2a8n1.rootcanary.net
 com.cy
 conapred.org.mx
 data.inmujeres.cdmx.gob.mx
-ddosecrets.com
 diagonalperiodico.net
 doh-fi.blahdns.com
-elsur.mx
 excite.com
 feedtheminds.org
 forum.mhut.org
@@ -19,7 +17,6 @@ gaytoday.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
-justicewomen.com
 knapsackforhope.org
 laopinionpuebla.com
 libgen.is

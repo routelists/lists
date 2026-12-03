@@ -1,9 +1,12 @@
-# Domains blocked in MD per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
-abpr2.railfan.net
+# Domains blocked in MD per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+888casino.com
 actiunea2012.ro
 amp.cloudflare.com
 banthis.tv
 basarabia91.net
+betfair.com
+blackjackinfo.com
+casino.com
 chisinau.mae.ro
 ddosecrets.com
 deca.md
@@ -12,7 +15,7 @@ feedtheminds.org
 filecrop.com
 game.portal.md
 grenada.md
-justicewomen.com
+khilafah.net
 kp.md
 libgen.lc
 lingo.com
@@ -23,6 +26,8 @@ mobil.ru
 noblogs.org
 ntc.party
 pan.md
+partypoker.com
+pokerstars.com
 presearch.org
 ren.tv
 ria.ru
@@ -31,6 +36,8 @@ rutube.ru
 searchindia.com
 smotrim.ru
 spinpalace.com
+sportingbet.com
+sportsinteraction.com
 sputnikglobe.com
 sputniknews.com
 surfeasy.com

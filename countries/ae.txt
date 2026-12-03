@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -71,9 +71,12 @@ cima4u.tv
 cocaine.org
 cyberghostvpn.com
 dawnmena.org
+ddosecrets.com
 detainedindubai.org
 doh-fi.blahdns.com
+dubaiconsumermirror.blogspot.com
 elbadil.info
+emasc-uae.com
 emiratesleaks.com
 emirati-affairs.com
 emiratiaffairs.com
@@ -88,6 +91,7 @@ gayscape.com
 gaytoday.com
 gc4hr.org
 geti2p.net
+getlantern.org
 gohod.net
 goldenpalace.com
 grindr.com
@@ -99,12 +103,14 @@ hornet.com
 hotspotshield.com
 hournews.net
 hustler.com
+i2p2.de
 ibb-press.net
 ihrc.org.uk
 ikhwan.site
 ikhwanpress.com
 ikhwansyria.com
 ilga.org
+instinctmagazine.com
 ipfs.io
 ipvanish.com
 islameyat.com
@@ -114,9 +120,9 @@ islaminstitut.de
 islamion.com
 ivpn.net
 joinclubhouse.com
-justicewomen.com
 khabaragency.net
 khilafah.net
+lantern.io
 lgbt.foundation
 lgbtmap.org
 lgbtqnation.com
@@ -145,6 +151,7 @@ odysee.com
 okcupid.com
 onlinegambling.com
 onlyfans.com
+ooni.torproject.org
 partypoker.com
 pflag.org
 planetromeo.com
@@ -168,7 +175,6 @@ riverbelle.com
 royalvegas.com
 safervpn.com
 samesexmarriage.ca
-sasapost.com
 scruff.com
 secfirst.org
 secure.hi5.com

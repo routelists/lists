@@ -1,10 +1,10 @@
-# Domains blocked in UG per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+banthis.tv
 beeg.com
 cityoflove.com
 ddosecrets.com
 doh-fi.blahdns.com
-edge-mqtt.facebook.com
 eporner.com
 escort.guide
 facebook.com
@@ -13,9 +13,7 @@ fsdinternational.org
 guysnightlife.com
 heavy-r.com
 hurinet.or.ug
-im0-tub-com.yandex.net
 iporntv.net
-justicewomen.com
 kampalaexclusiveescorts.com
 lingo.com
 lookaside.facebook.com
@@ -38,6 +36,10 @@ travelgirls.com
 uganda.topescortbabes.com
 unwantedwitness.or.ug
 web.facebook.com
+wikisexguide.com
 witnesstalkradio.org
+worldescortindex.com
+xhamster.com
+xnxx.com
 xvideos.com
-xxx.lanl.gov
+youporn.com

@@ -1,4 +1,4 @@
-# Domains blocked in BR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 24horasnews.com.br
 888casino.com
 abortivo.org
@@ -33,7 +33,6 @@ im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
 jornalprimeirapagina.com.br
-justicewomen.com
 justificando.com
 kat.am
 knapsackforhope.org
@@ -74,6 +73,7 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
 sputniknewsbrasil.com.br
 surfeasy.com
 sxc.hu
@@ -84,3 +84,4 @@ verystream.net
 xxx.lanl.gov
 yahoo.com
 yandexwebcache.net
+yts.lt

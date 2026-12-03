@@ -1,4 +1,4 @@
-# Domains blocked in TG per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
@@ -9,7 +9,6 @@ france24.com
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 lavoixdelanation.info
 libgen.is

@@ -1,4 +1,4 @@
-# Domains blocked in LT per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LT per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 365sb.com
 888sport.com
 afterellen.com
@@ -9,7 +9,6 @@ bet365.com
 betfair.com
 betway.com
 casinotropez.com
-ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -18,7 +17,6 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipfs.io
-justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs

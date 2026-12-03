@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -42,7 +42,6 @@ excite.com
 expressvpn.com
 feedtheminds.org
 fidh.org
-filex.com
 foreignpolicy.com
 forum.mhut.org
 forum18.org
@@ -51,7 +50,6 @@ freespeechdebate.com
 fri-gate.org
 fromuz.com
 frontlinedefenders.org
-geo.orthodoxy.ru
 getlantern.org
 getsession.org
 go-text.me
@@ -70,7 +68,6 @@ hunafa.com
 hushmail.com
 ikhwanonline.com
 im0-tub-com.yandex.net
-inetprivacy.com
 ipvanish.com
 iskcon.org
 jahforum.org
@@ -78,11 +75,9 @@ jahonnews.uz
 jahonnoma.com
 jesussaves.cc
 jmarshall.com
-justicewomen.com
 kavkaz.tv
 kavkazcenter.com
 khilafah.net
-kinozal.tv
 kraken.com
 krishna.com
 kucoin.com
@@ -101,10 +96,7 @@ media3.giphy.com
 megaproxy.com
 memo.ru
 mp3.com
-muhsinlar.net
-namba.kz
 netmap.su
-nextmail.ru
 noblockme.ru
 noblogs.org
 nordvpn.com
@@ -123,7 +115,6 @@ privatevpn.com
 protonvpn.com
 proxify.com
 psyplants.info
-publika.uz
 purevpn.com
 quran.com
 radiosvoboda.org
@@ -165,11 +156,9 @@ webcache.googleusercontent.com
 wickr.com
 wluml.org
 xanga.com
-xgay.ru
 xhamster.com
 xnxx.com
 xs.gay.ru
 xvideos.com
-xxx.lanl.gov
 yandexwebcache.net
 youporn.com

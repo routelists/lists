@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 123movies.is
 123movies.to
 123savemp3.net
@@ -60,6 +60,7 @@ demonoid.ph
 demonoid.pw
 demp3.com
 descargarmp3.info
+dnsleaktest.com
 doh-fi.blahdns.com
 e-mp3.ws
 embedezcast.com
@@ -119,7 +120,6 @@ ivave.com
 iwannawatch.net
 iwannawatch.to
 jackpotcitycasino1.com
-justicewomen.com
 kat.am
 katcr.to
 kickasstorrents.to
@@ -135,7 +135,6 @@ libgen.me
 libgen.rs
 libgen.st
 limetorrents.cc
-limetorrents.lol
 limetorrents.pro
 lingo.com
 listen320.com

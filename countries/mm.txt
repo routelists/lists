@@ -1,6 +1,5 @@
-# Domains blocked in MM per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1221cd.org
-1800respect.org.au
 7day.news
 abs.twimg.com
 account.proton.me
@@ -19,7 +18,6 @@ arabxnxx.org
 archive.ph
 arrka-smaile.blogspot.com
 asianews.it
-asiantribune.com
 athanmyanmar.org
 aungsanu.com
 aungttant.com
@@ -31,6 +29,7 @@ bhrn.org.uk
 birmanie.ch
 bitcomet.com
 bnionline.net
+bogus.d2a8n1.rootcanary.net
 boommyanmar.com
 boycottmyanmar.org
 brcgrohingya.org
@@ -64,6 +63,7 @@ citizensclimatelobby.org
 cloudflare-dns.com
 cnfhq.org
 coronavirus.app
+cpj.org
 creativecommons.org
 crphmyanmar.org
 cyberghostvpn.com
@@ -155,7 +155,6 @@ join.allpornsitespass.com
 journals.thithtoolwin.com
 justassociates.org
 justiceformyanmar.org
-justicewomen.com
 justthepill.com
 kachinlandnews.com
 kachinnews.com
@@ -231,6 +230,7 @@ mol.nugmyanmar.org
 monnews.org
 monrec.nugmyanmar.org
 mopfi.nugmyanmar.org
+mormon.org
 mowyca.nugmyanmar.org
 mp3.com
 mrattkthu.com
@@ -267,6 +267,7 @@ numun.fund
 nwayoomyanmar.com
 nyeinchan.com
 nyilynnseck.blogspot.com
+o-way.blogspot.com
 omct.org
 onekyat.com
 ooni.org
@@ -312,6 +313,7 @@ qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
 quora.com
 radiofreel.gitlab.io
+radiofreetexas.com
 ran.org
 refugeesinternational.org
 reproductiverights.org
@@ -322,6 +324,7 @@ rfa.org
 rohingyakhobor.com
 rsf.org
 rtad.gov.mm
+s.gr-assets.com
 safe2choose.org
 safervpn.com
 sanooaung.wordpress.com

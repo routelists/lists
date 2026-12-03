@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -11,8 +11,8 @@ amp.cloudflare.com
 api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
-ballenoil.es
 bcc.chat
+bogus.d2a8n1.rootcanary.net
 cantabriaradio.com
 clinicamedea.com
 clopostars.com
@@ -33,7 +33,6 @@ forum.mhut.org
 forums.ubports.com
 freecourse.io
 freespeechdebate.com
-getic.es
 gulagcleaner.com
 heltec.org
 hizb-ut-tahrir.org
@@ -46,7 +45,6 @@ inetprivacy.com
 iptvtool.es
 juegaeslabon.es
 juntaelectoralcentral.es
-justicewomen.com
 kalshi.com
 katcr.to
 kickasstorrents.to
@@ -72,6 +70,7 @@ motoresearch-uva.es
 mp3.com
 newalbumreleases.net
 noblogs.org
+nosololinux.es
 nsw2u.com
 ntc.party
 openlibro.com
@@ -86,7 +85,6 @@ polymarket.com
 premaritalsex.info
 presearch.org
 qr.io
-r2.cloudflarestorage.com
 rargb.to
 redstreamsport.online
 referendum.pau.fm
@@ -114,7 +112,6 @@ stun.fbsbx.com
 surfeasy.com
 tabmega.com
 thepiratebay.org
-theretroweb.com
 threedots.tech
 tinygs.com
 todocvcd.co

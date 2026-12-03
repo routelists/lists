@@ -1,9 +1,10 @@
-# Domains blocked in LV per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LV per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 888casino.com
 amp.cloudflare.com
 anonymouse.org
+banthis.tv
 bcc.chat
 casino.com
 ddosecrets.com
@@ -17,9 +18,7 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
-justicewomen.com
 knapsackforhope.org
-lgbtnewsnow.org
 libgen.is
 libgen.lc
 libgen.rs

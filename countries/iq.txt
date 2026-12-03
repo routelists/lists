@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -28,6 +28,7 @@ archive.is
 archive.ph
 assabeel.net
 astalavista.box.sk
+aswatmag.com
 badoo.com
 bcc.chat
 beeg.com
@@ -38,7 +39,6 @@ bitly.com
 bizturkmeniz.com
 bme.com
 bogus.d2a8n1.rootcanary.net
-bramjzone.com
 bravoporn.com
 bridges.torproject.org
 bumble.com
@@ -81,16 +81,13 @@ ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
-instaview.me
 iqtp.org
 iraq-businessnews.com
 iraqbet.com
-iraqi.dk
 iraqjobtender.com
 iraqueer.org
 islamicity.com
 islamion.com
-justicewomen.com
 katcr.to
 kerkukvakfi.com
 khilafah.net
@@ -99,7 +96,6 @@ knapsackforhope.org
 lens.google.com
 lesbiansubmission.com
 lgbt-iq.blogspot.com
-lgbtnewsnow.org
 lgbtqnation.com
 lgbtvacationplanners.com
 libgen.is
@@ -143,7 +139,6 @@ pastebin.com
 patreon.com
 peacefire.org
 peta.xxx
-planetromeo.com
 playboy.com
 poker.com
 pop-iraq.org
@@ -181,6 +176,8 @@ tamtam.chat
 tasrebat.com
 teenhealthfx.com
 telegra.ph
+telegram.me
+telegram.org
 thegailygrind.com
 thepiratebay.org
 thetrevorproject.org

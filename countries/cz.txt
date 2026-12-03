@@ -1,6 +1,5 @@
-# Domains blocked in CZ per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
-1tv.ru
 1x-02.com
 1x-bet.com
 1xbet108.com
@@ -33,6 +32,7 @@
 1xbet6.com
 1xbet63.com
 1xbet64.com
+1xbet65.com
 1xbet7.com
 1xbet75.com
 1xbet78.com
@@ -41,11 +41,13 @@
 1xbet87.com
 1xbet9.com
 1xbet95.com
+1xhov.xyz
 abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bbm.com
 bcc.chat
+betworld3.com
 betworld7.com
 bogus.d2a8n1.rootcanary.net
 ddosecrets.com
@@ -58,7 +60,7 @@ freespeechdebate.com
 friendfinder.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
+ipair.com
 knapsackforhope.org
 leteckaposta.cz
 libgen.is
@@ -84,6 +86,7 @@ ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
+sealswcc.com
 secfirst.org
 shia.org
 socom.mil
@@ -91,14 +94,13 @@ speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sportingbull.com
-sputnikglobe.com
 sputniknews.cn
-sputniknews.com
 start.ubuntu.com
 surfeasy.com
 svobodnenoviny.eu
 technorati.com
 teenhealthfx.com
+tvc.ru
 webmoneycasino.com
 wluml.org
 xxx.lanl.gov

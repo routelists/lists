@@ -1,15 +1,15 @@
-# Domains blocked in TN per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TN per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 acharaa.com
 alirada.tn
 aljarida.com.tn
 alwatannews.tn
+annaharnews.tn
 arrakmia.com
 capradio.tn
 elhassade.tn
 freespeechdebate.com
 front-populaire.org
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 lahdha.tn
 nessma.tv
@@ -18,8 +18,6 @@ odl.tn
 radiosabrafm.net
 raitunisia.com
 shemsfm.net
-speeddater.co.uk
-spinpalace.com
 surfeasy.com
 tradenet.com.tn
 tunivisions.net

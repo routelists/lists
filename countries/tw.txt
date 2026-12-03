@@ -1,9 +1,10 @@
-# Domains blocked in TW per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TW per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 aec.gov.tw
 alibaba-tw.com
 amp.cloudflare.com
 apc.gov.tw
 asap.com.tw
+banthis.tv
 bcc.chat
 buylocal.tw
 ck101.com
@@ -22,9 +23,9 @@ hi-on.org.tw
 hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
+internationalnewsstation.tw
 islaminstitut.de
 iwomenweb.org.tw
-justicewomen.com
 kairos.news
 kcna.kp
 knapsackforhope.org
@@ -53,6 +54,7 @@ tagv.mohw.gov.tw
 taipeisoir.net
 tasgep.org.tw
 tssdnews.com.tw
+weedmaps.com
 wluml.org
 wutong.org.tw
 xxx.lanl.gov

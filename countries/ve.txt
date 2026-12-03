@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -9,6 +9,7 @@ alekboyd.blogspot.co.uk
 alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
+apusb.usb.ve
 armando.info
 asambleanacional.gob.ve
 baidu.com
@@ -65,14 +66,12 @@ infob.ae
 infobae.com
 infodio.com
 inspirulina.com
-ioda.caida.org
 ipvanish.com
 isiswomen.org
 islaminstitut.de
 itopvpn.com
 ivpn.net
 jp.tiar.app
-justicewomen.com
 lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
@@ -129,6 +128,7 @@ strongvpn.com
 stun.fbsbx.com
 sumarium.com
 sumarium.es
+sunoticiero.com
 surfeasy.com
 surfshark.com
 teenhealthfx.com
@@ -148,7 +148,6 @@ venezuelaaidlive.com
 venezuelaaldia.com
 ventevenezuela.org
 vpitv.com
-vpn-api.proton.me
 walmart.com
 web.wechat.com
 windscribe.com

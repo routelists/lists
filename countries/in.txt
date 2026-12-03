@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -26,6 +26,7 @@ arynews.tv
 azaadmic.com
 baidu.com
 bannedthought.net
+banthis.tv
 bcc.chat
 beautyplus.com
 beeg.com
@@ -33,7 +34,6 @@ betfair.com
 betindi.com
 betway.com
 beyondexgay.com
-bglad.com
 bigo.tv
 bigwinner.in
 binance.com
@@ -48,12 +48,11 @@ camcard.com
 camscanner.com
 censusindia.gov.in
 citizensinchargefoundation.org
-clarionproject.org
+cloud.mail.ru
 cmcm.com
 coinmarketcap.com
 collegehumor.com
 com.cy
-comdotgame.com
 cpimlnd.org
 cricfree.be
 crickethighlights.cricket
@@ -62,7 +61,6 @@ cyberhunter.game
 dailymail.co.uk
 dailytimes.com.pk
 dalporn.com
-date.com
 dawn.com
 ddosecrets.com
 deendar.org
@@ -85,11 +83,8 @@ feedtheminds.org
 flirthookup.com
 forum.mhut.org
 freespeechdebate.com
-fuckingfreemovies.com
 funscrape.com
-gayegypt.com
 gayscape.com
-gaytoday.com
 geo.tv
 gnnhd.tv
 go-text.me
@@ -98,9 +93,7 @@ gotgayporn.com
 hdmaza.pk
 helo-app.com
 heroes.99.com
-hide.me
 hindutvawatch.org
-hizb-ut-tahrir.org
 hotgaylist.com
 http-tunnel.com
 ihago.net
@@ -112,7 +105,6 @@ inetprivacy.com
 islaminstitut.de
 jackpotcitycasino.com
 jkpdp.in
-justicewomen.com
 kashmirawareness.org
 kashmircivitas.com
 kat.am
@@ -126,7 +118,6 @@ kraken.com
 ksczma.karnataka.gov.in
 kwai.com
 lalamove.com
-lesbiansubmission.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -175,8 +166,6 @@ pinkcupid.com
 piratebay.live
 playboy.com
 pof.com
-poker.com
-pokerstars.com
 polymarket.com
 popularfrontindia.org
 pornhub.com
@@ -212,8 +201,6 @@ sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
-songslover.li
-spankbang.com
 speed-new.com
 speeddater.co.uk
 spinpalace.com

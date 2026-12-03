@@ -1,7 +1,7 @@
-# Domains blocked in EG per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1tv.ru
-26sep.net
 2fastsurfer.com
+444.hu
 4online-gambling.com
 6april.org
 7iber.com
@@ -31,7 +31,6 @@ alahraam.com
 alahrambeverages.com
 alalam.ir
 alalamtv.net
-alarab.co.uk
 alarab.qa
 alaraby.co.uk
 alaraby.tv
@@ -78,7 +77,6 @@ arab48.com
 arabi21.com
 arabic.musawah.org
 arabiclgbt.blogspot.com
-arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
@@ -95,6 +93,7 @@ auduboninternational.org
 baheyya.blogspot.com
 balkans.aljazeera.net
 bcc.chat
+beer.com
 bel-ahmar.net
 benaaparty.com
 betfair.com
@@ -107,8 +106,8 @@ blackhat.be
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
+blogsome.com
 bo7a.blogsome.com
-boomproxy.com
 budweiser.com
 cairoportal.com
 cairoscene.com
@@ -150,6 +149,7 @@ doc.aljazeera.net
 dogpile.com
 doh-fi.blahdns.com
 dolopo.net
+dongtaiwang.com
 dontfilter.us
 dotmsr.com
 droidvpn.com
@@ -159,6 +159,7 @@ e3lam.org
 ebaumsworld.com
 ec-rf.org
 ecequality.org
+ecpps.org
 ecwronline.org
 egface.com
 egy.best
@@ -214,6 +215,7 @@ freeservers.com
 freespeechdebate.com
 freevpn.pw
 freevpn.us
+freewebspace.com
 freshpair.com
 fri-gate.org
 ftchinese.com
@@ -271,7 +273,6 @@ hrc.org
 hrcap.org
 hrdoegypt.org
 hrea.org
-hrlibrary.umn.edu
 hsje.org
 http-tunnel.com
 huffpost.com
@@ -291,6 +292,7 @@ iea.org
 ifge.org
 ifj.org
 ihr.org
+iico.org
 ikhwan.net
 ikhwanpress.com
 ikhwantube.com
@@ -309,13 +311,17 @@ ipjetable.net
 ipvanish.com
 irna.ir
 isiswomen.org
+islameyat.com
 ispunblock.com
+isscr.org
 jackdaniels.com
 jadaliyya.com
+jeem.me
 jesussaves.cc
 jhr.ca
 judaism.com
-justicewomen.com
+judaismconversion.org
+kabobfest.com
 kcna.kp
 keptprivate.com
 khaberni.com
@@ -345,7 +351,6 @@ lgbtvacationplanners.com
 liberties.aljazeera.com
 libertyvpn.net
 libgen.is
-libgen.lc
 libgen.rs
 libgen.st
 limetorrents.pro
@@ -400,6 +405,7 @@ muhammadanism.com
 mykalimag.com
 nanoproxy.de
 nato.int
+nature.org
 navy.mil
 nclrights.org
 neonjoint.com
@@ -432,6 +438,7 @@ opera.com
 opportunity.org
 originalelf.com
 orthodoxconvert.info
+osce.org
 pacom.mil
 paltalk.com
 pandashield.com
@@ -458,12 +465,13 @@ privateinternetaccess.com
 privaterra.org
 protest.net
 proton.me
+protonvpn.com
 proxify.co.uk
 proximize.me
 proxy-anywhere.com
-proxy-ip-list.com
 proxy-list.org
 proxy-service.de
+proxy.i2phides.me
 proxy.my-addr.com
 proxycloud.net
 proxydb.net
@@ -483,10 +491,12 @@ raya.com
 rdpegypt.org
 realbeer.com
 relakks.com
+ren.tv
 reporter-ohne-grenzen.de
 repubblica.com
 revolution25january.com
 rfi.fr
+ria.ru
 riftgame.com
 righttodie.ca
 riverbelle.com
@@ -498,7 +508,9 @@ royalvegas.com
 rsf.org
 runescape.com
 russia.tv
+rxmarijuana.com
 saadahpress.net
+sabanews.net
 sakhr.com
 samesexmarriage.ca
 sandmonkey.org
@@ -528,6 +540,7 @@ siyassa.org.eg
 slideshare.net
 slotland.com
 slsknet.org
+smotrim.ru
 socom.mil
 soutalmasreyeen.org
 southcom.mil
@@ -551,6 +564,7 @@ survive.org.uk
 talkyou.me
 tango.me
 tanzil.net
+tasbeha.org
 teenhealthfx.com
 teensource.org
 templeinstitute.org
@@ -577,6 +591,7 @@ tunnelguru.com
 turk.life
 turkpress.co
 tv.series4watch.online
+tvc.ru
 tvmnews.mt
 typepad.com
 u4.no
@@ -591,6 +606,7 @@ unblockaccess.com
 unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
+unep.org
 unlockme.co.uk
 upci.org
 uproxy.org
@@ -598,7 +614,6 @@ usafa.af.mil
 uscg.mil
 uswebproxy.com
 vanguardnewsnetwork.com
-venus.com
 vibe.com
 videounblocker.net
 vidproxy.com
@@ -636,6 +651,7 @@ xxlmag.com
 xxx.lanl.gov
 yanairgate.net
 yandexwebcache.net
+ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com

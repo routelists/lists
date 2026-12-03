@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1oman.com
 2600.com
 4chan.org
@@ -36,8 +36,6 @@ bi.org
 bicommunitynews.co.uk
 bip.com
 blackjackinfo.com
-blogs.albawaba.com
-bogus.d2a8n1.rootcanary.net
 bravoporn.com
 bridges.torproject.org
 buydutchseeds.com
@@ -52,7 +50,6 @@ darknet.org.uk
 dns.google
 doh-fi.blahdns.com
 doh.opendns.com
-douyin.com
 drugsdata.org
 ebaumsworld.com
 element.io
@@ -61,7 +58,6 @@ erowid.org
 excite.com
 exploit-db.com
 expressvpn.com
-faithfreedom.org
 familyequality.org
 fanfiction.net
 forum.grasscity.com
@@ -77,7 +73,6 @@ gaystarnews.com
 gaytoday.com
 geti2p.net
 getlantern.org
-getsession.org
 glaad.org
 go-text.me
 goldenpalace.com
@@ -104,7 +99,6 @@ ikhwan.net
 ilga-europe.org
 ilga.org
 im0-tub-com.yandex.net
-imo.im
 inetprivacy.com
 instinctmagazine.com
 ipredator.se
@@ -113,7 +107,6 @@ islameyat.com
 itgetsbetter.org
 jackpotcitycasino1.com
 jihadwatch.org
-justicewomen.com
 khilafah.net
 knapsackforhope.org
 lalgbtcenter.org
@@ -211,9 +204,8 @@ spys.one
 strongvpn.com
 surfeasy.com
 surfshark.com
-sx-education.org
+talkyou.me
 tango.me
-the-good-way.com
 thegailygrind.com
 thetrevorproject.org
 threema.ch
@@ -232,6 +224,7 @@ unfe.org
 vector.im
 viber.com
 vk.com
+vpn-api.proton.me
 vpngate.net
 vyke.com
 weedmaps.com

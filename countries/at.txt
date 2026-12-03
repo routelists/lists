@@ -1,7 +1,7 @@
-# Domains blocked in AT per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AT per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1tv.ru
+abpr2.railfan.net
 amp.cloudflare.com
-bbm.com
 bcc.chat
 com.cy
 de.rt.com
@@ -11,11 +11,8 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 granma.cu
-hizb-ut-tahrir.org
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
-justicewomen.com
 kinox.to
 knapsackforhope.org
 libgen.is

@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -45,7 +45,6 @@ flagshtok.info
 fleegle.mixmin.net
 freebelarus.center
 gazetaby.com
-glavcom.ua
 globalbelarus.info
 gomelspring.org
 gov.pl
@@ -54,7 +53,6 @@ hramada.org
 iapbelarus.org
 ineedhelpby.org
 isans.org
-justicewomen.com
 katolik.life
 lawtrend.org
 legin.info
@@ -88,6 +86,7 @@ protivpytok.org
 protonvpn.com
 proxy.i2phides.me
 pyramidseeds.com
+qhnews.com
 rada.fm
 rada.vision
 radabnr.org
@@ -115,6 +114,7 @@ torrentbus.com
 torturesbelarus2020.org
 tsepkalo.com
 tsikhanouskaya.org
+tvrain.ru
 udf.name
 virtualbrest.by
 vitebskspring.org

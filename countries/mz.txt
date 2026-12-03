@@ -1,0 +1,4 @@
+# Domains blocked in MZ per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+freespeechdebate.com
+inetprivacy.com
+knapsackforhope.org

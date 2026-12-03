@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -39,6 +39,7 @@ elect.in.th
 en.wikipedia.org
 enlightened-jurists.com
 excite.com
+fb.watch
 feedtheminds.org
 fnst.org
 forum.mhut.org
@@ -59,12 +60,9 @@ hustler.com
 ibcbet.com
 im0-tub-com.yandex.net
 imp.free.fr
-implantinfo.com
 inetprivacy.com
 int.soccerway.com
-islaminstitut.de
 isranews.org
-justicewomen.com
 knapsackforhope.org
 konthaiuk.com
 ladbrokes.com
@@ -75,7 +73,6 @@ libgen.rs
 libgen.st
 lingo.com
 livestream.com
-lottovip.com
 lovepattaya.com
 lucabet168.com
 luckynugget.com
@@ -138,11 +135,11 @@ thepiratebay.org
 tot.co.th
 truemoveh.truecorp.co.th
 tt-torrent.com
+tumblr.com
 ubisoft.com
 ultrasurf.us
 vanguardnewsnetwork.com
 vk.com
-walmart.com
 wartani.com
 weareallhuman2.info
 wishbeer.com

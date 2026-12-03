@@ -1,9 +1,9 @@
-# Domains blocked in AL per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AL per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 dnsleaktest.com
 doh-fi.blahdns.com
 feedtheminds.org
-justicewomen.com
+lingo.com
 noblogs.org
 ntc.party
 pof.com

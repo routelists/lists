@@ -1,26 +1,25 @@
-# Domains blocked in HU per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 bcc.chat
 com.cy
 doh-fi.blahdns.com
 econ.core.hu
+ectaco.com
 excite.com
 ezalenyeg.hu
 feedtheminds.org
-fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
-i2pgit.org
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 kifu.gov.hu
 knapsackforhope.org
 libgen.is
 libgen.rs
 libgen.st
 lingo.com
+magyarzenehaza.com
 megaproxy.com
 melegsegesmegismeres.hu
 mnr.gov.cn
@@ -42,6 +41,7 @@ speeddater.co.uk
 spinpalace.com
 sportsinteraction.com
 sputniknews.com
+spys.one
 surfeasy.com
 teologusnok.hu
 webshop.soptei.hu

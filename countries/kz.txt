@@ -1,4 +1,4 @@
-# Domains blocked in KZ per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KZ per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 12vpx.com
 1337x.to
 15minut.org
@@ -120,7 +120,6 @@ islamdin.com
 ivacy.com
 jackpotcitycasino1.com
 jahforum.org
-justicewomen.com
 kavkazcenter.com
 keenow.com
 khilafah.net
@@ -131,6 +130,7 @@ kloop.kg
 knapsackforhope.org
 knews.kg
 knpk.kz
+kucoin.com
 kz.tsargrad.tv
 le-vpn.com
 lgbtnewsnow.org
@@ -162,7 +162,6 @@ mp3.com
 msn.com
 mullvad.net
 mybrowservpn.com
-mydarling.ru
 myvpn.run
 namba.kz
 netflixvpn.com
@@ -193,6 +192,7 @@ privateinternetaccess.com
 privateproxy.me
 privatevpn.biz
 privatevpn.com
+proton.me
 protonvpn.com
 purevpn.com
 qantar2022.org
@@ -275,6 +275,7 @@ xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 youporn.com
+zagony.ru
 zenmate.com
 zenvpn.net
 zoogvpn.com

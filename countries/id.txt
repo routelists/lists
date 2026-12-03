@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -172,7 +172,7 @@ islamtimes.org
 jackpotcitycasino1.com
 jd.id
 juraganfilm.live
-justicewomen.com
+kabobfest.com
 kasirjudi.online
 kat.am
 kat.sx
@@ -313,6 +313,7 @@ subscene.com
 sukabet.co
 surfeasy.com
 svs-games.com
+tabloid-wani.com
 taruhan.org
 thepersecution.org
 thepiratebay.org

@@ -1,8 +1,9 @@
-# Domains blocked in ZA per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZA per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 bogus.d2a8n1.rootcanary.net
+ddosecrets.com
 doh-fi.blahdns.com
 economicfreedomfighters.org
 excite.com
@@ -11,7 +12,6 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -30,5 +30,6 @@ socom.mil
 speeddater.co.uk
 surfeasy.com
 teenhealthfx.com
+wluml.org
 xxx.lanl.gov
 yandexwebcache.net

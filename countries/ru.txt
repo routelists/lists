@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -16,6 +16,7 @@
 9tv.co.il
 abc.go.com
 abcunderwear.com
+abortion.eu
 abortionno.org
 abortoinfosegura.com
 abpr2.railfan.net
@@ -96,6 +97,7 @@ bbm.com
 bcc.chat
 bccdc.ca
 beeg.com
+beer.com
 beers.com
 bellingcat.com
 belsat.eu
@@ -121,6 +123,7 @@ blackseatv.com
 blancvpn.com
 blogs.voanews.com
 bluehost.com
+bme.com
 boingboing.net
 bok-o-bok.com
 bok-o-bok.ru
@@ -137,6 +140,7 @@ cameleo.xyz
 cannaweed.com
 carnegie.ru
 carnegieendowment.org
+carscoops.com
 casino.com
 casinotropez.com
 catholicsforchoice.org
@@ -157,14 +161,13 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
-christianity.com
 christianitytoday.com
 christians4peace.com
 chronicles.media
 church.ua
 cia.gov
+circumcision.org
 citizenlab.ca
-climaterealityproject.org
 cnews.fr
 collegehumor.com
 colta.ru
@@ -173,6 +176,7 @@ compromat.ru
 coquette.com
 covidtracking.com
 cpj.org
+credibilitycoalition.org
 crimea-news.info
 cryptpad.fr
 cryptpad.org
@@ -190,7 +194,6 @@ dailymotion.com
 darpa.mil
 day.kyiv.ua
 daymohk.org
-dd-rd.ca
 ddosecrets.com
 deathmetal.org
 deeprism.com
@@ -207,6 +210,7 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
+digital.globalclimatestrike.net
 digitalocean.com
 disabilityrightsfund.org
 discord.com
@@ -223,6 +227,7 @@ dopplr.com
 dossier.center
 doubleclick.net
 dovod.online
+download.torproject.org
 doxa.team
 doxajournal.ru
 dreamhost.com
@@ -247,6 +252,7 @@ ekhokavkaza.com
 elmundo.es
 elpais.com
 eluniversal.com
+engadget.com
 epravda.com.ua
 equaldex.com
 equalit.ie
@@ -300,6 +306,7 @@ fortanga.org
 forum.mhut.org
 forum.torproject.net
 forum.torproject.org
+fotolog.com
 francemediasmonde.com
 frant.me
 frc.org
@@ -307,7 +314,6 @@ freecity.lv
 freedomhouse.org
 freemedia.io
 freespeech.org
-freespeechcoalition.com
 freespeechdebate.com
 freevpnplanet.com
 fri-gate.org
@@ -364,7 +370,6 @@ groups.msn.com
 gsc-game.com
 guardster.com
 gubernia.media
-hateit.ru
 helpdesk.media
 hetzner.com
 hide.me
@@ -376,6 +381,7 @@ hleb.asia
 hochuzhit.com
 hola.org
 holod.media
+honduras.com
 hootsuite.com
 hornet.com
 hostgator.com
@@ -391,6 +397,7 @@ hs.fi
 humanrightsfirst.org
 hunafa.com
 hustler.com
+hypebeast.com
 i.gr-assets.com
 i.instagram.com
 i.ytimg.com
@@ -404,6 +411,7 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
+ihr.org
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -416,6 +424,7 @@ independent.com.mt
 independent.ie
 ineedana.com
 inetprivacy.com
+infidels.org
 inforeactor.ru
 information.dk
 informator.ua
@@ -447,7 +456,6 @@ journlab.online
 jsf.mil
 judaism.com
 justassociates.org
-justicewomen.com
 jw.org
 kafanews.com
 kaleidoscopetrust.com
@@ -529,6 +537,7 @@ lsm.lv
 luckynugget.com
 lurkmore.media
 m.youtube.com
+macfound.org
 magicjack.com
 maidan.org.ua
 mail.proton.me
@@ -657,7 +666,6 @@ omvesti.ru
 ongehoordnederland.tv
 onlinegambling.com
 ooni.torproject.org
-oovoo.com
 open.substack.com
 openmedia.io
 openrussia.org
@@ -694,7 +702,6 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
-pn14.info
 podrobnosti.ua
 pof.com
 pokerstars.com
@@ -741,15 +748,16 @@ publico.pt
 publicverdict.org
 purevpn.com
 pushkindol.ru
-put.io
 putin-itogi.ru
 putinbog.wordpress.com
 qha.com.ua
+qhnews.com
 qsbr.fs.quoracdn.net
 quantico.marines.mil
 queerty.com
 quora.com
 radiofrance.fr
+radiofreetexas.com
 radiomarsho.com
 radiosvoboda.org
 rai.it
@@ -808,6 +816,7 @@ rutor.org
 rutracker.org
 safe2choose.org
 sakharov.world
+salvationarmy.org
 samesexmarriage.ca
 samizdatonline.org
 saverudata.online
@@ -915,6 +924,7 @@ tf1info.fr
 the-village.ru
 theatlantic.com
 thebell.io
+theepochtimes.com
 theglobalobservatory.org
 thegooddrugsguide.com
 theins.press
@@ -1060,7 +1070,6 @@ youtu.be
 youtube.com
 yt3.ggpht.com
 yt4.ggpht.com
-yubo.live
 yummyanime.org
 zagony.ru
 zaprava.ru

@@ -1,6 +1,7 @@
-# Domains blocked in HR per OONI measurements 2026-11-01..2026-12-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
+bogus.d2a8n1.rootcanary.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -9,7 +10,6 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 implantinfo.com
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -22,7 +22,9 @@ ntc.party
 ntv.ru
 premaritalsex.info
 presearch.org
+ren.tv
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+rt.com
 secfirst.org
 shia.org
 socom.mil
