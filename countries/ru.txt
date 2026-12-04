@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -15,6 +15,7 @@
 888casino.com
 9tv.co.il
 abc.go.com
+abc.net.au
 abcunderwear.com
 abortion.eu
 abortionno.org
@@ -123,7 +124,6 @@ blackseatv.com
 blancvpn.com
 blogs.voanews.com
 bluehost.com
-bme.com
 boingboing.net
 bok-o-bok.com
 bok-o-bok.ru
@@ -176,7 +176,6 @@ compromat.ru
 coquette.com
 covidtracking.com
 cpj.org
-credibilitycoalition.org
 crimea-news.info
 cryptpad.fr
 cryptpad.org
@@ -191,6 +190,7 @@ d2dj0qptshsals.cloudfront.net
 dailyhotnews.ru
 dailymail.co.uk
 dailymotion.com
+darknet.org.uk
 darpa.mil
 day.kyiv.ua
 daymohk.org
@@ -405,13 +405,13 @@ i2pd.website
 iaffe.org
 iaru.org
 ichkeria.info
+ici.radio-canada.ca
 icij.org
 icj.org
 idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
-ihr.org
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -424,7 +424,6 @@ independent.com.mt
 independent.ie
 ineedana.com
 inetprivacy.com
-infidels.org
 inforeactor.ru
 information.dk
 informator.ua
@@ -578,7 +577,6 @@ metal-archives.com
 metasploit.com
 mhg.ru
 mignews.ua
-migrant.ru
 milli-mejlis.blogspot.com
 minjust.net
 minval.az
@@ -590,7 +588,6 @@ mombian.com
 motor1.com
 moz.gov.ua
 mp3.com
-msn.com
 mstdn.io
 mstdn.jp
 mullvad.net
@@ -645,17 +642,14 @@ novayagazeta.ru
 novayapolsha.com
 novayapolsha.eu
 novayapolsha.pl
-npr.org
 nr2.com.ua
 nrc.nl
 ntc.party
-nthlink.com
 nuntiare.org
 nv.ua
 nwci.ie
 obozrevatel.com
 observador.pt
-oca.org
 occrp.org
 ochevidcy.com
 odysee.com
@@ -819,9 +813,9 @@ sakharov.world
 salvationarmy.org
 samesexmarriage.ca
 samizdatonline.org
+satp.org
 saverudata.online
 sbs.com.au
-scarleteen.com
 scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
 scontent.cdninstagram.com
@@ -895,7 +889,6 @@ stratcom.mil
 strongvpn.com
 substack.com
 support.delta.chat
-surfeasy.com
 surfshark.com
 sverigesradio.se
 svoboda.org

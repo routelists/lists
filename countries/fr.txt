@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1red.com
@@ -15,6 +15,7 @@ bcc.chat
 betflip.io
 centcom.mil
 copwatch.org
+cuscocasino.com
 ddosecrets.com
 doh-fi.blahdns.com
 excite.com
@@ -26,9 +27,11 @@ fifostream.tv
 forum.mhut.org
 francais.rt.com
 freespeechdebate.com
+iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
 iz.ru
+jokabet.com
 katcr.to
 katehon.com
 kickasstorrents.to
@@ -40,7 +43,6 @@ leoncasino.fr
 libgen.fun
 libgen.is
 libgen.lc
-libgen.li
 libgen.rs
 libgen.st
 libgen.tw
@@ -86,7 +88,6 @@ sputnikglobe.com
 sputniknews.com
 stake.com
 stratcom.mil
-surfeasy.com
 thepiratebay.org
 tsargrad.tv
 turbobit.net

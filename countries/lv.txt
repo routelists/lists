@@ -1,4 +1,4 @@
-# Domains blocked in LV per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LV per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 888casino.com
@@ -53,7 +53,7 @@ smotrim.ru
 socom.mil
 speeddater.co.uk
 sputniknews.cn
-surfeasy.com
+thepiratebay.org
 tvc.ru
 vesti.ru
 vgtrk.ru

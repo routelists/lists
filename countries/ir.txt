@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -32,7 +32,6 @@ adambarfii.com
 adultfriendfinder.com
 advocate.com
 aeenebahai.org
-aejournal.ir
 afghanismailis.com
 afterellen.com
 agentprovocateur.com
@@ -121,6 +120,7 @@ bahaisofiran.org
 balatarin.com
 balochcampaign.us
 bamdadkhabar.com
+banthis.tv
 barmeister.com
 barnesandnoble.com
 bashariyat.org
@@ -239,7 +239,6 @@ datpiff.com
 dd-sunnah.net
 ddosecrets.com
 deathmetal.org
-deepseek.ai
 dehnamaki.blogfa.com
 delbara.com
 delfi.ee
@@ -366,6 +365,7 @@ geti2p.net
 getlantern.org
 getoutline.org
 getsession.org
+ghoghnoos.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
@@ -412,6 +412,7 @@ hivpn.in
 hivsti.com
 hizb-ut-tahrir.org
 hola.org
+homa.org
 homayounshajarian.blogfa.com
 honduras.com
 hornet.com
@@ -444,6 +445,7 @@ icq.com
 iew.ir
 ifacetimeapp.com
 ifge.org
+igap.net
 ikwro.org.uk
 ilga-europe.org
 ilga.org
@@ -491,6 +493,7 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
+iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -528,7 +531,6 @@ jesussaves.cc
 jezebel.com
 jihadwatch.org
 joinclubhouse.com
-jonbesh.org
 jsf.mil
 judaismconversion.org
 justice4iran.org
@@ -651,6 +653,7 @@ mojahedin.org
 mombian.com
 montazeri.com
 montazeri.ws
+mormon.org
 movie30t.co
 movie4k.to
 mozilla.cloudflare-dns.com
@@ -799,7 +802,6 @@ rargb.to
 rasanegar.com
 rasanknews.com
 rawa.org
-razhavaniazha.com
 rbf.org
 reddit.com
 reference.bahai.org
@@ -827,6 +829,7 @@ safelove.ir
 safervpn.com
 sahamnews.net
 salam.ir
+salamaneh.com
 samaa.org
 samesexmarriage.ca
 sazegara.net
@@ -869,6 +872,7 @@ shazam.com
 sheida.com
 shetabdehi.com
 shia.org
+shinto.org
 shoe.org
 shroomery.org
 shura.gov.sa
@@ -908,7 +912,6 @@ strongvpn.com
 stupidcensorship.com
 sunni-news.net
 sunnionline.us
-surfeasy.com
 surfshark.com
 sverigesradio.se
 swi.ir

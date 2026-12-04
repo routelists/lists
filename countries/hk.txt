@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 af.mil
 alliancecanadahk.com
 amp.cloudflare.com
@@ -28,7 +28,6 @@ fronterafundrgv.org
 hk.asiatatler.com
 hkbayouthcenter.org.hk
 hkccla.org.hk
-hkdc.us
 hkimperium.com
 hola.org
 hongkonglit.com
@@ -37,6 +36,7 @@ im0-tub-com.yandex.net
 inetprivacy.com
 jsf.mil
 kaleidoscopetrust.com
+kcna.kp
 knapsackforhope.org
 labour.org.hk
 left21.hk
@@ -45,6 +45,7 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
+livejournal.com
 megaproxy.com
 mensluxe.hk01.com
 metrodaily.hk
@@ -59,11 +60,13 @@ pacom.mil
 plug-mirror.rcac.purdue.edu
 premaritalsex.info
 presearch.org
+pridesource.com
 quantico.marines.mil
 retaas.hkpc.org
 satp.org
 scontent-ams4-1.cdninstagram.com
 secfirst.org
+securevpn.im
 sexandu.ca
 shia.org
 shop.three.com.hk
@@ -75,7 +78,6 @@ spinpalace.com
 sscem.org
 staticxx.facebook.com
 stratcom.mil
-surfeasy.com
 surfychinaz.com
 tgr.org.hk
 thisav.com

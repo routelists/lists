@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -48,6 +48,7 @@ camcard.com
 camscanner.com
 censusindia.gov.in
 citizensinchargefoundation.org
+clarionproject.org
 cloud.mail.ru
 cmcm.com
 coinmarketcap.com
@@ -71,7 +72,6 @@ dowrycalculator.com
 du-recorder.com
 dubai2020.us
 dunyanews.tv
-eng.mod.gov.cn
 environicsindia.in
 envis.nic.in
 estrongs.com
@@ -85,6 +85,7 @@ forum.mhut.org
 freespeechdebate.com
 funscrape.com
 gayscape.com
+gaytoday.com
 geo.tv
 gnnhd.tv
 go-text.me
@@ -93,6 +94,7 @@ gotgayporn.com
 hdmaza.pk
 helo-app.com
 heroes.99.com
+hide.me
 hindutvawatch.org
 hotgaylist.com
 http-tunnel.com
@@ -146,7 +148,6 @@ mofept.gov.pk
 mp3.com
 mstdn.jp
 muskurahat.com
-myrailinfo.in
 ncdc.gov.in
 newgrounds.com
 njal.la
@@ -190,7 +191,6 @@ sadapind.org
 samaa.tv
 savefrom.net
 secfirst.org
-secure.avaaz.org
 sendspace.com
 sex.com
 sexandu.ca
@@ -201,7 +201,6 @@ sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
-speed-new.com
 speeddater.co.uk
 spinpalace.com
 sports.samaa.tv
@@ -211,7 +210,6 @@ streamplay.to
 streamsport365.com
 subscene.com
 sunonews.tv
-surfeasy.com
 takbeeremusalsal.blogspot.com
 talkyou.me
 tamtam.chat

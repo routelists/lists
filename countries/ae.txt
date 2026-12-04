@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -65,13 +65,13 @@ casinotropez.com
 cawtar.org
 cbs.gov.il
 cdns.grindr.com
+champress.net
 change.org
 churchofeuthanasia.org
 cima4u.tv
 cocaine.org
 cyberghostvpn.com
 dawnmena.org
-ddosecrets.com
 detainedindubai.org
 doh-fi.blahdns.com
 dubaiconsumermirror.blogspot.com
@@ -82,6 +82,7 @@ emirati-affairs.com
 emiratiaffairs.com
 expressvpn.com
 eztv.ag
+faithfreedom.org
 farfeshplus.com
 feedtheminds.org
 feeld.co
@@ -128,6 +129,7 @@ lgbtmap.org
 lgbtqnation.com
 literotica.com
 luckynugget.com
+lujrg.blogspot.com
 lushstories.com
 mahdi-alumma.com
 masralarabia.com
@@ -149,6 +151,7 @@ nsaem.net
 ntc.party
 odysee.com
 okcupid.com
+onebigconstructionsite.blogspot.com
 onlinegambling.com
 onlyfans.com
 ooni.torproject.org
@@ -175,8 +178,8 @@ riverbelle.com
 royalvegas.com
 safervpn.com
 samesexmarriage.ca
+sasapost.com
 scruff.com
-secfirst.org
 secure.hi5.com
 sexetc.org
 sharekomry.com
@@ -186,12 +189,10 @@ spinpalace.com
 stonewall.org.uk
 strongvpn.com
 submission.org
-surfeasy.com
 surfshark.com
 talkyou.me
 tango.me
 textsecure-service-ca.whispersystems.org
-thawra.sy
 the-good-way.com
 thegailygrind.com
 thekoran.com

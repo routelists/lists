@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 account.proton.me
 amp.cloudflare.com
@@ -7,6 +7,7 @@ banthis.tv
 cambodiadaily.com
 camnews.org
 cdn.fbsbx.com
+creativecommons.org
 cyncambodia.org
 ddosecrets.com
 deepseek.ai
@@ -67,7 +68,6 @@ signal.org
 static.xx.fbcdn.net
 staticxx.facebook.com
 strongvpn.com
-surfeasy.com
 surfshark.com
 theregister.co.uk
 ticambodia.org

@@ -1,18 +1,24 @@
-# Domains blocked in JO per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 alhudood.net
 almadenahnews.com
 almejharnews.com
 clubhouse.com
 clubhouse.pubnub.com
+doh-fi.blahdns.com
 douyin.com
 elections.rasedjo.org
+expressvpn.com
 freespeechdebate.com
+hizb-ut-tahrir.org
 ikhwanonline.com
 ilanews.net
+inetprivacy.com
+jbcnews.net
 joinclubhouse.com
 jordanopensource.org
 jordanword.com
 khilafah.net
+knapsackforhope.org
 lf16-tiktok-common.ibytedtos.com
 lf16-tiktok-common.ttwstatic.com
 lf16-tiktok-web.neutral.ttwstatic.com
@@ -21,7 +27,10 @@ lf16-web.tiktokcdn.com
 m.tiktok.com
 mcs-va.tiktok.com
 meemmagazine.net
+megaproxy.com
 mon-va.byteoversea.com
+mykalimag.com
+noonpost.com
 nordvpn.com
 ntc.party
 presearch.org
@@ -30,7 +39,7 @@ qanouniyat.org
 raseef22.com
 raseef22.net
 rassd.com
-surfeasy.com
+spinpalace.com
 t.me
 telegram.me
 telegram.org

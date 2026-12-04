@@ -1,8 +1,7 @@
-# Domains blocked in PY per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
-enlateclapy.com
+# Domains blocked in PY per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 freespeechdebate.com
 gaytoday.com
 ntc.party
 sanlonewspy.com
 secfirst.org
-surfeasy.com

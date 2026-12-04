@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
@@ -15,6 +15,7 @@ bbc.com
 bcc.chat
 beeg.com
 beyondexgay.com
+blackjackinfo.com
 bogus.d2a8n1.rootcanary.net
 bongcuoi.com
 bpsos.org
@@ -41,7 +42,6 @@ ethongluan.org
 excite.com
 exodusforvietnam.wordpress.com
 eztv.re
-feedtheminds.org
 forum.mhut.org
 freemuse.org
 freespeechdebate.com
@@ -114,7 +114,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 store.steampowered.com
-surfeasy.com
 tamtay.vn
 taz.de
 tdngonluan.com
@@ -145,11 +144,9 @@ vietvet.org
 vn.minghui.org
 vn.onmyojigame.com
 vn.theasianparent.com
-vn.yahoo.com
 vnanchoi.ca
 vnctcmd.blogspot.com
 vnhrnet.org
-vnphoto.net
 vnwhr.net
 voatiengviet.com
 webtretho.com

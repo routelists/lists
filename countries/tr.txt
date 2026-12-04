@@ -1,13 +1,13 @@
-# Domains blocked in TR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
 4chan.org
+4online-gambling.com
 4shared.com
 888casino.com
 8kun.top
 90min.com
-abpr2.railfan.net
 adultfriendfinder.com
 afsv.org
 ahvalnews.com
@@ -36,6 +36,7 @@ bit.ly
 bitly.com
 blackjackinfo.com
 bluedomepress.com
+bogus.d2a8n1.rootcanary.net
 boykotyap.com
 bravoporn.com
 casino.com
@@ -71,6 +72,7 @@ fethullahgulen.com
 firatnews.com
 forum.mhut.org
 fountainmagazine.com
+freedns.afraid.org
 freespeechdebate.com
 fuckingfreemovies.com
 gabile.com
@@ -214,7 +216,6 @@ sportsinteraction.com
 start.ubuntu.com
 stockholmcf.org
 strongvpn.com
-surfeasy.com
 surfshark.com
 t24.com.tr
 tango.me

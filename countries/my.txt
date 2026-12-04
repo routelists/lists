@@ -1,4 +1,4 @@
-# Domains blocked in MY per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
@@ -56,7 +56,6 @@ im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
 islamsyiah.wordpress.com
-jihadwatch.org
 kat.am
 katcr.to
 khilafah.net
@@ -103,7 +102,6 @@ porntrex.com
 premaritalsex.info
 presearch.org
 qiqi.world
-rarbggo.org
 rargb.to
 royalvegas.com
 saidila.com
@@ -122,7 +120,6 @@ subscene.com
 sucrebook.com
 sugarbook.com
 surewin365.net
-surfeasy.com
 surforever.com
 thepiratebay.org
 thereligionofpeace.com

@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1tv.ru
 2fastsurfer.com
 444.hu
@@ -118,6 +118,7 @@ centcom.mil
 cesr.org
 cexx.org
 chantelle.com
+cima4up.co
 cirp.org
 clients3.google.com
 cluw.org
@@ -284,6 +285,7 @@ iaf.org.il
 iaffe.org
 iavi.org
 ibvpn.com
+iconnecthere.com
 icrw.org
 ida2at.com
 idea.int
@@ -385,7 +387,6 @@ meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
-metal-archives.com
 microsofttranslator.com
 middleeasteye.net
 miniprox.com
@@ -438,10 +439,10 @@ opera.com
 opportunity.org
 originalelf.com
 orthodoxconvert.info
-osce.org
 pacom.mil
 paltalk.com
 pandashield.com
+pandora.com
 panet.co.il
 partypoker.com
 pcgamer.com
@@ -449,12 +450,12 @@ pcusa.org
 peacefire.org
 people.com.cn
 perfect-privacy.com
+peta.xxx
 photobucket.com
 phrack.org
 ping.archlinux.org
 piratpartiet.se
 pof.com
-poker.com
 pokerstars.com
 pravda.ru
 premaritalsex.info
@@ -463,12 +464,14 @@ presearch.org
 primercato.com
 privateinternetaccess.com
 privaterra.org
+propaganda-eg.com
 protest.net
 proton.me
 protonvpn.com
 proxify.co.uk
 proximize.me
 proxy-anywhere.com
+proxy-ip-list.com
 proxy-list.org
 proxy-service.de
 proxy.i2phides.me
@@ -478,6 +481,7 @@ proxydb.net
 proxygo.org
 proxylistpro.com
 purevpn.com
+qadaya.net
 qalyubiagate.com
 qatarradio.qa
 qhnews.com
@@ -558,7 +562,6 @@ stshenouda.com
 studies.aljazeera.net
 supervpn.net
 surfbouncer.com
-surfeasy.com
 surfshark.com
 survive.org.uk
 talkyou.me
@@ -591,7 +594,6 @@ tunnelguru.com
 turk.life
 turkpress.co
 tv.series4watch.online
-tvc.ru
 tvmnews.mt
 typepad.com
 u4.no
@@ -614,7 +616,6 @@ usafa.af.mil
 uscg.mil
 uswebproxy.com
 vanguardnewsnetwork.com
-vibe.com
 videounblocker.net
 vidproxy.com
 vload.net
@@ -649,6 +650,7 @@ xitenow.com
 xitesite.com
 xxlmag.com
 xxx.lanl.gov
+yaarabi.com
 yanairgate.net
 yandexwebcache.net
 ymca.int
@@ -656,6 +658,7 @@ your-freedom.net
 zalmos.com
 zawia3.com
 zeit.de
+zello.com
 zendproxy.com
 zenvpn.net
 zeronet.io

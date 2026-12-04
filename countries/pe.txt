@@ -1,7 +1,8 @@
-# Domains blocked in PE per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 accionpopular.org.pe
 amp.cloudflare.com
 blog.pucp.edu.pe
+ddosecrets.com
 doh-fi.blahdns.com
 drugsense.org
 lgbtnewsnow.org
@@ -11,4 +12,3 @@ noblogs.org
 partidonacionalistaperuano.com
 presearch.org
 spinpalace.com
-surfeasy.com

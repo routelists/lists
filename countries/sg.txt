@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 123tvnow.com
 1xsinga.com
 22bets.me
@@ -15,10 +15,14 @@ betfred.com
 betvictor.com
 beyondexgay.com
 casino.com
+centcom.mil
 chick.com
 chinaembassy.org.sg
 cis.minsk.by
+darpa.mil
 ddosecrets.com
+dia.mil
+dit.whatsapp.net
 doh-fi.blahdns.com
 drugs-forum.com
 environmentaldefense.org
@@ -37,6 +41,7 @@ indignationsg.com
 inetprivacy.com
 islaminstitut.de
 josesho.com
+jsf.mil
 knapsackforhope.org
 ladbrokes.com
 lausan.hk
@@ -45,14 +50,15 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 megaproxy.com
 mnr.gov.cn
+mod.gov.cn
 mp3.com
 muslimmatrimonial.com
 noblogs.org
 ntc.party
+pacom.mil
 paddypower.com
 partypoker.com
 penthouse.com
@@ -65,6 +71,7 @@ premaritalsex.info
 presearch.org
 qhnews.com
 qoo10.sg
+quantico.marines.mil
 relxsg.com
 rollitup.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -78,16 +85,19 @@ shroomery.org
 slotland.com
 socom.mil
 solarmovie.ph
+southcom.mil
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sportsbet.com.au
 sportsinteraction.com
-surfeasy.com
+stratcom.mil
 the-cloak.com
 thecoverage.my
 transitioning.org
 unibet.com
+usafa.af.mil
+uscg.mil
 williamhill.com
 wluml.org
 xhamster.com

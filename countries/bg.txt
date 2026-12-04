@@ -1,11 +1,10 @@
-# Domains blocked in BG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 888casino.com
 amp.cloudflare.com
 bbm.com
 bcc.chat
 bel.sputnik.by
 bogus.d2a8n1.rootcanary.net
-casinotropez.com
 deepseek.ai
 doh-fi.blahdns.com
 dweb.link
@@ -53,7 +52,7 @@ sportsinteraction.com
 sputniknews.cn
 sputniknews.com
 supergra.ua
-surfeasy.com
+ultrasurf.us
 use-application-dns.net
 wluml.org
 xxx.lanl.gov

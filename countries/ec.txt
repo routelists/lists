@@ -1,4 +1,4 @@
-# Domains blocked in EC per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EC per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 afreesms.com
 amoryfortaleza.org
@@ -22,7 +22,6 @@ freespeechdebate.com
 gaytoday.com
 im0-tub-com.yandex.net
 inetprivacy.com
-khilafah.net
 knapsackforhope.org
 lens.google.com
 lgbtnewsnow.org
@@ -36,7 +35,6 @@ presearch.org
 secfirst.org
 shia.org
 spinpalace.com
-surfeasy.com
 trafficnews.ec
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in DO per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DO per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
@@ -8,7 +8,6 @@ freespeechdebate.com
 gaytoday.com
 im0-tub-com.yandex.net
 inetprivacy.com
-khrp.org
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -26,6 +25,5 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-surfeasy.com
 xxx.lanl.gov
 yandexwebcache.net

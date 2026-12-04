@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -9,6 +9,7 @@
 88bola.com
 8kun.top
 9nagatangkas.com
+abpr2.railfan.net
 adugames.com
 adultfriendfinder.com
 agenbola.com
@@ -24,6 +25,7 @@ amp.cloudflare.com
 anonymouse.org
 answering-islam.org
 antikorupsi.org
+api.sofascore.com
 archive.is
 arrahmah.com
 aruspelangi.pbworks.com
@@ -157,6 +159,7 @@ ilga-europe.org
 ilga.org
 ilwp.org
 im0-tub-com.yandex.net
+img.sofascore.com
 implantinfo.com
 indoagen.com
 indolucky7.com
@@ -301,6 +304,8 @@ skata.info
 slotland.com
 smog.pl
 socom.mil
+sofascore.com
+sofascore.com.tr
 spankwire.com
 spark.com
 speeddater.co.uk
@@ -311,7 +316,6 @@ sportsinteraction.com
 suaranews.id
 subscene.com
 sukabet.co
-surfeasy.com
 svs-games.com
 tabloid-wani.com
 taruhan.org

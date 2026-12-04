@@ -1,7 +1,8 @@
-# Domains blocked in UG per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 beeg.com
+cfi.co.ug
 cityoflove.com
 ddosecrets.com
 doh-fi.blahdns.com
@@ -16,8 +17,8 @@ hurinet.or.ug
 iporntv.net
 kampalaexclusiveescorts.com
 lingo.com
-lookaside.facebook.com
 massagerepublic.com
+megaproxy.com
 noblogs.org
 ntc.party
 pornhub.com
@@ -26,16 +27,12 @@ proggie.ug
 secfirst.org
 selectanescort.com
 spinpalace.com
-static.xx.fbcdn.net
-staticxx.facebook.com
-surfeasy.com
 swingers.theadulthub.com
 teenhealthfx.com
 thegrapevine.co.ug
 travelgirls.com
 uganda.topescortbabes.com
 unwantedwitness.or.ug
-web.facebook.com
 wikisexguide.com
 witnesstalkradio.org
 worldescortindex.com

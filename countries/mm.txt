@@ -1,4 +1,4 @@
-# Domains blocked in MM per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1221cd.org
 7day.news
 abs.twimg.com
@@ -16,8 +16,6 @@ api.protonvpn.ch
 apwld.org
 arabxnxx.org
 archive.ph
-arrka-smaile.blogspot.com
-asianews.it
 athanmyanmar.org
 aungsanu.com
 aungttant.com
@@ -25,17 +23,16 @@ ayinepan.com
 banthis.tv
 barnyarbarnyar.com
 bcc.chat
+beintheknow.org
 bhrn.org.uk
 birmanie.ch
 bitcomet.com
 bnionline.net
-bogus.d2a8n1.rootcanary.net
 boommyanmar.com
 boycottmyanmar.org
-brcgrohingya.org
 bridges.torproject.org
+buddhistpeacefellowship.org
 burma-center.org
-burma-projects.org
 burma.ac
 burma.irrawaddy.com
 burmacampaign.org.uk
@@ -45,7 +42,6 @@ burmamyanmargenocide.blogspot.com
 burmawatch.org
 burmese.dvb.no
 burmese.kachinnews.com
-burmese.monnews.org
 burmese.narinjara.com
 burmese.shannews.org
 business-humanrights.org
@@ -62,10 +58,12 @@ chinforum.org
 citizensclimatelobby.org
 cloudflare-dns.com
 cnfhq.org
+consult-myanmar.com
 coronavirus.app
 cpj.org
 creativecommons.org
 crphmyanmar.org
+customs.gov.mm
 cyberghostvpn.com
 dbe.moe.edu.mm
 ddosecrets.com
@@ -92,6 +90,7 @@ english.dvb.no
 eprpinformation.org
 equal-eyes.org
 equalitymyanmar.org
+etrademyanmar.com.mm
 excite.com
 explorer.ooni.org
 expressvpn.com
@@ -106,6 +105,7 @@ foursquare.com
 freeburmacoalition.blogspot.com
 freeexpression.org
 freemyanmarvcd.us
+freerohingyacampaign.blogspot.com
 freespeechdebate.com
 frontiermyanmar.net
 fteproxy.org
@@ -113,6 +113,8 @@ fundtexaschoice.org
 gaggaalliance.org
 gandawunshwebagan.com
 gatesfoundation.org
+gaylifeformyanmar.blogspot.com
+generation96.blogspot.com
 getacookrecipe.wordpress.com
 getlantern.org
 getoutline.org
@@ -122,7 +124,6 @@ glsen.org
 gov.nugmyanmar.org
 guerrillagirls.com
 health.com
-health.thithtoolwin.com
 hiburma.net
 hide.me
 hidemyass.com
@@ -152,7 +153,6 @@ jmarshall.com
 jobsinmyanmar.com
 jobsinyangon.com
 join.allpornsitespass.com
-journals.thithtoolwin.com
 justassociates.org
 justiceformyanmar.org
 justthepill.com
@@ -206,6 +206,7 @@ megaproxy.com
 merhrom.wordpress.com
 messenger.com
 metacrawler.com
+metro-wholesale.com.mm
 micb.gov.mm
 mideastyouth.com
 miro.medium.com
@@ -230,13 +231,11 @@ mol.nugmyanmar.org
 monnews.org
 monrec.nugmyanmar.org
 mopfi.nugmyanmar.org
-mormon.org
 mowyca.nugmyanmar.org
 mp3.com
 mrattkthu.com
 msh.org
 msichoices.org
-mtmblog.blogspot.com
 mullvad.net
 myanmar-image.com
 myanmar-now.org
@@ -341,7 +340,6 @@ secfirst.org
 securevpn.com
 securevpn.im
 seemygf.com
-seinkhalote.blogspot.com
 sendspace.com
 sexandu.ca
 shadowsocks.org
@@ -349,6 +347,7 @@ shia.org
 signal.org
 socom.mil
 solar-aid.org
+soundcloud.com
 sourceforge.net
 speeddater.co.uk
 speedify.com
@@ -362,21 +361,18 @@ static.xx.fbcdn.net
 staticxx.facebook.com
 status.im
 strongvpn.com
-surfeasy.com
 surfshark.com
 surveydepartment.gov.mm
 t.co
-taangwomen.org
-tacticaltech.org
 teafund.org
 techlore.tech
 textsecure-service.whispersystems.org
-thadar.blogspot.com
 thanlwintimes.com
 thatinhman.com
 theregister.co.uk
 thereisnoearthb.org
 thestateless.com
+thetoo.blogspot.com
 thibi.co
 thithtoolwin.com
 thunder.free-signal.com
@@ -396,6 +392,7 @@ upload.twitter.com
 veracrypt.fr
 video.cdninstagram.com
 video.twimg.com
+viss.wordpress.com
 vpn-api.proton.me
 vpngate.net
 vpnunlimited.com
@@ -418,7 +415,6 @@ ycdc.gov.mm
 yellowhammerfund.org
 yelwinoo.com
 youporn.com
-yoyarlay.com
 ywcamyanmar.org
 zalen.info
 zenvpn.net

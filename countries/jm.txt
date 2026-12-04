@@ -1,4 +1,4 @@
-# Domains blocked in JM per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JM per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 absinth.com
 bcc.chat
 excite.com
@@ -14,10 +14,8 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 ntc.party
-premaritalsex.info
 presearch.org
 secfirst.org
 socom.mil
-surfeasy.com
 wluml.org
 xxx.lanl.gov

@@ -1,6 +1,5 @@
-# Domains blocked in DE per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 a-russia.ru
-abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -80,7 +79,6 @@ presearch.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
-rtde.site
 samidoun.net
 secfirst.org
 serienjunkies.biz
@@ -94,7 +92,6 @@ speeddater.co.uk
 sputniknews.com
 stikeout.im
 strategic-culture.su
-surfeasy.com
 tennis.stream
 vipleague.ws
 wluml.org

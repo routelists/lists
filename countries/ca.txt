@@ -1,11 +1,10 @@
-# Domains blocked in CA per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
 6.aircell.cc
 888casino.com
 905iptv.com
-abpr2.railfan.net
 adultfriendfinder.com
 amp.cloudflare.com
 app.atntv.cc
@@ -61,7 +60,6 @@ shia.org
 socom.mil
 speeddater.co.uk
 sportsinteraction.com
-surfeasy.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

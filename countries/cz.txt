@@ -1,5 +1,6 @@
-# Domains blocked in CZ per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
+1tv.ru
 1x-02.com
 1x-bet.com
 1xbet108.com
@@ -62,6 +63,7 @@ im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
 knapsackforhope.org
+lens.google.com
 leteckaposta.cz
 libgen.is
 libgen.lc
@@ -69,7 +71,6 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
-lottoevents.com
 megaproxy.com
 mikan.cz
 mnr.gov.cn
@@ -93,14 +94,13 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
-sportingbull.com
+sputnikglobe.com
 sputniknews.cn
+sputniknews.com
 start.ubuntu.com
-surfeasy.com
 svobodnenoviny.eu
 technorati.com
 teenhealthfx.com
-tvc.ru
 webmoneycasino.com
 wluml.org
 xxx.lanl.gov

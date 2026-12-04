@@ -1,4 +1,4 @@
-# Domains blocked in ZM per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZM per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 anonymouse.org
 bcc.chat
@@ -11,6 +11,7 @@ freedns.afraid.org
 freespeechdebate.com
 hh-zambia.com
 im0-tub-com.yandex.net
+inbox.com
 inetprivacy.com
 kalemba.news
 knapsackforhope.org
@@ -31,7 +32,6 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-surfeasy.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in SV per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SV per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
@@ -20,6 +20,5 @@ ntc.party
 presearch.org
 secfirst.org
 spinpalace.com
-surfeasy.com
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in CO per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CO per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -9,7 +9,6 @@ blackjackinfo.com
 casino.com
 casinoencolombia.com
 casinotropez.com
-coalico.org
 col40.co
 comohacerseunaborto.com
 covid19.minsalud.gov.co
@@ -25,6 +24,7 @@ freeexpression.org
 freespeechdebate.com
 gambling.com
 gaytoday.com
+glbtqarchive.com
 goldenpalace.com
 goldenrivieracasino.com
 granacuerdovenezuela.com
@@ -64,10 +64,10 @@ secfirst.org
 shia.org
 sinmiedo.com.co
 socom.mil
+somosenlace.laotrajuventud.org
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
-surfeasy.com
 webcammedellin.co
 wluml.org
 xxx.lanl.gov

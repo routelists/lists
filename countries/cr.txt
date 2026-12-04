@@ -1,19 +1,10 @@
-# Domains blocked in CR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
-amp.cloudflare.com
+# Domains blocked in CR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 bcc.chat
-doh-fi.blahdns.com
-excite.com
 freespeechdebate.com
 gaytoday.com
-im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 knapsackforhope.org
-noblogs.org
+megaproxy.com
 ntc.party
-premaritalsex.info
-presearch.org
-shia.org
-surfeasy.com
+secfirst.org
 xxx.lanl.gov
-yandexwebcache.net

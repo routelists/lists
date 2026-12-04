@@ -1,4 +1,4 @@
-# Domains blocked in TW per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TW per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 aec.gov.tw
 alibaba-tw.com
 amp.cloudflare.com
@@ -49,7 +49,6 @@ shia.org
 socom.mil
 sojourn.tw
 spinpalace.com
-surfeasy.com
 tagv.mohw.gov.tw
 taipeisoir.net
 tasgep.org.tw

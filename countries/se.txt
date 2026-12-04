@@ -1,4 +1,4 @@
-# Domains blocked in SE per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
@@ -8,7 +8,6 @@ bogus.d2a8n1.rootcanary.net
 casinotropez.com
 ddosecrets.com
 deepseek.ai
-dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -25,13 +24,13 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
+livejournal.com
 luckynugget.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
-ntv.ru
 pingomatic.com
 premaritalsex.info
 presearch.org
@@ -39,14 +38,13 @@ qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
-rtarabic.com
 secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
 start.ubuntu.com
-surfeasy.com
+use-application-dns.net
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

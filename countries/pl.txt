@@ -1,4 +1,4 @@
-# Domains blocked in PL per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PL per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 188bet.com
 1xbet.com
 888casino.com
@@ -17,7 +17,6 @@ casino.com
 casinotropez.com
 codziennikfeministyczny.pl
 com.cy
-ddosecrets.com
 deepseek.ai
 demokracjaodzaraz.pl
 doh-fi.blahdns.com
@@ -82,7 +81,6 @@ speeddater.co.uk
 spinpalace.com
 sports.bwin.com
 sputnikglobe.com
-surfeasy.com
 szpila.blackblogs.org
 tonybet.com
 twin.com

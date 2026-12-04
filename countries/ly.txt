@@ -1,4 +1,4 @@
-# Domains blocked in LY per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 amin.org
 amp.cloudflare.com
 banthis.tv
@@ -22,6 +22,7 @@ ladybwear.com
 libgen.is
 libgen.rs
 libgen.st
+lingo.com
 mailinator.com
 megaproxy.com
 mp3.com
@@ -35,7 +36,6 @@ secfirst.org
 shia.org
 socom.mil
 spinpalace.com
-surfeasy.com
 tawalt.com
 winebid.com
 wluml.org

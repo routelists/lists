@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -70,7 +70,6 @@ motoresearch-uva.es
 mp3.com
 newalbumreleases.net
 noblogs.org
-nosololinux.es
 nsw2u.com
 ntc.party
 openlibro.com
@@ -81,6 +80,7 @@ pirlotv.es
 pirlotvhd.net
 pirlotvhd.online
 pirlotvonline.net
+pokerstars.com
 polymarket.com
 premaritalsex.info
 presearch.org
@@ -108,8 +108,6 @@ speeddater.co.uk
 spinpalace.com
 sputniknews.cn
 sputniknews.com
-stun.fbsbx.com
-surfeasy.com
 tabmega.com
 thepiratebay.org
 threedots.tech

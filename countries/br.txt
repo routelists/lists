@@ -1,4 +1,4 @@
-# Domains blocked in BR per OONI measurements 2026-11-03..2026-12-03 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
 24horasnews.com.br
 888casino.com
 abortivo.org
@@ -18,6 +18,7 @@ cpopular.com.br
 dem.org.br
 doh-fi.blahdns.com
 dorisbicudo.com
+drugsense.org
 ecod.org.br
 envolverde.org.br
 excite.com
@@ -54,6 +55,7 @@ ntc.party
 oload.tv
 ontests.me
 openload.co
+oriobranco.com.br
 ormnews.com.br
 outrosares.net
 photl.com
@@ -73,9 +75,7 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-sportingbet.com
 sputniknewsbrasil.com.br
-surfeasy.com
 sxc.hu
 topfreepornvideos.com
 unsignedbandweb.com
