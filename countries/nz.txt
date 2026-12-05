@@ -1,4 +1,4 @@
-# Domains blocked in NZ per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NZ per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -6,13 +6,11 @@ bogus.d2a8n1.rootcanary.net
 ddosecrets.com
 deepseek.ai
 doh-fi.blahdns.com
-doubleclick.net
 ectaco.com
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-granma.cu
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
@@ -33,6 +31,7 @@ secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
+surfeasy.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

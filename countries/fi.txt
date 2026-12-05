@@ -1,4 +1,4 @@
-# Domains blocked in FI per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 archive.is
@@ -18,7 +18,6 @@ inetprivacy.com
 jsf.mil
 khilafah.net
 knapsackforhope.org
-lgbtnewsnow.org
 libgen.is
 libgen.lc
 libgen.rs
@@ -31,26 +30,24 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
-peaceplea.org
 premaritalsex.info
 presearch.org
 qhnews.com
 ren.tv
+ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rosdep.org
 rt.com
 rtp.pt
-ru.rfi.fr
-rusplt.ru
-sakharov.world
+rtr-planeta.com
 samizdatonline.org
 secfirst.org
 shia.org
 slovodel.com
 socom.mil
 sota.vision
-vesti.ru
+sputniknews.cn
+surfeasy.com
 vgtrk.ru
 wluml.org
 xxx.lanl.gov

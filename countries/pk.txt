@@ -1,7 +1,6 @@
-# Domains blocked in PK per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
-888casino.com
 8kun.top
 9gag.com
 absinth.com
@@ -12,6 +11,7 @@ afterellen.com
 ahmadiyya-islam.org
 ahmadiyya.ca
 ahmadiyya.org.au
+ahmadiyya.us
 alifailaan.pk
 alislam.org
 aljazeera.com
@@ -34,7 +34,6 @@ balochvoice.com
 balochwarna.com
 balochwarna.org
 baluchsarmachar.wordpress.com
-bbm.com
 bcc.chat
 beer.com
 beers.com
@@ -52,7 +51,6 @@ brobible.com
 bso-na.org
 btguard.com
 budweiser.com
-cannaweed.com
 casino.com
 cdns.grindr.com
 cerveja.com
@@ -108,7 +106,6 @@ gaytoday.com
 getsession.org
 globalvillagespace.com
 goaskalice.columbia.edu
-godhatesfags.com
 goldenpalace.com
 gotgayporn.com
 grindr.com
@@ -151,7 +148,6 @@ khabrain.com
 khyber.org
 knapsackforhope.org
 kproxy.com
-kraken.com
 lesbiansubmission.com
 libgen.is
 libgen.rs
@@ -167,7 +163,6 @@ megaproxy.com
 michellemalkin.com
 mirror.cyberbits.eu
 mnr.gov.cn
-moderndrunkardmagazine.com
 moeedpirzada.pk
 mp3.com
 mullvad.net
@@ -230,11 +225,9 @@ sex.com
 sex.xxx
 sexandu.ca
 sexetc.org
-sfsi.org
 shia.org
 shoe.org
 siasat.pk
-slotland.com
 socom.mil
 speeddater.co.uk
 spinpalace.com
@@ -242,6 +235,7 @@ startmail.com
 stop-block.com
 strongvpn.com
 submission.org
+surfeasy.com
 t.me
 tajori.pk
 talkyou.me
@@ -263,7 +257,6 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
-trashy.com
 truecaller.com
 tumblr.com
 tunnelbear.com

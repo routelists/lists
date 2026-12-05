@@ -1,4 +1,5 @@
-# Domains blocked in HR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+1tv.ru
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
@@ -8,29 +9,30 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 knapsackforhope.org
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.pro
 megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
 ntv.ru
-pingomatic.com
 premaritalsex.info
 presearch.org
 ren.tv
 rt.com
+russia.tv
 secfirst.org
 shia.org
+smotrim.ru
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sputniknews.com
+surfeasy.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

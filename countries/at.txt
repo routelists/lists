@@ -1,9 +1,9 @@
-# Domains blocked in AT per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AT per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1tv.ru
-abpr2.railfan.net
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
+canna.to
 com.cy
 de.rt.com
 doh-fi.blahdns.com
@@ -11,7 +11,6 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-granma.cu
 hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -25,12 +24,15 @@ megaproxy.com
 mnr.gov.cn
 movie4k.to
 mp3.com
+newalbumreleases.net
 noblogs.org
 ntc.party
 ntv.ru
 premaritalsex.info
 presearch.org
 ren.tv
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtarabic.com
 rtr-planeta.com
@@ -40,6 +42,8 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sputniknews.com
+surfeasy.com
+thepiratebay.org
 tvc.ru
 wluml.org
 xxx.lanl.gov

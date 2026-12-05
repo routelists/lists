@@ -1,6 +1,5 @@
-# Domains blocked in FR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.st
-1337x.to
 1red.com
 1red2.com
 1red24.com
@@ -20,7 +19,6 @@ ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 eztv.ag
-eztv.re
 fcstream.cc
 feedtheminds.org
 fifostream.tv
@@ -73,6 +71,7 @@ rivieracasino.fr
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
+russia.tv
 sci-hub.ee
 sci-hub.shop
 sci-hub.wf
@@ -84,10 +83,10 @@ southcom.mil
 speeddater.co.uk
 spinpalace.com
 sportnews.to
-sputnikglobe.com
 sputniknews.com
 stake.com
 stratcom.mil
+surfeasy.com
 thepiratebay.org
 tsargrad.tv
 turbobit.net
@@ -97,6 +96,7 @@ uscg.mil
 vave.com
 venus.com
 vesti.ru
+vgtrk.ru
 watchpeopledie.tv
 win-ma-chance.casino
 wluml.org

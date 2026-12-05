@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -15,7 +15,6 @@ al-daawa.org
 al-shia.blog.ir
 albadeeliraq.com
 albasrah.net
-allthefallen.moe
 alt.com
 altaakhipress.com
 americannaziparty.com
@@ -84,6 +83,7 @@ inetprivacy.com
 iqtp.org
 iraq-businessnews.com
 iraqbet.com
+iraqi.dk
 iraqjobtender.com
 iraqueer.org
 islamicity.com
@@ -171,6 +171,8 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 srhrforall.org
+surfeasy.com
+t.me
 tamtam.chat
 tasrebat.com
 teenhealthfx.com

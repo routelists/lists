@@ -1,10 +1,7 @@
-# Domains blocked in CR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
-bcc.chat
+# Domains blocked in CR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 freespeechdebate.com
 gaytoday.com
 inetprivacy.com
 knapsackforhope.org
-megaproxy.com
 ntc.party
-secfirst.org
-xxx.lanl.gov
+surfeasy.com

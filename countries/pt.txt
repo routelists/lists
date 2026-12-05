@@ -1,4 +1,4 @@
-# Domains blocked in PT per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PT per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 amp.cloudflare.com
@@ -15,11 +15,10 @@ katcr.to
 kickasstorrents.to
 knapsackforhope.org
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com
-mask-h2.icloud.com
-mask.icloud.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
@@ -37,6 +36,7 @@ smotrim.ru
 socom.mil
 speeddater.co.uk
 spinpalace.com
+surfeasy.com
 thepiratebay.org
 xxx.lanl.gov
 yandexwebcache.net

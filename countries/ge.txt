@@ -1,5 +1,6 @@
-# Domains blocked in GE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+com.cy
 ddosecrets.com
 doh-fi.blahdns.com
 fedsfm.ru
@@ -12,7 +13,6 @@ libgen.rs
 lingo.com
 marneulifm.ge
 mtredi.com
-myvideo.ge
 noblogs.org
 ntc.party
 palitratv.ge
@@ -20,4 +20,5 @@ presearch.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rosguard.gov.ru
 spinpalace.com
+surfeasy.com
 xgeorgia.g.ge.vin

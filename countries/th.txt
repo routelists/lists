@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -46,6 +46,7 @@ forum.mhut.org
 freedomforthai.carrd.co
 freespeechdebate.com
 fuckingfreemovies.com
+gayscape.com
 gaytoday.com
 gboysiam.com
 goldenrivieracasino.com
@@ -123,6 +124,7 @@ speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sportsinteraction.com
+surfeasy.com
 taknai.com
 th.wikipedia.org
 thaichix.com

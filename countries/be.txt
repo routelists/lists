@@ -1,8 +1,7 @@
-# Domains blocked in BE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
-4chan.org
 888casino.com
 abpr2.railfan.net
 adultfriendfinder.com
@@ -17,7 +16,6 @@ briarproject.org
 casino.com
 casinotropez.com
 ddosecrets.com
-dit.whatsapp.net
 doh-fi.blahdns.com
 doubleclick.net
 excite.com
@@ -26,7 +24,6 @@ forum.mhut.org
 freespeechdebate.com
 goldenpalace.com
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 knapsackforhope.org
 libgen.fun
@@ -44,11 +41,12 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+pingomatic.com
 premaritalsex.info
 presearch.org
+ren.tv
 ria.ru
 secfirst.org
-sfsi.org
 shia.org
 socom.mil
 speeddater.co.uk
@@ -57,6 +55,7 @@ sportsinteraction.com
 sputnikglobe.com
 sputniknews.com
 strongvpn.com
+surfeasy.com
 thepiratebay.org
 tvc.ru
 use-application-dns.net

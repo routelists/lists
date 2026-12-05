@@ -1,4 +1,5 @@
-# Domains blocked in LY per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+almanaralink.com
 amin.org
 amp.cloudflare.com
 banthis.tv
@@ -26,6 +27,7 @@ lingo.com
 mailinator.com
 megaproxy.com
 mp3.com
+multaqa.org
 noblogs.org
 ntc.party
 onearabworld.blog.com
@@ -35,7 +37,9 @@ presearch.org
 secfirst.org
 shia.org
 socom.mil
+speeddater.co.uk
 spinpalace.com
+surfeasy.com
 tawalt.com
 winebid.com
 wluml.org

@@ -1,10 +1,12 @@
-# Domains blocked in IE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
+banthis.tv
 bcc.chat
+ddosecrets.com
 dit.whatsapp.net
 doh-fi.blahdns.com
-excite.com
+douyin.com
 feedtheminds.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -15,6 +17,7 @@ libgen.lc
 limetorrents.pro
 lingo.com
 megaproxy.com
+mp3.com
 noblogs.org
 ntc.party
 peta.xxx
@@ -27,6 +30,7 @@ secfirst.org
 shia.org
 socom.mil
 sputniknews.com
+surfeasy.com
 t.co
 wluml.org
 xxx.lanl.gov

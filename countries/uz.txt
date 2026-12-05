@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -42,6 +42,7 @@ excite.com
 expressvpn.com
 feedtheminds.org
 fidh.org
+filex.com
 foreignpolicy.com
 forum.mhut.org
 forum18.org
@@ -140,6 +141,7 @@ slotland.com
 soundcloud.com
 spinpalace.com
 strongvpn.com
+surfeasy.com
 svoboda.org
 tiktok.com
 tinyurl.com

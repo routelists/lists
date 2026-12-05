@@ -1,14 +1,14 @@
-# Domains blocked in PH per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
-binance.com
 bogus.d2a8n1.rootcanary.net
 cp-union.com
 ddosecrets.com
 deepseek.ai
 doh-fi.blahdns.com
+dweb.link
 excite.com
 feedtheminds.org
 flirt.com
@@ -16,9 +16,9 @@ forum.mhut.org
 freespeechdebate.com
 gnu.org
 im0-tub-com.yandex.net
-implantinfo.com
 inetprivacy.com
 islaminstitut.de
+kcna.kp
 knapsackforhope.org
 lakascmd.com
 liberal.ph
@@ -28,6 +28,7 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
+mail.ru
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -43,14 +44,15 @@ riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
+securevpn.com
 shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+surfeasy.com
 telegra.ph
+thegailygrind.com
 use-application-dns.net
-vpnunlimited.com
-wluml.org
 xxx.lanl.gov
 xxxbunker.com
 yandexwebcache.net

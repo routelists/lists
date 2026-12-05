@@ -1,8 +1,7 @@
-# Domains blocked in BY per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
-abpr2.railfan.net
 amp.cloudflare.com
 api.protonvpn.ch
 baj.media
@@ -72,6 +71,7 @@ naviny.by
 noblogs.org
 ntc.party
 ooni.torproject.org
+opentenders.tech
 orsha.eu
 palitviazni.info
 patreon.com
@@ -103,6 +103,7 @@ stachka.org
 startmail.com
 statkevich.org
 stayrebel.fun
+surfeasy.com
 svaboda.org
 technorati.com
 teenhealthfx.com
@@ -120,6 +121,7 @@ vitebskspring.org
 vpn-api.proton.me
 wluml.org
 zbsb.info
+zenmate.com
 zerkalo.io
 zharov-lox.telegramproxy.me
 zubr.cc

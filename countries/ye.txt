@@ -1,10 +1,11 @@
-# Domains blocked in YE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
 al-manara.net
 al-naba.net
 aletejahtv.com
+algomhoriah.net
 almeshkat.net
 altnmiapress.com
 amp.cloudflare.com
@@ -24,6 +25,7 @@ forum.mhut.org
 freespeechdebate.com
 gayscape.com
 hoodonline.org
+ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
 instaview.me
@@ -64,6 +66,7 @@ siasatrooz.ir
 socom.mil
 speeddater.co.uk
 spinpalace.com
+surfeasy.com
 syria.press
 tawahi.host
 teenhealthfx.com
@@ -78,7 +81,6 @@ yemen-women.org
 yemen.gov.ye
 yemen.net.ye
 yemen.sahafahn.net
-yemendeal.com
 yemenparliament.gov.ye
 yemensaeed.net
 yemenvoice.net

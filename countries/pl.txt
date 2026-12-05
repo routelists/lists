@@ -1,4 +1,4 @@
-# Domains blocked in PL per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PL per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 188bet.com
 1xbet.com
 888casino.com
@@ -71,6 +71,7 @@ rivalo.com
 riverbelle.com
 royalvegas.com
 rtr-planeta.com
+russian.rt.com
 sbobet.com
 secfirst.org
 shia.org
@@ -81,6 +82,7 @@ speeddater.co.uk
 spinpalace.com
 sports.bwin.com
 sputnikglobe.com
+surfeasy.com
 szpila.blackblogs.org
 tonybet.com
 twin.com

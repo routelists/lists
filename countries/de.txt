@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 amp.cloudflare.com
 banthis.tv
@@ -6,11 +6,9 @@ bcc.chat
 blackblogs.org
 boerse.to
 bogus.d2a8n1.rootcanary.net
-cis.minsk.by
 com.cy
 ddosecrets.com
 doh-fi.blahdns.com
-eclipso.de
 excite.com
 feedtheminds.org
 forum.mhut.org
@@ -72,7 +70,6 @@ ntc.party
 ochevidcy.com
 omvesti.ru
 panties.com
-peaceplea.org
 politros.com
 premaritalsex.info
 presearch.org
@@ -92,7 +89,9 @@ speeddater.co.uk
 sputniknews.com
 stikeout.im
 strategic-culture.su
+surfeasy.com
 tennis.stream
+vgtrk.ru
 vipleague.ws
 wluml.org
 xxx.lanl.gov

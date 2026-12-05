@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1tv.ru
 2fastsurfer.com
 444.hu
@@ -31,6 +31,7 @@ alahraam.com
 alahrambeverages.com
 alalam.ir
 alalamtv.net
+alarab.co.uk
 alarab.qa
 alaraby.co.uk
 alaraby.tv
@@ -108,6 +109,7 @@ blogeasy.com
 blogmarks.net
 blogsome.com
 bo7a.blogsome.com
+buddhanet.net
 budweiser.com
 cairoportal.com
 cairoscene.com
@@ -150,7 +152,6 @@ doc.aljazeera.net
 dogpile.com
 doh-fi.blahdns.com
 dolopo.net
-dongtaiwang.com
 dontfilter.us
 dotmsr.com
 droidvpn.com
@@ -160,7 +161,6 @@ e3lam.org
 ebaumsworld.com
 ec-rf.org
 ecequality.org
-ecpps.org
 ecwronline.org
 egface.com
 egy.best
@@ -243,6 +243,7 @@ globalr2p.org
 gmhc.org
 godalone.org
 goldenfrog.com
+goldenrivieracasino.com
 gotgayporn.com
 granma.cu
 greennet.org.uk
@@ -274,6 +275,7 @@ hrc.org
 hrcap.org
 hrdoegypt.org
 hrea.org
+hrlibrary.umn.edu
 hsje.org
 http-tunnel.com
 huffpost.com
@@ -314,6 +316,7 @@ ipvanish.com
 irna.ir
 isiswomen.org
 islameyat.com
+islamist-movements.com
 ispunblock.com
 isscr.org
 jackdaniels.com
@@ -353,6 +356,7 @@ lgbtvacationplanners.com
 liberties.aljazeera.com
 libertyvpn.net
 libgen.is
+libgen.li
 libgen.rs
 libgen.st
 limetorrents.pro
@@ -387,6 +391,7 @@ meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
+metal-archives.com
 microsofttranslator.com
 middleeasteye.net
 miniprox.com
@@ -404,6 +409,7 @@ mp3.com
 mubasher.aljazeera.net
 muhammadanism.com
 mykalimag.com
+na.lisaanmasry.com
 nanoproxy.de
 nato.int
 nature.org
@@ -426,6 +432,7 @@ nvpn.net
 nwrcegypt.org
 ohmynews.com
 oicc.org
+oikoumene.org
 omamh.com
 oneworld.net
 online-dating.org
@@ -439,6 +446,7 @@ opera.com
 opportunity.org
 originalelf.com
 orthodoxconvert.info
+osce.org
 pacom.mil
 paltalk.com
 pandashield.com
@@ -520,6 +528,9 @@ samesexmarriage.ca
 sandmonkey.org
 sasapost.com
 satp.org
+scarleteen.com
+schwarzreport.org
+scientology.org
 sealswcc.com
 searchindia.com
 secfirst.org
@@ -560,8 +571,10 @@ stopstreetharassment.org
 stratcom.mil
 stshenouda.com
 studies.aljazeera.net
+submission.org
 supervpn.net
 surfbouncer.com
+surfeasy.com
 surfshark.com
 survive.org.uk
 talkyou.me
@@ -574,12 +587,14 @@ templeinstitute.org
 thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
+themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
 thepiratebay.org
 theregister.co.uk
 tialsoft.com
 tigervpn.com
+tmz.com
 toktokmag.com
 topdrawers.com
 torah.org
@@ -594,6 +609,7 @@ tunnelguru.com
 turk.life
 turkpress.co
 tv.series4watch.online
+tvc.ru
 tvmnews.mt
 typepad.com
 u4.no
@@ -616,6 +632,8 @@ usafa.af.mil
 uscg.mil
 uswebproxy.com
 vanguardnewsnetwork.com
+venus.com
+vibe.com
 videounblocker.net
 vidproxy.com
 vload.net
@@ -640,6 +658,7 @@ well.com
 wftucentral.org
 whitepages.com
 winespectator.com
+wix.com
 wluml.org
 wnd.com
 womensmediacenter.com

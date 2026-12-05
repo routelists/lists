@@ -1,16 +1,17 @@
-# Domains blocked in KE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 3wishes.com
-4chan.org
 888casino.com
 absinth.com
-adultfriendfinder.com
 africareview.com
-alqassam.ps
 amp.cloudflare.com
+anonymizer.secuser.com
+anonymouse.org
+antivigilancia.org
 bcc.chat
 bogus.d2a8n1.rootcanary.net
+btguard.com
 casino.com
-cervezas.com
+cmd-kenya.org
 ddosecrets.com
 dnsleaktest.com
 doh-fi.blahdns.com
@@ -20,7 +21,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 hightimes.com
-hustler.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
@@ -49,7 +49,6 @@ pof.com
 premaritalsex.info
 presearch.org
 qhnews.com
-rao.co.ke
 samesexmarriage.ca
 secfirst.org
 sfsi.org
@@ -58,13 +57,13 @@ skilledafricans.com
 socom.mil
 speeddater.co.uk
 spinpalace.com
+surfeasy.com
 teenhealthfx.com
 time.com
 vanguardnewsnetwork.com
 vibeweekly.com
 whive.com
 wluml.org
-worldsingles.com
 xhamster.com
 xnxx.com
 xxx.lanl.gov

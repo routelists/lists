@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -79,13 +79,13 @@ anonymsurfen.com
 ansaaar.com
 ansar.org
 antivigilancia.org
-aop.gov.af
 api.protonvpn.ch
 apis.google.com
 app.element.io
 app.wire.com
 arablounge.com
 archive.is
+archive.org
 archive.ph
 ariannelingerie.com
 art-ghadimiha.blogspot.com
@@ -218,6 +218,7 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
+coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
@@ -493,7 +494,6 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
-iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -540,9 +540,9 @@ kala724.net
 kaleme.com
 kampain.info
 kaosgl.org
+kasr-alsanam.com
 katcr.to
 kayhan.london
-kazemjalali.com
 kelisayejame.org
 keriomaker.com
 khanehamn.org
@@ -781,7 +781,6 @@ purevpn.com
 pyknet.net
 qombol.com
 qph.fs.quoracdn.net
-qq.com
 queerty.com
 quora.com
 radio-neda.blogspot.com
@@ -912,6 +911,7 @@ strongvpn.com
 stupidcensorship.com
 sunni-news.net
 sunnionline.us
+surfeasy.com
 surfshark.com
 sverigesradio.se
 swi.ir
@@ -960,7 +960,6 @@ tinymov167.xyz
 tinyurl.com
 tmall.com
 tmz.com
-tobacco.org
 tooba24.ir
 toosheh.org
 topdrawers.com
@@ -1000,6 +999,7 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
+uscg.mil
 ushareit.com
 ushmm.org
 vaislamah.com

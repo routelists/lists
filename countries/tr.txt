@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -20,6 +20,7 @@ anfturkce.com
 anonymouse.org
 antakyasokak.e-monsite.com
 antstores.com
+api.protonvpn.ch
 appzplanet.com
 archive.ph
 aseansec.org
@@ -72,7 +73,6 @@ fethullahgulen.com
 firatnews.com
 forum.mhut.org
 fountainmagazine.com
-freedns.afraid.org
 freespeechdebate.com
 fuckingfreemovies.com
 gabile.com
@@ -138,7 +138,6 @@ libgen.st
 libgen.xyz
 lingo.com
 literotica.com
-livestream.com
 liveuamap.com
 lobicilik.com
 luckynugget.com
@@ -216,6 +215,7 @@ sportsinteraction.com
 start.ubuntu.com
 stockholmcf.org
 strongvpn.com
+surfeasy.com
 surfshark.com
 t24.com.tr
 tango.me

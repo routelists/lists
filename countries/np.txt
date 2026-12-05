@@ -1,17 +1,28 @@
-# Domains blocked in NP per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NP per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+budweiser.com
+chantelle.com
 collegehumor.com
 com.cy
+coquette.com
+delicates.co.uk
 ebaumsworld.com
 fark.com
+freshpair.com
+fuckingfreemovies.com
 gayscape.com
 gaytoday.com
+gotgayporn.com
 implantinfo.com
+lasenza.com
 newnownext.com
 ntc.party
 scarleteen.com
+sex.com
 siecus.org
+slotland.com
 teenhealthfx.com
 transsexual.org
+xvideos.com
 xxlmag.com
 xxx.lanl.gov

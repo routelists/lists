@@ -1,7 +1,9 @@
-# Domains blocked in MM per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1221cd.org
 7day.news
+abcunderwear.com
 abs.twimg.com
+absinth.com
 account.proton.me
 addons.opera.com
 airvpn.org
@@ -15,11 +17,15 @@ api.directory.signal.org
 api.protonvpn.ch
 apwld.org
 arabxnxx.org
+arakanarmy.net
 archive.ph
+ariannelingerie.com
+asiantribune.com
 athanmyanmar.org
 aungsanu.com
 aungttant.com
 ayinepan.com
+bacardi.com
 banthis.tv
 barnyarbarnyar.com
 bcc.chat
@@ -27,6 +33,7 @@ beintheknow.org
 bhrn.org.uk
 birmanie.ch
 bitcomet.com
+blueskyswimwear.com
 bnionline.net
 boommyanmar.com
 boycottmyanmar.org
@@ -48,17 +55,16 @@ business-humanrights.org
 carafem.org
 ccel.org
 cdmmyanmar.org
-cdn-client.medium.com
 cdn.fbsbx.com
 cdt.org
 celemedia.club
 change.org
 channelmyanmar.org
 chinforum.org
-citizensclimatelobby.org
 cloudflare-dns.com
 cnfhq.org
 consult-myanmar.com
+coquette.com
 coronavirus.app
 cpj.org
 creativecommons.org
@@ -74,7 +80,6 @@ dit.whatsapp.net
 dl.acm.org
 dma.gov.mm
 dmediag.com
-dmgburmese.com
 dns.adguard.com
 doh-fi.blahdns.com
 dra.gov.mm
@@ -90,6 +95,7 @@ english.dvb.no
 eprpinformation.org
 equal-eyes.org
 equalitymyanmar.org
+erowid.org
 etrademyanmar.com.mm
 excite.com
 explorer.ooni.org
@@ -103,10 +109,10 @@ fine-leaves.blogspot.com
 forum.mhut.org
 foursquare.com
 freeburmacoalition.blogspot.com
-freeexpression.org
 freemyanmarvcd.us
 freerohingyacampaign.blogspot.com
 freespeechdebate.com
+freshpair.com
 frontiermyanmar.net
 fteproxy.org
 fundtexaschoice.org
@@ -122,7 +128,6 @@ girlsnotbrides.org
 globalr2p.org
 glsen.org
 gov.nugmyanmar.org
-guerrillagirls.com
 health.com
 hiburma.net
 hide.me
@@ -131,9 +136,9 @@ hivinfomyanmar.org
 hola.org
 hootsuite.com
 hotspotshield.com
-humanrightsactioncenter.com
 i.instagram.com
 icrw.org
+iea.org
 ihrc.org.uk
 iimm.un.org
 im0-tub-com.yandex.net
@@ -141,6 +146,7 @@ imgur.com
 imqq.com
 industry.gov.mm
 inetprivacy.com
+info-birmanie.org
 instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
@@ -195,13 +201,11 @@ mail.proton.me
 mailinator.com
 manorhary.wordpress.com
 manporn.xxx
-maranathamedia-myanmar.com
 mariestopes.org.uk
 mc.warnaing.website
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
 medicalsharing.website
-medium.com
 megaproxy.com
 merhrom.wordpress.com
 messenger.com
@@ -209,7 +213,6 @@ metacrawler.com
 metro-wholesale.com.mm
 micb.gov.mm
 mideastyouth.com
-miro.medium.com
 mizzima.com
 mizzima.tv
 mizzimaburmese.com
@@ -237,6 +240,7 @@ mrattkthu.com
 msh.org
 msichoices.org
 mullvad.net
+myanmar-housing.com
 myanmar-image.com
 myanmar-now.org
 myanmar.anglican.org
@@ -335,7 +339,6 @@ scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
 scontent.cdninstagram.com
 scontent.xx.fbcdn.net
-search.com
 secfirst.org
 securevpn.com
 securevpn.im
@@ -361,6 +364,7 @@ static.xx.fbcdn.net
 staticxx.facebook.com
 status.im
 strongvpn.com
+surfeasy.com
 surfshark.com
 surveydepartment.gov.mm
 t.co
@@ -411,6 +415,7 @@ xxx.lanl.gov
 xxx4hindi.com
 yandex.com
 yandexwebcache.net
+yangononlinestore.com
 ycdc.gov.mm
 yellowhammerfund.org
 yelwinoo.com

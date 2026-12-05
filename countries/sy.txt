@@ -1,4 +1,4 @@
-# Domains blocked in SY per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
@@ -11,6 +11,7 @@ aramaic-dem.org
 as-ansar.com
 bcc.chat
 com.cy
+consumeraffairs.org.uk
 dawlaty.org
 doh-fi.blahdns.com
 excite.com
@@ -43,7 +44,6 @@ ntc.party
 panoramasouria.net
 persga.org
 pnf.org.sy
-pornhub.com
 premaritalsex.info
 presearch.org
 rok-online.com
@@ -55,6 +55,7 @@ slideshare.net
 socom.mil
 speeddater.co.uk
 spinpalace.com
+surfeasy.com
 sx-education.org
 textra.me
 topfreepornvideos.com

@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1bet.com
 abpr2.railfan.net
 adultfriendfinder.com
@@ -26,6 +26,7 @@ forum.mhut.org
 freedns.afraid.org
 freespeechdebate.com
 frontlineaids.org
+fsb.ru
 gaytoday.com
 herdict.org
 i2pgit.org
@@ -34,7 +35,6 @@ inetprivacy.com
 interwetten1.com
 interwetten2.com
 interwetten3.com
-interwetten4.com
 interwetten5.com
 interwetten6.com
 ipfs.io
@@ -51,6 +51,7 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+ntv.ru
 pingomatic.com
 premaritalsex.info
 presearch.org
@@ -61,6 +62,7 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+surfeasy.com
 tipxbet.com
 ultrasurf.us
 use-application-dns.net

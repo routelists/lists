@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -42,14 +42,12 @@ bogus.d2a8n1.rootcanary.net
 bollyextreme.com
 bolnews.com
 briarproject.org
-buydomains.com
 buzzheavier.com
 camcard.com
 camscanner.com
 censusindia.gov.in
 citizensinchargefoundation.org
 clarionproject.org
-cloud.mail.ru
 cmcm.com
 coinmarketcap.com
 collegehumor.com
@@ -94,8 +92,8 @@ gotgayporn.com
 hdmaza.pk
 helo-app.com
 heroes.99.com
-hide.me
 hindutvawatch.org
+hizb-ut-tahrir.org
 hotgaylist.com
 http-tunnel.com
 ihago.net
@@ -183,14 +181,13 @@ referendum2020.org
 replaymatches.net
 rj10.org
 rlpindia.org
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rutube.ru
 sadapind.org
 samaa.tv
 savefrom.net
 secfirst.org
+secure.avaaz.org
 sendspace.com
 sex.com
 sexandu.ca
@@ -201,6 +198,7 @@ sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
+speed-new.com
 speeddater.co.uk
 spinpalace.com
 sports.samaa.tv
@@ -210,6 +208,7 @@ streamplay.to
 streamsport365.com
 subscene.com
 sunonews.tv
+surfeasy.com
 takbeeremusalsal.blogspot.com
 talkyou.me
 tamtam.chat

@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -56,6 +56,7 @@ bip.com
 bitchute.com
 bitmask.net
 blackjackinfo.com
+boi.org.il
 bravoporn.com
 bridges.torproject.org
 bumble.com
@@ -74,7 +75,6 @@ cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
 doh-fi.blahdns.com
-dubaiconsumermirror.blogspot.com
 elbadil.info
 emasc-uae.com
 emiratesleaks.com
@@ -181,15 +181,20 @@ samesexmarriage.ca
 sasapost.com
 scruff.com
 secure.hi5.com
+series4watch.online
+sevenuae.blogspot.com
 sexetc.org
 sharekomry.com
+siasatrooz.ir
 singlewindow.gov.qa
 slotland.com
 spinpalace.com
 stonewall.org.uk
 strongvpn.com
 submission.org
+surfeasy.com
 surfshark.com
+syria.press
 talkyou.me
 tango.me
 textsecure-service-ca.whispersystems.org

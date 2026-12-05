@@ -1,4 +1,2 @@
-# Domains blocked in HN per OONI measurements 2026-11-04..2026-12-04 (https://ooni.org, CC BY 4.0)
-foursquare.com
-freespeechdebate.com
+# Domains blocked in HN per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
 ntc.party
