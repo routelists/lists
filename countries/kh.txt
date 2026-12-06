@@ -1,13 +1,13 @@
-# Domains blocked in KH per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 absinth.com
 account.proton.me
 amp.cloudflare.com
 ananzi.co.za
 banthis.tv
+bcc.chat
 cambodiadaily.com
 camnews.org
-cdn.fbsbx.com
 creativecommons.org
 cyncambodia.org
 ddosecrets.com
@@ -21,7 +21,6 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 engenderhealth.org
 english.cambodiadaily.com
-foursquare.com
 freemuse.org
 glsen.org
 hide.me
@@ -31,6 +30,7 @@ imgur.com
 instagram.fsaw1-13.fna.fbcdn.net
 isscr.org
 justassociates.org
+justicewomen.com
 kamnotra.io
 khmernote.com
 kick.com
@@ -57,21 +57,17 @@ pbs.twimg.com
 pflag.org
 presearch.org
 privatevpn.com
-proton.me
 qph.fs.quoracdn.net
 resurj.org
 rfa.org
 sbs.com.au
 securevpn.com
 sexandu.ca
-signal.org
 static.xx.fbcdn.net
 staticxx.facebook.com
 strongvpn.com
 surfeasy.com
 surfshark.com
-theregister.co.uk
-ticambodia.org
 torproject.org
 transequality.org
 transgendermap.com
@@ -84,6 +80,7 @@ vpngate.net
 web.facebook.com
 whatsapp.com
 wluml.org
+x.com
 xxx.lanl.gov
 yellowhammerfund.org
 zenvpn.net

@@ -1,8 +1,7 @@
-# Domains blocked in YE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
-al-manara.net
 al-naba.net
 aletejahtv.com
 algomhoriah.net
@@ -32,6 +31,7 @@ instaview.me
 investinyemen.org
 ipna.gov.ye
 irinn.ir
+justicewomen.com
 knapsackforhope.org
 libgen.fun
 libgen.is
@@ -68,8 +68,6 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 syria.press
-tawahi.host
-teenhealthfx.com
 toshkanews.net
 turk-now.com
 weizmann.ac.il

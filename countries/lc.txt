@@ -1,0 +1,2 @@
+# Domains blocked in LC per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+justicewomen.com

@@ -1,11 +1,8 @@
-# Domains blocked in MZ per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MZ per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-bcc.chat
+doh-fi.blahdns.com
 excite.com
-im0-tub-com.yandex.net
-knapsackforhope.org
-presearch.org
-secfirst.org
-surfeasy.com
-xxx.lanl.gov
+noblogs.org
+premaritalsex.info
+shia.org
 yandexwebcache.net

@@ -1,7 +1,6 @@
-# Domains blocked in CL per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CL per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-betfair.com
 cc.bingj.com
 diariopyme.com
 doh-fi.blahdns.com
@@ -16,6 +15,7 @@ im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
 juegalo.com
+justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -33,7 +33,6 @@ secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
-sportingbet.com
 surfeasy.com
 xxx.lanl.gov
 yandexwebcache.net

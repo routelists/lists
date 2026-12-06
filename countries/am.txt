@@ -1,4 +1,4 @@
-# Domains blocked in AM per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AM per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 betfair.com
@@ -10,6 +10,7 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
+justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs

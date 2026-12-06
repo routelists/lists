@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
@@ -53,6 +53,7 @@ imp.free.fr
 inetprivacy.com
 ipfs.io
 islaminstitut.de
+justicewomen.com
 kenhgamez.com
 khmerkrom.org
 khoi8406vn.blogspot.com
@@ -80,7 +81,6 @@ nguoidan.net
 nhatnguyet2014.wordpress.com
 noblogs.org
 nsdapao.info
-ntc.party
 ntuongthuy.blogspot.com
 openstreetmap.org
 pastebin.com
@@ -99,6 +99,7 @@ radiothongluan.free.fr
 rfa.org
 rfi.fr
 roblox.com
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rutube.ru
 sacduc.com
 saigonbao.com

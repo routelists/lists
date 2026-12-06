@@ -1,7 +1,8 @@
-# Domains blocked in BY per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
+abpr2.railfan.net
 amp.cloudflare.com
 api.protonvpn.ch
 baj.media
@@ -52,6 +53,7 @@ hramada.org
 iapbelarus.org
 ineedhelpby.org
 isans.org
+justicewomen.com
 katolik.life
 lawtrend.org
 legin.info

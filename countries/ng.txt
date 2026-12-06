@@ -1,4 +1,4 @@
-# Domains blocked in NG per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NG per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 ablhingo.org
 abpr2.railfan.net
 adultfriendfinder.com
@@ -23,6 +23,7 @@ granma.cu
 im0-tub-com.yandex.net
 inetprivacy.com
 ipob.org
+justicewomen.com
 knapsackforhope.org
 kraken.com
 kucoin.com
@@ -42,8 +43,10 @@ shia.org
 skilledafricans.com
 spinpalace.com
 surfeasy.com
+teenhealthfx.com
 thebiafraherald.co
 thebiafrapost.com
+today.ng
 writersincharge.com
 xxx.lanl.gov
 yandexwebcache.net

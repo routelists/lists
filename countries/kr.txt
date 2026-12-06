@@ -1,6 +1,7 @@
-# Domains blocked in KR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
+416family.org
 4shared.com
 abortion-korea.org
 abortion-pills.org
@@ -52,7 +53,6 @@ gamespot.co.kr
 gayapatal.com
 gnu.rep.kp
 gotgayporn.com
-hackinthebox.org
 hitomi.la
 honamhistory.org
 hotgaylist.com
@@ -60,7 +60,7 @@ ifj-asia.org
 iias.nl
 im0-tub-com.yandex.net
 inetprivacy.com
-jjangfile.net
+justicewomen.com
 k.revi.xyz
 kancc.org
 kass.org.kp
@@ -90,7 +90,6 @@ lxnetworks.co.kr
 ma.gov.kp
 marijuanatravels.com
 megaproxy.com
-mgoon.com
 minjok.com
 mp3.com
 mrchewsasianbeaver.com
@@ -102,7 +101,6 @@ olleh-kt.kr
 onairkorean.tv
 ournation-school.com
 pikicast.com
-pokerstars.com
 pornhub.com
 premaritalsex.info
 presearch.org
@@ -124,11 +122,9 @@ socom.mil
 sp.or.kr
 speeddater.co.uk
 spinpalace.com
-sportingbet.com
 sukebei.nyaa.si
 surfeasy.com
 thaichix.com
-theimpeter.com
 todayhumor.co.kr
 torrenters.com
 tvpot.daum.net

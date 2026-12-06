@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1tv.ru
 2fastsurfer.com
 444.hu
@@ -9,28 +9,26 @@
 aa.com.tr
 aadr.network
 abc.go.com
+abcunderwear.com
 absinth.com
+absolut.com
 aceproxy.com
 adalaheg.org
 addons.opera.com
 afalebanon.org
 afteegypt.org
-ahewar.org
 akhbarak.net
 akhbaralaalam.net
 akhbaralsabah.com
 akhbarturkiya.com
 al-ahaly.com
 al-gornal.com
-al-jamaa.org
 al-maqal.com
-al-sharq.com
 al-watan.com
 alaan.org
 alahraam.com
 alahrambeverages.com
 alalam.ir
-alalamtv.net
 alarab.co.uk
 alarab.qa
 alaraby.co.uk
@@ -44,8 +42,6 @@ alkessa.com
 allunblocked.com
 almanassa.com
 almarjie-paris.com
-almasirah.net
-almayadeen.net
 almesryoon.com
 almodon.com
 almogaz.com
@@ -87,7 +83,6 @@ arij.net
 ask.com
 asrararabiya.com
 assabeel.net
-aswatmag.com
 aswatmasriya.com
 atozproxy.com
 auduboninternational.org
@@ -131,7 +126,6 @@ connectivitycheck.android.com
 connectivitycheck.gstatic.com
 coptic-cairo.com
 coptic-history.org
-coptic.net
 copticedu.org
 copts-united.com
 coquette.com
@@ -210,7 +204,6 @@ freedominfo.org
 freeexpression.org
 freehomepage.com
 freenom.link
-freeproxy.ru
 freeproxylists.net
 freeservers.com
 freespeechdebate.com
@@ -219,6 +212,7 @@ freevpn.us
 freewebspace.com
 freshpair.com
 fri-gate.org
+fsb.ru
 ftchinese.com
 fteproxy.org
 fuckingfreemovies.com
@@ -243,13 +237,11 @@ globalr2p.org
 gmhc.org
 godalone.org
 goldenfrog.com
-goldenrivieracasino.com
 gotgayporn.com
 granma.cu
 greennet.org.uk
 gsrc-mena.org
 guardster.com
-gulf-times.com
 gwady.net
 hackforums.net
 hackhull.com
@@ -280,8 +272,6 @@ hsje.org
 http-tunnel.com
 huffpost.com
 humanrightsfirst.org
-humum.net
-hurriyetdailynews.com
 i2p2.de
 iaf.org.il
 iaffe.org
@@ -299,8 +289,6 @@ ihr.org
 iico.org
 ikhwan.net
 ikhwanpress.com
-ikhwantube.com
-ikhwanwiki.com
 im0-tub-com.yandex.net
 imdb.com
 imo.im
@@ -326,6 +314,7 @@ jesussaves.cc
 jhr.ca
 judaism.com
 judaismconversion.org
+justicewomen.com
 kabobfest.com
 kcna.kp
 keptprivate.com
@@ -338,7 +327,6 @@ knapsackforhope.org
 koorabia.com
 korabia.com
 kremlin.ru
-kwirmedia.com
 laborrightsnow.org
 lambdalegal.org
 lasenza.com
@@ -375,7 +363,6 @@ magicjack.com
 mail2web.com
 mailinator.com
 mainichi.co.jp
-majal.org
 mariestopes.org.uk
 marsadpress.net
 masr11.com
@@ -387,7 +374,6 @@ medanelakhbar.com
 medecinsdumonde.org
 mediall1.com
 medicinenet.com
-meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
@@ -399,6 +385,7 @@ misrdigital.blogspirit.com
 misrlinks.com
 mizzima.com
 mnr.gov.cn
+moderndrunkardmagazine.com
 moheet.com
 mom-rsf.org
 monacogoldcasino.com
@@ -406,9 +393,7 @@ motamemservice.com
 mousematrix.com
 movizland.online
 mp3.com
-mubasher.aljazeera.net
 muhammadanism.com
-mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
 nato.int
@@ -464,6 +449,7 @@ phrack.org
 ping.archlinux.org
 piratpartiet.se
 pof.com
+poker.com
 pokerstars.com
 pravda.ru
 premaritalsex.info
@@ -535,6 +521,7 @@ sealswcc.com
 searchindia.com
 secfirst.org
 secure.avaaz.org
+securefor.com
 securenym.net
 securevpn.com
 sehha.com
@@ -563,6 +550,7 @@ speeddater.co.uk
 speedify.com
 spinpalace.com
 sportingbet.com
+sportsinteraction.com
 sputniknews.cn
 spysurfing.com
 square-enix.com
@@ -587,6 +575,7 @@ templeinstitute.org
 thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
+thegooddrugsguide.com
 themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
@@ -595,6 +584,7 @@ theregister.co.uk
 tialsoft.com
 tigervpn.com
 tmz.com
+tobacco.org
 toktokmag.com
 topdrawers.com
 torah.org
@@ -609,7 +599,6 @@ tunnelguru.com
 turk.life
 turkpress.co
 tv.series4watch.online
-tvc.ru
 tvmnews.mt
 typepad.com
 u4.no
@@ -624,7 +613,6 @@ unblockaccess.com
 unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
-unep.org
 unlockme.co.uk
 upci.org
 uproxy.org
@@ -676,7 +664,6 @@ ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com
-zeit.de
 zello.com
 zendproxy.com
 zenvpn.net

@@ -1,18 +1,16 @@
-# Domains blocked in CH per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1bet.com
 abpr2.railfan.net
-adultfriendfinder.com
 amp.cloudflare.com
 bahigo.com
 banthis.tv
 bcc.chat
 bet-at-home.com
+bet365.com
 betworld3.com
 betworld7.com
-blackhat.be
 bogus.d2a8n1.rootcanary.net
 casinotropez.com
-coronavirus.app
 covidtracking.com
 darknet.org.uk
 ddosecrets.com
@@ -25,7 +23,6 @@ fondfbr.ru
 forum.mhut.org
 freedns.afraid.org
 freespeechdebate.com
-frontlineaids.org
 fsb.ru
 gaytoday.com
 herdict.org
@@ -33,11 +30,10 @@ i2pgit.org
 im0-tub-com.yandex.net
 inetprivacy.com
 interwetten1.com
-interwetten2.com
 interwetten3.com
 interwetten5.com
-interwetten6.com
 ipfs.io
+justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.lc
@@ -46,6 +42,7 @@ libgen.st
 limetorrents.pro
 lingo.com
 livejournal.com
+mail.yandex.ru
 megaproxy.com
 mnr.gov.cn
 mp3.com
@@ -64,8 +61,8 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 tipxbet.com
+translate.ru
 ultrasurf.us
-use-application-dns.net
 wirwetten.com
 xbet-5.com
 xxx.lanl.gov

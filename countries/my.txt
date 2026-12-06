@@ -1,4 +1,4 @@
-# Domains blocked in MY per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
@@ -13,6 +13,7 @@ alt.com
 amp.cloudflare.com
 answering-islam.org
 asiasentinel.com
+banthis.tv
 bcc.chat
 beeg.com
 bersih.org
@@ -56,6 +57,8 @@ im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
 islamsyiah.wordpress.com
+jihadwatch.org
+justicewomen.com
 kat.am
 katcr.to
 khilafah.net

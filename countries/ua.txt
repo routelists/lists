@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1prime.ru
 1tv.com
@@ -12,7 +12,6 @@ aeroflot.ru
 afisha.yandex.ru
 aif.ru
 akm.ru
-alco-korobbka.com.ua
 allcrimea.net
 amp.cloudflare.com
 anna-news.info
@@ -61,7 +60,7 @@ duma.gov.ru
 dzen.ru
 e-news.su
 ecom-info.spb.ru
-elitalco.net
+ej.ru
 eng.yabloko.ru
 europaplus.ru
 events.wmtransfer.com
@@ -83,6 +82,7 @@ glazev.ru
 government.ru
 gtrklnr.com
 hateit.ru
+hi.dn.ua
 hosting.rbc.ru
 i-mult.tlum.ru
 icq.com
@@ -94,6 +94,7 @@ islam.ru
 islaminstitut.de
 jabber.ru
 jokercasino.com.ua
+justicewomen.com
 karusel-tv.ru
 kcna.kp
 kianews24.ru
@@ -116,6 +117,7 @@ liveinternet.ru
 livejournal.com
 lnr.media
 login.wmtransfer.com
+loveplanet.ru
 luckynugget.com
 lug-info.com
 mail.ru
@@ -128,6 +130,7 @@ memo.ru
 merchant.webmoney.ru
 merchant.wmtransfer.com
 mgb-dnr.ru
+mid.ru
 migrant.ru
 mil.ru
 minfindnr.ru
@@ -180,9 +183,11 @@ poehali.tv
 pof.com
 pokerstars.com
 politnavigator.net
+pornoborshch.com
 pravda.ru
 premaritalsex.info
 presearch.org
+qhnews.com
 radiovera.ru
 rambler.ru
 rbc.ru
@@ -213,6 +218,7 @@ rutube.ru
 secfirst.org
 security.webmoney.ru
 security.wmtransfer.com
+seprava.ru
 sev.tv
 sevastopol.press
 sharij.net

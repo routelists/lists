@@ -1,17 +1,24 @@
-# Domains blocked in IE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+888casino.com
 abpr2.railfan.net
+adultfriendfinder.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
+casinotropez.com
+cdns.grindr.com
 ddosecrets.com
 dit.whatsapp.net
 doh-fi.blahdns.com
 douyin.com
 feedtheminds.org
+forum.mhut.org
 freespeechdebate.com
+friendfinder.com
 im0-tub-com.yandex.net
 inetprivacy.com
 jsf.mil
+justicewomen.com
 knapsackforhope.org
 libgen.lc
 limetorrents.pro

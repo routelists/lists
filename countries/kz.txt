@@ -1,4 +1,4 @@
-# Domains blocked in KZ per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KZ per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 12vpx.com
 1337x.to
 15minut.org
@@ -119,6 +119,7 @@ islamdin.com
 ivacy.com
 jackpotcitycasino1.com
 jahforum.org
+justicewomen.com
 kavkazcenter.com
 keenow.com
 khilafah.net
@@ -191,7 +192,6 @@ privateinternetaccess.com
 privateproxy.me
 privatevpn.biz
 privatevpn.com
-proton.me
 protonvpn.com
 purevpn.com
 qantar2022.org
@@ -211,6 +211,7 @@ secure.avaaz.org
 sex.com
 shaman.aha.ru
 shia.org
+slanet.kz
 slotland.com
 smartvpn.com
 smotrim.ru

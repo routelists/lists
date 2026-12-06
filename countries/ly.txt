@@ -1,4 +1,4 @@
-# Domains blocked in LY per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 almanaralink.com
 amin.org
 amp.cloudflare.com
@@ -17,6 +17,7 @@ gayscape.com
 ikhwan.net
 im0-tub-com.yandex.net
 inetprivacy.com
+justicewomen.com
 knapsackforhope.org
 knesset.gov.il
 ladybwear.com
@@ -42,6 +43,5 @@ spinpalace.com
 surfeasy.com
 tawalt.com
 winebid.com
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

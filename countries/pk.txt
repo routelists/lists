@@ -1,6 +1,7 @@
-# Domains blocked in PK per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
+888casino.com
 8kun.top
 9gag.com
 absinth.com
@@ -25,7 +26,6 @@ api.protonvpn.ch
 archive.is
 archive.ph
 art-rooms.org
-artnowpakistan.com
 awaztoday.pk
 badoo.com
 balochistanaffairs.com
@@ -35,13 +35,13 @@ balochwarna.com
 balochwarna.org
 baluchsarmachar.wordpress.com
 bcc.chat
+beeg.com
 beer.com
 beers.com
 betfair.com
 bglad.com
 bi.org
 bibleprobe.com
-bier.com
 biere.com
 blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
@@ -51,6 +51,7 @@ brobible.com
 bso-na.org
 btguard.com
 budweiser.com
+cannaweed.com
 casino.com
 cdns.grindr.com
 cerveja.com
@@ -74,7 +75,6 @@ deviantart.com
 dikhawa.pk
 doh-fi.blahdns.com
 doordarshan.gov.in
-drugsense.org
 dw.com
 dzen.ru
 ebaumsworld.com
@@ -97,7 +97,6 @@ freeservers.com
 freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
-freshpair.com
 frontlinedefenders.org
 fuckingfreemovies.com
 gayguide.net
@@ -106,6 +105,7 @@ gaytoday.com
 getsession.org
 globalvillagespace.com
 goaskalice.columbia.edu
+godhatesfags.com
 goldenpalace.com
 gotgayporn.com
 grindr.com
@@ -143,6 +143,7 @@ irib.ir
 islam-watch.org
 jalsasalana.org
 jamatdawa.org
+justicewomen.com
 kcna.kp
 khabrain.com
 khyber.org
@@ -197,7 +198,6 @@ premaritalsex.info
 presearch.org
 pridesource.com
 privatevpn.com
-proton.me
 protonvpn.com
 proxify.co.uk
 proxify.de
@@ -261,7 +261,6 @@ truecaller.com
 tumblr.com
 tunnelbear.com
 turbobit.net
-turbohide.com
 tvmnews.mt
 tx.me
 uksresearch.com

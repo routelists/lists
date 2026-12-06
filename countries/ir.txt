@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -128,12 +128,12 @@ bbc.co.uk
 bbc.com
 bbm.com
 bcc.chat
+beacondb.net
 beeg.com
 beer.com
 beerinfo.com
 beers.com
 bellebound.com
-benarnews.org
 betfair.com
 betternet.co
 beyondexgay.com
@@ -182,6 +182,7 @@ cafeneveshteh.com
 camsoda.com
 cannaweed.com
 cappuccinomag.com
+carafem.org
 casino.com
 casinotropez.com
 catbox.moe
@@ -218,7 +219,6 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
-coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
@@ -281,6 +281,7 @@ edaalat.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
+efe.com
 eharmony.com
 ehda.sbmu.ac.ir
 element.io
@@ -328,7 +329,6 @@ filtershekanha.com
 finasterideblog.com
 fitnets.net
 flickr.com
-fnoor.com
 footballitarin.com
 fordfoundation.org
 foroughs.blogspot.com
@@ -413,7 +413,6 @@ hivpn.in
 hivsti.com
 hizb-ut-tahrir.org
 hola.org
-homa.org
 homayounshajarian.blogfa.com
 honduras.com
 hornet.com
@@ -506,6 +505,7 @@ iranshahrnewsagency.com
 iranwire.com
 iranx.net
 irarz.com
+irishtimes.com
 irqo.org
 irqr.net
 isaalmasih.net
@@ -534,6 +534,7 @@ joinclubhouse.com
 jsf.mil
 judaismconversion.org
 justice4iran.org
+justicewomen.com
 jw.org
 kadivar.maktuob.net
 kala724.net
@@ -575,6 +576,7 @@ lds.org
 learningpartnership.org
 lemonde.fr
 lesbiansubmission.com
+lexpress.fr
 lgbt.foundation
 lgbtqia.space
 lh3.ggpht.com
@@ -677,6 +679,7 @@ nbc.com
 nclrights.org
 ndi.org
 ned.org
+net.tebyan.net
 netaddress.com
 netflix.com
 network.newsensations.com
@@ -690,6 +693,7 @@ nmap.org
 nmrc.org
 noblogs.org
 nordvpn.com
+nourizadeh.com
 novayapolsha.pl
 nshrs.com
 ntc.party
@@ -720,6 +724,7 @@ overdrive.com
 ow.ly
 oxfam.org
 pa.azadiradio.com
+paltalk.com
 pandora.com
 parsi.euronews.com
 parsijoo.ir
@@ -735,6 +740,7 @@ pbs.twimg.com
 pcusa.org
 pdki.org
 peace-mark.org
+peacefire.org
 persecution.org
 persian.kamangir.net
 persianbahaimedia.org
@@ -753,6 +759,7 @@ planetromeo.com
 plannedparenthood.org
 playboy.com
 plug-mirror.rcac.purdue.edu
+pmi.com
 pof.com
 poker.com
 pokerstars.com
@@ -820,6 +827,7 @@ royalvegas.com
 rsf.org
 rtarabic.com
 rte.ie
+rtp.pt
 rumble.com
 russia.tv
 rutube.ru
@@ -859,6 +867,7 @@ sexbebin.com
 sexetc.org
 sexiranian.party
 seyedmojtaba-vahedi.blogspot.com
+seznamzpravy.cz
 sfsi.org
 shabnamefekr.blogspot.com
 shadowsocks.org
@@ -928,6 +937,7 @@ tapesh.com
 tasna.ir
 tavaana.org
 tech.tavaana.org
+techlore.tech
 teenhealthfx.com
 teensource.org
 telegra.ph
@@ -936,6 +946,7 @@ telegram.org
 telegraph.co.uk
 test-ipv6.com
 textra.me
+tf1info.fr
 tgp.babesnetwork.com
 theepochtimes.com
 thegailygrind.com
@@ -1030,6 +1041,7 @@ washingtonpost.com
 watech.ir
 waze.com
 we-change.org
+wearechange.org
 web.archive.org
 web.facebook.com
 weebly.com

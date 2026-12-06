@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -26,6 +26,7 @@ casinotropez.com
 coinex.com
 coquette.com
 covid19.moph.go.th
+dailymail.co.uk
 danbooru.donmai.us
 dateinasia.com
 dekdek.com
@@ -64,11 +65,11 @@ imp.free.fr
 inetprivacy.com
 int.soccerway.com
 isranews.org
+justicewomen.com
 knapsackforhope.org
 konthaiuk.com
 ladbrokes.com
 lasenza.com
-lgbtnewsnow.org
 libgen.is
 libgen.rs
 libgen.st
@@ -144,7 +145,6 @@ vk.com
 wartani.com
 weareallhuman2.info
 wishbeer.com
-wluml.org
 xhamster.com
 xn--24-3qi4duc3a1a7o.net
 xnxx.com

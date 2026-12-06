@@ -1,11 +1,11 @@
-# Domains blocked in MA per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MA per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 adaminstitute.org.il
 alqassam.ps
 amb-rasd.org
 amp.cloudflare.com
 doh-fi.blahdns.com
-feedtheminds.org
 interieur.gov.dz
+justicewomen.com
 libgen.lc
 lingo.com
 mdn.dz
@@ -13,7 +13,6 @@ nazarene.org
 noblogs.org
 ntc.party
 oncf.ma
-permanentrevolution-journal.org
 polisario.e-monsite.com
 presearch.org
 surfeasy.com

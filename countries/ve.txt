@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -11,10 +11,10 @@ alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
 armando.info
-asambleanacional.gob.ve
 baidu.com
 betfair.com
 betternet.co
+bonsaivenezuela.org
 brave.com
 bridges.torproject.org
 browsec.com
@@ -41,6 +41,7 @@ dolartoday.org
 dollar.nu
 drugsense.org
 elecciones2024venezuela.com
+elinformador.com.ve
 es.statista.com
 evtv.online
 expressvpn.com
@@ -64,6 +65,7 @@ infob.ae
 infobae.com
 infodio.com
 inspirulina.com
+international.gc.ca
 ioda.caida.org
 ipvanish.com
 isiswomen.org
@@ -71,7 +73,7 @@ islaminstitut.de
 itopvpn.com
 ivpn.net
 jp.tiar.app
-kcna.kp
+justicewomen.com
 lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
@@ -102,7 +104,6 @@ ooni.torproject.org
 pandavpnpro.com
 panties.com
 pbs.org
-pdv.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com
@@ -151,6 +152,7 @@ vpitv.com
 vpn-api.proton.me
 walmart.com
 web.wechat.com
+wechat.com
 windscribe.com
 wluml.org
 ww1.6topoder.com

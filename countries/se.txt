@@ -1,4 +1,4 @@
-# Domains blocked in SE per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SE per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 1337x.st
 adultfriendfinder.com
 alt.com
@@ -9,6 +9,7 @@ bogus.d2a8n1.rootcanary.net
 casinotropez.com
 ddosecrets.com
 deepseek.ai
+dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
 eztv.re
@@ -20,6 +21,7 @@ gotgayporn.com
 hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
+justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.lc
@@ -27,7 +29,6 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
-livejournal.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
@@ -49,7 +50,5 @@ surfeasy.com
 tlauncher.org
 venus.com
 wluml.org
-x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
-yts.lt

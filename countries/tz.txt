@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -10,6 +10,7 @@ advocate.com
 advocatesforyouth.org
 afterellen.com
 agentprovocateur.com
+aljazeera.com
 alt.com
 amp.cloudflare.com
 api.protonvpn.ch
@@ -39,7 +40,6 @@ easypdfcombine.com
 ebaumsworld.com
 eharmony.com
 excite.com
-f-list.net
 familyequality.org
 fark.com
 feedtheminds.org
@@ -51,7 +51,6 @@ friendfinder.com
 galsporttz.com
 glaad.org
 globalfundforwomen.org
-globalgiving.org
 glsen.org
 gnu.org
 gotgayporn.com
@@ -65,7 +64,6 @@ hotspotshield.com
 hrc.org
 humandignitytrust.org
 hustler.com
-idsoftware.com
 ilga-europe.org
 ilga.org
 im0-tub-com.yandex.net
@@ -75,6 +73,7 @@ ipfs.io
 ipvanish.com
 itgetsbetter.org
 joinclubhouse.com
+justicewomen.com
 knapsackforhope.org
 lalgbtcenter.org
 lambdalegal.org
@@ -124,9 +123,11 @@ premaritalsex.info
 presearch.org
 pridemedia.com
 privateinternetaccess.com
+protonvpn.com
 qhnews.com
 queerty.com
-runescape.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 scruff.com
 secfirst.org
 sex.com
@@ -158,7 +159,7 @@ twitter.com
 tx.me
 upload.twitter.com
 video.twimg.com
-wluml.org
+worldofwarcraft.com
 x.com
 xhamster.com
 xnxx.com

@@ -1,4 +1,4 @@
-# Domains blocked in LT per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LT per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 365sb.com
 888sport.com
 afterellen.com
@@ -17,19 +17,18 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipfs.io
+justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs
 libgen.st
 lingo.com
-marathonbet.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
 paddypower.com
-partypoker.com
 pokerstars.com
 premaritalsex.info
 presearch.org
@@ -41,11 +40,9 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-spinstation.com
 sputniknews.lt
 surfeasy.com
 thepiratebay.org
-triobet.com
 unibet.com
 vk.com
 weibo.com

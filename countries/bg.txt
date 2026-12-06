@@ -1,4 +1,4 @@
-# Domains blocked in BG per OONI measurements 2026-11-05..2026-12-05 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
@@ -6,6 +6,7 @@ bbm.com
 bcc.chat
 bel.sputnik.by
 bogus.d2a8n1.rootcanary.net
+ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -16,11 +17,12 @@ fsb.ru
 goldenrivieracasino.com
 guardster.com
 hizb-ut-tahrir.org
+i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
+justicewomen.com
 knapsackforhope.org
 libgen.is
-libgen.me
 libgen.rs
 libgen.st
 lingo.com
@@ -53,6 +55,7 @@ sputniknews.cn
 sputniknews.com
 supergra.ua
 surfeasy.com
+teenhealthfx.com
 transwhiz.com
 ultrasurf.us
 use-application-dns.net
