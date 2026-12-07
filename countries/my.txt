@@ -1,4 +1,4 @@
-# Domains blocked in MY per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
@@ -28,7 +28,6 @@ breached.co
 caghi.com
 casino.com
 casinotropez.com
-cdns.grindr.com
 ddosecrets.com
 diao.asia
 doh-fi.blahdns.com
@@ -85,7 +84,6 @@ megaproxy.com
 mnr.gov.cn
 monyetistana.com
 mp3.com
-myhealth.gov.my
 mypt3.com
 nazarene.org
 nifty.org
@@ -104,6 +102,7 @@ pornhub.com
 porntrex.com
 premaritalsex.info
 presearch.org
+qhnews.com
 qiqi.world
 rargb.to
 royalvegas.com
@@ -133,7 +132,6 @@ tvpertiwi.com.my
 undp.org.my
 usj.com.my
 utopia-asia.com
-weechookeong.com
 wluml.org
 x1337x.eu
 xhamster.com

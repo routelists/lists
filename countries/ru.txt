@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -17,7 +17,6 @@
 abc.go.com
 abc.net.au
 abcunderwear.com
-abortion.eu
 abortionno.org
 abortoinfosegura.com
 abpr2.railfan.net
@@ -57,11 +56,13 @@ animedub.ru
 animelib.me
 animevost.tv
 anonymouse.org
+anonymox.net
 antikor.com.ua
 antivigilancia.org
 antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
+aport.ru
 app.wire.com
 app.zcatt.net
 archive.is
@@ -156,6 +157,7 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
+christianity.com
 christianitytoday.com
 christians4peace.com
 chronicles.media
@@ -170,11 +172,13 @@ colta.ru
 com.cy
 compromat.ru
 coquette.com
+covidtracking.com
 cpj.org
 crimea-news.info
 cryptpad.fr
 cryptpad.org
 cseindia.org
+csmonitor.com
 current-time.gitlab.io
 currenttime.tv
 cyberghostvpn.com
@@ -275,6 +279,7 @@ eztv.ag
 eztv.re
 f-secure.com
 facebook.com
+factcheck.kz
 factograph.info
 fakty.ua
 familyequality.org
@@ -315,11 +320,13 @@ freiheit.org
 fri-gate.org
 fronterafundrgv.org
 fsf.org
+ft.com
 ftchinese.com
 fuckingfreemovies.com
 gagadget.com
 gambling.com
 gandhara.rferl.org
+gawker.com
 gaycity.love
 gazeta.ua
 genderdysphoria.fyi
@@ -379,7 +386,6 @@ hleb.asia
 hochuzhit.com
 hola.org
 holod.media
-honduras.com
 hootsuite.com
 hornet.com
 hostgator.com
@@ -390,6 +396,7 @@ howtogrowmarijuana.com
 howtouseabortionpill.org
 hrc.org
 hromadske.ua
+hrpublishers.org
 hrw.org
 hs.fi
 humanrightsfirst.org
@@ -400,6 +407,7 @@ i.gr-assets.com
 i.instagram.com
 i.ytimg.com
 i2pd.website
+iarf.net
 iaru.org
 ichkeria.info
 ici.radio-canada.ca
@@ -409,6 +417,7 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
+ihr.org
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -446,6 +455,7 @@ itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
 jami.net
+jhr.ca
 journlab.online
 jsf.mil
 judaism.com
@@ -465,6 +475,7 @@ kavkaz.tv
 kavkazcenter.com
 kavkazr.com
 kavkazweb.net
+kazak-chita.ru
 khakasia.info
 khilafah.net
 khodorkovsky.ru
@@ -572,6 +583,7 @@ metal-archives.com
 metasploit.com
 mhg.ru
 mignews.ua
+migrant.ru
 milli-mejlis.blogspot.com
 minjust.net
 minval.az
@@ -587,6 +599,7 @@ msn.com
 mstdn.io
 mstdn.jp
 mullvad.net
+musalaha.org
 musixmatch.com
 mv.ecuo.org
 myc.news
@@ -600,6 +613,7 @@ navalny.com
 navi.gg
 navy.mil
 nazarene.org
+nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
@@ -640,6 +654,7 @@ novayapolsha.pl
 nr2.com.ua
 nrc.nl
 ntc.party
+nthlink.com
 nuntiare.org
 nv.ua
 nwci.ie
@@ -656,8 +671,8 @@ omsk.com
 omvesti.ru
 onlinegambling.com
 ooni.torproject.org
-oovoo.com
 open.substack.com
+openglobalrights.org
 openmedia.io
 openrussia.org
 opensanctions.org
@@ -689,10 +704,12 @@ pflag.org
 pinknews.co.uk
 piratpartiet.se
 pixabay.com
+plancpills.org
 planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
+pn14.info
 podrobnosti.ua
 pof.com
 pokerstars.com
@@ -709,11 +726,13 @@ pornhub.com
 pornolab.net
 postimage.io
 pps.whatsapp.net
+pravda-tv.ru
 pravda.com.ua
 premaritalsex.info
 presearch.org
 pressorg24.com
 pridesource.com
+privacytools.io
 privateinternetaccess.com
 privatevpn.com
 proekt.media
@@ -736,6 +755,7 @@ psyplants.info
 publico.pt
 publicverdict.org
 purevpn.com
+pushkindol.ru
 putin-itogi.ru
 putinbog.wordpress.com
 qha.com.ua
@@ -819,7 +839,6 @@ search.aol.com
 search.com
 searchindia.com
 secfirst.org
-seclists.org
 secure.avaaz.org
 securevpn.im
 seed4.me
@@ -938,6 +957,7 @@ tr.boell.org
 transequality.org
 transparency.org
 transparency.org.ru
+trashy.com
 trendsmap.com
 trisquel.info
 truecaller.com
@@ -1029,6 +1049,7 @@ wonderzine.com
 wordreference.com
 world.comments.ua
 worldcoalition.org
+worldhealth.net
 worldjewishcongress.org
 worldpulse.com
 worldwildlife.org

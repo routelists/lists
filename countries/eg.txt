@@ -1,5 +1,6 @@
-# Domains blocked in EG per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 1tv.ru
+26sep.net
 2fastsurfer.com
 444.hu
 4online-gambling.com
@@ -17,18 +18,22 @@ adalaheg.org
 addons.opera.com
 afalebanon.org
 afteegypt.org
+ahewar.org
 akhbarak.net
 akhbaralaalam.net
 akhbaralsabah.com
 akhbarturkiya.com
 al-ahaly.com
 al-gornal.com
+al-jamaa.org
 al-maqal.com
+al-sharq.com
 al-watan.com
 alaan.org
 alahraam.com
 alahrambeverages.com
 alalam.ir
+alalamtv.net
 alarab.co.uk
 alarab.qa
 alaraby.co.uk
@@ -42,10 +47,12 @@ alkessa.com
 allunblocked.com
 almanassa.com
 almarjie-paris.com
+almasirah.net
+almayadeen.net
 almesryoon.com
 almodon.com
 almogaz.com
-alsayeda.net
+alquds.co.uk
 alscene.com
 alshaab.com
 altagamoa.org
@@ -63,7 +70,6 @@ anonymous-proxy-servers.net
 anonymouse.org
 anonymsurfen.com
 ansarweb.net
-answering-islam.org
 aoc.fm
 ape-egypt.com
 ape.org.eg
@@ -83,9 +89,11 @@ arij.net
 ask.com
 asrararabiya.com
 assabeel.net
+aswatmag.com
 aswatmasriya.com
 atozproxy.com
 auduboninternational.org
+awttar.com
 baheyya.blogspot.com
 balkans.aljazeera.net
 bcc.chat
@@ -98,7 +106,6 @@ bglad.com
 bicommunitynews.co.uk
 bitcomet.com
 biz.ly
-blackhat.be
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
@@ -122,10 +129,10 @@ cluw.org
 collegehumor.com
 com.cy
 connect.rom.miui.com
-connectivitycheck.android.com
 connectivitycheck.gstatic.com
 coptic-cairo.com
 coptic-history.org
+coptic.net
 copticedu.org
 copts-united.com
 coquette.com
@@ -146,6 +153,7 @@ doc.aljazeera.net
 dogpile.com
 doh-fi.blahdns.com
 dolopo.net
+dongtaiwang.com
 dontfilter.us
 dotmsr.com
 droidvpn.com
@@ -188,7 +196,6 @@ euthanasia.cc
 excite.com
 expressvpn.com
 f-secure.com
-farfeshplus.com
 fark.com
 fastusaproxy.com
 feedtheminds.org
@@ -199,11 +206,11 @@ forum.mhut.org
 fotolog.com
 free-proxyserver.com
 freearabsexx.com
-freedns.afraid.org
 freedominfo.org
 freeexpression.org
 freehomepage.com
 freenom.link
+freeproxy.ru
 freeproxylists.net
 freeservers.com
 freespeechdebate.com
@@ -242,20 +249,20 @@ granma.cu
 greennet.org.uk
 gsrc-mena.org
 guardster.com
+gulf-times.com
 gwady.net
 hackforums.net
 hackhull.com
 hanes.com
 harmees.com
 hayaparty.org
-hayatouki.com
 hebdo.ahram.org.eg
+helem.net
 hide.me
 hidebuzz.us
 hideme.be
 hidemyass.com
 hidenseek.org
-hideoxy.com
 hizb-ut-tahrir.info
 hizb-ut-tahrir.org
 hola.org
@@ -272,6 +279,8 @@ hsje.org
 http-tunnel.com
 huffpost.com
 humanrightsfirst.org
+humum.net
+hurriyetdailynews.com
 i2p2.de
 iaf.org.il
 iaffe.org
@@ -283,7 +292,6 @@ ida2at.com
 idea.int
 idsoftware.com
 iea.org
-ifge.org
 ifj.org
 ihr.org
 iico.org
@@ -311,7 +319,6 @@ jackdaniels.com
 jadaliyya.com
 jeem.me
 jesussaves.cc
-jhr.ca
 judaism.com
 judaismconversion.org
 justicewomen.com
@@ -327,6 +334,7 @@ knapsackforhope.org
 koorabia.com
 korabia.com
 kremlin.ru
+kwirmedia.com
 laborrightsnow.org
 lambdalegal.org
 lasenza.com
@@ -340,6 +348,7 @@ lemonde.fr
 lesbiansubmission.com
 letsencrypt.org
 lgbtarabic.com
+lgbtmuslimretreat.com
 lgbtvacationplanners.com
 liberties.aljazeera.com
 libertyvpn.net
@@ -355,7 +364,6 @@ linuxquestions.org
 listproxysites.com
 luckynugget.com
 lycos.com
-m3loma.com
 mada21.appspot.com
 madamasr.com
 madamirror18.appspot.com
@@ -363,6 +371,7 @@ magicjack.com
 mail2web.com
 mailinator.com
 mainichi.co.jp
+majal.org
 mariestopes.org.uk
 marsadpress.net
 masr11.com
@@ -372,8 +381,8 @@ masrmix.com
 matsda2sh.com
 medanelakhbar.com
 medecinsdumonde.org
-mediall1.com
 medicinenet.com
+meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
@@ -393,7 +402,9 @@ motamemservice.com
 mousematrix.com
 movizland.online
 mp3.com
+mubasher.aljazeera.net
 muhammadanism.com
+mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
 nato.int
@@ -401,11 +412,9 @@ nature.org
 navy.mil
 nclrights.org
 neonjoint.com
-networkcheck.kde.org
 newipnow.com
 newnownext.com
 nilesports.com
-nmcheck.gnome.org
 nmrc.org
 no-ip.com
 noblogs.org
@@ -424,6 +433,7 @@ online-dating.org
 online-translator.com
 onlybingo.com
 oovoo.com
+opec.org
 openarab.net
 openpgp.org
 openvpn.net
@@ -461,7 +471,6 @@ privaterra.org
 propaganda-eg.com
 protest.net
 proton.me
-protonvpn.com
 proxify.co.uk
 proximize.me
 proxy-anywhere.com
@@ -483,6 +492,7 @@ qtv.qa
 quantico.marines.mil
 quickprox.com
 radicalparty.org
+raseef22.com
 rassd.com
 rawa.org
 raya.com
@@ -500,15 +510,12 @@ righttodie.ca
 riverbelle.com
 roblox.com
 rocketvpnapp.com
-rockstargames.com
 rollitup.org
 royalvegas.com
 rsf.org
-runescape.com
 russia.tv
 rxmarijuana.com
 saadahpress.net
-sabanews.net
 sakhr.com
 samesexmarriage.ca
 sandmonkey.org
@@ -524,8 +531,6 @@ secure.avaaz.org
 securefor.com
 securenym.net
 securevpn.com
-sehha.com
-series4watch.online
 sex.com
 sexandu.ca
 shadowsocks.org
@@ -592,13 +597,13 @@ torproject.org
 tournews.ar.nf
 towleroad.com
 transsexual.org
-transwhiz.com
 truthnet.org
 tunnelbear.com
 tunnelguru.com
 turk.life
 turkpress.co
 tv.series4watch.online
+tvc.ru
 tvmnews.mt
 typepad.com
 u4.no
@@ -613,6 +618,7 @@ unblockaccess.com
 unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
+unep.org
 unlockme.co.uk
 upci.org
 uproxy.org
@@ -657,7 +663,6 @@ xitenow.com
 xitesite.com
 xxlmag.com
 xxx.lanl.gov
-yaarabi.com
 yanairgate.net
 yandexwebcache.net
 ymca.int
@@ -666,6 +671,7 @@ zalmos.com
 zawia3.com
 zello.com
 zendproxy.com
+zenmate.com
 zenvpn.net
 zeronet.io
 zone-h.org

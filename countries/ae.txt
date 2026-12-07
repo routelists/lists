@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -22,10 +22,12 @@ alkhaleejonline.net
 almanar.com.lb
 almasirah.net
 almayadeen.net
+alsindibad.com
 alsudanalyoum.com
 alt.com
 altamkeen.net
 althawrah.ye
+alukah.net
 amp.cloudflare.com
 ansarweb.net
 answering-islam.org
@@ -34,13 +36,15 @@ api.protonvpn.ch
 ara.privateinternetaccess.com
 arabanticorruption.org
 arabatheistbroadcasting.com
+arabcasino.co
 arabcasinohex.com
 arabi21.com
-arabianchicks.com
+arabianbetting.com
 arabicpost.net
 arabseed.me
 arabseed.tv
 asrararabiya.com
+aswatmag.com
 atheists.org
 badoo.com
 bahai-books.org
@@ -56,16 +60,18 @@ bip.com
 bitchute.com
 bitmask.net
 blackjackinfo.com
-boi.org.il
 bravoporn.com
 bridges.torproject.org
 bumble.com
 buydutchseeds.com
 casino.com
+casinoar.com
+casinocairo.com
+casinoelarab.com
 casinotropez.com
 cawtar.org
-cbs.gov.il
 cdns.grindr.com
+champress.net
 change.org
 churchofeuthanasia.org
 cima4u.tv
@@ -74,6 +80,7 @@ cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
 doh-fi.blahdns.com
+elarabcasino.com
 elbadil.info
 emasc-uae.com
 emiratesleaks.com
@@ -85,6 +92,7 @@ faithfreedom.org
 farfeshplus.com
 feedtheminds.org
 feeld.co
+finalarab.com
 freenetproject.org
 gambling.com
 gayscape.com
@@ -96,6 +104,8 @@ gohod.net
 goldenpalace.com
 grindr.com
 grindr.mobi
+hack-int.com
+helem.net
 hide.me
 hidemyass.com
 hola.org
@@ -136,6 +146,7 @@ meemmagazine.net
 meetme.com
 mepanorama.net
 middleeasteye.net
+moqawama.org
 motabaat.com
 mousematrix.com
 movizland.online
@@ -143,7 +154,6 @@ mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
-nifty.org
 noblogs.org
 noonpost.net
 nordvpn.com
@@ -151,6 +161,7 @@ nsaem.net
 ntc.party
 odysee.com
 okcupid.com
+online-casino-arabic.com
 onlinegambling.com
 onlyfans.com
 ooni.torproject.org
@@ -179,11 +190,13 @@ safervpn.com
 samesexmarriage.ca
 sasapost.com
 scruff.com
-secfirst.org
 secure.hi5.com
 series4watch.online
 sevenuae.blogspot.com
+sexalarab.com
 sexetc.org
+sexjk.com
+sexsaoy.com
 sharekomry.com
 siasatrooz.ir
 singlewindow.gov.qa
@@ -201,6 +214,7 @@ textsecure-service-ca.whispersystems.org
 the-good-way.com
 thegailygrind.com
 thekoran.com
+thenewkhalij.news
 thequran.com
 thereligionofpeace.com
 thetrevorproject.org
@@ -210,6 +224,7 @@ torproject.org
 transequality.org
 transfemscience.org
 truecaller.com
+tubev.sex
 tunnelbear.com
 turkeyalaan.net
 uae71.com
@@ -229,7 +244,9 @@ wluml.org
 xhamster.com
 xnxx.com
 xvideos.com
+xxxnxx.me
 yamanyoon.com
 youporn.com
 yts.lt
+zawgaty.com
 zenvpn.net

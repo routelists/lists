@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -144,6 +144,7 @@ vanguardnewsnetwork.com
 vk.com
 wartani.com
 weareallhuman2.info
+williamhill.com
 wishbeer.com
 xhamster.com
 xn--24-3qi4duc3a1a7o.net

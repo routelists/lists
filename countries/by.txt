@@ -1,10 +1,10 @@
-# Domains blocked in BY per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
-abpr2.railfan.net
 amp.cloudflare.com
 api.protonvpn.ch
+babariko.vision
 baj.media
 banthis.tv
 belarus-nau.org
@@ -64,6 +64,7 @@ livejournal.com
 media-polesye.com
 minsk.prostitutki-red.in
 mirror.cyberbits.eu
+mod.gov.lv
 moladzbel.org
 monacogoldcasino.com
 motolko.help
@@ -98,6 +99,7 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 ru.belsat.eu
 safervpn.com
+sbobet.com
 slideshare.net
 spinpalace.com
 spring96.org

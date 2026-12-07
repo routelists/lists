@@ -1,4 +1,4 @@
-# Domains blocked in MD per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MD per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 actiunea2012.ro
@@ -14,6 +14,7 @@ deca.md
 doh-fi.blahdns.com
 feedtheminds.org
 filecrop.com
+fondfbr.ru
 game.portal.md
 grenada.md
 justicewomen.com
@@ -22,18 +23,20 @@ kp.md
 kp.ru
 libgen.lc
 lingo.com
+love.gay.ru
 mae.ro
 md.sputniknews.com
 mediafax.ro
 mobil.ru
+ng.ru
 noblogs.org
 ntc.party
-ntv.ru
 pan.md
 partypoker.com
 pokerstars.com
 presearch.org
 qhnews.com
+radiomayak.ru
 ren.tv
 ria.ru
 rtr-planeta.com

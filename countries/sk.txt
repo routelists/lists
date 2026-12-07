@@ -1,4 +1,4 @@
-# Domains blocked in SK per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 betfair.com
@@ -34,8 +34,8 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sputniknews.cn
 sputniknews.com
 surfeasy.com
-use-application-dns.net
 xxx.lanl.gov
 yandexwebcache.net

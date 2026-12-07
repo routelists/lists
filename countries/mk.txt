@@ -1,28 +1,17 @@
-# Domains blocked in MK per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
-abpr2.railfan.net
+# Domains blocked in MK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-bcc.chat
 bglad.com
 doh-fi.blahdns.com
-excite.com
 feedtheminds.org
-forum.mhut.org
 freespeechdebate.com
 gayscape.com
-im0-tub-com.yandex.net
 justicewomen.com
-libgen.is
-libgen.rs
-libgen.st
 mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
 presearch.org
-secfirst.org
 shia.org
-socom.mil
 spinpalace.com
 surfeasy.com
 teenhealthfx.com
-wluml.org

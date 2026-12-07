@@ -1,11 +1,9 @@
-# Domains blocked in UG per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 beeg.com
 cfi.co.ug
 cityoflove.com
-ddosecrets.com
 doh-fi.blahdns.com
 eporner.com
 escort.guide
@@ -44,7 +42,6 @@ teenhealthfx.com
 thegrapevine.co.ug
 travelgirls.com
 uganda.topescortbabes.com
-unwantedwitness.or.ug
 wikisexguide.com
 witnesstalkradio.org
 worldescortindex.com

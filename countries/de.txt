@@ -1,6 +1,7 @@
-# Domains blocked in DE per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 a-russia.ru
-abpr2.railfan.net
+afpforum.com
+alice-vpn.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -28,12 +29,10 @@ jokerlivestream.org
 justicewomen.com
 kinoger.co
 knapsackforhope.org
-lenta.ru
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 mask-h2.icloud.com
 mask.icloud.com
@@ -67,7 +66,6 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 newerastreams.com
-news-front.su
 noblogs.org
 ntc.party
 ochevidcy.com
@@ -76,11 +74,13 @@ panties.com
 politros.com
 premaritalsex.info
 presearch.org
+qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtde.site
 samidoun.net
+sci-hub.st
 secfirst.org
 serienjunkies.biz
 serienjunkies.eu
@@ -89,15 +89,14 @@ shia.org
 smotrim.ru
 snanews.de
 socom.mil
-southfront.press
 speeddater.co.uk
 sputniknews.com
 stikeout.im
-strategic-culture.su
 surfeasy.com
 tennis.stream
 vgtrk.ru
 vipleague.ws
+washingtonpost.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

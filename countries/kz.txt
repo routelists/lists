@@ -1,4 +1,4 @@
-# Domains blocked in KZ per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KZ per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 12vpx.com
 1337x.to
 15minut.org
@@ -66,11 +66,11 @@ dotvpn.com
 droidvpn.com
 egov.press
 element.io
+elhosting.ru
 erowid.org
 excite.com
 expressvpn.com
 feedtheminds.org
-femagora.org
 fergana.media
 fergana.news
 flickr.com
@@ -162,6 +162,7 @@ mp3.com
 msn.com
 mullvad.net
 mybrowservpn.com
+mydarling.ru
 myvpn.run
 namba.kz
 netflixvpn.com
@@ -195,6 +196,7 @@ privatevpn.com
 protonvpn.com
 purevpn.com
 qantar2022.org
+qazaqtimes.com
 regnum.ru
 respublika-kz.com
 respublika.kz.media

@@ -1,12 +1,10 @@
-# Domains blocked in IL per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IL per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 al-awda.org
 alqassam.ps
 amp.cloudflare.com
 aqsatv.ps
 bcc.chat
-bogus.d2a8n1.rootcanary.net
 ddosecrets.com
-dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -20,7 +18,6 @@ knapsackforhope.org
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 megaproxy.com
 mnr.gov.cn
@@ -30,8 +27,6 @@ nocamels.com
 ntc.party
 premaritalsex.info
 presearch.org
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
 shia.org
 socom.mil

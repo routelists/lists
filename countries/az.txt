@@ -1,4 +1,4 @@
-# Domains blocked in AZ per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
@@ -55,7 +55,6 @@ mtv.re
 mullvad.net
 noblogs.org
 ntc.party
-partypoker.com
 premaritalsex.info
 presearch.org
 private.canadianshield.cira.ca

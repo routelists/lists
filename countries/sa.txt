@@ -1,7 +1,8 @@
-# Domains blocked in SA per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
+7alalcasino.com
 888casino.com
 abcunderwear.com
 abortionno.org
@@ -10,6 +11,7 @@ aden-post.com
 adenalyoum.com
 adultfriendfinder.com
 advocate.com
+aflamsexhd.com
 ahewar.org
 ahl-alquran.com
 ahwaa.org
@@ -54,12 +56,19 @@ anonymizer.secuser.com
 anonymouse.org
 ansarallah.net
 ansarh.com
+ansarweb.net
+answering-islam.org
 appzplanet.com
 aqaed.com
+ar.islamway.net
 ar.vpnmentor.com
 ara.privateinternetaccess.com
+arabcasinohex.com
 arabi21.com
+arabian-roulette.com
 arabianbetting.com
+arabianchicks.com
+arabicbible.com
 arabicpost.net
 arabseed.me
 arabseed.tv
@@ -89,6 +98,9 @@ btggaming.com
 buydutchseeds.com
 cannaweed.com
 casino.com
+casinoar.com
+casinoarbi.com
+casinoelarab.com
 casinotropez.com
 casinotunisia.com
 cb.gov.qa
@@ -108,6 +120,7 @@ coptic.net
 cyberghostvpn.com
 dailysabah.com
 dampress.net
+dardarkom.tv
 date.com
 delicates.co.uk
 dextroverse.org
@@ -123,6 +136,7 @@ excite.com
 expressvpn.com
 f-list.net
 fantasiawear.com
+farfeshplus.com
 fj-p.com
 forum.grasscity.com
 forum.mhut.org
@@ -169,6 +183,7 @@ ipredator.se
 ipvanish.com
 irinn.ir
 irna.ir
+isa.gov.il
 islameyat.com
 islaminstitut.de
 islamion.com
@@ -179,6 +194,7 @@ israel.com
 ivpn.net
 jackpotcitycasino1.com
 jazannews.org
+jensaneya.org
 jihadwatch.org
 joinclubhouse.com
 justicewomen.com
@@ -193,6 +209,7 @@ lahjnews.net
 lavaplace.com
 lesbiansubmission.com
 lgbt.foundation
+lgbtarabic.com
 lgbtqnation.com
 libgen.is
 libgen.rs
@@ -204,13 +221,17 @@ literotica.com
 luckynugget.com
 lushstories.com
 mahjooob.com
+mashrobi.com
 mbsmetoo.org
 megaproxy.com
 mepanorama.net
+metrodate.com
 middleeasteye.net
 mirataljazeera.org
 mnr.gov.cn
+mod.gov.il
 monacogoldcasino.com
+moqawama.org
 mossad.gov.il
 mp3.com
 mullvad.net
@@ -221,6 +242,7 @@ nfdhr.org
 nifty.org
 no-ip.com
 noblogs.org
+nogomistars.com
 noonpost.com
 nordvpn.com
 nsaem.net
@@ -271,10 +293,14 @@ secure.hi5.com
 securevpn.com
 sendspace.com
 sex.com
+sexalarab.com
 sexetc.org
+sexjk.com
+sexsaoy.com
 sfsi.org
 shadowsocks.org
 shehabnews.com
+sheikhcasinos.com
 shia.org
 shiavoice.com
 shoe.org
@@ -295,6 +321,7 @@ submission.org
 sunna.info
 surfeasy.com
 surfshark.com
+syria-dating.com
 syria.press
 tabnak.ir
 tajdeed.org.uk
@@ -303,6 +330,7 @@ telegra.ph
 thawra.sy
 the-good-way.com
 thegailygrind.com
+thegrace.com
 thekoran.com
 thelenspost.com
 thepiratebay.org
@@ -316,6 +344,7 @@ trashy.com
 trtarabi.com
 truecaller.com
 tse1.explicit.bing.net
+tubev.sex
 tunnelbear.com
 turbobit.net
 turk-now.com
@@ -335,6 +364,7 @@ xnxx.com
 xvideos.com
 xvidzz.com
 xxx.lanl.gov
+xxxnxx.me
 xxxvogue.net
 yahosein.com
 yandexwebcache.net

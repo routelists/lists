@@ -1,11 +1,8 @@
-# Domains blocked in CY per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
-888casino.com
+# Domains blocked in CY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 archive.is
 archive.ph
 bcc.chat
-bogus.d2a8n1.rootcanary.net
-casino.com
 casinotropez.com
 doh-fi.blahdns.com
 dweb.link
@@ -13,15 +10,12 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-goldenpalace.com
 goldenrivieracasino.com
 im0-tub-com.yandex.net
 inetprivacy.com
-jackpotcitycasino1.com
 justicewomen.com
 knapsackforhope.org
 libgen.is
-libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -33,13 +27,11 @@ mp3.com
 noblogs.org
 ntc.party
 partypoker.com
-partypoker.net
 poker.com
 pokerstars.com
 premaritalsex.info
 presearch.org
 ria.ru
-riverbelle.com
 royalvegas.com
 rt.com
 russia.tv
@@ -48,13 +40,11 @@ shia.org
 slotland.com
 smotrim.ru
 socom.mil
-speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sportsinteraction.com
 sputniknews.com
 surfeasy.com
-vesti.ru
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

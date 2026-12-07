@@ -1,5 +1,6 @@
-# Domains blocked in PR per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+banthis.tv
 bcc.chat
 ddosecrets.com
 doh-fi.blahdns.com
@@ -20,7 +21,6 @@ mp3.com
 noblogs.org
 premaritalsex.info
 presearch.org
-qhnews.com
 secfirst.org
 shia.org
 socom.mil

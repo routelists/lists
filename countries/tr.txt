@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -22,7 +22,6 @@ anonymouse.org
 antakyasokak.e-monsite.com
 antstores.com
 api.protonvpn.ch
-appzplanet.com
 archive.ph
 aseansec.org
 atfa.us
@@ -80,6 +79,7 @@ fuckingfreemovies.com
 gabile.com
 gambling.com
 gayscape.com
+gaytoday.com
 gazetepatika11.com
 genclgbti.org
 geziyisavunuyoruz.org
@@ -110,6 +110,7 @@ hustler.com
 im0-tub-com.yandex.net
 inetprivacy.com
 infinitetube.com
+international.gc.ca
 ipvanish.com
 islaminstitut.de
 istanbulculturalcenter.org
@@ -139,6 +140,7 @@ libgen.me
 libgen.rs
 libgen.st
 libgen.xyz
+limetorrents.pro
 lingo.com
 literotica.com
 liveuamap.com
@@ -168,6 +170,7 @@ o0.ingest.sentry.io
 okcupid.com
 onlinegambling.com
 onlyfans.com
+openvpn.net
 osp.org.tr
 ozgurgelecek17.net
 ozguruz20.org
@@ -215,7 +218,6 @@ spinpalace.com
 spod.org.tr
 sportingbet.com
 sportsinteraction.com
-start.ubuntu.com
 stockholmcf.org
 strongvpn.com
 surfeasy.com

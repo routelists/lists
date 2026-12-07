@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -19,7 +19,6 @@ beeg.com
 betternet.co
 blog.counter-strike.net
 bogus.d2a8n1.rootcanary.net
-bongacams.com
 bravoporn.com
 briarproject.org
 bridges.torproject.org
@@ -40,6 +39,7 @@ easypdfcombine.com
 ebaumsworld.com
 eharmony.com
 excite.com
+f-list.net
 familyequality.org
 fark.com
 feedtheminds.org
@@ -52,11 +52,10 @@ galsporttz.com
 glaad.org
 globalfundforwomen.org
 glsen.org
-gnu.org
 gotgayporn.com
 grindr.com
+guildwars.com
 hinge.co
-hizb-ut-tahrir.org
 hola.org
 hornet.com
 hotgaylist.com
@@ -64,6 +63,7 @@ hotspotshield.com
 hrc.org
 humandignitytrust.org
 hustler.com
+idsoftware.com
 ilga-europe.org
 ilga.org
 im0-tub-com.yandex.net
@@ -128,6 +128,7 @@ qhnews.com
 queerty.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+runescape.com
 scruff.com
 secfirst.org
 sex.com
@@ -153,12 +154,14 @@ tinder.com
 totaljerkface.com
 transequality.org
 transgendermap.com
+transwhiz.com
 tumblr.com
 tunnelbear.com
 twitter.com
 tx.me
 upload.twitter.com
 video.twimg.com
+vk.com
 worldofwarcraft.com
 x.com
 xhamster.com

@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-06..2026-12-06 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -9,15 +9,12 @@ account.proton.me
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
-ahmadiyya-islam.org
 ahmadiyya.ca
 ahmadiyya.org.au
-ahmadiyya.us
 alifailaan.pk
 alislam.org
 aljazeera.com
 allthefallen.moe
-alqalamonline.com
 alt.com
 amp.cloudflare.com
 anonymouse.org
@@ -112,7 +109,6 @@ grindr.com
 grindr.mobi
 guerrillagirls.com
 hackforums.net
-hafsite.org
 hazara.net
 hide.me
 hidemyass.com
@@ -149,10 +145,12 @@ khabrain.com
 khyber.org
 knapsackforhope.org
 kproxy.com
+kraken.com
 lesbiansubmission.com
 libgen.is
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 literotica.com
 liveleak.com
@@ -168,7 +166,6 @@ moeedpirzada.pk
 mp3.com
 mullvad.net
 muslim.org
-myabortionstory.tumblr.com
 myspace.com
 mywebtunnel.com
 nazarene.org
@@ -198,6 +195,7 @@ premaritalsex.info
 presearch.org
 pridesource.com
 privatevpn.com
+proton.me
 protonvpn.com
 proxify.co.uk
 proxify.de
@@ -207,6 +205,7 @@ publictv.in
 purevpn.com
 pyo.org.pk
 qadiani.org
+queerty.com
 raftar.com
 rangonoor.com
 recircle.life
@@ -234,7 +233,6 @@ spinpalace.com
 startmail.com
 stop-block.com
 strongvpn.com
-submission.org
 surfeasy.com
 t.me
 tajori.pk
@@ -261,6 +259,7 @@ truecaller.com
 tumblr.com
 tunnelbear.com
 turbobit.net
+turbohide.com
 tvmnews.mt
 tx.me
 uksresearch.com
@@ -275,7 +274,6 @@ vtunnel.com
 vyprvpn.com
 westernunion.com
 wikimapia.org
-wluml.org
 worldsingles.com
 xhamster.com
 xnxx.com
