@@ -1,5 +1,7 @@
-# Domains blocked in FI per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
+adguard-vpn.com
+afpforum.com
 amp.cloudflare.com
 archive.is
 archive.ph
@@ -32,7 +34,6 @@ meddaily.ru
 megaproxy.com
 mp3.com
 navy.mil
-noblogs.org
 ntc.party
 pacom.mil
 partypoker.com

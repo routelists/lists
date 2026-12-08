@@ -1,11 +1,14 @@
-# Domains blocked in IS per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IS per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+bcc.chat
 doh-fi.blahdns.com
 freespeechdebate.com
+im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
-noblogs.org
-premaritalsex.info
+megaproxy.com
+presearch.org
 secfirst.org
 shia.org
 surfeasy.com
+xxx.lanl.gov

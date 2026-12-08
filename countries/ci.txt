@@ -1,4 +1,4 @@
-# Domains blocked in CI per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CI per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
@@ -12,11 +12,10 @@ justicewomen.com
 knapsackforhope.org
 livestream.com
 megaproxy.com
-noblogs.org
-premaritalsex.info
 presearch.org
 secfirst.org
 surfeasy.com
+transwhiz.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

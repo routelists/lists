@@ -1,5 +1,7 @@
-# Domains blocked in IL per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IL per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 al-awda.org
+aljazeera.com
+aljazeera.net
 alqassam.ps
 amp.cloudflare.com
 aqsatv.ps
@@ -22,7 +24,6 @@ lingo.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 nocamels.com
 ntc.party
 premaritalsex.info
@@ -33,6 +34,5 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

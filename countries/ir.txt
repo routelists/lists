@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -52,6 +52,7 @@ aleqt.com
 alhayat.com
 aliafshari.com
 aliakbarnaseri.ir
+alibaba.com
 alirezarezaee1.blogspot.com
 almeshkat.net
 almoslim.net
@@ -77,6 +78,7 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
+ansar.org
 antivigilancia.org
 api.protonvpn.ch
 apis.google.com
@@ -194,8 +196,10 @@ centcom.mil
 cerveja.com
 cervezas.com
 ceskatelevize.cz
+cesr.org
 ch1.cc
 chantelle.com
+chekhabar.com
 chinatimes.com
 christianity.com
 christianitytoday.com
@@ -207,6 +211,7 @@ cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
+code.jquery.com
 codeberg.org
 coinbase.com
 coinex.com
@@ -215,9 +220,11 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
+coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
+currenttime.tv
 cyberfreehost.com
 cyberghostvpn.com
 cyberpolice.ir
@@ -236,6 +243,7 @@ datpiff.com
 dd-sunnah.net
 ddosecrets.com
 deathmetal.org
+deepseek.ai
 dehnamaki.blogfa.com
 delbara.com
 delfi.ee
@@ -325,6 +333,7 @@ filtershekanha.com
 finasterideblog.com
 fitnets.net
 flickr.com
+fnoor.com
 footballitarin.com
 fordfoundation.org
 foroughs.blogspot.com
@@ -334,6 +343,7 @@ fotki.com
 fotolog.com
 foxnews.com
 fozoolemahaleh.com
+francemediasmonde.com
 freedomhouse.org
 freeexpression.org
 freemuse.org
@@ -363,6 +373,7 @@ getlantern.org
 getoutline.org
 getsession.org
 ghoghnoos.org
+ghost.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
@@ -396,6 +407,7 @@ happiex.com
 hardsextube.com
 hasatoday.com
 heineken.com
+helvetas.ch
 hemid.com
 hengaw.net
 herdict.org
@@ -498,6 +510,7 @@ iranpresswatch.org
 iranrevival.com
 iranrights.org
 iranshahrnewsagency.com
+iransocialforum.org
 iranwire.com
 iranx.net
 irarz.com
@@ -526,8 +539,10 @@ jesussaves.cc
 jezebel.com
 jihadwatch.org
 joinclubhouse.com
+jonbesh.org
 jsf.mil
 judaismconversion.org
+juof7.com
 justice4iran.org
 justicewomen.com
 jw.org
@@ -655,6 +670,7 @@ movie30t.co
 movie4k.to
 mozilla.cloudflare-dns.com
 mp3.com
+msftncsi.com
 msmagazine.com
 mubi.com
 muhammadanism.com
@@ -686,13 +702,13 @@ niacouncil.org
 nifty.org
 nmap.org
 nmrc.org
-noblogs.org
 nordvpn.com
 nourizadeh.com
 novayapolsha.pl
 nshrs.com
 ntc.party
 nurizad.info
+o0.ingest.sentry.io
 observers.rfi.fr
 oe24.at
 ohmynews.com
@@ -735,6 +751,7 @@ pbs.twimg.com
 pcusa.org
 pdki.org
 peace-mark.org
+peacefire.org
 persecution.org
 persian.kamangir.net
 persianbahaimedia.org
@@ -983,6 +1000,7 @@ tvmnews.mt
 twitch.tv
 twitter.com
 tx.me
+ubuntu.com
 ucc.org
 uk.match.com
 ultimate-anonymity.com
@@ -1000,13 +1018,13 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
-uscg.mil
 ushareit.com
 ushmm.org
 vaislamah.com
 vanguardnewsnetwork.com
 venus.com
 veoh.com
+veracrypt.fr
 vibe.com
 viber.com
 vice.com

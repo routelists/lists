@@ -1,4 +1,4 @@
-# Domains blocked in CM per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CM per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 agcfreeambazonia.org
 ambaland.com
 amp.cloudflare.com
@@ -34,7 +34,6 @@ massbrowser.cs.umass.edu
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 openpgp.org
 premaritalsex.info
@@ -49,7 +48,6 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 teenhealthfx.com
-triller.co
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

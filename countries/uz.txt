@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -11,6 +11,7 @@ archive.is
 azattyk.org
 azattyq.org
 azattyqasia.org
+banthis.tv
 bcc.chat
 beeg.com
 betfair.com
@@ -32,6 +33,7 @@ cloudflare-ech.com
 coinex.com
 currenttime.tv
 cyberghostvpn.com
+ddosecrets.com
 dns.google
 doh-fi.blahdns.com
 douyin.com
@@ -98,7 +100,6 @@ memo.ru
 mp3.com
 netmap.su
 noblockme.ru
-noblogs.org
 nordvpn.com
 ntc.party
 ooni.torproject.org
@@ -115,6 +116,7 @@ privatevpn.com
 protonvpn.com
 proxify.com
 psyplants.info
+publika.uz
 purevpn.com
 quran.com
 radiosvoboda.org
@@ -154,10 +156,11 @@ vpngate.net
 vpnunlimited.com
 webcache.googleusercontent.com
 wickr.com
-wluml.org
 xanga.com
 xhamster.com
 xnxx.com
+xs.gay.ru
 xvideos.com
+xxx.lanl.gov
 yandexwebcache.net
 youporn.com

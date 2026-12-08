@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -19,7 +19,6 @@ bglad.com
 bogus.d2a8n1.rootcanary.net
 bramjzone.com
 centralbank.gov.ye
-champress.net
 cyemen.com
 directory.ye
 doh-fi.blahdns.com
@@ -61,7 +60,6 @@ mwe.gov.ye
 mykalimag.com
 nabdalsharea.com
 newsline-ye.com
-noblogs.org
 ntc.party
 poker.com
 premaritalsex.info

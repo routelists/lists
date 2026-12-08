@@ -1,5 +1,6 @@
-# Domains blocked in DE per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 a-russia.ru
+abpr2.railfan.net
 afpforum.com
 alice-vpn.com
 amp.cloudflare.com
@@ -66,7 +67,6 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 newerastreams.com
-noblogs.org
 ntc.party
 ochevidcy.com
 omvesti.ru
@@ -86,7 +86,6 @@ serienjunkies.biz
 serienjunkies.eu
 serienjunkies.info
 shia.org
-smotrim.ru
 snanews.de
 socom.mil
 speeddater.co.uk

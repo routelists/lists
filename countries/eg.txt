@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -319,6 +319,7 @@ jackdaniels.com
 jadaliyya.com
 jeem.me
 jesussaves.cc
+jhr.ca
 judaism.com
 judaismconversion.org
 justicewomen.com
@@ -398,6 +399,7 @@ moderndrunkardmagazine.com
 moheet.com
 mom-rsf.org
 monacogoldcasino.com
+mosaicmena.org
 motamemservice.com
 mousematrix.com
 movizland.online
@@ -417,7 +419,6 @@ newnownext.com
 nilesports.com
 nmrc.org
 no-ip.com
-noblogs.org
 noonpost.org
 nordvpn.com
 novayapolsha.pl
@@ -528,7 +529,6 @@ sealswcc.com
 searchindia.com
 secfirst.org
 secure.avaaz.org
-securefor.com
 securenym.net
 securevpn.com
 sex.com
@@ -585,7 +585,6 @@ themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
 thepiratebay.org
-theregister.co.uk
 tialsoft.com
 tigervpn.com
 tmz.com

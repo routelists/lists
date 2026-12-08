@@ -1,4 +1,4 @@
-# Domains blocked in UG per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 beeg.com
@@ -25,8 +25,7 @@ libgen.st
 lingo.com
 massagerepublic.com
 megaproxy.com
-naads.or.ug
-noblogs.org
+mp3.com
 ntc.party
 pornhub.com
 presearch.org
@@ -34,7 +33,10 @@ proggie.ug
 secfirst.org
 selectanescort.com
 shia.org
+socom.mil
 spinpalace.com
+static.xx.fbcdn.net
+staticxx.facebook.com
 strategypage.com
 surfeasy.com
 swingers.theadulthub.com
@@ -42,6 +44,7 @@ teenhealthfx.com
 thegrapevine.co.ug
 travelgirls.com
 uganda.topescortbabes.com
+web.facebook.com
 wikisexguide.com
 witnesstalkradio.org
 worldescortindex.com
@@ -49,4 +52,5 @@ xhamster.com
 xnxx.com
 xvideos.com
 xxx.lanl.gov
+yandexwebcache.net
 youporn.com

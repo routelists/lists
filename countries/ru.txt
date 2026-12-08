@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -13,6 +13,7 @@
 4genderjustice.org
 5.ua
 888casino.com
+8kun.top
 9tv.co.il
 abc.go.com
 abc.net.au
@@ -72,6 +73,7 @@ arte.tv
 article19.org
 artsy.net
 atr.ua
+autoevolution.com
 avesta.tj
 avtonom.org
 avtozak.info
@@ -96,6 +98,7 @@ bbm.com
 bcc.chat
 bccdc.ca
 beeg.com
+beer.com
 beers.com
 bellingcat.com
 belsat.eu
@@ -130,10 +133,12 @@ briarproject.org
 bridges.torproject.org
 browsec.com
 bsky.app
+btggaming.com
 btselem.org
 bumble.com
 cactusvpn.com
 cameleo.xyz
+canna.to
 cannaweed.com
 carnegie.ru
 carnegieendowment.org
@@ -172,7 +177,6 @@ colta.ru
 com.cy
 compromat.ru
 coquette.com
-covidtracking.com
 cpj.org
 crimea-news.info
 cryptpad.fr
@@ -215,7 +219,6 @@ disabilityrightsfund.org
 discord.com
 dissernet.org
 dit.whatsapp.net
-dn42.dev
 dns.adguard.com
 doh-fi.blahdns.com
 doh.dns.sb
@@ -234,6 +237,7 @@ dreamhost.com
 dron.media
 drudgereport.com
 drugs-forum.com
+drugsdata.org
 dsau.dp.ua
 dw.com
 dwelle.eu
@@ -249,6 +253,7 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
+elhosting.ru
 elmundo.es
 elpais.com
 eluniversal.com
@@ -320,7 +325,6 @@ freiheit.org
 fri-gate.org
 fronterafundrgv.org
 fsf.org
-ft.com
 ftchinese.com
 fuckingfreemovies.com
 gagadget.com
@@ -413,10 +417,8 @@ ichkeria.info
 ici.radio-canada.ca
 icij.org
 icj.org
-idea.int
 idelreal.org
 iditelesom.org
-ifacetimeapp.com
 ihr.org
 ikhwanonline.com
 ilga-europe.org
@@ -455,7 +457,6 @@ itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
 jami.net
-jhr.ca
 journlab.online
 jsf.mil
 judaism.com
@@ -480,6 +481,7 @@ khakasia.info
 khilafah.net
 khodorkovsky.ru
 kickasstorrents.to
+kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
@@ -636,7 +638,6 @@ nikk.agency
 nine.testrun.org
 nnmclub.to
 nnovpost.ru
-noblogs.org
 nomer-org.website
 nordvpn.com
 nos.nl
@@ -661,7 +662,6 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
-oca.org
 occrp.org
 ochevidcy.com
 odysee.com
@@ -797,7 +797,6 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rosdep.org
 roskomsvoboda.org
-rote-hilfe.de
 royalvegas.com
 rsf.org
 rte.ie
@@ -955,6 +954,7 @@ torproject.org
 towleroad.com
 tr.boell.org
 transequality.org
+transgendermap.com
 transparency.org
 transparency.org.ru
 trashy.com
@@ -1057,6 +1057,7 @@ wpengine.com
 write.as
 wsjournal.ru
 wsws.org
+wupj.org
 wwf.panda.org
 x.com
 xanga.com

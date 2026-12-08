@@ -1,11 +1,10 @@
-# Domains blocked in CY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CY per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 archive.is
 archive.ph
 bcc.chat
 casinotropez.com
 doh-fi.blahdns.com
-dweb.link
 excite.com
 feedtheminds.org
 forum.mhut.org
@@ -24,7 +23,6 @@ luckynugget.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 partypoker.com
 poker.com

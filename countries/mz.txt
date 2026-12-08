@@ -1,8 +1,6 @@
-# Domains blocked in MZ per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
-amp.cloudflare.com
-doh-fi.blahdns.com
+# Domains blocked in MZ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 forum.mhut.org
-noblogs.org
+freespeechdebate.com
+ntc.party
 premaritalsex.info
 shia.org
-yandexwebcache.net

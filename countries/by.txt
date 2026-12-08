@@ -1,7 +1,8 @@
-# Domains blocked in BY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
+abpr2.railfan.net
 amp.cloudflare.com
 api.protonvpn.ch
 babariko.vision
@@ -71,7 +72,6 @@ motolko.help
 nash-dom.info
 nashaniva.com
 naviny.by
-noblogs.org
 ntc.party
 ooni.torproject.org
 opentenders.tech

@@ -1,4 +1,4 @@
-# Domains blocked in GN per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GN per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 bcc.chat
@@ -9,6 +9,7 @@ doh-fi.blahdns.com
 etherscan.io
 excite.com
 feedtheminds.org
+fidh.org
 forum.mhut.org
 france24.com
 freedns.afraid.org
@@ -28,7 +29,6 @@ lingo.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org

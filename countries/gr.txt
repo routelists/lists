@@ -1,4 +1,4 @@
-# Domains blocked in GR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -25,7 +25,6 @@ luckynugget.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org

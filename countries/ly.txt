@@ -1,4 +1,4 @@
-# Domains blocked in LY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 almanaralink.com
 amin.org
 amp.cloudflare.com
@@ -6,6 +6,7 @@ banthis.tv
 bcc.chat
 bglad.com
 blogs.albawaba.com
+bogus.d2a8n1.rootcanary.net
 ddosecrets.com
 doh-fi.blahdns.com
 dolcefood.com
@@ -14,6 +15,7 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gayscape.com
+godhatesfags.com
 ikhwan.net
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -28,7 +30,7 @@ lingo.com
 mailinator.com
 megaproxy.com
 mp3.com
-noblogs.org
+multaqa.org
 ntc.party
 onearabworld.blog.com
 poker.com

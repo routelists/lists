@@ -1,15 +1,14 @@
-# Domains blocked in CL per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CL per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-cc.bingj.com
 diariopyme.com
 doh-fi.blahdns.com
+eldivisadero.cl
 elgraficochile.cl
 excite.com
 forum.mhut.org
 freespeechdebate.com
 gaytoday.com
-hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
@@ -23,7 +22,6 @@ maulee.cl
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org

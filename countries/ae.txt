@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -71,7 +71,6 @@ casinoelarab.com
 casinotropez.com
 cawtar.org
 cdns.grindr.com
-champress.net
 change.org
 churchofeuthanasia.org
 cima4u.tv
@@ -154,7 +153,6 @@ mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
-noblogs.org
 noonpost.net
 nordvpn.com
 nsaem.net
@@ -188,17 +186,14 @@ riverbelle.com
 royalvegas.com
 safervpn.com
 samesexmarriage.ca
-sasapost.com
 scruff.com
 secure.hi5.com
 series4watch.online
-sevenuae.blogspot.com
 sexalarab.com
 sexetc.org
 sexjk.com
 sexsaoy.com
 sharekomry.com
-siasatrooz.ir
 singlewindow.gov.qa
 slotland.com
 spinpalace.com
@@ -207,7 +202,6 @@ strongvpn.com
 submission.org
 surfeasy.com
 surfshark.com
-syria.press
 talkyou.me
 tango.me
 textsecure-service-ca.whispersystems.org

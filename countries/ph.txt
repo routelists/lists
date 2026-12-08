@@ -1,11 +1,10 @@
-# Domains blocked in PH per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 bogus.d2a8n1.rootcanary.net
-coronavirus.app
 cp-union.com
 ddosecrets.com
 deepseek.ai
@@ -17,8 +16,6 @@ flirt.com
 forum.mhut.org
 freehomepage.com
 freespeechdebate.com
-frontlineaids.org
-gnu.org
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
@@ -36,11 +33,9 @@ limetorrents.pro
 lingo.com
 megaproxy.com
 mp3.com
-noblogs.org
 nsw2u.com
 ntc.party
 online.worldcasinodirectory.com
-pcepsdi.org.ph
 philcatholiclaymission.com
 pof.com
 premaritalsex.info

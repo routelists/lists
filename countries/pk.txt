@@ -1,7 +1,6 @@
-# Domains blocked in PK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
-888casino.com
 8kun.top
 9gag.com
 absinth.com
@@ -30,6 +29,7 @@ balochunitedfront.org
 balochvoice.com
 balochwarna.com
 balochwarna.org
+baluch.com
 baluchsarmachar.wordpress.com
 bcc.chat
 beeg.com
@@ -39,6 +39,7 @@ betfair.com
 bglad.com
 bi.org
 bibleprobe.com
+bier.com
 biere.com
 blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
@@ -80,6 +81,7 @@ embassies.mofa.gov.sa
 equal-eyes.org
 excite.com
 expressvpn.com
+eyenewsnetwork.com
 eztv.ag
 factfocus.com
 faithfreedom.org
@@ -99,11 +101,9 @@ fuckingfreemovies.com
 gayguide.net
 gayscape.com
 gaytoday.com
-getsession.org
 globalvillagespace.com
 goaskalice.columbia.edu
 godhatesfags.com
-goldenpalace.com
 gotgayporn.com
 grindr.com
 grindr.mobi
@@ -146,7 +146,6 @@ khyber.org
 knapsackforhope.org
 kproxy.com
 kraken.com
-lesbiansubmission.com
 libgen.is
 libgen.rs
 libgen.st
@@ -155,7 +154,6 @@ lingo.com
 literotica.com
 liveleak.com
 lushstories.com
-mail.proton.me
 mail.ru
 mashaalradio.com
 megaproxy.com
@@ -173,7 +171,6 @@ ndtv.com
 newindianexpress.com
 newnownext.com
 nifty.org
-noblogs.org
 nordvpn.com
 ntc.party
 nydailynews.com
@@ -210,8 +207,6 @@ raftar.com
 rangonoor.com
 recircle.life
 republicworld.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
 samaa.tv
@@ -224,11 +219,11 @@ sex.com
 sex.xxx
 sexandu.ca
 sexetc.org
+sfsi.org
 shia.org
 shoe.org
 siasat.pk
 socom.mil
-speeddater.co.uk
 spinpalace.com
 startmail.com
 stop-block.com
@@ -276,6 +271,7 @@ westernunion.com
 wikimapia.org
 worldsingles.com
 xhamster.com
+xinjiang.gov.cn
 xnxx.com
 xvideos.com
 xxlmag.com

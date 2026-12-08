@@ -1,9 +1,7 @@
-# Domains blocked in SG per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
-123tvnow.com
+# Domains blocked in SG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 22bets.me
 77betsg.com
 888casino.com
-abpr2.railfan.net
 amp.cloudflare.com
 ashleymadison.com
 asiasentinel.com
@@ -55,7 +53,6 @@ mnr.gov.cn
 mod.gov.cn
 mp3.com
 muslimmatrimonial.com
-noblogs.org
 ntc.party
 paddypower.com
 partypoker.com

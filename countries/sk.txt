@@ -1,8 +1,9 @@
-# Domains blocked in SK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SK per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 betfair.com
 bogus.d2a8n1.rootcanary.net
+ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -20,7 +21,6 @@ lingo.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 onlinegambling.com
 pokerstars.com

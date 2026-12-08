@@ -1,4 +1,4 @@
-# Domains blocked in NO per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 adultfriendfinder.com
@@ -19,7 +19,6 @@ doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
-freedns.afraid.org
 freespeechdebate.com
 gambling.com
 goldenpalace.com
@@ -42,7 +41,6 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 njal.la
-noblogs.org
 ntc.party
 onlinegambling.com
 panties.com

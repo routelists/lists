@@ -1,19 +1,18 @@
-# Domains blocked in VE per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 6topoder.com
-accesoalajusticia.org
 aguacateverde.com
 aguacateverde1.blogspot.com
 airtm.com
 airtm.io
 airvpn.org
 alekboyd.blogspot.co.uk
-alekboyd.blogspot.com
 alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
 apusb.usb.ve
 armando.info
 baidu.com
+bcc.chat
 betfair.com
 betternet.co
 bonsaivenezuela.org
@@ -54,7 +53,6 @@ flujotv.la
 flujotvapp.app
 flujotvoficial.net
 freedns.afraid.org
-freespeechdebate.com
 fundacionlasalle.org.ve
 ganovzla.com
 gaytoday.com
@@ -64,6 +62,7 @@ hotspotshield.com
 hugocarvajal.com
 icbf.gov.co
 ifedec.com
+im0-tub-com.yandex.net
 infob.ae
 infobae.com
 infodio.com
@@ -90,9 +89,9 @@ magistv.pro
 magistvmexico.net
 mailinator.com
 miconvive.com
+monitordolarvenezuela.com
 moondash.co.in
 mullvad.net
-noblogs.org
 nordvpn.com
 noticias.com
 noticiasvenezuela.org
@@ -103,6 +102,7 @@ ntn24.com
 ntn24america.com
 observatorio-arendt.org
 ooni.cloudflare-dns.com
+ooni.torproject.org
 pandavpnpro.com
 panties.com
 pbs.org
@@ -122,9 +122,8 @@ quelacreo.com
 regionales.macedoniadelnorte.com
 resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 search.brave.com
+secfirst.org
 shia.org
 speedify.com
 spinpalace.com
@@ -145,14 +144,12 @@ torproject.org
 tuneloso.com
 tunnelbear.com
 ultravpn.com
-upatadigital.com.ve
 urban-vpn.com
 vcrisis.com
 vdebate.blogspot.com
 vendata.org
 venezuelaaidlive.com
 venezuelaaldia.com
-ventevenezuela.org
 vpitv.com
 walmart.com
 web.wechat.com

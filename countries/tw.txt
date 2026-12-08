@@ -1,5 +1,5 @@
-# Domains blocked in TW per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
-aec.gov.tw
+# Domains blocked in TW per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 alibaba-tw.com
 amp.cloudflare.com
 apc.gov.tw
@@ -37,7 +37,6 @@ limetorrents.lol
 megaproxy.com
 mp3.com
 myfone.com.tw
-noblogs.org
 ntc.party
 organicshops.cc
 pansci.tw

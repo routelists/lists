@@ -1,8 +1,7 @@
-# Domains blocked in BG per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
-bbm.com
 bcc.chat
 bel.sputnik.by
 bogus.d2a8n1.rootcanary.net
@@ -21,7 +20,6 @@ i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
-kcna.kp
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -32,11 +30,9 @@ megaproxy.com
 mnr.gov.cn
 mondnr.ru
 mp3.com
-noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org
-qhnews.com
 ria.ru
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net

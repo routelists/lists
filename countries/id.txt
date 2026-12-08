@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -82,6 +82,7 @@ chantelle.com
 climateone.blogspot.co.id
 coinbase.com
 coinex.com
+cokro.tv
 com.cy
 coquette.com
 corona.jogjaprov.go.id
@@ -95,6 +96,7 @@ dewabioskop21.org
 disdukcapil.kutaikartanegarakab.go.id
 doh-fi.blahdns.com
 dongengbudaya.wordpress.com
+doubleclick.net
 dramaserial.xyz
 duckduckgo.com
 duniamalam88.com
@@ -224,7 +226,6 @@ naughty.com
 nclrights.org
 neocities.org
 nifty.org
-noblogs.org
 nostraightnews.com
 ntc.party
 nurumassage.net
@@ -274,6 +275,8 @@ realdoll.com
 riverbelle.com
 rmco.id
 rockettube.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rumble.com
 russianrape.org
@@ -330,6 +333,7 @@ tvmnews.mt
 ulmwp.org
 ultimate-anonymity.com
 uphold.com
+use-application-dns.net
 usedhaiti.com
 vimeo.com
 warungbebas.com

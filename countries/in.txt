@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -20,6 +20,7 @@ amp.cloudflare.com
 amunra1.one
 animeflix.live
 anonymouse.org
+api.protonvpn.ch
 appairbrush.com
 apusapps.com
 arynews.tv
@@ -45,6 +46,7 @@ briarproject.org
 buzzheavier.com
 camcard.com
 camscanner.com
+censorship.no
 censusindia.gov.in
 citizensinchargefoundation.org
 clarionproject.org
@@ -93,10 +95,13 @@ gotgayporn.com
 hdmaza.pk
 helo-app.com
 heroes.99.com
+himachalqueerfoundation.org
+hinduhumanrights.org
 hindutvawatch.org
 hizb-ut-tahrir.org
 hotgaylist.com
 http-tunnel.com
+ifge.org
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
@@ -150,8 +155,8 @@ mstdn.jp
 muskurahat.com
 ncdc.gov.in
 newgrounds.com
+nifty.org
 njal.la
-noblogs.org
 ntc.party
 nutaku.net
 ok.ru
@@ -199,6 +204,7 @@ sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
+spankbang.com
 speed-new.com
 speeddater.co.uk
 spinpalace.com
@@ -210,6 +216,7 @@ streamsport365.com
 subscene.com
 sunonews.tv
 surfeasy.com
+t.me
 takbeeremusalsal.blogspot.com
 talkyou.me
 tamtam.chat
@@ -233,6 +240,7 @@ vigovideo.net
 vimple.ru
 vivavideo.tv
 voicenet.in
+vpnunlimited.com
 vyke.com
 watchcric.org
 web.wechat.com

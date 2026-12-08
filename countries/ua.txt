@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1prime.ru
@@ -125,7 +125,6 @@ lug-info.com
 mail.ru
 mail.wmid.com
 mail.yandex.ru
-mamba.ru
 mchost.ru
 mcx.gov.ru
 megaproxy.com
@@ -160,7 +159,6 @@ my.mail.ru
 nashe.ru
 newsland.com
 nmg.ru
-noblogs.org
 nodrugs.ru
 novopressa.ru
 novorosinform.org
@@ -182,12 +180,13 @@ plainnews.ru
 pochta.ru
 poehali.tv
 pof.com
-pokerstars.com
+politcentr.ru
 politnavigator.net
 pornoborshch.com
 pravda.ru
 premaritalsex.info
 presearch.org
+qhnews.com
 radiovera.ru
 rambler.ru
 rbc.ru
@@ -231,7 +230,6 @@ socom.mil
 spbu.ru
 speeddater.co.uk
 spinpalace.com
-sputnikglobe.com
 sputniknews.com
 spzh.eu
 surfeasy.com

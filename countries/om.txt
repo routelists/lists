@@ -1,6 +1,5 @@
-# Domains blocked in OM per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1oman.com
-2600.com
 4chan.org
 4online-gambling.com
 888casino.com
@@ -27,7 +26,6 @@ app.element.io
 app.wire.com
 arabchat.com
 archiveofourown.org
-astalavista.box.sk
 badoo.com
 bcc.chat
 beeg.com
@@ -38,6 +36,7 @@ bi.org
 bicommunitynews.co.uk
 bip.com
 blackjackinfo.com
+blogs.albawaba.com
 bravoporn.com
 bridges.torproject.org
 buydutchseeds.com
@@ -151,7 +150,6 @@ multiproxy.org
 ndi.org
 neonjoint.com
 nifty.org
-noblogs.org
 nordvpn.com
 norml.org
 ntc.party
@@ -196,7 +194,6 @@ securevpn.com
 securevpn.im
 sex.com
 shadowsocks.org
-sharmota.com
 shia.org
 shoe.org
 shroomery.org

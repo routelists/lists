@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1bet.com
 abpr2.railfan.net
 amp.cloudflare.com
@@ -12,6 +12,7 @@ betworld3.com
 betworld7.com
 bogus.d2a8n1.rootcanary.net
 casinotropez.com
+cultdeadcow.com
 darknet.org.uk
 ddosecrets.com
 deepseek.ai
@@ -25,8 +26,6 @@ freespeechdebate.com
 fsb.ru
 im0-tub-com.yandex.net
 inetprivacy.com
-interwetten1.com
-interwetten3.com
 justicewomen.com
 knapsackforhope.org
 libgen.is
@@ -38,7 +37,6 @@ livejournal.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 partypoker.com
 pingomatic.com

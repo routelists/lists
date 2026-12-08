@@ -1,17 +1,10 @@
-# Domains blocked in AL per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AL per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-dnsleaktest.com
 doh-fi.blahdns.com
 justicewomen.com
 lingo.com
-noblogs.org
 ntc.party
-pof.com
-poker.com
 presearch.org
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-spinpalace.com
 surfeasy.com
 teenhealthfx.com
 wluml.org

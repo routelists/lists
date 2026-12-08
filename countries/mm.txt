@@ -1,4 +1,4 @@
-# Domains blocked in MM per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1221cd.org
 1337x.st
 1800respect.org.au
@@ -50,7 +50,6 @@ boycottmyanmar.org
 brcgrohingya.org
 bridges.torproject.org
 bsmyanmar.org
-buddhistpeacefellowship.org
 burma-center.org
 burma-projects.org
 burma.ac
@@ -75,11 +74,12 @@ cdn.fbsbx.com
 cdt.org
 change.org
 channelmyanmar.org
+chinatimes.com
 chinforum.org
 citizensclimatelobby.org
+clintonfoundation.org
 cloudflare-dns.com
 cnfhq.org
-collegehumor.com
 consult-myanmar.com
 coquette.com
 coronavirus.app
@@ -134,7 +134,6 @@ freerohingyacampaign.blogspot.com
 freespeechdebate.com
 freshpair.com
 frontiermyanmar.net
-fteproxy.org
 fundtexaschoice.org
 gaggaalliance.org
 gandawunshwebagan.com
@@ -152,6 +151,7 @@ godalone.org
 gov.nugmyanmar.org
 guerrillagirls.com
 health.com
+health.thithtoolwin.com
 hiburma.net
 hide.me
 hidemyass.com
@@ -163,8 +163,6 @@ howtouseabortionpill.org
 humanrightsactioncenter.com
 i.instagram.com
 icrw.org
-iea.org
-ihr.org
 ihrc.org.uk
 iimm.un.org
 im0-tub-com.yandex.net
@@ -187,7 +185,7 @@ janesdueprocess.org
 jmarshall.com
 jobsinmyanmar.com
 jobsinyangon.com
-journals.lww.com
+journals.thithtoolwin.com
 justassociates.org
 justiceformyanmar.org
 justicewomen.com
@@ -206,7 +204,6 @@ kicnews.org
 kmdmart.com
 knapsackforhope.org
 knwo.wordpress.com
-komoethee.blogspot.com
 koshwehtoo.wordpress.com
 kyaukphrunet.wordpress.com
 kyipaypar.xyz
@@ -219,15 +216,12 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.lol
-livejournal.com
 login.tailscale.com
 lookaside.facebook.com
 lostfootsteps.org
 lrcmyanmar.org
 m-mediagroup.com
 madre.org
-magwaygov.org
 mahana.org.mm
 maharmedianews.com
 mail.proton.me
@@ -300,7 +294,6 @@ nenow.in
 networkmyanmar.org
 newsvsinformation.com
 newsweek.com
-noblogs.org
 nordvpn.com
 nptcouncil.gov.mm
 ntc.party
@@ -308,7 +301,6 @@ nugmyanmar.org
 numun.fund
 nwayoomyanmar.com
 nyeinchan.com
-nyilynnseck.blogspot.com
 omct.org
 onekyat.com
 ooni.org
@@ -340,6 +332,7 @@ pridemedia.com
 prism-break.org
 privacyinternational.org
 privateinternetaccess.com
+privaterra.org
 privatevpn.com
 progressivevoicemyanmar.org
 projectveritas.com
@@ -362,10 +355,11 @@ reprolegalhelpline.org
 reprouncensored.org
 resurj.org
 rfa.org
+rohingya.org
 rohingyakhobor.com
+rohingyanewsbank.com
 rsf.org
 rtad.gov.mm
-s.gr-assets.com
 safe2choose.org
 safervpn.com
 sanooaung.wordpress.com
@@ -378,19 +372,19 @@ scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
 scontent.cdninstagram.com
 scontent.xx.fbcdn.net
+search.com
 secfirst.org
 securevpn.com
 securevpn.im
 seemygf.com
+sendspace.com
 sexandu.ca
 shadowsocks.org
 shia.org
 shwe.org
 signal.org
 socom.mil
-soezeya.blogspot.com
 solar-aid.org
-soundcloud.com
 sourceforge.net
 speeddater.co.uk
 speedify.com
@@ -407,9 +401,11 @@ strongvpn.com
 surfeasy.com
 surfshark.com
 surveydepartment.gov.mm
+sycbcongress.blogspot.com
 t.co
-tanintharyithar.blogspot.com
-tavoyland.blogspot.com
+taangwomen.org
+tachileik.net
+tacticaltech.org
 teafund.org
 techlore.tech
 textsecure-service.whispersystems.org
@@ -418,7 +414,7 @@ theananda.org
 theregister.co.uk
 thereisnoearthb.org
 thestateless.com
-thetoo.blogspot.com
+thibi.co
 thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
@@ -432,15 +428,14 @@ trustvpn.me
 tunnelbear.com
 twitter.com
 ultimate-anonymity.com
-ultimatebirthcontrol.com
 ultravpn.com
 unfe.org
 upload.twitter.com
+uscampaignforburma.org
 usdp.org.mm
 veracrypt.fr
 video.cdninstagram.com
 video.twimg.com
-viss.wordpress.com
 vpn-api.proton.me
 vpngate.net
 vpnunlimited.com

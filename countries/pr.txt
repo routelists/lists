@@ -1,4 +1,4 @@
-# Domains blocked in PR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -8,8 +8,11 @@ excite.com
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
+inetprivacy.com
 justicewomen.com
+knapsackforhope.org
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -18,7 +21,6 @@ mask.icloud.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 premaritalsex.info
 presearch.org
 secfirst.org

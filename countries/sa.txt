@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -235,13 +235,13 @@ moqawama.org
 mossad.gov.il
 mp3.com
 mullvad.net
+mykalimag.com
 nabaa.tv
 neonjoint.com
 news-ksa.com
 nfdhr.org
 nifty.org
 no-ip.com
-noblogs.org
 nogomistars.com
 noonpost.com
 nordvpn.com
@@ -281,6 +281,7 @@ saadahpress.net
 sabanews.net
 sahafah24.net
 samesexmarriage.ca
+sasapost.com
 saudiaffairs.net
 saudiahosting.com
 saudicasinos.com
@@ -292,6 +293,7 @@ secure.avaaz.org
 secure.hi5.com
 securevpn.com
 sendspace.com
+series4watch.online
 sex.com
 sexalarab.com
 sexetc.org

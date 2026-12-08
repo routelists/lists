@@ -1,4 +1,4 @@
-# Domains blocked in DK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DK per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -16,20 +16,24 @@ justicewomen.com
 katcr.to
 kickasstorrents.to
 knapsackforhope.org
+libgen.is
 limetorrents.lol
 lingo.com
-noblogs.org
+megaproxy.com
+newalbumreleases.net
 ntc.party
 ntv.ru
 premaritalsex.info
 presearch.org
 rargb.to
 ren.tv
+ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtarabic.com
 rtr-planeta.com
+savefrom.net
 secfirst.org
 smotrim.ru
 socom.mil
@@ -41,6 +45,7 @@ surfeasy.com
 thepiratebay.org
 tvc.ru
 vesti.ru
+vgtrk.ru
 wluml.org
 x1337x.eu
 xxx.lanl.gov

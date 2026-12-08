@@ -1,5 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
-1337x.st
+# Domains blocked in FR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1red.com
 1red2.com
 1red24.com
@@ -24,6 +23,7 @@ fifostream.tv
 forum.mhut.org
 francais.rt.com
 freespeechdebate.com
+hizb-ut-tahrir.org
 iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -50,10 +50,10 @@ lingo.com
 luckyblock.top
 makrea.com
 megaproxy.com
+mnr.gov.cn
 mp3.com
 navy.mil
 ninbet.com
-noblogs.org
 ntc.party
 ntv.ru
 pacom.mil
@@ -78,6 +78,7 @@ sci-hub.wf
 secfirst.org
 shia.org
 sloterman.co
+smotrim.ru
 socom.mil
 southcom.mil
 speeddater.co.uk

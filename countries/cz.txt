@@ -1,4 +1,4 @@
-# Domains blocked in CZ per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
 1tv.ru
 1x-02.com
@@ -49,6 +49,7 @@ banthis.tv
 bcc.chat
 betworld3.com
 betworld7.com
+betworld8.com
 bogus.d2a8n1.rootcanary.net
 ddosecrets.com
 doh-fi.blahdns.com
@@ -69,13 +70,11 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 megaproxy.com
 mikan.cz
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 partypoker.com
 pingomatic.com

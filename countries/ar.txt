@@ -1,4 +1,4 @@
-# Domains blocked in AR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 888casino.com
 abortosinbarreras.org
 abpr2.railfan.net
@@ -31,7 +31,6 @@ infojusnoticias.gov.ar
 justicewomen.com
 knapsackforhope.org
 libgen.is
-libgen.lc
 libgen.rs
 libgen.st
 limetorrents.pro
@@ -40,7 +39,6 @@ luckynugget.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-noblogs.org
 ntc.party
 onu.org.ar
 premaritalsex.info

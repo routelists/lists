@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -8,6 +8,7 @@
 888casino.com
 8kun.top
 90min.com
+abpr2.railfan.net
 absinth.com
 adultfriendfinder.com
 afsv.org
@@ -143,6 +144,7 @@ libgen.xyz
 limetorrents.pro
 lingo.com
 literotica.com
+livestream.com
 liveuamap.com
 lobicilik.com
 luckynugget.com
@@ -162,7 +164,6 @@ nazarene.org
 nerinaazad.org
 niagarafoundation.org
 nifty.org
-noblogs.org
 nordvpn.com
 nrc.nl
 ntc.party
@@ -196,11 +197,11 @@ purevpn.com
 riverbelle.com
 roblox.com
 romhaber.com
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalhoneysepeti.com
 royalvegas.com
 rumiforum.org
 rutube.ru
-samesexmarriage.ca
 sansursuzinternet.org.tr
 sapphicerotica.com
 sarmasdolas.net
@@ -234,6 +235,7 @@ tunnelbear.com
 turkeypurge.com
 turkishdirect.com
 umutgazetesi42.org
+use-application-dns.net
 vpn-api.proton.me
 weedmaps.com
 wikileaks.org

@@ -1,8 +1,15 @@
-# Domains blocked in PY per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PY per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+amp.cloudflare.com
+doh-fi.blahdns.com
 enlateclapy.com
+excite.com
 freespeechdebate.com
 gaytoday.com
+im0-tub-com.yandex.net
+justicewomen.com
 martinalmada.org
 ntc.party
+presearch.org
 sanlonewspy.com
-secfirst.org
+shia.org
+yandexwebcache.net

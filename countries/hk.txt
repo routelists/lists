@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 af.mil
 alliancecanadahk.com
 amp.cloudflare.com
@@ -13,7 +13,7 @@ bridges.torproject.org
 buddhistmantra.hk
 canna.to
 civicparty.hk
-darknet.org.uk
+cuhk.edu.hk
 darpa.mil
 ddosecrets.com
 demosisto.hk
@@ -56,7 +56,6 @@ mp3.com
 navy.mil
 nazarene.org
 ncforum.org.hk
-noblogs.org
 ntc.party
 ooni.torproject.org
 pacom.mil

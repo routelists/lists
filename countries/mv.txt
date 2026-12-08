@@ -1,5 +1,3 @@
-# Domains blocked in MV per OONI measurements 2026-11-07..2026-12-07 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MV per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
 im0-tub-com.yandex.net
-knapsackforhope.org
 premaritalsex.info
-secfirst.org
