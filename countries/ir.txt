@@ -1,5 +1,6 @@
-# Domains blocked in IR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.to
+15min.lt
 1tv.ru
 20speed.co
 24chasa.bg
@@ -32,6 +33,7 @@ adambarfii.com
 adultfriendfinder.com
 advocate.com
 aeenebahai.org
+aejournal.ir
 afghanismailis.com
 afterellen.com
 agentprovocateur.com
@@ -220,7 +222,6 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
-coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
@@ -243,7 +244,6 @@ datpiff.com
 dd-sunnah.net
 ddosecrets.com
 deathmetal.org
-deepseek.ai
 dehnamaki.blogfa.com
 delbara.com
 delfi.ee
@@ -285,12 +285,13 @@ edaalat.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
+efe.com
 eharmony.com
 ehda.sbmu.ac.ir
 element.io
+elmundo.es
+elpais.com
 emruznews.com
-en.miui.com
-ente.io
 episcopalchurch.org
 etsy.com
 euronews.com
@@ -378,7 +379,6 @@ giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
-glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -464,10 +464,12 @@ imageshack.com
 imo.im
 implantinfo.com
 imqq.com
+inbox.com
 independentpersian.com
 indiatimes.com
 indiewatch.net
 inetprivacy.com
+information.dk
 inminds.co.uk
 insecure.org
 instagram.com
@@ -542,7 +544,6 @@ joinclubhouse.com
 jonbesh.org
 jsf.mil
 judaismconversion.org
-juof7.com
 justice4iran.org
 justicewomen.com
 jw.org
@@ -576,6 +577,7 @@ kurdistanhumanrights.org
 kurdistanmedia.com
 kwai.com
 la-croix.com
+la7.it
 lambdalegal.org
 lanacion.com.ar
 lantern.io
@@ -586,7 +588,6 @@ lds.org
 learningpartnership.org
 lemonde.fr
 lesbiansubmission.com
-lexpress.fr
 lgbt.foundation
 lgbtqia.space
 lh3.ggpht.com
@@ -670,7 +671,6 @@ movie30t.co
 movie4k.to
 mozilla.cloudflare-dns.com
 mp3.com
-msftncsi.com
 msmagazine.com
 mubi.com
 muhammadanism.com
@@ -702,9 +702,11 @@ niacouncil.org
 nifty.org
 nmap.org
 nmrc.org
+noblogs.org
 nordvpn.com
 nourizadeh.com
 novayapolsha.pl
+nsdapao.info
 nshrs.com
 ntc.party
 nurizad.info
@@ -714,7 +716,6 @@ oe24.at
 ohmynews.com
 oikoumene.org
 okcupid.com
-omidnameh.com
 online-dating.org
 onlinegambling.com
 onlybingo.com
@@ -723,6 +724,7 @@ ooni.torproject.org
 oovoo.com
 openasia.org
 openvpn.net
+openwrt.org
 orbot.app
 originalelf.com
 ostomaan.org
@@ -765,7 +767,6 @@ pflag.org
 photobucket.com
 pinkcupid.com
 pinterest.co.uk
-plancpills.org
 planetromeo.com
 plannedparenthood.org
 playboy.com
@@ -792,8 +793,10 @@ protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
+proxytools.sourceforge.net
 psiphon.ca
 pubg.com
+publico.pt
 purevpn.com
 pyknet.net
 qombol.com
@@ -818,9 +821,11 @@ rargb.to
 rasanegar.com
 rasanknews.com
 rawa.org
+razhavaniazha.com
 rbf.org
 reddit.com
 reference.bahai.org
+repubblica.it
 resourcematters.org
 rezapahlavi.org
 rferl.org
@@ -838,6 +843,7 @@ rsf.org
 rtarabic.com
 rte.ie
 rtp.pt
+rtve.es
 rumble.com
 russia.tv
 rutube.ru
@@ -866,6 +872,7 @@ seclists.org
 secondlife.com
 secure.avaaz.org
 secure.hi5.com
+securenym.net
 securevpn.com
 securevpn.im
 securityinabox.org
@@ -877,6 +884,7 @@ sexbebin.com
 sexetc.org
 sexiranian.party
 seyedmojtaba-vahedi.blogspot.com
+seznamzpravy.cz
 sfsi.org
 shabnamefekr.blogspot.com
 shadowsocks.org
@@ -925,6 +933,7 @@ static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
+stirileprotv.ro
 strongvpn.com
 stupidcensorship.com
 sunni-news.net
@@ -954,9 +963,11 @@ telegram.org
 telegraph.co.uk
 test-ipv6.com
 textra.me
+tf1info.fr
 tgp.babesnetwork.com
 theepochtimes.com
 thegailygrind.com
+theguardian.com
 theonion.com
 thepiratebay.org
 thepolygon.ca
@@ -982,6 +993,7 @@ tooba24.ir
 toosheh.org
 topdrawers.com
 tor.eff.org
+torkbrand.ir
 torproject.org
 toufan.org
 tourjan.com
@@ -1090,6 +1102,7 @@ yarikurd.net
 yarsanmedia.org
 yekpanjare.blogspot.com
 yekupload.ir
+yle.fi
 ymca.int
 youjizz.com
 youporn.com

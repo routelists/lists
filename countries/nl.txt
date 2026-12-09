@@ -1,11 +1,10 @@
-# Domains blocked in NL per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
-1337x.to
+# Domains blocked in NL per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+1337x.st
 abpr2.railfan.net
 amp.cloudflare.com
 archive.is
 banthis.tv
 bcc.chat
-bok-o-bok.com
 caucasustimes.com
 ceskatelevize.cz
 community.odido.nl
@@ -15,11 +14,10 @@ ddosecrets.com
 doh-fi.blahdns.com
 doh.dns.sb
 excite.com
+eztv.re
 feedtheminds.org
 forum.mhut.org
-forum.torproject.org
 freespeechdebate.com
-hightimes.com
 im0-tub-com.yandex.net
 imrussia.org
 inetprivacy.com
@@ -34,22 +32,23 @@ liberation.fr
 libgen.is
 libgen.lc
 libgen.rs
-libgen.st
-limetorrents.lol
 limetorrents.pro
 lingo.com
-livejournal.com
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
 nation-news.ru
+nevnov.ru
+noblogs.org
 ntc.party
-partypoker.com
+orf.at
+peaceplea.org
 premaritalsex.info
 presearch.org
 qhnews.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 sakharov.world
 secfirst.org
@@ -63,6 +62,7 @@ strana.ru
 surfeasy.com
 thepiratebay.org
 turbovpn.com
+tvmnews.mt
 washingtonpost.com
 wluml.org
 xxx.lanl.gov

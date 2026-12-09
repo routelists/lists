@@ -1,4 +1,6 @@
-# Domains blocked in IT per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+0dt.net
+0eb.net
 123movies.is
 123movies.to
 123savemp3.net
@@ -201,6 +203,7 @@ myfreemp3.website
 myfreemp3x.com
 naitimp3.ru
 newalbumreleases.net
+noblogs.org
 nowdownload.ec
 nowdownload.to
 nsw2u.com

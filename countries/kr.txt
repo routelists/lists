@@ -1,5 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
-11st.co.kr
+# Domains blocked in KR per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1koreannews.com
 416family.org
 4shared.com
@@ -55,7 +54,6 @@ gamespot.co.kr
 gayapatal.com
 gnu.rep.kp
 gotgayporn.com
-hackinthebox.org
 hitomi.la
 honamhistory.org
 hotgaylist.com
@@ -99,6 +97,7 @@ mp3.com
 mrchewsasianbeaver.com
 naenara.com.kp
 nkzone.org
+noblogs.org
 ntc.party
 olleh-kt.kr
 onairkorean.tv

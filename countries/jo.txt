@@ -1,24 +1,29 @@
-# Domains blocked in JO per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 akhbarek.com
 al-akhbar.com
 alhudood.net
 almadenahnews.com
 almejharnews.com
+alshoub.tv
 amman1.net
 amp.cloudflare.com
 arabi21.com
 bcc.chat
+bravoporn.com
 clubhouse.com
 clubhouse.pubnub.com
 clubhouseapi.com
+dinarak.com
 doh-fi.blahdns.com
 douyin.com
 elections.rasedjo.org
 excite.com
 expressvpn.com
 f-secure.com
+feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
+getspiritz.com
 hizb-ut-tahrir.org
 hotspotshield.com
 ikhwanonline.com
@@ -42,6 +47,7 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
+lingo.com
 m.tiktok.com
 maghtas.com
 mcs-va.tiktok.com
@@ -51,7 +57,7 @@ mnr.gov.cn
 mon-va.byteoversea.com
 mp3.com
 mssdk-va.tiktok.com
-mykalimag.com
+noblogs.org
 noonpost.com
 nordvpn.com
 ntc.party
@@ -65,6 +71,7 @@ premaritalsex.info
 presearch.org
 protonvpn.com
 qanouniyat.org
+qbank.info
 raseef22.com
 raseef22.net
 rassd.com
@@ -83,16 +90,21 @@ spinpalace.com
 starling-oversea.byteoversea.com
 surfeasy.com
 t.me
+telegra.ph
 telegram.me
 telegram.org
 templeinstitute.org
 terrorism-info.org.il
 tiktok.com
 tinyurl.com
+transwhiz.com
 tunnelbear.com
 tx.me
 v16-webapp.tiktok.com
 vmweb-va.byteoversea.com
 webcast.tiktok.com
+xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
+youporn.com
+zenvpn.net

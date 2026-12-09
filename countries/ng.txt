@@ -1,15 +1,15 @@
-# Domains blocked in NG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NG per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 ablhingo.org
 abpr2.railfan.net
+absinth.com
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
 bcc.chat
-biafraland.com
 biafraradio.com
-biafratv.co
 binance.com
 blockchain.com
+censorship.no
 coinbase.com
 coinex.com
 doh-fi.blahdns.com
@@ -22,7 +22,6 @@ freennamdikanu.com
 freespeechdebate.com
 friendfinder.com
 genderindex.org
-granma.cu
 im0-tub-com.yandex.net
 inetprivacy.com
 ipob.org
@@ -33,9 +32,11 @@ kucoin.com
 libgen.is
 libgen.rs
 libgen.st
+megaproxy.com
 mil.ru
 mnr.gov.cn
 mp3.com
+noblogs.org
 ntc.party
 omojuwa.com
 onlinenigeria.com
@@ -47,6 +48,7 @@ secfirst.org
 shia.org
 skilledafricans.com
 socom.mil
+speeddater.co.uk
 spinpalace.com
 surfeasy.com
 thebiafraherald.co

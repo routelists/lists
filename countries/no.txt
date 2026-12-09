@@ -1,12 +1,12 @@
-# Domains blocked in NO per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 888casino.com
+8kun.top
 abpr2.railfan.net
 adultfriendfinder.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 betfair.com
-blackhat.be
 bogus.d2a8n1.rootcanary.net
 btggaming.com
 casino.com
@@ -14,12 +14,14 @@ casinotropez.com
 dating.com
 ddosecrets.com
 deepseek.ai
-dnsleaktest.com
+dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
+freedns.afraid.org
 freespeechdebate.com
+friendfinder.com
 gambling.com
 goldenpalace.com
 goldenrivieracasino.com
@@ -28,6 +30,7 @@ inetprivacy.com
 jackpotcitycasino1.com
 justicewomen.com
 knapsackforhope.org
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -41,6 +44,7 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 njal.la
+noblogs.org
 ntc.party
 onlinegambling.com
 panties.com
@@ -59,8 +63,6 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-sportsinteraction.com
-start.ubuntu.com
 surfeasy.com
 thepiratebay.org
 tlauncher.org

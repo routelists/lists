@@ -1,7 +1,8 @@
-# Domains blocked in MM per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1221cd.org
 1337x.st
 1800respect.org.au
+3wishes.com
 7day.news
 88square.com
 abcunderwear.com
@@ -26,10 +27,8 @@ arakanarmy.net
 archive.ph
 ariannelingerie.com
 asianews.it
-asianmigrantcentre.org
 asiantribune.com
 athanmyanmar.org
-aungsanu.com
 aungttant.com
 ayinepan.com
 bacardi.com
@@ -55,16 +54,11 @@ burma-projects.org
 burma.ac
 burma.irrawaddy.com
 burmacampaign.org.uk
-burmadictatorwatch.blogspot.com
 burmalibrary.org
-burmamission.org
-burmamyanmargenocide.blogspot.com
 burmawatch.org
 burmese.dvb.no
 burmese.kachinnews.com
-burmese.monnews.org
 burmese.narinjara.com
-burmese.shannews.org
 business-humanrights.org
 carafem.org
 ccel.org
@@ -102,7 +96,7 @@ doh-fi.blahdns.com
 dra.gov.mm
 drkokogyi.wordpress.com
 drkokogyi9.wordpress.com
-ecequality.org
+drlunswe.blogspot.com
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 elevenmyanmar.com
@@ -124,7 +118,6 @@ feminist.com
 feminist.org
 fhi360.org
 fine-leaves.blogspot.com
-forbes.com
 forum.mhut.org
 foursquare.com
 freeburmacoalition.blogspot.com
@@ -134,12 +127,12 @@ freerohingyacampaign.blogspot.com
 freespeechdebate.com
 freshpair.com
 frontiermyanmar.net
+fteproxy.org
 fundtexaschoice.org
 gaggaalliance.org
 gandawunshwebagan.com
 gatesfoundation.org
 gaylifeformyanmar.blogspot.com
-genderit.org
 generation96.blogspot.com
 getacookrecipe.wordpress.com
 getlantern.org
@@ -167,7 +160,6 @@ ihrc.org.uk
 iimm.un.org
 im0-tub-com.yandex.net
 imgur.com
-imqq.com
 industry.gov.mm
 ineedana.com
 inetprivacy.com
@@ -185,6 +177,7 @@ janesdueprocess.org
 jmarshall.com
 jobsinmyanmar.com
 jobsinyangon.com
+journals.lww.com
 journals.thithtoolwin.com
 justassociates.org
 justiceformyanmar.org
@@ -212,7 +205,6 @@ lantern.io
 lbry.com
 lbry.org
 letpandailynews.com
-lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -241,6 +233,7 @@ metro-wholesale.com.mm
 micb.gov.mm
 mideastyouth.com
 miro.medium.com
+mirror.cyberbits.eu
 mizzima.com
 mizzima.tv
 mizzimaburmese.com
@@ -252,6 +245,7 @@ mod.nugmyanmar.org
 moe-st.gov.mm
 moe.edu.mm
 moe.nugmyanmar.org
+moechaint.blogspot.com
 mofa.nugmyanmar.org
 moh.nugmyanmar.org
 mohadm.nugmyanmar.org
@@ -275,6 +269,7 @@ myanmar-image.com
 myanmar-now.org
 myanmar.anglican.org
 myanmar.savethechildren.net
+myanmarinternet.info
 myanmarload.com
 myanmarmp3.net
 myanmarmpha.org
@@ -294,6 +289,7 @@ nenow.in
 networkmyanmar.org
 newsvsinformation.com
 newsweek.com
+noblogs.org
 nordvpn.com
 nptcouncil.gov.mm
 ntc.party
@@ -341,6 +337,7 @@ proton.me
 protonvpn.com
 proxytools.sourceforge.net
 psiphon.ca
+pslftnla.org
 publiuspundit.com
 purevpn.com
 qhnews.com
@@ -355,6 +352,7 @@ reprolegalhelpline.org
 reprouncensored.org
 resurj.org
 rfa.org
+riftgame.com
 rohingya.org
 rohingyakhobor.com
 rohingyanewsbank.com
@@ -377,7 +375,6 @@ secfirst.org
 securevpn.com
 securevpn.im
 seemygf.com
-sendspace.com
 sexandu.ca
 shadowsocks.org
 shia.org
@@ -418,7 +415,6 @@ thibi.co
 thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
-tipsmyanmarnews.com
 tni.org
 torproject.org
 transequality.org
@@ -464,5 +460,8 @@ yourls.org
 yoyarlay.com
 ywcamyanmar.org
 zalen.info
+zeit.de
 zenvpn.net
+zinaye.blogspot.com
+zzgays.com
 zzn.com

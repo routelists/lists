@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1oman.com
 4chan.org
 4online-gambling.com
@@ -18,13 +18,11 @@ amp.cloudflare.com
 anon.inf.tu-dresden.de
 anonymizer.secuser.com
 anonymouse.org
-ansarweb.net
 answering-islam.org
 antivigilancia.org
 api.protonvpn.ch
 app.element.io
 app.wire.com
-arabchat.com
 archiveofourown.org
 badoo.com
 bcc.chat
@@ -45,9 +43,7 @@ casinotropez.com
 cdns.grindr.com
 cloudflare-dns.com
 clubhouseapi.com
-cyber-pirates.org
 cyberghostvpn.com
-darknet.org.uk
 dns.google
 doh-fi.blahdns.com
 doh.opendns.com
@@ -57,8 +53,8 @@ element.io
 equal-eyes.org
 erowid.org
 excite.com
-exploit-db.com
 expressvpn.com
+faithfreedom.org
 familyequality.org
 fanfiction.net
 forum.grasscity.com
@@ -75,8 +71,6 @@ gaytoday.com
 geti2p.net
 getlantern.org
 glaad.org
-glas.org
-globalgayz.com
 go-text.me
 godhatesfags.com
 goldenpalace.com
@@ -86,7 +80,6 @@ grindr.com
 grindr.mobi
 guardster.com
 hackerspaces.org
-hackforums.net
 hidemyass.com
 hightimes.com
 hizb-ut-tahrir.org
@@ -98,7 +91,6 @@ howtogrowmarijuana.com
 hrc.org
 hustler.com
 i2p2.de
-ibloga.blogspot.com
 icq.com
 ikhwan.net
 ilga-europe.org
@@ -150,6 +142,7 @@ multiproxy.org
 ndi.org
 neonjoint.com
 nifty.org
+noblogs.org
 nordvpn.com
 norml.org
 ntc.party
@@ -182,7 +175,6 @@ psiphon.ca
 purevpn.com
 queerty.com
 riverbelle.com
-roblox.com
 rollitup.org
 royalvegas.com
 rxmarijuana.com
@@ -208,8 +200,10 @@ spys.one
 strongvpn.com
 surfeasy.com
 surfshark.com
+sx-education.org
 talkyou.me
 tango.me
+the-good-way.com
 thegailygrind.com
 thetrevorproject.org
 threema.ch

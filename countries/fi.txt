@@ -1,4 +1,4 @@
-# Domains blocked in FI per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 adguard-vpn.com
 afpforum.com
@@ -34,15 +34,17 @@ meddaily.ru
 megaproxy.com
 mp3.com
 navy.mil
+noblogs.org
 ntc.party
 pacom.mil
-partypoker.com
 presearch.org
 qhnews.com
 quantico.marines.mil
 ren.tv
+ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+rt.com
 rtp.pt
 rtr-planeta.com
 samizdatonline.org

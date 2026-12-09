@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -22,12 +22,10 @@ alkhaleejonline.net
 almanar.com.lb
 almasirah.net
 almayadeen.net
-alsindibad.com
 alsudanalyoum.com
 alt.com
 altamkeen.net
 althawrah.ye
-alukah.net
 amp.cloudflare.com
 ansarweb.net
 answering-islam.org
@@ -36,15 +34,13 @@ api.protonvpn.ch
 ara.privateinternetaccess.com
 arabanticorruption.org
 arabatheistbroadcasting.com
-arabcasino.co
 arabcasinohex.com
 arabi21.com
-arabianbetting.com
+arabianchicks.com
 arabicpost.net
 arabseed.me
 arabseed.tv
 asrararabiya.com
-aswatmag.com
 atheists.org
 badoo.com
 bahai-books.org
@@ -65,9 +61,6 @@ bridges.torproject.org
 bumble.com
 buydutchseeds.com
 casino.com
-casinoar.com
-casinocairo.com
-casinoelarab.com
 casinotropez.com
 cawtar.org
 cdns.grindr.com
@@ -79,7 +72,6 @@ cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
 doh-fi.blahdns.com
-elarabcasino.com
 elbadil.info
 emasc-uae.com
 emiratesleaks.com
@@ -91,7 +83,6 @@ faithfreedom.org
 farfeshplus.com
 feedtheminds.org
 feeld.co
-finalarab.com
 freenetproject.org
 gambling.com
 gayscape.com
@@ -103,8 +94,6 @@ gohod.net
 goldenpalace.com
 grindr.com
 grindr.mobi
-hack-int.com
-helem.net
 hide.me
 hidemyass.com
 hola.org
@@ -119,6 +108,7 @@ ikhwan.site
 ikhwanpress.com
 ikhwansyria.com
 ilga.org
+imo.im
 instinctmagazine.com
 ipfs.io
 ipvanish.com
@@ -145,7 +135,6 @@ meemmagazine.net
 meetme.com
 mepanorama.net
 middleeasteye.net
-moqawama.org
 motabaat.com
 mousematrix.com
 movizland.online
@@ -153,13 +142,13 @@ mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
+noblogs.org
 noonpost.net
 nordvpn.com
 nsaem.net
 ntc.party
 odysee.com
 okcupid.com
-online-casino-arabic.com
 onlinegambling.com
 onlyfans.com
 ooni.torproject.org
@@ -189,10 +178,7 @@ samesexmarriage.ca
 scruff.com
 secure.hi5.com
 series4watch.online
-sexalarab.com
 sexetc.org
-sexjk.com
-sexsaoy.com
 sharekomry.com
 singlewindow.gov.qa
 slotland.com
@@ -218,7 +204,6 @@ torproject.org
 transequality.org
 transfemscience.org
 truecaller.com
-tubev.sex
 tunnelbear.com
 turkeyalaan.net
 uae71.com
@@ -238,9 +223,7 @@ wluml.org
 xhamster.com
 xnxx.com
 xvideos.com
-xxxnxx.me
 yamanyoon.com
 youporn.com
 yts.lt
-zawgaty.com
 zenvpn.net

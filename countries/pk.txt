@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 8kun.top
@@ -72,7 +72,7 @@ delicates.co.uk
 deviantart.com
 dikhawa.pk
 doh-fi.blahdns.com
-doordarshan.gov.in
+drugsense.org
 dw.com
 dzen.ru
 ebaumsworld.com
@@ -98,6 +98,7 @@ freespeechcoalition.com
 freespeechdebate.com
 frontlinedefenders.org
 fuckingfreemovies.com
+gayegypt.com
 gayguide.net
 gayscape.com
 gaytoday.com
@@ -146,6 +147,7 @@ khyber.org
 knapsackforhope.org
 kproxy.com
 kraken.com
+lesbiansubmission.com
 libgen.is
 libgen.rs
 libgen.st
@@ -161,6 +163,7 @@ michellemalkin.com
 mirror.cyberbits.eu
 mnr.gov.cn
 moeedpirzada.pk
+mofa.gov.pk
 mp3.com
 mullvad.net
 muslim.org
@@ -171,6 +174,7 @@ ndtv.com
 newindianexpress.com
 newnownext.com
 nifty.org
+noblogs.org
 nordvpn.com
 ntc.party
 nydailynews.com
@@ -207,6 +211,8 @@ raftar.com
 rangonoor.com
 recircle.life
 republicworld.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
 samaa.tv
@@ -224,6 +230,7 @@ shia.org
 shoe.org
 siasat.pk
 socom.mil
+speeddater.co.uk
 spinpalace.com
 startmail.com
 stop-block.com
@@ -254,12 +261,12 @@ truecaller.com
 tumblr.com
 tunnelbear.com
 turbobit.net
-turbohide.com
 tvmnews.mt
 tx.me
 uksresearch.com
 ultrasurf.us
 unesco.org.pk
+urdu.tebyan.net
 utorrent.com
 vk.com
 voadeewanews.com

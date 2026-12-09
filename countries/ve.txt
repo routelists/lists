@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -6,13 +6,12 @@ airtm.com
 airtm.io
 airvpn.org
 alekboyd.blogspot.co.uk
+alekboyd.blogspot.com
 alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
-apusb.usb.ve
 armando.info
 baidu.com
-bcc.chat
 betfair.com
 betternet.co
 bonsaivenezuela.org
@@ -45,6 +44,7 @@ elecciones2024venezuela.com
 elinformador.com.ve
 es.statista.com
 evtv.online
+excite.com
 expressvpn.com
 fardin.net
 feedtheminds.org
@@ -56,6 +56,7 @@ freedns.afraid.org
 fundacionlasalle.org.ve
 ganovzla.com
 gaytoday.com
+getlantern.org
 hide.me
 hola.org
 hotspotshield.com
@@ -68,7 +69,6 @@ infobae.com
 infodio.com
 inspirulina.com
 international.gc.ca
-ioda.caida.org
 ipvanish.com
 isiswomen.org
 islaminstitut.de
@@ -92,6 +92,7 @@ miconvive.com
 monitordolarvenezuela.com
 moondash.co.in
 mullvad.net
+noblogs.org
 nordvpn.com
 noticias.com
 noticiasvenezuela.org
@@ -123,7 +124,6 @@ regionales.macedoniadelnorte.com
 resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com
 search.brave.com
-secfirst.org
 shia.org
 speedify.com
 spinpalace.com

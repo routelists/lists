@@ -1,5 +1,4 @@
-# Domains blocked in SE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
-888casino.com
+# Domains blocked in SE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
@@ -15,7 +14,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
-gotgayporn.com
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
@@ -30,6 +28,7 @@ livejournal.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
+noblogs.org
 ntc.party
 pingomatic.com
 premaritalsex.info

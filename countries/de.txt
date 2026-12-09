@@ -1,6 +1,5 @@
-# Domains blocked in DE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 a-russia.ru
-abpr2.railfan.net
 afpforum.com
 alice-vpn.com
 amp.cloudflare.com
@@ -9,6 +8,7 @@ bcc.chat
 blackblogs.org
 boerse.to
 bogus.d2a8n1.rootcanary.net
+cis.minsk.by
 com.cy
 ddosecrets.com
 doh-fi.blahdns.com
@@ -34,6 +34,7 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 mask-h2.icloud.com
 mask.icloud.com
@@ -67,6 +68,7 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 newerastreams.com
+noblogs.org
 ntc.party
 ochevidcy.com
 omvesti.ru
@@ -76,7 +78,6 @@ premaritalsex.info
 presearch.org
 qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtde.site
 samidoun.net

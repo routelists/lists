@@ -1,6 +1,5 @@
-# Domains blocked in CZ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
-1tv.ru
 1x-02.com
 1x-bet.com
 1xbet108.com
@@ -39,7 +38,6 @@
 1xbet75.com
 1xbet78.com
 1xbet8.com
-1xbet87.com
 1xbet9.com
 1xbet95.com
 1xhov.xyz
@@ -75,6 +73,7 @@ megaproxy.com
 mikan.cz
 mnr.gov.cn
 mp3.com
+noblogs.org
 ntc.party
 partypoker.com
 pingomatic.com

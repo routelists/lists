@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 22bets.me
 77betsg.com
 888casino.com
@@ -33,15 +33,12 @@ freespeechdebate.com
 goldenpalace.com
 ifj.org
 im0-tub-com.yandex.net
-indignationsg.com
-inetprivacy.com
 islaminstitut.de
 josesho.com
 justicewomen.com
-knapsackforhope.org
+katcr.co
 ladbrokes.com
 lausan.hk
-lawyersforliberty.org
 libgen.is
 libgen.lc
 libgen.rs
@@ -53,6 +50,7 @@ mnr.gov.cn
 mod.gov.cn
 mp3.com
 muslimmatrimonial.com
+noblogs.org
 ntc.party
 paddypower.com
 partypoker.com

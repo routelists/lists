@@ -1,4 +1,4 @@
-# Domains blocked in CO per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CO per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -27,10 +27,10 @@ forum.mhut.org
 freespeechdebate.com
 gambling.com
 gaytoday.com
+glbtqarchive.com
 goldenpalace.com
 goldenrivieracasino.com
 granacuerdovenezuela.com
-hrea.org
 im0-tub-com.yandex.net
 imageshack.com
 inetprivacy.com
@@ -52,9 +52,9 @@ mariacasino.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
+noblogs.org
 noticias.canalrcn.com
 ntc.party
-oneworld.net
 onlinegambling.com
 partidoliberal.org.co
 partypoker.com

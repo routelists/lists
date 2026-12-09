@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -76,6 +76,7 @@ firatnews.com
 forum.mhut.org
 fountainmagazine.com
 freespeechdebate.com
+friendfinder.com
 fuckingfreemovies.com
 gabile.com
 gambling.com
@@ -111,7 +112,6 @@ hustler.com
 im0-tub-com.yandex.net
 inetprivacy.com
 infinitetube.com
-international.gc.ca
 ipvanish.com
 islaminstitut.de
 istanbulculturalcenter.org
@@ -164,6 +164,7 @@ nazarene.org
 nerinaazad.org
 niagarafoundation.org
 nifty.org
+noblogs.org
 nordvpn.com
 nrc.nl
 ntc.party
@@ -194,10 +195,10 @@ proton.me
 protonvpn.com
 psiphon.ca
 purevpn.com
+qhnews.com
 riverbelle.com
 roblox.com
 romhaber.com
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalhoneysepeti.com
 royalvegas.com
 rumiforum.org

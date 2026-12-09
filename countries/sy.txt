@@ -1,4 +1,4 @@
-# Domains blocked in SY per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
@@ -36,12 +36,14 @@ knapsackforhope.org
 libgen.is
 libgen.rs
 libgen.st
+lingo.com
 mailinator.com
 megaproxy.com
 metacrawler.com
 mnr.gov.cn
 mp3.com
 nedaa-sy.com
+noblogs.org
 ntc.party
 panoramasouria.net
 persga.org

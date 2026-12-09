@@ -1,4 +1,4 @@
-# Domains blocked in BE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -14,7 +14,9 @@ bogus.d2a8n1.rootcanary.net
 briarproject.org
 casino.com
 casinotropez.com
+cis.minsk.by
 ddosecrets.com
+dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -38,9 +40,10 @@ mask.icloud.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
+nifty.org
+noblogs.org
 ntc.party
 ntv.ru
-pingomatic.com
 premaritalsex.info
 presearch.org
 ren.tv

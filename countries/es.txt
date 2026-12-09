@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -8,7 +8,6 @@ aldeabellavista.com
 alldebrid.es
 allgamersin.com
 amp.cloudflare.com
-api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
 banthis.tv
@@ -32,14 +31,13 @@ eztv.re
 feedtheminds.org
 fonts.popt.in
 forum.mhut.org
-forums.ubports.com
 freecourse.io
 freespeechdebate.com
+goalsport.info
 gulagcleaner.com
 heltec.org
 homeassistant.verlax.es
 iecubo.eu
-ifdb.org
 im0-tub-com.yandex.net
 images.wikidexcdn.net
 inetprivacy.com
@@ -59,7 +57,6 @@ libgen.li
 libgen.rs
 libgen.st
 limetorrents.lol
-limetorrents.pro
 lingo.com
 mamahd.org
 marianorajoy.cat
@@ -71,13 +68,13 @@ mnr.gov.cn
 motoresearch-uva.es
 mp3.com
 newalbumreleases.net
+noblogs.org
 nsw2u.com
 ntc.party
 openlibro.com
 osnews.com
 ourensecf.es
 panties.com
-pingomatic.com
 pirlotv.es
 pirlotvhd.net
 pirlotvhd.online
@@ -91,8 +88,6 @@ rargb.to
 redstreamsport.online
 referendum.pau.fm
 remarkt.es
-repo.ubports.com
-repo2.ubports.com
 revistacloud.com
 ria.ru
 rifty.lol
@@ -113,11 +108,11 @@ surfeasy.com
 tabmega.com
 threedots.tech
 tinygs.com
+todocvcd.co
 todocvcd.com
 trasteando.org
 tsunamidemocratic.cat
 tsunamidemocratic.github.io
-ubports.com
 ubuntuhandbook.org
 video-edge-234aaa.mad02.abs.hls.ttvnw.net
 wimeo.com

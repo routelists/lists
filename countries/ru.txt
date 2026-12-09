@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -13,11 +13,11 @@
 4genderjustice.org
 5.ua
 888casino.com
-8kun.top
 9tv.co.il
 abc.go.com
 abc.net.au
 abcunderwear.com
+abortion.eu
 abortionno.org
 abortoinfosegura.com
 abpr2.railfan.net
@@ -57,7 +57,6 @@ animedub.ru
 animelib.me
 animevost.tv
 anonymouse.org
-anonymox.net
 antikor.com.ua
 antivigilancia.org
 antizapret.prostovpn.org
@@ -131,6 +130,7 @@ bok-o-bok.ru
 bravoporn.com
 briarproject.org
 bridges.torproject.org
+brookings.edu
 browsec.com
 bsky.app
 btggaming.com
@@ -138,7 +138,6 @@ btselem.org
 bumble.com
 cactusvpn.com
 cameleo.xyz
-canna.to
 cannaweed.com
 carnegie.ru
 carnegieendowment.org
@@ -182,7 +181,6 @@ crimea-news.info
 cryptpad.fr
 cryptpad.org
 cseindia.org
-csmonitor.com
 current-time.gitlab.io
 currenttime.tv
 cyberghostvpn.com
@@ -219,6 +217,7 @@ disabilityrightsfund.org
 discord.com
 dissernet.org
 dit.whatsapp.net
+dn42.dev
 dns.adguard.com
 doh-fi.blahdns.com
 doh.dns.sb
@@ -253,7 +252,6 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
-elhosting.ru
 elmundo.es
 elpais.com
 eluniversal.com
@@ -319,12 +317,14 @@ freecity.lv
 freedomhouse.org
 freemedia.io
 freespeech.org
+freespeechcoalition.com
 freespeechdebate.com
 freevpnplanet.com
 freiheit.org
 fri-gate.org
 fronterafundrgv.org
 fsf.org
+ft.com
 ftchinese.com
 fuckingfreemovies.com
 gagadget.com
@@ -400,7 +400,6 @@ howtogrowmarijuana.com
 howtouseabortionpill.org
 hrc.org
 hromadske.ua
-hrpublishers.org
 hrw.org
 hs.fi
 humanrightsfirst.org
@@ -417,6 +416,7 @@ ichkeria.info
 ici.radio-canada.ca
 icij.org
 icj.org
+idea.int
 idelreal.org
 iditelesom.org
 ihr.org
@@ -457,6 +457,7 @@ itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
 jami.net
+jhr.ca
 journlab.online
 jsf.mil
 judaism.com
@@ -546,6 +547,7 @@ lsm.lv
 luckynugget.com
 lurkmore.media
 m.youtube.com
+macfound.org
 magicjack.com
 maidan.org.ua
 mail.proton.me
@@ -585,7 +587,6 @@ metal-archives.com
 metasploit.com
 mhg.ru
 mignews.ua
-migrant.ru
 milli-mejlis.blogspot.com
 minjust.net
 minval.az
@@ -638,6 +639,7 @@ nikk.agency
 nine.testrun.org
 nnmclub.to
 nnovpost.ru
+noblogs.org
 nomer-org.website
 nordvpn.com
 nos.nl
@@ -671,6 +673,7 @@ omsk.com
 omvesti.ru
 onlinegambling.com
 ooni.torproject.org
+oovoo.com
 open.substack.com
 openglobalrights.org
 openmedia.io
@@ -704,12 +707,10 @@ pflag.org
 pinknews.co.uk
 piratpartiet.se
 pixabay.com
-plancpills.org
 planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
-pn14.info
 podrobnosti.ua
 pof.com
 pokerstars.com
@@ -774,7 +775,6 @@ rapidgator.net
 rargb.to
 rdo.rs
 re-russia.net
-rebellion.global
 redkollegia.org
 redshieldvpn.com
 reforum.io
@@ -928,6 +928,7 @@ telegram.org
 telegraph.co.uk
 tf1info.fr
 the-village.ru
+theatlantic.com
 thebell.io
 theepochtimes.com
 theglobalobservatory.org
@@ -957,6 +958,7 @@ transequality.org
 transgendermap.com
 transparency.org
 transparency.org.ru
+transwhiz.com
 trashy.com
 trendsmap.com
 trisquel.info

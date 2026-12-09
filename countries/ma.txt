@@ -1,4 +1,4 @@
-# Domains blocked in MA per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MA per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 adaminstitute.org.il
 alqassam.ps
@@ -6,15 +6,18 @@ amb-rasd.org
 amp.cloudflare.com
 cima4up.co
 doh-fi.blahdns.com
-freespeechdebate.com
+feedtheminds.org
 interieur.gov.dz
 justicewomen.com
 libgen.lc
 lingo.com
 mdn.dz
 nazarene.org
+noblogs.org
 ntc.party
 oncf.ma
 polisario.e-monsite.com
 presearch.org
+sahab.net
+speeddater.co.uk
 surfeasy.com

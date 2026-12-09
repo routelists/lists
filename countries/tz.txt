@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -75,6 +75,7 @@ ipvanish.com
 itgetsbetter.org
 joinclubhouse.com
 justicewomen.com
+kcna.kp
 knapsackforhope.org
 lalgbtcenter.org
 lambdalegal.org
@@ -101,6 +102,7 @@ mwanzotv.com
 nclrights.org
 newnownext.com
 nifty.org
+noblogs.org
 ntc.party
 okcupid.com
 onescene.com
@@ -156,7 +158,6 @@ transequality.org
 transgendermap.com
 transwhiz.com
 tumblr.com
-tunnelbear.com
 twitter.com
 tx.me
 upload.twitter.com

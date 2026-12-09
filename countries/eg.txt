@@ -1,6 +1,5 @@
-# Domains blocked in EG per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1tv.ru
-26sep.net
 2fastsurfer.com
 444.hu
 4online-gambling.com
@@ -11,6 +10,7 @@ aa.com.tr
 aadr.network
 abc.go.com
 abcunderwear.com
+abpr2.railfan.net
 absinth.com
 absolut.com
 aceproxy.com
@@ -19,6 +19,7 @@ addons.opera.com
 afalebanon.org
 afteegypt.org
 ahewar.org
+ahram.org.eg
 akhbarak.net
 akhbaralaalam.net
 akhbaralsabah.com
@@ -57,7 +58,6 @@ alscene.com
 alshaab.com
 altagamoa.org
 althawrah.ye
-altibbi.com
 alwasatparty.com
 amlalommah.net
 amp.cloudflare.com
@@ -83,6 +83,7 @@ arabiclgbt.blogspot.com
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
+archive.ph
 archive.ubuntu.com
 ardmasr.com
 arij.net
@@ -93,9 +94,10 @@ aswatmag.com
 aswatmasriya.com
 atozproxy.com
 auduboninternational.org
-awttar.com
+bahai-egypt.org
 baheyya.blogspot.com
 balkans.aljazeera.net
+barnesandnoble.com
 bcc.chat
 beer.com
 bel-ahmar.net
@@ -106,6 +108,7 @@ bglad.com
 bicommunitynews.co.uk
 bitcomet.com
 biz.ly
+blackhat.be
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
@@ -129,6 +132,7 @@ cluw.org
 collegehumor.com
 com.cy
 connect.rom.miui.com
+connectivitycheck.android.com
 connectivitycheck.gstatic.com
 coptic-cairo.com
 coptic-history.org
@@ -139,6 +143,7 @@ coquette.com
 coverme.ws
 culturewheel.com
 cwgl.rutgers.edu
+cyber-pirates.org
 cyberdust.com
 cyberghostvpn.com
 dailymail.co.uk
@@ -174,7 +179,6 @@ egyptwindow.net
 egyrep.com
 egysdp.com
 eigportal.com
-el-zamalek.com
 eladl.org
 elbadil.com
 elbadil.net
@@ -231,7 +235,6 @@ gawker.com
 gayegypt.com
 gayscape.com
 gaytoday.com
-genderation.xyz
 getdrupe.com
 gharbiaonline.com
 ghost.org
@@ -253,6 +256,7 @@ gulf-times.com
 gwady.net
 hackforums.net
 hackhull.com
+hacktivismo.com
 hanes.com
 harmees.com
 hayaparty.org
@@ -279,8 +283,6 @@ hsje.org
 http-tunnel.com
 huffpost.com
 humanrightsfirst.org
-humum.net
-hurriyetdailynews.com
 i2p2.de
 iaf.org.il
 iaffe.org
@@ -312,6 +314,7 @@ ipvanish.com
 irna.ir
 isiswomen.org
 islameyat.com
+islamicity.com
 islamist-movements.com
 ispunblock.com
 isscr.org
@@ -335,7 +338,6 @@ knapsackforhope.org
 koorabia.com
 korabia.com
 kremlin.ru
-kwirmedia.com
 laborrightsnow.org
 lambdalegal.org
 lasenza.com
@@ -372,7 +374,6 @@ magicjack.com
 mail2web.com
 mailinator.com
 mainichi.co.jp
-majal.org
 mariestopes.org.uk
 marsadpress.net
 masr11.com
@@ -383,7 +384,6 @@ matsda2sh.com
 medanelakhbar.com
 medecinsdumonde.org
 medicinenet.com
-meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
@@ -399,12 +399,11 @@ moderndrunkardmagazine.com
 moheet.com
 mom-rsf.org
 monacogoldcasino.com
-mosaicmena.org
 motamemservice.com
 mousematrix.com
 movizland.online
 mp3.com
-mubasher.aljazeera.net
+msftconnecttest.com
 muhammadanism.com
 mykalimag.com
 na.lisaanmasry.com
@@ -414,11 +413,13 @@ nature.org
 navy.mil
 nclrights.org
 neonjoint.com
+networkcheck.kde.org
 newipnow.com
 newnownext.com
 nilesports.com
 nmrc.org
 no-ip.com
+noblogs.org
 noonpost.org
 nordvpn.com
 novayapolsha.pl
@@ -434,7 +435,6 @@ online-dating.org
 online-translator.com
 onlybingo.com
 oovoo.com
-opec.org
 openarab.net
 openpgp.org
 openvpn.net
@@ -493,8 +493,6 @@ qtv.qa
 quantico.marines.mil
 quickprox.com
 radicalparty.org
-raseef22.com
-rassd.com
 rawa.org
 raya.com
 rdpegypt.org
@@ -559,7 +557,6 @@ sportsinteraction.com
 sputniknews.cn
 spysurfing.com
 square-enix.com
-start.ubuntu.com
 stopstreetharassment.org
 stratcom.mil
 stshenouda.com
@@ -585,6 +582,7 @@ themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
 thepiratebay.org
+theregister.co.uk
 tialsoft.com
 tigervpn.com
 tmz.com
@@ -656,6 +654,7 @@ wluml.org
 wnd.com
 womensmediacenter.com
 worldcoalition.org
+worldjewishcongress.org
 xanga.com
 xinhuanet.com
 xitenow.com
@@ -668,6 +667,7 @@ ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com
+zeit.de
 zello.com
 zendproxy.com
 zenmate.com

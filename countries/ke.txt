@@ -1,4 +1,4 @@
-# Domains blocked in KE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 888casino.com
 absinth.com
 africareview.com
@@ -16,6 +16,7 @@ eastafricantube.com
 excite.com
 expressvpn.com
 feedtheminds.org
+fidh.org
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -38,13 +39,11 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 njal.la
+noblogs.org
 ntc.party
-onlyfans.com
 owaahh.com
 pikachakula.com
-playboy.com
 pof.com
-pornhub.com
 premaritalsex.info
 presearch.org
 qhnews.com
@@ -59,7 +58,6 @@ spinpalace.com
 surfeasy.com
 teenhealthfx.com
 time.com
-unlockme.co.uk
 vanguardnewsnetwork.com
 vibeweekly.com
 vpngate.net

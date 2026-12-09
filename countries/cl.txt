@@ -1,6 +1,7 @@
-# Domains blocked in CL per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CL per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
+betfair.com
 diariopyme.com
 doh-fi.blahdns.com
 eldivisadero.cl
@@ -22,6 +23,7 @@ maulee.cl
 megaproxy.com
 mnr.gov.cn
 mp3.com
+noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org
@@ -30,6 +32,7 @@ secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
+sportingbet.com
 surfeasy.com
 xxx.lanl.gov
 yandexwebcache.net

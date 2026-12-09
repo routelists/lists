@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -20,7 +20,6 @@ altaakhipress.com
 americannaziparty.com
 amp.cloudflare.com
 angryarab.blogspot.com
-ansarweb.net
 app.element.io
 aqaedalshia.com
 arabianchicks.com
@@ -49,6 +48,7 @@ carrefouriraq.com
 cdns.grindr.com
 dakakenna.com
 dardarkom.tv
+ddosecrets.com
 disqus.com
 doh-fi.blahdns.com
 ebaumsworld.com
@@ -56,7 +56,6 @@ element.io
 excite.com
 eye-n.com
 f-list.net
-faithfreedom.org
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
@@ -81,18 +80,16 @@ ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
-instaview.me
 iqtp.org
 iraq-businessnews.com
 iraqbet.com
-iraqi.dk
-iraqjobtender.com
 iraqueer.org
 islamicity.com
 islamion.com
 justicewomen.com
 katcr.to
 kerkukvakfi.com
+khilafah.net
 kickasstorrents.to
 knapsackforhope.org
 lens.google.com
@@ -125,6 +122,7 @@ nayomi.com
 nazarene.org
 nifty.org
 njal.la
+noblogs.org
 nostraightnews.com
 ntc.party
 nuijiraq.org
@@ -151,7 +149,6 @@ rargb.to
 rights-iq.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rtr-planeta.com
 russia.tv
 rutube.ru
 saidshuhada.com

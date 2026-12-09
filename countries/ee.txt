@@ -1,10 +1,11 @@
-# Domains blocked in EE per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 archive.ph
 bcc.chat
 betfair.com
 casinotropez.com
+deepseek.ai
 doh-fi.blahdns.com
 excite.com
 forum.mhut.org
@@ -17,17 +18,18 @@ im0-tub-com.yandex.net
 justicewomen.com
 knapsackforhope.org
 libgen.is
+libgen.lc
 limetorrents.pro
 lingo.com
 luckynugget.com
 megaproxy.com
 mp3.com
+noblogs.org
 ntc.party
 partypoker.com
 pof.com
 premaritalsex.info
 presearch.org
-qhnews.com
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 secfirst.org
@@ -36,7 +38,6 @@ socom.mil
 spinpalace.com
 sportingbet.com
 sportsinteraction.com
-sputniknews.cn
 surfeasy.com
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,6 +1,5 @@
-# Domains blocked in UA per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 100kwt.com
-1c-bitrix.ru
 1prime.ru
 1tv.com
 1tv.ru
@@ -84,7 +83,6 @@ genocid.net
 glazev.ru
 government.ru
 gtrklnr.com
-hateit.ru
 hi.dn.ua
 hizb-ut-tahrir.org
 hosting.rbc.ru
@@ -95,10 +93,10 @@ inetprivacy.com
 inosmi.ru
 interfax.ru
 islam.ru
+jabber.ru
 jokercasino.com.ua
 justicewomen.com
 karusel-tv.ru
-kcna.kp
 kianews24.ru
 kinopoisk.ru
 knapsackforhope.org
@@ -119,7 +117,6 @@ liveinternet.ru
 livejournal.com
 lnr.media
 login.wmtransfer.com
-loveplanet.ru
 luckynugget.com
 lug-info.com
 mail.ru
@@ -132,6 +129,8 @@ memo.ru
 merchant.webmoney.ru
 merchant.wmtransfer.com
 mgb-dnr.ru
+mid.ru
+migrant.ru
 mil.ru
 minfindnr.ru
 minfinlnr.su
@@ -159,6 +158,7 @@ my.mail.ru
 nashe.ru
 newsland.com
 nmg.ru
+noblogs.org
 nodrugs.ru
 novopressa.ru
 novorosinform.org
@@ -230,6 +230,7 @@ socom.mil
 spbu.ru
 speeddater.co.uk
 spinpalace.com
+sputnikglobe.com
 sputniknews.com
 spzh.eu
 surfeasy.com
@@ -247,7 +248,9 @@ tv.rbc.ru
 tvc.ru
 tvzvezda.ru
 ukraina.ru
+use-application-dns.net
 vesti.ru
+vgtrk.ru
 video-preview.s3.yandex.net
 vk.com
 vremya.tv

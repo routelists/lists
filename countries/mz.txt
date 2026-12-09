@@ -1,6 +1,3 @@
-# Domains blocked in MZ per OONI measurements 2026-11-08..2026-12-08 (https://ooni.org, CC BY 4.0)
-forum.mhut.org
+# Domains blocked in MZ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
 freespeechdebate.com
 ntc.party
-premaritalsex.info
-shia.org
