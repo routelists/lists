@@ -1,7 +1,6 @@
-# Domains blocked in AU per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AU per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
-abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -44,8 +43,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
-thepiratebay.org
-wluml.org
 x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net

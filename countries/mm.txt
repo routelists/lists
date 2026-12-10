@@ -1,4 +1,4 @@
-# Domains blocked in MM per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1221cd.org
 1337x.st
 1800respect.org.au
@@ -27,8 +27,10 @@ arakanarmy.net
 archive.ph
 ariannelingerie.com
 asianews.it
+asianmigrantcentre.org
 asiantribune.com
 athanmyanmar.org
+aungsanu.com
 aungttant.com
 ayinepan.com
 bacardi.com
@@ -54,7 +56,9 @@ burma-projects.org
 burma.ac
 burma.irrawaddy.com
 burmacampaign.org.uk
+burmadictatorwatch.blogspot.com
 burmalibrary.org
+burmamyanmargenocide.blogspot.com
 burmawatch.org
 burmese.dvb.no
 burmese.kachinnews.com
@@ -73,6 +77,7 @@ chinforum.org
 citizensclimatelobby.org
 clintonfoundation.org
 cloudflare-dns.com
+cmsmdy.blogspot.com
 cnfhq.org
 consult-myanmar.com
 coquette.com
@@ -94,9 +99,9 @@ dmgburmese.com
 dns.adguard.com
 doh-fi.blahdns.com
 dra.gov.mm
+dreamhost.com
 drkokogyi.wordpress.com
 drkokogyi9.wordpress.com
-drlunswe.blogspot.com
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 elevenmyanmar.com
@@ -140,7 +145,6 @@ getoutline.org
 girlsnotbrides.org
 globalr2p.org
 glsen.org
-godalone.org
 gov.nugmyanmar.org
 guerrillagirls.com
 health.com
@@ -177,7 +181,6 @@ janesdueprocess.org
 jmarshall.com
 jobsinmyanmar.com
 jobsinyangon.com
-journals.lww.com
 journals.thithtoolwin.com
 justassociates.org
 justiceformyanmar.org
@@ -212,7 +215,6 @@ login.tailscale.com
 lookaside.facebook.com
 lostfootsteps.org
 lrcmyanmar.org
-m-mediagroup.com
 madre.org
 mahana.org.mm
 maharmedianews.com
@@ -227,6 +229,7 @@ media.fevn1-1.fna.whatsapp.net
 medicalsharing.website
 medium.com
 megaproxy.com
+merhrom.wordpress.com
 messenger.com
 metacrawler.com
 metro-wholesale.com.mm
@@ -241,6 +244,7 @@ mmbookdownload.com
 mmcdm.org
 mmg.whatsapp.net
 mmrednews.com
+mmtimes.com
 mod.nugmyanmar.org
 moe-st.gov.mm
 moe.edu.mm
@@ -287,8 +291,6 @@ ncsc.gov.mm
 ndi.org
 nenow.in
 networkmyanmar.org
-newsvsinformation.com
-newsweek.com
 noblogs.org
 nordvpn.com
 nptcouncil.gov.mm
@@ -297,6 +299,7 @@ nugmyanmar.org
 numun.fund
 nwayoomyanmar.com
 nyeinchan.com
+oceanconservancy.org
 omct.org
 onekyat.com
 ooni.org
@@ -314,8 +317,6 @@ patreon.com
 pbs.twimg.com
 persecution.org
 pflag.org
-phothutaw.com
-phpmyadmin.net
 pinknews.co.uk
 plancpills.org
 poker.com
@@ -324,11 +325,10 @@ pps.whatsapp.net
 premaritalsex.info
 presearch.com
 presearch.org
-pridemedia.com
 prism-break.org
 privacyinternational.org
+privacytools.io
 privateinternetaccess.com
-privaterra.org
 privatevpn.com
 progressivevoicemyanmar.org
 projectveritas.com
@@ -338,7 +338,6 @@ protonvpn.com
 proxytools.sourceforge.net
 psiphon.ca
 pslftnla.org
-publiuspundit.com
 purevpn.com
 qhnews.com
 qph.fs.quoracdn.net
@@ -353,9 +352,7 @@ reprouncensored.org
 resurj.org
 rfa.org
 riftgame.com
-rohingya.org
 rohingyakhobor.com
-rohingyanewsbank.com
 rsf.org
 rtad.gov.mm
 safe2choose.org
@@ -398,16 +395,13 @@ strongvpn.com
 surfeasy.com
 surfshark.com
 surveydepartment.gov.mm
-sycbcongress.blogspot.com
 t.co
 taangwomen.org
-tachileik.net
 tacticaltech.org
-teafund.org
 techlore.tech
 textsecure-service.whispersystems.org
 thanlwintimes.com
-theananda.org
+thatinhman.com
 theregister.co.uk
 thereisnoearthb.org
 thestateless.com
@@ -415,6 +409,7 @@ thibi.co
 thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
+tipsmyanmarnews.com
 tni.org
 torproject.org
 transequality.org
@@ -424,10 +419,10 @@ trustvpn.me
 tunnelbear.com
 twitter.com
 ultimate-anonymity.com
+ultimatebirthcontrol.com
 ultravpn.com
 unfe.org
 upload.twitter.com
-uscampaignforburma.org
 usdp.org.mm
 veracrypt.fr
 video.cdninstagram.com
@@ -460,8 +455,6 @@ yourls.org
 yoyarlay.com
 ywcamyanmar.org
 zalen.info
-zeit.de
 zenvpn.net
-zinaye.blogspot.com
 zzgays.com
 zzn.com

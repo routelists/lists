@@ -1,11 +1,10 @@
-# Domains blocked in EE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
-abpr2.railfan.net
+# Domains blocked in EE per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 archive.ph
 bcc.chat
 betfair.com
 casinotropez.com
-deepseek.ai
+ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 forum.mhut.org
@@ -18,9 +17,7 @@ im0-tub-com.yandex.net
 justicewomen.com
 knapsackforhope.org
 libgen.is
-libgen.lc
 limetorrents.pro
-lingo.com
 luckynugget.com
 megaproxy.com
 mp3.com

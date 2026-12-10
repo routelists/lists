@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1koreannews.com
 416family.org
 4shared.com
@@ -11,12 +11,10 @@ ahsex.org
 amp.cloudflare.com
 annas-archive.gl
 arder.co.kr
-arirang.dprkorea.com
 asiabynight.com
 asiamedia.ucla.edu
 asiansmaster.com
 asianthumbs.org
-asiantribune.com
 bangkokstreetwhores.com
 baykoreans.net
 bcc.chat
@@ -39,8 +37,6 @@ creamasia.com
 dns.lavate.ch
 doh-fi.blahdns.com
 dongyoungsang.com
-dprk-book.com
-dprkorea.com
 e-hentai.org
 elufa.net
 excite.com
@@ -58,7 +54,6 @@ hitomi.la
 honamhistory.org
 hotgaylist.com
 ifj-asia.org
-iias.nl
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
@@ -81,14 +76,10 @@ koredufund.org.kp
 korelcfund.org.kp
 korfilm.com.kp
 ktu.or.kr
-libgen.is
 libgen.lc
-libgen.rs
-libgen.st
 lingo.com
 lizardirc.org
 lxnetworks.co.kr
-ma.gov.kp
 marijuanatravels.com
 megaproxy.com
 minjok.com
@@ -120,7 +111,6 @@ shia.org
 shinbiro.com
 simfile.uplusbox.co.kr
 sisainlive.com
-socom.mil
 sp.or.kr
 speeddater.co.uk
 spinpalace.com

@@ -1,12 +1,12 @@
-# Domains blocked in NO per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 888casino.com
 8kun.top
-abpr2.railfan.net
 adultfriendfinder.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 betfair.com
+blackhat.be
 bogus.d2a8n1.rootcanary.net
 btggaming.com
 casino.com
@@ -47,7 +47,6 @@ njal.la
 noblogs.org
 ntc.party
 onlinegambling.com
-panties.com
 partypoker.com
 pingomatic.com
 poker.com

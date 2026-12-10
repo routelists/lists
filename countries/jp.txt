@@ -1,4 +1,4 @@
-# Domains blocked in JP per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JP per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
@@ -16,6 +16,7 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
+m-society.go.th
 megaproxy.com
 mnr.gov.cn
 mod.go.th

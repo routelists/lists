@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -33,7 +33,6 @@ almaaref.org
 almanar.com.lb
 almasirah.net
 almayadeen.net
-almeshkat.net
 almotamar.net
 alqassam.ps
 alqst.org
@@ -60,7 +59,6 @@ ar.vpnmentor.com
 ara.privateinternetaccess.com
 arabi21.com
 arabianbetting.com
-arabicbible.com
 arabicpost.net
 arabseed.me
 arabseed.tv
@@ -117,7 +115,6 @@ drugsdata.org
 drugsense.org
 ehealthsa.com
 epilepsyinarabic.com
-esimsar.com
 esohr.org
 evemodels.com
 excite.com
@@ -165,7 +162,6 @@ ikhwanwiki.com
 im0-tub-com.yandex.net
 imo.im
 inetprivacy.com
-instaview.me
 ipredator.se
 ipvanish.com
 irinn.ir
@@ -180,7 +176,6 @@ israel.com
 ivpn.net
 jackpotcitycasino1.com
 jazannews.org
-jensaneya.org
 jihadwatch.org
 joinclubhouse.com
 justicewomen.com
@@ -195,6 +190,7 @@ lahjnews.net
 lavaplace.com
 lesbiansubmission.com
 lgbt.foundation
+lgbtarabic.com
 lgbtqnation.com
 libgen.is
 libgen.rs
@@ -305,7 +301,6 @@ telegra.ph
 thawra.sy
 the-good-way.com
 thegailygrind.com
-thegrace.com
 thekoran.com
 thelenspost.com
 thepiratebay.org

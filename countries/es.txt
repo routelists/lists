@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -8,6 +8,7 @@ aldeabellavista.com
 alldebrid.es
 allgamersin.com
 amp.cloudflare.com
+api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
 banthis.tv
@@ -31,6 +32,7 @@ eztv.re
 feedtheminds.org
 fonts.popt.in
 forum.mhut.org
+forums.ubports.com
 freecourse.io
 freespeechdebate.com
 goalsport.info
@@ -38,6 +40,7 @@ gulagcleaner.com
 heltec.org
 homeassistant.verlax.es
 iecubo.eu
+ifdb.org
 im0-tub-com.yandex.net
 images.wikidexcdn.net
 inetprivacy.com
@@ -88,6 +91,8 @@ rargb.to
 redstreamsport.online
 referendum.pau.fm
 remarkt.es
+repo.ubports.com
+repo2.ubports.com
 revistacloud.com
 ria.ru
 rifty.lol
@@ -96,6 +101,7 @@ rss.2lopez.es
 rt.com
 sansat.net
 savefrom.net
+search-net.eu
 secfirst.org
 selvatik.es
 shia.org
@@ -106,17 +112,17 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 tabmega.com
+tamago2000.com
 threedots.tech
 tinygs.com
-todocvcd.co
 todocvcd.com
 trasteando.org
 tsunamidemocratic.cat
 tsunamidemocratic.github.io
+ubports.com
 ubuntuhandbook.org
 video-edge-234aaa.mad02.abs.hls.ttvnw.net
 wimeo.com
-wluml.org
 wow-cms.com
 x1337x.eu
 xxx.lanl.gov

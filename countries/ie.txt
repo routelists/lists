@@ -1,24 +1,20 @@
-# Domains blocked in IE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 888casino.com
-abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 casinotropez.com
 cdns.grindr.com
-deepseek.ai
-dit.whatsapp.net
 doh-fi.blahdns.com
-douyin.com
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
+jsf.mil
 justicewomen.com
 knapsackforhope.org
-lens.google.com
 libgen.is
 libgen.lc
 limetorrents.pro
@@ -32,12 +28,10 @@ planetromeo.com
 presearch.org
 qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
 socom.mil
 surfeasy.com
 t.co
 wluml.org
-xinhuanet.com
 xxx.lanl.gov
 yandexwebcache.net

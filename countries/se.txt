@@ -1,4 +1,5 @@
-# Domains blocked in SE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SE per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+888casino.com
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
@@ -7,6 +8,7 @@ bcc.chat
 bogus.d2a8n1.rootcanary.net
 casinotropez.com
 ddosecrets.com
+deepseek.ai
 dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
@@ -33,7 +35,6 @@ ntc.party
 pingomatic.com
 premaritalsex.info
 presearch.org
-qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org

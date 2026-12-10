@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1bet.com
 abpr2.railfan.net
 amp.cloudflare.com
@@ -11,6 +11,7 @@ betworld1.com
 betworld3.com
 betworld7.com
 bogus.d2a8n1.rootcanary.net
+cis.minsk.by
 cultdeadcow.com
 darknet.org.uk
 ddosecrets.com

@@ -1,0 +1,2 @@
+# Domains blocked in MT per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+ntc.party

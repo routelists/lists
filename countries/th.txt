@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -135,7 +135,6 @@ thepiratebay.org
 tot.co.th
 truemoveh.truecorp.co.th
 tt-torrent.com
-tumblr.com
 ubisoft.com
 ultrasurf.us
 vanguardnewsnetwork.com

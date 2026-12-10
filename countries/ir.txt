@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -135,6 +135,7 @@ beeg.com
 beer.com
 beerinfo.com
 beers.com
+belgarn.com
 bellebound.com
 betfair.com
 betternet.co
@@ -184,7 +185,6 @@ cafeneveshteh.com
 camsoda.com
 cannaweed.com
 cappuccinomag.com
-carafem.org
 casino.com
 casinotropez.com
 catbox.moe
@@ -286,6 +286,7 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
 efe.com
+eff.org
 eharmony.com
 ehda.sbmu.ac.ir
 element.io
@@ -379,6 +380,7 @@ giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
+glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -407,7 +409,6 @@ happiex.com
 hardsextube.com
 hasatoday.com
 heineken.com
-helvetas.ch
 hemid.com
 hengaw.net
 herdict.org
@@ -433,6 +434,7 @@ howtogrowmarijuana.com
 hra-news.org
 hraicp.org
 hrc.org
+hrea.org
 hro-kurd.net
 hrw.org
 http-tunnel.com
@@ -675,7 +677,6 @@ msmagazine.com
 mubi.com
 muhammadanism.com
 mullvad.net
-multiproxy.org
 music.youtube.com
 musicema.com
 musixmatch.com
@@ -784,7 +785,6 @@ pps.whatsapp.net
 premaritalsex.info
 presearch.org
 pri.org
-pridesource.com
 prism-break.org
 private.canadianshield.cira.ca
 privateinternetaccess.com
@@ -793,7 +793,6 @@ protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
-proxytools.sourceforge.net
 psiphon.ca
 pubg.com
 publico.pt
@@ -852,7 +851,6 @@ safelove.ir
 safervpn.com
 sahamnews.net
 salam.ir
-salamaneh.com
 samaa.org
 samesexmarriage.ca
 sazegara.net
@@ -927,6 +925,7 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
+st1.zoom.us
 startmail.com
 startpage.com
 static.cdninstagram.com
@@ -963,7 +962,6 @@ telegram.org
 telegraph.co.uk
 test-ipv6.com
 textra.me
-tf1info.fr
 tgp.babesnetwork.com
 theepochtimes.com
 thegailygrind.com
@@ -1030,13 +1028,13 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
+uscg.mil
 ushareit.com
 ushmm.org
 vaislamah.com
 vanguardnewsnetwork.com
 venus.com
 veoh.com
-veracrypt.fr
 vibe.com
 viber.com
 vice.com

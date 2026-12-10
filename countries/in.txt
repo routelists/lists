@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -16,10 +16,8 @@ aliexpress.com
 alipay.com
 americansforkashmir.org
 amp.cloudflare.com
-amunra1.one
 animeflix.live
 anonymouse.org
-api.protonvpn.ch
 appairbrush.com
 apusapps.com
 arynews.tv
@@ -36,11 +34,13 @@ betway.com
 beyondexgay.com
 bigo.tv
 bigwinner.in
+binance.com
 bitfinex.com
 bogus.d2a8n1.rootcanary.net
 bollyextreme.com
 bolnews.com
 briarproject.org
+buydomains.com
 buzzheavier.com
 camcard.com
 camscanner.com
@@ -86,7 +86,6 @@ gayscape.com
 geo.tv
 gnnhd.tv
 go-text.me
-gos.mechanist.co
 gotgayporn.com
 hdmaza.pk
 helo-app.com
@@ -151,7 +150,6 @@ mstdn.jp
 muskurahat.com
 ncdc.gov.in
 newgrounds.com
-news.sina.com.cn
 nifty.org
 njal.la
 noblogs.org
@@ -186,6 +184,8 @@ referendum2020.org
 replaymatches.net
 rj10.org
 rlpindia.org
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 sadapind.org
 samaa.tv

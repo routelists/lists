@@ -1,7 +1,9 @@
-# Domains blocked in SG per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+1xsinga.com
 22bets.me
 77betsg.com
 888casino.com
+af.mil
 amp.cloudflare.com
 ashleymadison.com
 asiasentinel.com
@@ -14,10 +16,13 @@ betfred.com
 betvictor.com
 beyondexgay.com
 casino.com
+centcom.mil
 chick.com
 chinaembassy.org.sg
 cis.minsk.by
+darpa.mil
 ddosecrets.com
+dia.mil
 dit.whatsapp.net
 doh-fi.blahdns.com
 drugs-forum.com
@@ -30,11 +35,13 @@ feedtheminds.org
 forum.grasscity.com
 forum.mhut.org
 freespeechdebate.com
+globalpolicy.org
 goldenpalace.com
 ifj.org
 im0-tub-com.yandex.net
 islaminstitut.de
 josesho.com
+jsf.mil
 justicewomen.com
 katcr.co
 ladbrokes.com
@@ -52,10 +59,12 @@ mp3.com
 muslimmatrimonial.com
 noblogs.org
 ntc.party
+pacom.mil
 paddypower.com
 partypoker.com
 penthouse.com
 peoplesvoicesg.com
+pingomatic.com
 playboy.com
 pof.com
 pokerstars.com
@@ -63,6 +72,7 @@ pornhub.com
 premaritalsex.info
 presearch.org
 qhnews.com
+quantico.marines.mil
 relxsg.com
 rollitup.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -72,18 +82,23 @@ secfirst.org
 sexandu.ca
 sgvape9.com
 shia.org
+shout.sg
 shroomery.org
 socom.mil
 solarmovie.ph
+southcom.mil
 spinpalace.com
 sportingbet.com
 sportsbet.com.au
 sportsinteraction.com
+stratcom.mil
 surfeasy.com
 the-cloak.com
 thecoverage.my
 transitioning.org
 unibet.com
+usafa.af.mil
+uscg.mil
 venus.com
 williamhill.com
 wluml.org
@@ -93,5 +108,7 @@ xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 yes8sg.com
+ymca.int
 youporn.com
+zanzu.nl
 zooqle.com

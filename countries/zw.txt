@@ -1,4 +1,4 @@
-# Domains blocked in ZW per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZW per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 10ngah.com
 amp.cloudflare.com
 bcc.chat
@@ -9,7 +9,6 @@ climatechange.org.zw
 deafzimbabwetrust.org
 doh-fi.blahdns.com
 excite.com
-feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 harare24.com

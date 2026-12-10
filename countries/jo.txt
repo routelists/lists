@@ -1,15 +1,19 @@
-# Domains blocked in JO per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+absinth.com
 akhbarek.com
 al-akhbar.com
 alhudood.net
+alkhanadeq.com
 almadenahnews.com
 almejharnews.com
 alshoub.tv
 amman1.net
 amp.cloudflare.com
+api.protonvpn.ch
 arabi21.com
 bcc.chat
 bravoporn.com
+censorship.no
 clubhouse.com
 clubhouse.pubnub.com
 clubhouseapi.com
@@ -24,6 +28,7 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 getspiritz.com
+gotgayporn.com
 hizb-ut-tahrir.org
 hotspotshield.com
 ikhwanonline.com
@@ -43,6 +48,7 @@ lf16-tiktok-common.ttwstatic.com
 lf16-tiktok-web.neutral.ttwstatic.com
 lf16-tiktok-web.ttwstatic.com
 lf16-web.tiktokcdn.com
+lgbtarabic.com
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
@@ -57,6 +63,7 @@ mnr.gov.cn
 mon-va.byteoversea.com
 mp3.com
 mssdk-va.tiktok.com
+mykalimag.com
 noblogs.org
 noonpost.com
 nordvpn.com
@@ -82,6 +89,7 @@ sf16-secsdk.ttwstatic.com
 sf16-short-va.bytedapm.com
 sf77-ies-music-sg.tiktokcdn.com
 shaabnews.net
+shehabnews.com
 shia.org
 shoofenews.com
 socom.mil

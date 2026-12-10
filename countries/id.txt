@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -86,6 +86,7 @@ cokro.tv
 com.cy
 coquette.com
 corona.jogjaprov.go.id
+covid19.go.id
 crito.jw.lt
 cultoferotica.com
 cyberthreat.id

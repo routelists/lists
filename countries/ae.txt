@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -73,7 +73,6 @@ dawnmena.org
 detainedindubai.org
 doh-fi.blahdns.com
 elbadil.info
-emasc-uae.com
 emiratesleaks.com
 emirati-affairs.com
 emiratiaffairs.com
@@ -116,7 +115,6 @@ islameyat.com
 islamic-relief.com
 islamic-relief.org
 islaminstitut.de
-islamion.com
 ivpn.net
 joinclubhouse.com
 justicewomen.com
@@ -140,7 +138,6 @@ mousematrix.com
 movizland.online
 mullvad.net
 multiproxy.org
-mykalimag.com
 nasser-yamani.com
 noblogs.org
 noonpost.net

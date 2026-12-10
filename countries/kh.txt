@@ -1,15 +1,11 @@
-# Domains blocked in KH per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 abs.twimg.com
 amp.cloudflare.com
 ananzi.co.za
 banthis.tv
 cambodiadaily.com
-cambodiareview2021.wordpress.com
 camnews.org
-carafem.org
-comfrel.org
-creativecommons.org
 cyncambodia.org
 ddosecrets.com
 deepseek.ai
@@ -21,29 +17,18 @@ dtn7.com
 edge-mqtt.facebook.com
 engenderhealth.org
 english.cambodiadaily.com
-equal-eyes.org
 external.xx.fbcdn.net
-feminist.org
 freemuse.org
-freespeechdebate.com
-fundtexaschoice.org
-getlantern.org
-getoutline.org
 glsen.org
 hide.me
-hola.org
-humanrightsinasean.info
 icrw.org
 instagram.fsaw1-13.fna.fbcdn.net
-instinctmagazine.com
 isscr.org
-janesdueprocess.org
 justassociates.org
 justicewomen.com
 kamnotra.io
 khmernote.com
 kick.com
-lalgbtcenter.org
 lantern.io
 lookaside.facebook.com
 mailinator.com
@@ -52,6 +37,7 @@ mariestopes.org.uk
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
 messenger.com
+metacrawler.com
 mormon.org
 mothernaturecambodia.org
 msichoices.org
@@ -103,7 +89,5 @@ vodhotnews.com
 vodkhmer.news
 vpngate.net
 web.facebook.com
-wluml.org
-x.com
 xxx.lanl.gov
 zenvpn.net

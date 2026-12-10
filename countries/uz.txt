@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -33,7 +33,6 @@ cloudflare-ech.com
 coinex.com
 currenttime.tv
 cyberghostvpn.com
-ddosecrets.com
 dns.google
 doh-fi.blahdns.com
 douyin.com
@@ -123,8 +122,6 @@ quran.com
 radiosvoboda.org
 rferl.org
 riverbelle.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 ru.krymr.com
 rus.azathabar.com

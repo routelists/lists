@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1tv.ru
 2fastsurfer.com
 444.hu
@@ -9,7 +9,6 @@
 aa.com.tr
 aadr.network
 abc.go.com
-abcunderwear.com
 abpr2.railfan.net
 absinth.com
 absolut.com
@@ -18,7 +17,6 @@ adalaheg.org
 addons.opera.com
 afalebanon.org
 afteegypt.org
-ahewar.org
 ahram.org.eg
 akhbarak.net
 akhbaralaalam.net
@@ -26,7 +24,6 @@ akhbaralsabah.com
 akhbarturkiya.com
 al-ahaly.com
 al-gornal.com
-al-jamaa.org
 al-maqal.com
 al-sharq.com
 al-watan.com
@@ -34,7 +31,6 @@ alaan.org
 alahraam.com
 alahrambeverages.com
 alalam.ir
-alalamtv.net
 alarab.co.uk
 alarab.qa
 alaraby.co.uk
@@ -48,12 +44,8 @@ alkessa.com
 allunblocked.com
 almanassa.com
 almarjie-paris.com
-almasirah.net
-almayadeen.net
 almesryoon.com
-almodon.com
 almogaz.com
-alquds.co.uk
 alscene.com
 alshaab.com
 altagamoa.org
@@ -80,6 +72,7 @@ arab48.com
 arabi21.com
 arabic.musawah.org
 arabiclgbt.blogspot.com
+arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
@@ -90,7 +83,6 @@ arij.net
 ask.com
 asrararabiya.com
 assabeel.net
-aswatmag.com
 aswatmasriya.com
 atozproxy.com
 auduboninternational.org
@@ -114,6 +106,7 @@ blogeasy.com
 blogmarks.net
 blogsome.com
 bo7a.blogsome.com
+bogus.d2a8n1.rootcanary.net
 buddhanet.net
 budweiser.com
 cairoportal.com
@@ -136,7 +129,6 @@ connectivitycheck.android.com
 connectivitycheck.gstatic.com
 coptic-cairo.com
 coptic-history.org
-coptic.net
 copticedu.org
 copts-united.com
 coquette.com
@@ -168,6 +160,7 @@ e3lam.org
 ebaumsworld.com
 ec-rf.org
 ecequality.org
+ecpps.org
 ecwronline.org
 egface.com
 egy.best
@@ -223,7 +216,6 @@ freevpn.us
 freewebspace.com
 freshpair.com
 fri-gate.org
-fsb.ru
 ftchinese.com
 fteproxy.org
 fuckingfreemovies.com
@@ -256,7 +248,6 @@ gulf-times.com
 gwady.net
 hackforums.net
 hackhull.com
-hacktivismo.com
 hanes.com
 harmees.com
 hayaparty.org
@@ -295,7 +286,6 @@ idea.int
 idsoftware.com
 iea.org
 ifj.org
-ihr.org
 iico.org
 ikhwan.net
 ikhwanpress.com
@@ -394,7 +384,6 @@ miniprox.com
 misrdigital.blogspirit.com
 misrlinks.com
 mizzima.com
-mnr.gov.cn
 moderndrunkardmagazine.com
 moheet.com
 mom-rsf.org
@@ -435,6 +424,7 @@ online-dating.org
 online-translator.com
 onlybingo.com
 oovoo.com
+opec.org
 openarab.net
 openpgp.org
 openvpn.net
@@ -585,7 +575,6 @@ thepiratebay.org
 theregister.co.uk
 tialsoft.com
 tigervpn.com
-tmz.com
 tobacco.org
 toktokmag.com
 topdrawers.com
@@ -617,7 +606,6 @@ unblockdomain.com
 unblockstreaming.com
 unep.org
 unlockme.co.uk
-upci.org
 uproxy.org
 usafa.af.mil
 uscg.mil
@@ -667,7 +655,6 @@ ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com
-zeit.de
 zello.com
 zendproxy.com
 zenmate.com

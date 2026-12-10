@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -48,7 +48,6 @@ carrefouriraq.com
 cdns.grindr.com
 dakakenna.com
 dardarkom.tv
-ddosecrets.com
 disqus.com
 doh-fi.blahdns.com
 ebaumsworld.com
@@ -61,7 +60,6 @@ forum.mhut.org
 freespeechdebate.com
 friendfinder.com
 fuckingfreemovies.com
-fustany.com
 gayegypt.com
 gayscape.com
 gaystarnews.com
@@ -85,11 +83,9 @@ iraq-businessnews.com
 iraqbet.com
 iraqueer.org
 islamicity.com
-islamion.com
 justicewomen.com
 katcr.to
 kerkukvakfi.com
-khilafah.net
 kickasstorrents.to
 knapsackforhope.org
 lens.google.com
@@ -129,7 +125,6 @@ nuijiraq.org
 okcupid.com
 onlyfans.com
 ooni.torproject.org
-opennet.net
 out.com
 ow.ly
 owfi.info

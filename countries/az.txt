@@ -1,4 +1,4 @@
-# Domains blocked in AZ per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
@@ -8,6 +8,7 @@ azadliq.info
 azadliq.org
 azerbaycanrealligi.com
 azerbaycansaati.tv
+baku365.com
 banthis.tv
 bcc.chat
 betternet.co

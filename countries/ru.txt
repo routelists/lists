@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -63,6 +63,7 @@ antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
 aport.ru
+app.developer.here.com
 app.wire.com
 app.zcatt.net
 archive.is
@@ -72,7 +73,6 @@ arte.tv
 article19.org
 artsy.net
 atr.ua
-autoevolution.com
 avesta.tj
 avtonom.org
 avtozak.info
@@ -99,6 +99,7 @@ bccdc.ca
 beeg.com
 beer.com
 beers.com
+beintheknow.org
 bellingcat.com
 belsat.eu
 belsat.pl
@@ -117,6 +118,7 @@ bitmask.net
 bitnet.ru
 bittorrent.com
 blackberry.com
+blackjackinfo.com
 blackseanews.net
 blackseango.org
 blackseatv.com
@@ -138,6 +140,7 @@ btselem.org
 bumble.com
 cactusvpn.com
 cameleo.xyz
+canna.to
 cannaweed.com
 carnegie.ru
 carnegieendowment.org
@@ -175,7 +178,9 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
+copticchurch.net
 coquette.com
+covidtracking.com
 cpj.org
 crimea-news.info
 cryptpad.fr
@@ -190,6 +195,7 @@ d2dj0qptshsals.cloudfront.net
 dailyhotnews.ru
 dailymail.co.uk
 dailymotion.com
+darknet.org.uk
 darpa.mil
 day.kyiv.ua
 daymohk.org
@@ -215,7 +221,6 @@ digitalocean.com
 diken.com.tr
 disabilityrightsfund.org
 discord.com
-dissernet.org
 dit.whatsapp.net
 dn42.dev
 dns.adguard.com
@@ -249,6 +254,7 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
+eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -317,7 +323,6 @@ freecity.lv
 freedomhouse.org
 freemedia.io
 freespeech.org
-freespeechcoalition.com
 freespeechdebate.com
 freevpnplanet.com
 freiheit.org
@@ -336,6 +341,7 @@ gazeta.ua
 genderdysphoria.fyi
 genderit.org
 genderpraatjes.nl
+genymotion.com
 geo.orthodoxy.ru
 getdrupe.com
 getlantern.org
@@ -410,6 +416,7 @@ i.gr-assets.com
 i.instagram.com
 i.ytimg.com
 i2pd.website
+iaffe.org
 iarf.net
 iaru.org
 ichkeria.info
@@ -432,6 +439,7 @@ independent.com.mt
 independent.ie
 ineedana.com
 inetprivacy.com
+infidels.org
 inforeactor.ru
 information.dk
 informator.ua
@@ -456,8 +464,8 @@ itopvpn.com
 itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
+jainworld.com
 jami.net
-jhr.ca
 journlab.online
 jsf.mil
 judaism.com
@@ -486,6 +494,7 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
+kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -502,6 +511,7 @@ lantern.io
 lastampa.it
 latimes.com
 lb.ua
+lbry.com
 lemonde.fr
 lentachel.ru
 leonidvolkov.ru
@@ -535,6 +545,7 @@ linkedin.com
 linktr.ee
 livemy.info
 liveuamap.com
+localmonero.co
 locals.com
 lokinet.org
 lookaside.facebook.com
@@ -620,6 +631,7 @@ nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
+nemtudo.me
 netaddress.com
 networksolutions.com
 nevnov.ru
@@ -642,6 +654,7 @@ nnovpost.ru
 noblogs.org
 nomer-org.website
 nordvpn.com
+northeurope.cloudapp.azure.com
 nos.nl
 notvpn.io
 nova24.si
@@ -673,7 +686,6 @@ omsk.com
 omvesti.ru
 onlinegambling.com
 ooni.torproject.org
-oovoo.com
 open.substack.com
 openglobalrights.org
 openmedia.io
@@ -775,6 +787,7 @@ rapidgator.net
 rargb.to
 rdo.rs
 re-russia.net
+rebellion.global
 redkollegia.org
 redshieldvpn.com
 reforum.io
@@ -1036,6 +1049,7 @@ weareukraine.info
 web.facebook.com
 wedo.org
 weedmaps.com
+westus.cloudapp.azure.com
 wfrtds.org
 whatsapp.com
 wickr.com
@@ -1043,6 +1057,7 @@ wikianime.club
 witness.org
 wluml.org
 womanadvice.ru
+womenfirstdigital.org
 womeninblack.org
 womenonwaves.org
 womenonweb.org
@@ -1077,6 +1092,7 @@ youtu.be
 youtube.com
 yt3.ggpht.com
 yt4.ggpht.com
+yubo.live
 yummyanime.org
 zagony.ru
 zaprava.ru

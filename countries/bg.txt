@@ -1,16 +1,14 @@
-# Domains blocked in BG per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bbm.com
 bcc.chat
-bel.sputnik.by
 bogus.d2a8n1.rootcanary.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-frontlineaids.org
 fsb.ru
 guardster.com
 http-tunnel.com
@@ -45,7 +43,6 @@ spinpalace.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com
-transwhiz.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

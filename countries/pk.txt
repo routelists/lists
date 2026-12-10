@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-09..2026-12-09 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 8kun.top
@@ -73,7 +73,6 @@ deviantart.com
 dikhawa.pk
 doh-fi.blahdns.com
 drugsense.org
-dw.com
 dzen.ru
 ebaumsworld.com
 egoods.pk
@@ -81,7 +80,6 @@ embassies.mofa.gov.sa
 equal-eyes.org
 excite.com
 expressvpn.com
-eyenewsnetwork.com
 eztv.ag
 factfocus.com
 faithfreedom.org
@@ -148,6 +146,7 @@ knapsackforhope.org
 kproxy.com
 kraken.com
 lesbiansubmission.com
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -198,7 +197,6 @@ pridesource.com
 privatevpn.com
 proton.me
 protonvpn.com
-proxify.co.uk
 proxify.de
 proxyboost.net
 pticandidates.com
@@ -206,7 +204,6 @@ publictv.in
 purevpn.com
 pyo.org.pk
 qadiani.org
-queerty.com
 raftar.com
 rangonoor.com
 recircle.life
@@ -261,6 +258,7 @@ truecaller.com
 tumblr.com
 tunnelbear.com
 turbobit.net
+turbohide.com
 tvmnews.mt
 tx.me
 uksresearch.com
@@ -289,4 +287,3 @@ youngsindhiadults.org
 youporn.com
 zeenews.india.com
 ziaurrehman.media
-zombietime.com
