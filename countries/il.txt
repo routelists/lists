@@ -1,4 +1,4 @@
-# Domains blocked in IL per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IL per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 aljazeera.com
 aljazeera.net
 alqassam.ps

@@ -1,4 +1,4 @@
-# Domains blocked in NL per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 888casino.com
@@ -7,13 +7,10 @@ ad.nl
 afp.com
 amp.cloudflare.com
 archive.is
-archive.ph
 banthis.tv
 bcc.chat
-caucasustimes.com
 community.odido.nl
 community.vodafoneziggo.nl
-crimea-news.info
 ddosecrets.com
 doh-fi.blahdns.com
 doh.dns.sb
@@ -21,7 +18,6 @@ excite.com
 eztv.re
 feedtheminds.org
 forum.mhut.org
-forum.torproject.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 imrussia.org
@@ -32,6 +28,7 @@ khilafah.net
 kickasstorrents.to
 knapsackforhope.org
 lens.google.com
+liberal.ru
 liberation.fr
 libgen.is
 libgen.lc
@@ -48,7 +45,6 @@ mp3.com
 nation-news.ru
 noblogs.org
 ntc.party
-partypoker.com
 premaritalsex.info
 presearch.org
 qhnews.com

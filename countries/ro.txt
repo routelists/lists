@@ -1,6 +1,4 @@
-# Domains blocked in RO per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
-888casino.com
-adultfriendfinder.com
+# Domains blocked in RO per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 alqassam.ps
 amp.cloudflare.com
 ask.com
@@ -17,14 +15,14 @@ forum.mhut.org
 freespeechdebate.com
 goldenpalace.com
 goldenrivieracasino.com
-hizb-ut-tahrir.org
 hotspotshield.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
 justicewomen.com
-kiwifarms.net
 knapsackforhope.org
+lgbtvacationplanners.com
+lh3.googleusercontent.com
 libgen.is
 libgen.rs
 libgen.st
@@ -38,7 +36,6 @@ mp3.com
 noblogs.org
 ntc.party
 partypoker.com
-pingomatic.com
 premaritalsex.info
 presearch.org
 ria.ru
@@ -57,10 +54,8 @@ spinpalace.com
 sportsinteraction.com
 sputniknews.com
 surfeasy.com
-t.co
 teenhealthfx.com
 thepiratebay.org
-tinyurl.com
 tvc.ru
 use-application-dns.net
 wluml.org

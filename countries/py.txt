@@ -1,20 +1,31 @@
-# Domains blocked in PY per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PY per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bahai.org.py
+bcc.chat
 doh-fi.blahdns.com
+elparlante.com.py
 enlateclapy.com
+excite.com
+feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gaytoday.com
-justicewomen.com
+im0-tub-com.yandex.net
 libgen.is
 libgen.rs
 libgen.st
+lingo.com
+martinalmada.org
+megaproxy.com
 mp3.com
 noblogs.org
-ntc.party
+presearch.org
+rki.de
 sanlonewspy.com
+secfirst.org
 shia.org
 socom.mil
 spinpalace.com
+surfeasy.com
+xxx.lanl.gov
 yandexwebcache.net

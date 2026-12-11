@@ -1,7 +1,6 @@
-# Domains blocked in TZ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
-888casino.com
 8kun.top
 abs.twimg.com
 acwf.or.tz
@@ -10,7 +9,6 @@ advocate.com
 advocatesforyouth.org
 afterellen.com
 aljazeera.com
-alt.com
 amp.cloudflare.com
 api.protonvpn.ch
 bcc.chat
@@ -18,11 +16,9 @@ beeg.com
 betternet.co
 blog.counter-strike.net
 bogus.d2a8n1.rootcanary.net
-bongacams.com
 bravoporn.com
+briarproject.org
 bridges.torproject.org
-bumble.com
-cannaweed.com
 casino.com
 change.org
 clubhouse.com
@@ -36,17 +32,14 @@ doh-fi.blahdns.com
 dweb.link
 easypdfcombine.com
 ebaumsworld.com
-eharmony.com
 excite.com
 f-list.net
 familyequality.org
 fark.com
 feedtheminds.org
-feeld.co
 fordfoundation.org
 forum.mhut.org
 freespeechdebate.com
-friendfinder.com
 galsporttz.com
 glaad.org
 globalfundforwomen.org
@@ -54,14 +47,11 @@ glsen.org
 gotgayporn.com
 grindr.com
 guildwars.com
-hinge.co
 hola.org
 hornet.com
-hotgaylist.com
 hotspotshield.com
 hrc.org
 humandignitytrust.org
-hustler.com
 idsoftware.com
 ilga-europe.org
 ilga.org

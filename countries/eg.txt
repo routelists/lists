@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1tv.ru
 2fastsurfer.com
 444.hu
@@ -89,7 +89,6 @@ auduboninternational.org
 bahai-egypt.org
 baheyya.blogspot.com
 balkans.aljazeera.net
-barnesandnoble.com
 bcc.chat
 beer.com
 bel-ahmar.net
@@ -100,13 +99,11 @@ bglad.com
 bicommunitynews.co.uk
 bitcomet.com
 biz.ly
-blackhat.be
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
 blogsome.com
 bo7a.blogsome.com
-bogus.d2a8n1.rootcanary.net
 buddhanet.net
 budweiser.com
 cairoportal.com
@@ -126,7 +123,6 @@ collegehumor.com
 com.cy
 connect.rom.miui.com
 connectivitycheck.android.com
-connectivitycheck.gstatic.com
 coptic-cairo.com
 coptic-history.org
 copticedu.org
@@ -135,7 +131,6 @@ coquette.com
 coverme.ws
 culturewheel.com
 cwgl.rutgers.edu
-cyber-pirates.org
 cyberdust.com
 cyberghostvpn.com
 dailymail.co.uk
@@ -155,7 +150,6 @@ dontfilter.us
 dotmsr.com
 droidvpn.com
 drudgereport.com
-drugsense.org
 e3lam.org
 ebaumsworld.com
 ec-rf.org
@@ -164,7 +158,6 @@ ecpps.org
 ecwronline.org
 egface.com
 egy.best
-egyptair.com
 egyptmusic.org
 egyptoil-gas.com
 egyptrev.net
@@ -195,7 +188,6 @@ expressvpn.com
 f-secure.com
 fark.com
 fastusaproxy.com
-feedtheminds.org
 fj-p.com
 fjponline.com
 formercatholic.com
@@ -207,7 +199,6 @@ freedominfo.org
 freeexpression.org
 freehomepage.com
 freenom.link
-freeproxy.ru
 freeproxylists.net
 freeservers.com
 freespeechdebate.com
@@ -244,20 +235,17 @@ granma.cu
 greennet.org.uk
 gsrc-mena.org
 guardster.com
-gulf-times.com
 gwady.net
-hackforums.net
-hackhull.com
 hanes.com
 harmees.com
 hayaparty.org
 hebdo.ahram.org.eg
-helem.net
 hide.me
 hidebuzz.us
 hideme.be
 hidemyass.com
 hidenseek.org
+hideoxy.com
 hizb-ut-tahrir.info
 hizb-ut-tahrir.org
 hola.org
@@ -274,6 +262,7 @@ hsje.org
 http-tunnel.com
 huffpost.com
 humanrightsfirst.org
+humum.net
 i2p2.de
 iaf.org.il
 iaffe.org
@@ -283,8 +272,8 @@ iconnecthere.com
 icrw.org
 ida2at.com
 idea.int
-idsoftware.com
 iea.org
+ifge.org
 ifj.org
 iico.org
 ikhwan.net
@@ -328,6 +317,7 @@ knapsackforhope.org
 koorabia.com
 korabia.com
 kremlin.ru
+kwirmedia.com
 laborrightsnow.org
 lambdalegal.org
 lasenza.com
@@ -353,7 +343,6 @@ limetorrents.pro
 lingo.com
 linkmetube.com
 linphone.org
-linuxquestions.org
 listproxysites.com
 luckynugget.com
 lycos.com
@@ -364,6 +353,7 @@ magicjack.com
 mail2web.com
 mailinator.com
 mainichi.co.jp
+majal.org
 mariestopes.org.uk
 marsadpress.net
 masr11.com
@@ -393,6 +383,7 @@ mousematrix.com
 movizland.online
 mp3.com
 msftconnecttest.com
+mubasher.aljazeera.net
 muhammadanism.com
 mykalimag.com
 na.lisaanmasry.com
@@ -406,6 +397,7 @@ networkcheck.kde.org
 newipnow.com
 newnownext.com
 nilesports.com
+nmcheck.gnome.org
 nmrc.org
 no-ip.com
 noblogs.org
@@ -429,7 +421,6 @@ openarab.net
 openpgp.org
 openvpn.net
 opera.com
-opportunity.org
 originalelf.com
 orthodoxconvert.info
 osce.org
@@ -446,8 +437,6 @@ people.com.cn
 perfect-privacy.com
 peta.xxx
 photobucket.com
-phrack.org
-ping.archlinux.org
 piratpartiet.se
 pof.com
 poker.com
@@ -462,6 +451,7 @@ privaterra.org
 propaganda-eg.com
 protest.net
 proton.me
+protonvpn.com
 proxify.co.uk
 proximize.me
 proxy-anywhere.com
@@ -532,6 +522,7 @@ silence.im
 sina.com.cn
 site2unblock.com
 siyassa.org.eg
+skype.com
 slideshare.net
 slotland.com
 slsknet.org
@@ -539,7 +530,6 @@ smotrim.ru
 socom.mil
 soutalmasreyeen.org
 southcom.mil
-speeddater.co.uk
 speedify.com
 spinpalace.com
 sportingbet.com
@@ -564,7 +554,6 @@ tasbeha.org
 teenhealthfx.com
 teensource.org
 templeinstitute.org
-thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
 thegooddrugsguide.com
@@ -575,6 +564,7 @@ thepiratebay.org
 theregister.co.uk
 tialsoft.com
 tigervpn.com
+tmz.com
 tobacco.org
 toktokmag.com
 topdrawers.com

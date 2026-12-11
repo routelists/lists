@@ -1,8 +1,6 @@
-# Domains blocked in IS per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IS per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-bcc.chat
 doh-fi.blahdns.com
-excite.com
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -11,9 +9,3 @@ libgen.is
 libgen.rs
 libgen.st
 noblogs.org
-presearch.org
-secfirst.org
-shia.org
-surfeasy.com
-xxx.lanl.gov
-yandexwebcache.net

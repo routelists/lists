@@ -1,9 +1,11 @@
-# Domains blocked in AZ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
+abzas.org
 amp.cloudflare.com
 api.protonvpn.ch
+arqument.az
 azadliq.info
 azadliq.org
 azerbaycanrealligi.com
@@ -34,6 +36,7 @@ forum.mhut.org
 freespeechdebate.com
 gununsesi.org
 hefteaz.info
+hide.me
 hidemyass.com
 humanrightsclub.net
 im0-tub-com.yandex.net
@@ -55,22 +58,29 @@ mp3.com
 mtv.re
 mullvad.net
 noblogs.org
+nordvpn.com
 ntc.party
+oc-media.org
 premaritalsex.info
 presearch.org
 private.canadianshield.cira.ca
 privateinternetaccess.com
+privatevpn.com
 protonvpn.com
 ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+safervpn.com
 secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
 sputnik.az
+sputniknews.com
+strongvpn.com
 surfeasy.com
+surfshark.com
 telegra.ph
 thunder.free-signal.com
 ultravpn.com

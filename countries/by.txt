@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -121,7 +121,6 @@ torrentbus.com
 torturesbelarus2020.org
 tsepkalo.com
 tsikhanouskaya.org
-tvrain.ru
 udf.name
 virtualbrest.by
 vitebskspring.org

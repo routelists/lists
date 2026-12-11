@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 8kun.top
@@ -16,6 +16,7 @@ aljazeera.com
 allthefallen.moe
 alt.com
 amp.cloudflare.com
+anonymizer.nntime.com
 anonymouse.org
 anonymouse.ws
 api.protonvpn.ch
@@ -73,6 +74,8 @@ deviantart.com
 dikhawa.pk
 doh-fi.blahdns.com
 drugsense.org
+dwelle.eu
+dwturkce.com
 dzen.ru
 ebaumsworld.com
 egoods.pk
@@ -85,7 +88,6 @@ factfocus.com
 faithfreedom.org
 fathuljawwad.com
 feedtheminds.org
-fidh.org
 firstpost.com
 fnpk.org
 foreignpolicy.com
@@ -150,7 +152,6 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 literotica.com
 liveleak.com
@@ -234,7 +235,6 @@ stop-block.com
 strongvpn.com
 surfeasy.com
 t.me
-tajori.pk
 talkyou.me
 tango.me
 teenhealthfx.com
@@ -258,7 +258,6 @@ truecaller.com
 tumblr.com
 tunnelbear.com
 turbobit.net
-turbohide.com
 tvmnews.mt
 tx.me
 uksresearch.com

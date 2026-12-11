@@ -1,7 +1,6 @@
-# Domains blocked in BG per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
-bbm.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
 doh-fi.blahdns.com
@@ -17,6 +16,7 @@ i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
+kcna.kp
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -30,6 +30,7 @@ noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org
+qhnews.com
 ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net

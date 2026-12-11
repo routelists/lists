@@ -1,4 +1,4 @@
-# Domains blocked in PL per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PL per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 188bet.com
 1xbet.com
 888casino.com
@@ -37,7 +37,6 @@ im0-tub-com.yandex.net
 inetprivacy.com
 jackpotcitycasino1.com
 justicewomen.com
-kat.am
 kc.gov.by
 knapsackforhope.org
 lenta.ru
@@ -85,6 +84,7 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sports.bwin.com
+sputnikglobe.com
 surfeasy.com
 szpila.blackblogs.org
 tonybet.com

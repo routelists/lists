@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -33,6 +33,7 @@ almaaref.org
 almanar.com.lb
 almasirah.net
 almayadeen.net
+almeshkat.net
 almotamar.net
 alqassam.ps
 alqst.org
@@ -53,12 +54,16 @@ anonymizer.secuser.com
 anonymouse.org
 ansarallah.net
 ansarh.com
+ansarweb.net
+answering-islam.org
 appzplanet.com
 aqaed.com
+ar.islamway.net
 ar.vpnmentor.com
 ara.privateinternetaccess.com
 arabi21.com
 arabianbetting.com
+arabicbible.com
 arabicpost.net
 arabseed.me
 arabseed.tv
@@ -121,6 +126,7 @@ excite.com
 expressvpn.com
 f-list.net
 fantasiawear.com
+farfeshplus.com
 fj-p.com
 forum.grasscity.com
 forum.mhut.org
@@ -162,6 +168,7 @@ ikhwanwiki.com
 im0-tub-com.yandex.net
 imo.im
 inetprivacy.com
+instaview.me
 ipredator.se
 ipvanish.com
 irinn.ir
@@ -176,6 +183,7 @@ israel.com
 ivpn.net
 jackpotcitycasino1.com
 jazannews.org
+jensaneya.org
 jihadwatch.org
 joinclubhouse.com
 justicewomen.com
@@ -219,6 +227,7 @@ nfdhr.org
 nifty.org
 no-ip.com
 noblogs.org
+nogomistars.com
 noonpost.com
 nordvpn.com
 nsaem.net
@@ -298,9 +307,9 @@ tabnak.ir
 tajdeed.org.uk
 tango.me
 telegra.ph
-thawra.sy
 the-good-way.com
 thegailygrind.com
+thegrace.com
 thekoran.com
 thelenspost.com
 thepiratebay.org
@@ -323,6 +332,8 @@ ultrasurf.us
 viber.com
 vk.com
 vpngate.net
+watan.com
+watanserb.com
 weedmaps.com
 wluml.org
 xhamster.com

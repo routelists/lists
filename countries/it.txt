@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 0dt.net
 0eb.net
 123movies.is
@@ -232,6 +232,7 @@ riverbelle.com
 rlsbb.com
 robinfilm.me
 rojadirecta.xyz
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rt.com
 savefrom.net
@@ -282,7 +283,6 @@ vidics.ch
 watchseries.ag
 watchserieshd.eu
 wizhdsports.com
-wizhdsports.net
 wizhdsports.to
 wluml.org
 womenhelp.org
@@ -295,4 +295,5 @@ yandexwebcache.net
 yify-torrent.org
 yourbittorrent.com
 yts.lt
+yts.mx
 zamuziku.ucoz.com

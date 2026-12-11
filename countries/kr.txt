@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1koreannews.com
 416family.org
 4shared.com
@@ -15,6 +15,7 @@ asiabynight.com
 asiamedia.ucla.edu
 asiansmaster.com
 asianthumbs.org
+asiantribune.com
 bangkokstreetwhores.com
 baykoreans.net
 bcc.chat
@@ -80,6 +81,7 @@ libgen.lc
 lingo.com
 lizardirc.org
 lxnetworks.co.kr
+ma.gov.kp
 marijuanatravels.com
 megaproxy.com
 minjok.com

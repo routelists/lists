@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -50,6 +50,7 @@ freespeechdebate.com
 fri-gate.org
 fromuz.com
 frontlinedefenders.org
+geo.orthodoxy.ru
 getlantern.org
 getsession.org
 go-text.me
@@ -79,6 +80,7 @@ justicewomen.com
 kavkaz.tv
 kavkazcenter.com
 khilafah.net
+kinozal.tv
 kraken.com
 krishna.com
 kucoin.com
@@ -99,6 +101,7 @@ megaproxy.com
 memo.ru
 mp3.com
 netmap.su
+nextmail.ru
 noblockme.ru
 noblogs.org
 nordvpn.com
@@ -135,6 +138,7 @@ scribd.com
 secfirst.org
 seedjah.com
 shaman.aha.ru
+shia.org
 shram.kiev.ua
 slotland.com
 soundcloud.com
@@ -155,6 +159,7 @@ vpnunlimited.com
 webcache.googleusercontent.com
 wickr.com
 xanga.com
+xgay.ru
 xhamster.com
 xnxx.com
 xs.gay.ru

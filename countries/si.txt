@@ -1,4 +1,4 @@
-# Domains blocked in SI per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SI per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
@@ -11,7 +11,6 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
-justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs

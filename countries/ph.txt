@@ -1,4 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
@@ -41,11 +41,11 @@ online.worldcasinodirectory.com
 pof.com
 premaritalsex.info
 presearch.org
+rainforestation.ph
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
-securevpn.com
 shia.org
 socom.mil
 speeddater.co.uk

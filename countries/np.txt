@@ -1,4 +1,4 @@
-# Domains blocked in NP per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NP per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 budweiser.com
 chantelle.com
 collegehumor.com
@@ -7,6 +7,7 @@ coquette.com
 delicates.co.uk
 ebaumsworld.com
 fark.com
+freespeechdebate.com
 freshpair.com
 fuckingfreemovies.com
 gayscape.com
@@ -15,7 +16,6 @@ gotgayporn.com
 implantinfo.com
 lasenza.com
 newnownext.com
-ntc.party
 scarleteen.com
 sex.com
 siecus.org

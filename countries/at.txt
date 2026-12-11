@@ -1,10 +1,9 @@
-# Domains blocked in AT per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AT per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1tv.ru
 abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
-blackhat.be
 bogus.d2a8n1.rootcanary.net
 com.cy
 ddosecrets.com
@@ -38,6 +37,7 @@ ren.tv
 ria.ru
 rt.com
 rtarabic.com
+rtde.site
 rtr-planeta.com
 secfirst.org
 shia.org
@@ -48,7 +48,6 @@ sputnikglobe.com
 sputniknews.com
 surfeasy.com
 tvc.ru
-vesti.ru
-wluml.org
+use-application-dns.net
 xxx.lanl.gov
 yandexwebcache.net

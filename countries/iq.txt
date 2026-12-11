@@ -1,11 +1,10 @@
-# Domains blocked in IQ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
 4helal.co
 8kun.top
 about.riot.im
-abpr2.railfan.net
 adultfriendfinder.com
 advocate.com
 aflamsexhd.com
@@ -39,6 +38,7 @@ bitly.com
 bizturkmeniz.com
 bme.com
 bogus.d2a8n1.rootcanary.net
+bramjzone.com
 bravoporn.com
 bridges.torproject.org
 bumble.com
@@ -78,6 +78,7 @@ ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
+international.gc.ca
 iqtp.org
 iraq-businessnews.com
 iraqbet.com
@@ -91,6 +92,7 @@ knapsackforhope.org
 lens.google.com
 lesbiansubmission.com
 lgbt-iq.blogspot.com
+lgbtnewsnow.org
 lgbtqnation.com
 lgbtvacationplanners.com
 libgen.is
@@ -139,6 +141,7 @@ pop-iraq.org
 pornhub.com
 premaritalsex.info
 presearch.org
+qhnews.com
 rapidgator.net
 rargb.to
 rights-iq.org
@@ -147,7 +150,6 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 russia.tv
 rutube.ru
 saidshuhada.com
-sasapost.com
 satp.org
 scribd.com
 scruff.com
@@ -167,6 +169,7 @@ spinpalace.com
 srhrforall.org
 surfeasy.com
 t.me
+talaki.com
 tamtam.chat
 tasrebat.com
 teenhealthfx.com
@@ -200,4 +203,5 @@ xxx.lanl.gov
 xxxnxx.me
 yandexwebcache.net
 youporn.com
+zanzu.nl
 zawgaty.com

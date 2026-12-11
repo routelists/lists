@@ -1,20 +1,17 @@
-# Domains blocked in CO per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CO per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
 amp.cloudflare.com
 antivigilancia.org
-banthis.tv
 bcc.chat
 blackjackinfo.com
-bogus.d2a8n1.rootcanary.net
 casino.com
 casinoencolombia.com
 casinotropez.com
 col40.co
 comohacerseunaborto.com
 covid19.minsalud.gov.co
-ddosecrets.com
 doh-fi.blahdns.com
 esperanzagomez.org
 excite.com
@@ -29,6 +26,7 @@ goldenpalace.com
 goldenrivieracasino.com
 granacuerdovenezuela.com
 im0-tub-com.yandex.net
+imageshack.com
 inetprivacy.com
 international.gc.ca
 ipair.com
@@ -57,6 +55,7 @@ partypoker.com
 pokerstars.com
 premaritalsex.info
 presearch.org
+qhnews.com
 revistaarcadia.com
 riverbelle.com
 royalvegas.com

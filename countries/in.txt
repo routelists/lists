@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -21,6 +21,7 @@ anonymouse.org
 appairbrush.com
 apusapps.com
 arynews.tv
+ashams.com
 azaadmic.com
 baidu.com
 bannedthought.net
@@ -44,7 +45,6 @@ buydomains.com
 buzzheavier.com
 camcard.com
 camscanner.com
-censorship.no
 censusindia.gov.in
 citizensinchargefoundation.org
 clarionproject.org
@@ -86,17 +86,13 @@ gayscape.com
 geo.tv
 gnnhd.tv
 go-text.me
-gotgayporn.com
+gos.mechanist.co
 hdmaza.pk
 helo-app.com
 heroes.99.com
 himachalqueerfoundation.org
-hinduhumanrights.org
 hindutvawatch.org
-hizb-ut-tahrir.org
-hotgaylist.com
 http-tunnel.com
-ifge.org
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
@@ -150,7 +146,6 @@ mstdn.jp
 muskurahat.com
 ncdc.gov.in
 newgrounds.com
-nifty.org
 njal.la
 noblogs.org
 ntc.party
@@ -213,7 +208,6 @@ streamsport365.com
 subscene.com
 sunonews.tv
 surfeasy.com
-t.me
 takbeeremusalsal.blogspot.com
 talkyou.me
 tamtam.chat
@@ -224,6 +218,7 @@ thekashmirwalla.com
 themoviedb.org
 thepiratebay.asia
 thepiratebay.org
+thepiratescove.us
 thunder.free-signal.com
 tiktok.com
 totalsportek.com
@@ -238,7 +233,6 @@ vigovideo.net
 vimple.ru
 vivavideo.tv
 voicenet.in
-vpnunlimited.com
 vyke.com
 watchcric.org
 web.wechat.com

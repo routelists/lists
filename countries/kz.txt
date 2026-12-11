@@ -1,4 +1,4 @@
-# Domains blocked in KZ per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KZ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 12vpx.com
 1337x.to
 15minut.org
@@ -24,7 +24,6 @@ avira.com
 azattyq.org
 azattyqasia.org
 bananavpn.com
-banthis.tv
 bcc.chat
 beeg.com
 belkavpn.com
@@ -110,7 +109,6 @@ hodlhodl.com
 hornet.com
 hotspotshield.com
 hunafa.com
-icao.maps.arcgis.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipetitions.com
@@ -131,7 +129,6 @@ kloop.kg
 knapsackforhope.org
 knews.kg
 knpk.kz
-kucoin.com
 kz.tsargrad.tv
 le-vpn.com
 lgbtnewsnow.org
@@ -195,7 +192,6 @@ privateinternetaccess.com
 privateproxy.me
 privatevpn.biz
 privatevpn.com
-proton.me
 protonvpn.com
 purevpn.com
 qantar2022.org
@@ -216,7 +212,6 @@ secure.avaaz.org
 sex.com
 shaman.aha.ru
 shia.org
-slanet.kz
 slotland.com
 smartvpn.com
 smotrim.ru

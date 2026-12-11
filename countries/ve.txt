@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
 6topoder.com
 absinth.com
 aguacateverde.com
@@ -10,7 +10,6 @@ alekboyd.blogspot.co.uk
 alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
-apusb.usb.ve
 armando.info
 baidu.com
 banthis.tv
@@ -54,7 +53,6 @@ evtv.online
 expressvpn.com
 fardin.net
 feedtheminds.org
-flujotv.co
 flujotv.la
 flujotvapp.app
 flujotvla.com
@@ -81,13 +79,12 @@ islaminstitut.de
 itopvpn.com
 ivpn.net
 jp.tiar.app
-justicewomen.com
-latinamericancupid.com
 lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
 libgen.lc
 lingo.com
+livejournal.com
 macedoniadelnorte.com
 maduradas.com
 magistv.app
@@ -130,6 +127,8 @@ quelacreo.com
 regionales.macedoniadelnorte.com
 resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 search.brave.com
 speedify.com
 spinpalace.com
@@ -142,7 +141,9 @@ sunoticiero.com
 surfeasy.com
 surfshark.com
 teenhealthfx.com
+thereisnoearthb.org
 thunder.free-signal.com
+tiny.cc
 tor.calyxinstitute.org
 torguard.net
 torproject.org
