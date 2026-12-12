@@ -1,11 +1,12 @@
-# Domains blocked in SG per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+123tvnow.com
 1xsinga.com
 22bets.me
 77betsg.com
 888casino.com
+abpr2.railfan.net
 af.mil
 amp.cloudflare.com
-army.mil
 ashleymadison.com
 asiasentinel.com
 banthis.tv
@@ -26,6 +27,7 @@ ddosecrets.com
 dia.mil
 dit.whatsapp.net
 doh-fi.blahdns.com
+doubleclick.net
 drugs-forum.com
 environmentaldefense.org
 erowid.org
@@ -41,6 +43,7 @@ globalpolicy.org
 goldenpalace.com
 ifj.org
 im0-tub-com.yandex.net
+ipair.com
 islaminstitut.de
 josesho.com
 jsf.mil
@@ -53,6 +56,7 @@ libgen.lc
 libgen.rs
 libgen.st
 limetorrents.pro
+lingo.com
 megaproxy.com
 mnr.gov.cn
 mod.gov.cn

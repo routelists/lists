@@ -1,4 +1,4 @@
-# Domains blocked in JM per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JM per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 cwgl.rutgers.edu
@@ -9,13 +9,14 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org
+lingo.com
 megaproxy.com
 noblogs.org
-ntc.party
 presearch.org
 qhnews.com
 secfirst.org
 shia.org
 surfeasy.com
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net

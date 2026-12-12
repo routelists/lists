@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
@@ -30,6 +30,7 @@ danoanviet.blogspot.com
 danquyen.com
 datviet.com
 datviet.free.fr
+degarfoundation.org
 diaoconline.vn
 diendan.org
 diendanctm.blogspot.com
@@ -41,7 +42,6 @@ ethongluan.org
 excite.com
 exodusforvietnam.wordpress.com
 eztv.re
-feedtheminds.org
 forum.mhut.org
 freemuse.org
 freespeechdebate.com
@@ -104,7 +104,6 @@ radiothongluan.free.fr
 rfa.org
 rfi.fr
 roblox.com
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rutube.ru
 sacduc.com
 saigonbao.com
@@ -133,6 +132,7 @@ thongluan.blog
 tiengnoidanchu.wordpress.com
 topbet1.com
 tqlcvn.org
+transwhiz.com
 truongduynhat.org
 tumblr.com
 tuthequanhe.net
@@ -152,7 +152,6 @@ vietvet.org
 vn.minghui.org
 vn.onmyojigame.com
 vn.theasianparent.com
-vn.yahoo.com
 vnanchoi.ca
 vnctcmd.blogspot.com
 vnhrnet.org

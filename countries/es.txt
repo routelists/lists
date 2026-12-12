@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -11,7 +11,6 @@ amp.cloudflare.com
 api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
-banthis.tv
 bcc.chat
 cantabriaradio.com
 clinicamedea.com
@@ -35,6 +34,7 @@ forum.mhut.org
 forums.ubports.com
 freecourse.io
 freespeechdebate.com
+futbolpirlotv.net
 goalsport.info
 gulagcleaner.com
 heltec.org
@@ -60,6 +60,7 @@ libgen.li
 libgen.rs
 libgen.st
 limetorrents.lol
+limetorrents.pro
 lingo.com
 mamahd.org
 marianorajoy.cat
@@ -114,15 +115,16 @@ sputniknews.com
 surfeasy.com
 tabmega.com
 tamago2000.com
+thepiratebay.org
 threedots.tech
 tinygs.com
-todocvcd.co
 todocvcd.com
 trasteando.org
 tsunamidemocratic.cat
 tsunamidemocratic.github.io
 ubports.com
 ubuntuhandbook.org
+use-application-dns.net
 video-edge-234aaa.mad02.abs.hls.ttvnw.net
 wimeo.com
 wow-cms.com

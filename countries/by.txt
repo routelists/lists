@@ -1,8 +1,7 @@
-# Domains blocked in BY per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
-abpr2.railfan.net
 amp.cloudflare.com
 api.protonvpn.ch
 babariko.vision
@@ -125,9 +124,7 @@ udf.name
 virtualbrest.by
 vitebskspring.org
 vpn-api.proton.me
-wluml.org
 zbsb.info
-zenmate.com
 zerkalo.io
 zharov-lox.telegramproxy.me
 zubr.cc

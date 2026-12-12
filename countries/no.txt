@@ -1,4 +1,4 @@
-# Domains blocked in NO per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 888casino.com
 adultfriendfinder.com
 amp.cloudflare.com
@@ -17,6 +17,7 @@ dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
+fondfbr.ru
 forum.mhut.org
 freedns.afraid.org
 freespeechdebate.com
@@ -47,9 +48,12 @@ noblogs.org
 ntc.party
 onlinegambling.com
 partypoker.com
+partypoker.net
 pingomatic.com
+pof.com
 poker.com
 pokerstars.com
+pornhub.com
 premaritalsex.info
 presearch.org
 riverbelle.com
@@ -57,13 +61,22 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 secfirst.org
+sex.com
 shia.org
+slotland.com
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
 surfeasy.com
 thepiratebay.org
 tlauncher.org
+venus.com
+victoriassecret.com
 wluml.org
+xhamster.com
+xnxx.com
+xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
+youporn.com

@@ -1,12 +1,10 @@
-# Domains blocked in UG per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-beeg.com
 cfi.co.ug
 cityoflove.com
 doh-fi.blahdns.com
 eporner.com
-escort.guide
 excite.com
 facebook.com
 forum.mhut.org

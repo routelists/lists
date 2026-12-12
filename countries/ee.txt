@@ -1,11 +1,9 @@
-# Domains blocked in EE per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EE per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 archive.ph
-banthis.tv
 bcc.chat
 betfair.com
 casinotropez.com
-ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 forum.mhut.org
@@ -13,7 +11,6 @@ freespeechdebate.com
 goldenrivieracasino.com
 granma.cu
 i2pforum.net
-i2pgit.org
 im0-tub-com.yandex.net
 justicewomen.com
 knapsackforhope.org

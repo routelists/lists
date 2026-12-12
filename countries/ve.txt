@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 6topoder.com
 absinth.com
 aguacateverde.com
@@ -23,7 +23,6 @@ buscadorprimaria2023.com
 cambiodesiglo.net
 cantv.net
 capitoliotv.com
-carafem.org
 caraotadigital.news
 cne.gob.ve
 coinbase.com
@@ -60,7 +59,6 @@ flujotvoficial.net
 fundacionlasalle.org.ve
 ganovzla.com
 gaytoday.com
-getlantern.org
 hide.me
 hinge.co
 hola.org

@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -90,7 +90,6 @@ crito.jw.lt
 cultoferotica.com
 cyberthreat.id
 date.com
-dd-rd.ca
 ddosecrets.com
 delicates.co.uk
 dewabioskop21.org
@@ -155,6 +154,7 @@ hrwg.org
 human-rights-for-all.org
 hustler.com
 hypixel.net
+id.yahoo.com
 idxx1.cam
 ifge.org
 ilga-europe.org

@@ -1,4 +1,4 @@
-# Domains blocked in JO per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 akhbarek.com
 al-akhbar.com
 alhudood.net
@@ -68,6 +68,7 @@ mykalimag.com
 noblogs.org
 noonpost.com
 nordvpn.com
+nsaem.net
 ntc.party
 p16-sign-sg.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
@@ -85,6 +86,7 @@ raseef22.net
 rassd.com
 s20.tiktokcdn.com
 secfirst.org
+series4watch.online
 sf16-scmcdn-va.ibytedtos.com
 sf16-secsdk.ttwstatic.com
 sf16-short-va.bytedapm.com

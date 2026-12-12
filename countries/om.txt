@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1oman.com
 4chan.org
 4online-gambling.com
@@ -36,6 +36,7 @@ bi.org
 bicommunitynews.co.uk
 bip.com
 blackjackinfo.com
+blogs.albawaba.com
 bravoporn.com
 bridges.torproject.org
 buydutchseeds.com
@@ -55,6 +56,7 @@ equal-eyes.org
 erowid.org
 excite.com
 expressvpn.com
+faithfreedom.org
 familyequality.org
 fanfiction.net
 forum.grasscity.com
@@ -205,6 +207,7 @@ surfeasy.com
 surfshark.com
 talkyou.me
 tango.me
+the-good-way.com
 thegailygrind.com
 thetrevorproject.org
 threema.ch

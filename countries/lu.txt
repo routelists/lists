@@ -1,10 +1,8 @@
-# Domains blocked in LU per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LU per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 ddosecrets.com
-dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -13,6 +11,7 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
+kcna.kp
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -41,6 +40,5 @@ sputniknews.com
 surfeasy.com
 tvc.ru
 vesti.ru
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

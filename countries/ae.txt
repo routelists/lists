@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -107,6 +107,7 @@ ikhwanpress.com
 ikhwansyria.com
 ilga.org
 imo.im
+inetprivacy.com
 instinctmagazine.com
 ipfs.io
 ipvanish.com
@@ -173,7 +174,6 @@ royalvegas.com
 safervpn.com
 samesexmarriage.ca
 scruff.com
-secfirst.org
 secure.hi5.com
 series4watch.online
 sexetc.org

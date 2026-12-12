@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 amp.cloudflare.com
 ananzi.co.za
@@ -21,10 +21,8 @@ external.xx.fbcdn.net
 fbcdn.net
 foursquare.com
 freemuse.org
-glsen.org
 hide.me
 i.instagram.com
-icrw.org
 instagram.fsaw1-13.fna.fbcdn.net
 isscr.org
 justassociates.org
@@ -55,6 +53,7 @@ qhnews.com
 qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
 rfa.org
+scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
 scontent.cdninstagram.com
 scontent.xx.fbcdn.net
@@ -68,6 +67,7 @@ ticambodia.org
 torproject.org
 ultimate-anonymity.com
 unfe.org
+upload.twitter.com
 video.cdninstagram.com
 vodenglish.news
 vodhotnews.com

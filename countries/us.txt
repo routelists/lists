@@ -1,6 +1,5 @@
-# Domains blocked in US per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in US per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 bogus.d2a8n1.rootcanary.net
 com.cy
@@ -31,6 +30,7 @@ onemorelesbian.com
 panties.com
 premaritalsex.info
 presearch.org
+qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
@@ -39,6 +39,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
-wluml.org
+trendsmap.com
 xxx.lanl.gov
 yandexwebcache.net

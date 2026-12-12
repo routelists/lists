@@ -1,22 +1,22 @@
-# Domains blocked in BG per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bcc.chat
+bel.sputnik.by
 bogus.d2a8n1.rootcanary.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
+frontlineaids.org
 fsb.ru
 guardster.com
 http-tunnel.com
-i2p2.de
 i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
-kcna.kp
 knapsackforhope.org
 libgen.is
 libgen.rs

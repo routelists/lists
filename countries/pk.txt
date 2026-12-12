@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 8kun.top
@@ -8,6 +8,7 @@ account.proton.me
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
+ahmadiyya-islam.org
 ahmadiyya.ca
 ahmadiyya.org.au
 alifailaan.pk
@@ -40,7 +41,6 @@ betfair.com
 bglad.com
 bi.org
 bibleprobe.com
-bier.com
 biere.com
 blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
@@ -53,7 +53,6 @@ budweiser.com
 cannaweed.com
 casino.com
 cdns.grindr.com
-cerveja.com
 cervezas.com
 chantelle.com
 chasevaluecentre.com
@@ -73,7 +72,6 @@ delicates.co.uk
 deviantart.com
 dikhawa.pk
 doh-fi.blahdns.com
-drugsense.org
 dwelle.eu
 dwturkce.com
 dzen.ru
@@ -102,6 +100,7 @@ gayegypt.com
 gayguide.net
 gayscape.com
 gaytoday.com
+getsession.org
 globalvillagespace.com
 goaskalice.columbia.edu
 godhatesfags.com
@@ -147,7 +146,6 @@ khyber.org
 knapsackforhope.org
 kproxy.com
 kraken.com
-lesbiansubmission.com
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
@@ -177,7 +175,6 @@ nifty.org
 noblogs.org
 nordvpn.com
 ntc.party
-nydailynews.com
 onlyfans.com
 pakistanchristianpost.com
 pakistanmediawatch.com
@@ -186,7 +183,6 @@ panties.com
 pastebin.com
 perlproxy.com
 peta.xxx
-pinkcupid.com
 planetromeo.com
 playboy.com
 pof.com
@@ -225,10 +221,8 @@ sexandu.ca
 sexetc.org
 sfsi.org
 shia.org
-shoe.org
 siasat.pk
 socom.mil
-speeddater.co.uk
 spinpalace.com
 startmail.com
 stop-block.com
@@ -275,7 +269,6 @@ westernunion.com
 wikimapia.org
 worldsingles.com
 xhamster.com
-xinjiang.gov.cn
 xnxx.com
 xvideos.com
 xxlmag.com

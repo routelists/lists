@@ -1,3 +1,10 @@
-# Domains blocked in MZ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MZ per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+bcc.chat
 freespeechdebate.com
-ntc.party
+im0-tub-com.yandex.net
+inetprivacy.com
+knapsackforhope.org
+megaproxy.com
+secfirst.org
+surfeasy.com
+xxx.lanl.gov

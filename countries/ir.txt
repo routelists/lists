@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -78,7 +78,6 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
-ansar.org
 antivigilancia.org
 aop.gov.af
 api.protonvpn.ch
@@ -134,6 +133,7 @@ beeg.com
 beer.com
 beerinfo.com
 beers.com
+belgarn.com
 bellebound.com
 betfair.com
 betternet.co
@@ -198,7 +198,6 @@ cervezas.com
 ceskatelevize.cz
 ch1.cc
 chantelle.com
-chekhabar.com
 chinatimes.com
 christianity.com
 christianitytoday.com
@@ -332,6 +331,7 @@ filtershekanha.com
 finasterideblog.com
 fitnets.net
 flickr.com
+fnoor.com
 footballitarin.com
 fordfoundation.org
 foroughs.blogspot.com
@@ -376,6 +376,7 @@ giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
+glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -391,11 +392,13 @@ greennet.org.uk
 grindr.com
 grindr.mobi
 groups.google.com
+guardster.com
 guerrillagirls.com
 haalvsh.org
 haaretz.com
 hafezoon.net
 hailnews.net
+hakikatadalethafiza.org
 hambastegi.org
 hambastegimeli.com
 hamkhone.ir
@@ -477,6 +480,7 @@ international.gc.ca
 ioas.ac
 ipair.com
 ipetitions.com
+ipfs.io
 ipredator.se
 ipvanish.com
 ir.mondediplo.com
@@ -537,6 +541,7 @@ jesussaves.cc
 jezebel.com
 jihadwatch.org
 joinclubhouse.com
+jonbesh.org
 jsf.mil
 judaismconversion.org
 justice4iran.org
@@ -553,6 +558,7 @@ kayhan.london
 kelisayejame.org
 keriomaker.com
 khanehamn.org
+kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -718,7 +724,6 @@ ooni.torproject.org
 oovoo.com
 openasia.org
 openvpn.net
-openwrt.org
 orbot.app
 originalelf.com
 ostomaan.org
@@ -747,7 +752,6 @@ pbs.twimg.com
 pcusa.org
 pdki.org
 peace-mark.org
-peacefire.org
 persecution.org
 persian.kamangir.net
 persianbahaimedia.org
@@ -793,6 +797,7 @@ pubg.com
 publico.pt
 purevpn.com
 pyknet.net
+qhnews.com
 qombol.com
 qph.fs.quoracdn.net
 queerty.com
@@ -899,6 +904,7 @@ sibestaan.malakut.org
 sibzamini-dagh.blogspot.com
 siecus.org
 signal.org
+simplex.chat
 sina.com.cn
 sites.google.com
 slideshare.net
@@ -918,6 +924,7 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
+st1.zoom.us
 start.ubuntu.com
 startmail.com
 startpage.com
@@ -947,6 +954,7 @@ tapesh.com
 tasna.ir
 tavaana.org
 tech.tavaana.org
+ted.com
 teenhealthfx.com
 teensource.org
 telegra.ph
@@ -984,12 +992,12 @@ tooba24.ir
 toosheh.org
 topdrawers.com
 tor.eff.org
-torkbrand.ir
 torproject.org
 toufan.org
 tourjan.com
 towleroad.com
 transsexual.org
+transwhiz.com
 trashy.com
 tribunezamaneh.com
 truecaller.com
@@ -1003,7 +1011,6 @@ tvmnews.mt
 twitch.tv
 twitter.com
 tx.me
-ubuntu.com
 ucc.org
 uk.match.com
 ultimate-anonymity.com
@@ -1021,6 +1028,7 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
+uscg.mil
 ushareit.com
 ushmm.org
 vaislamah.com

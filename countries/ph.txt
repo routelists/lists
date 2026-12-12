@@ -1,4 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
@@ -7,7 +7,6 @@ bcc.chat
 bogus.d2a8n1.rootcanary.net
 cp-union.com
 ddosecrets.com
-deepseek.ai
 doh-fi.blahdns.com
 dweb.link
 excite.com
@@ -38,6 +37,7 @@ noblogs.org
 nsw2u.com
 ntc.party
 online.worldcasinodirectory.com
+pcepsdi.org.ph
 pof.com
 premaritalsex.info
 presearch.org
@@ -45,6 +45,7 @@ rainforestation.ph
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+safe2choose.org
 secfirst.org
 shia.org
 socom.mil
@@ -54,6 +55,7 @@ surfeasy.com
 telegra.ph
 tripod.lycos.com
 use-application-dns.net
+we.riseup.net
 xxx.lanl.gov
 xxxbunker.com
 yandexwebcache.net

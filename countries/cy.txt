@@ -1,4 +1,4 @@
-# Domains blocked in CY per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CY per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 archive.is
 archive.ph
@@ -6,25 +6,30 @@ bcc.chat
 casinotropez.com
 doh-fi.blahdns.com
 dweb.link
-excite.com
 feedtheminds.org
+forum.mhut.org
 freespeechdebate.com
 goldenrivieracasino.com
-im0-tub-com.yandex.net
 inetprivacy.com
 international.gc.ca
 ipfs.io
 justicewomen.com
 knapsackforhope.org
+libgen.is
+libgen.rs
+libgen.st
 lingo.com
 livejournal.com
 luckynugget.com
 megaproxy.com
+mnr.gov.cn
+mp3.com
 noblogs.org
 ntc.party
 partypoker.com
 poker.com
 pokerstars.com
+premaritalsex.info
 presearch.org
 ria.ru
 royalvegas.com
@@ -34,12 +39,13 @@ secfirst.org
 shia.org
 slotland.com
 smotrim.ru
+socom.mil
 spinpalace.com
 sportingbet.com
 sportsinteraction.com
+sputniknews.cn
 sputniknews.com
 surfeasy.com
 vesti.ru
 wluml.org
 xxx.lanl.gov
-yandexwebcache.net

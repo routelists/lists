@@ -1,6 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
-0dt.net
-0eb.net
+# Domains blocked in IT per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 123movies.is
 123movies.to
 123savemp3.net

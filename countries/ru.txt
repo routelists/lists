@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -13,6 +13,7 @@
 4genderjustice.org
 5.ua
 888casino.com
+8kun.top
 9tv.co.il
 abc.go.com
 abc.net.au
@@ -87,6 +88,7 @@ azatliq.org
 azattyq.org
 azattyqasia.org
 b1tv.ro
+babbel.com
 babook.org
 backstage-api.com
 badoo.com
@@ -100,7 +102,6 @@ bbc.com
 bbcrussian.com
 bbm.com
 bcc.chat
-bccdc.ca
 beeg.com
 beer.com
 beers.com
@@ -174,6 +175,7 @@ chronicles.media
 church.ua
 cia.gov
 cinselsiddetlemucadele.org
+circumcision.org
 citizenlab.ca
 climaterealityproject.org
 cloudapp.azure.com
@@ -182,7 +184,6 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
-copticchurch.net
 coquette.com
 covidtracking.com
 cpj.org
@@ -190,6 +191,7 @@ crimea-news.info
 cryptpad.fr
 cryptpad.org
 cseindia.org
+csmonitor.com
 current-time.gitlab.io
 currenttime.tv
 cyberghostvpn.com
@@ -223,10 +225,12 @@ digi24.ro
 digital.globalclimatestrike.net
 digitalocean.com
 diken.com.tr
+disabilityrightsfund.org
 discord.com
 dit.whatsapp.net
 dn42.dev
 dns.adguard.com
+dnsleaktest.com
 doh-fi.blahdns.com
 doh.dns.sb
 donbass.ua
@@ -242,8 +246,8 @@ doxa.team
 doxajournal.ru
 dreamhost.com
 dron.media
+drudgereport.com
 drugs-forum.com
-drugsdata.org
 dsau.dp.ua
 dw.com
 dwelle.eu
@@ -256,7 +260,6 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
-eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -328,6 +331,7 @@ freecity.lv
 freedomhouse.org
 freemedia.io
 freespeech.org
+freespeechcoalition.com
 freespeechdebate.com
 freevpnplanet.com
 freiheit.org
@@ -351,6 +355,7 @@ getdrupe.com
 getlantern.org
 getoutline.org
 gijn.org
+girlsnotbrides.org
 glaad.org
 glasnaya.media
 glavcom.ua
@@ -383,12 +388,12 @@ graniru.org
 greenpeace.org
 grindr.com
 grindr.mobi
-groups.msn.com
 gsc-game.com
 guardster.com
 gubernia.media
 guildwars.com
 hakikatadalethafiza.org
+hateit.ru
 helpdesk.media
 hetzner.com
 hide.me
@@ -420,14 +425,17 @@ i.gr-assets.com
 i.instagram.com
 i.ytimg.com
 i2pd.website
+iaffe.org
 iarf.net
 iaru.org
 ichkeria.info
 ici.radio-canada.ca
+icij.org
 icj.org
 idea.int
 idelreal.org
 iditelesom.org
+ifacetimeapp.com
 ihr.org
 ikhwanonline.com
 ilga-europe.org
@@ -498,6 +506,7 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
+kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -517,6 +526,7 @@ lastampa.it
 latimes.com
 lb.ua
 lbry.com
+lbry.org
 lemonde.fr
 lentachel.ru
 leonidvolkov.ru
@@ -729,6 +739,7 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
+pn14.info
 podrobnosti.ua
 pof.com
 pokerstars.com
@@ -979,7 +990,7 @@ transequality.org
 transgendermap.com
 transparency.org
 transparency.org.ru
-trashy.com
+transwhiz.com
 trendsmap.com
 trisquel.info
 truecaller.com
@@ -1010,6 +1021,7 @@ udikov.com
 ukrinform.ua
 uksouth.cloudapp.azure.com
 ultrasurf.us
+ultravpn.com
 unfe.org
 unian.info
 unian.net
@@ -1075,7 +1087,6 @@ wonderzine.com
 wordreference.com
 world.comments.ua
 worldcoalition.org
-worldhealth.net
 worldjewishcongress.org
 worldpulse.com
 worldwildlife.org

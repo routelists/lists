@@ -1,9 +1,10 @@
-# Domains blocked in MY per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
 4chan.org
 888casino.com
+abpr2.railfan.net
 admiralmarkets.com
 adultfriendfinder.com
 agendadaily.com

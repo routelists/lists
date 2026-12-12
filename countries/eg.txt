@@ -1,5 +1,6 @@
-# Domains blocked in EG per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1tv.ru
+26sep.net
 2fastsurfer.com
 444.hu
 4online-gambling.com
@@ -9,7 +10,6 @@
 aa.com.tr
 aadr.network
 abc.go.com
-abpr2.railfan.net
 absinth.com
 absolut.com
 aceproxy.com
@@ -17,6 +17,7 @@ adalaheg.org
 addons.opera.com
 afalebanon.org
 afteegypt.org
+ahewar.org
 ahram.org.eg
 akhbarak.net
 akhbaralaalam.net
@@ -24,6 +25,7 @@ akhbaralsabah.com
 akhbarturkiya.com
 al-ahaly.com
 al-gornal.com
+al-jamaa.org
 al-maqal.com
 al-sharq.com
 al-watan.com
@@ -31,6 +33,7 @@ alaan.org
 alahraam.com
 alahrambeverages.com
 alalam.ir
+alalamtv.net
 alarab.co.uk
 alarab.qa
 alaraby.co.uk
@@ -44,8 +47,11 @@ alkessa.com
 allunblocked.com
 almanassa.com
 almarjie-paris.com
+almasirah.net
+almayadeen.net
 almesryoon.com
 almogaz.com
+alquds.co.uk
 alscene.com
 alshaab.com
 altagamoa.org
@@ -98,11 +104,9 @@ beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bitcomet.com
-biz.ly
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
-blogsome.com
 bo7a.blogsome.com
 buddhanet.net
 budweiser.com
@@ -150,6 +154,7 @@ dontfilter.us
 dotmsr.com
 droidvpn.com
 drudgereport.com
+drugsense.org
 e3lam.org
 ebaumsworld.com
 ec-rf.org
@@ -202,7 +207,6 @@ freenom.link
 freeproxylists.net
 freeservers.com
 freespeechdebate.com
-freevpn.pw
 freevpn.us
 freewebspace.com
 freshpair.com
@@ -266,7 +270,6 @@ humum.net
 i2p2.de
 iaf.org.il
 iaffe.org
-iavi.org
 ibvpn.com
 iconnecthere.com
 icrw.org
@@ -275,7 +278,6 @@ idea.int
 iea.org
 ifge.org
 ifj.org
-iico.org
 ikhwan.net
 ikhwanpress.com
 im0-tub-com.yandex.net
@@ -293,7 +295,6 @@ ipvanish.com
 irna.ir
 isiswomen.org
 islameyat.com
-islamicity.com
 islamist-movements.com
 ispunblock.com
 isscr.org
@@ -302,12 +303,10 @@ jadaliyya.com
 jeem.me
 jesussaves.cc
 jhr.ca
-judaism.com
 judaismconversion.org
 justicewomen.com
 kabobfest.com
 kcna.kp
-keptprivate.com
 khaberni.com
 khatab38.blogspot.com
 khilafah.net
@@ -330,8 +329,6 @@ legal-agenda.com
 lemonde.fr
 lesbiansubmission.com
 letsencrypt.org
-lgbtarabic.com
-lgbtmuslimretreat.com
 lgbtvacationplanners.com
 liberties.aljazeera.com
 libertyvpn.net
@@ -382,10 +379,7 @@ motamemservice.com
 mousematrix.com
 movizland.online
 mp3.com
-msftconnecttest.com
 mubasher.aljazeera.net
-muhammadanism.com
-mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
 nato.int
@@ -398,7 +392,6 @@ newipnow.com
 newnownext.com
 nilesports.com
 nmcheck.gnome.org
-nmrc.org
 no-ip.com
 noblogs.org
 noonpost.org
@@ -430,7 +423,6 @@ pandashield.com
 pandora.com
 panet.co.il
 partypoker.com
-pcgamer.com
 pcusa.org
 peacefire.org
 people.com.cn
@@ -473,6 +465,8 @@ qtv.qa
 quantico.marines.mil
 quickprox.com
 radicalparty.org
+raseef22.com
+rassd.com
 rawa.org
 raya.com
 rdpegypt.org
@@ -484,10 +478,8 @@ repubblica.com
 revolution25january.com
 rfi.fr
 ria.ru
-riftgame.com
 righttodie.ca
 riverbelle.com
-roblox.com
 rocketvpnapp.com
 rollitup.org
 royalvegas.com
@@ -495,6 +487,7 @@ rsf.org
 russia.tv
 rxmarijuana.com
 saadahpress.net
+sabanews.net
 sakhr.com
 samesexmarriage.ca
 sandmonkey.org
@@ -517,12 +510,10 @@ shamash.org
 shbabmisr.com
 shia.org
 shinto.org
-siecus.org
 silence.im
 sina.com.cn
 site2unblock.com
 siyassa.org.eg
-skype.com
 slideshare.net
 slotland.com
 slsknet.org
@@ -536,7 +527,6 @@ sportingbet.com
 sportsinteraction.com
 sputniknews.cn
 spysurfing.com
-square-enix.com
 stopstreetharassment.org
 stratcom.mil
 stshenouda.com
@@ -554,6 +544,7 @@ tasbeha.org
 teenhealthfx.com
 teensource.org
 templeinstitute.org
+thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
 thegooddrugsguide.com
@@ -588,14 +579,11 @@ ultimate-anonymity.com
 ultimatebirthcontrol.com
 ultrasawt.com
 ultrasurf.us
-umc.org
 unblock123.com
 unblockaccess.com
 unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
-unep.org
-unlockme.co.uk
 uproxy.org
 usafa.af.mil
 uscg.mil
@@ -618,8 +606,6 @@ waraa-elahdath.com
 washingtontimes.com
 washwasha.org
 wataninet.com
-watanserb.com
-wcicc.org
 web.cedare.org
 webbox.com
 webproxy.to
@@ -632,7 +618,6 @@ wluml.org
 wnd.com
 womensmediacenter.com
 worldcoalition.org
-worldjewishcongress.org
 xanga.com
 xinhuanet.com
 xitenow.com
@@ -641,14 +626,11 @@ xxlmag.com
 xxx.lanl.gov
 yanairgate.net
 yandexwebcache.net
-ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com
-zello.com
+zeit.de
 zendproxy.com
-zenmate.com
 zenvpn.net
 zeronet.io
-zone-h.org
 zzn.com

@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -12,13 +12,13 @@ afterellen.com
 ahlualhaq.com
 al-daawa.org
 al-shia.blog.ir
-albadeeliraq.com
 albasrah.net
 alt.com
 altaakhipress.com
 americannaziparty.com
 amp.cloudflare.com
 angryarab.blogspot.com
+ansarweb.net
 app.element.io
 aqaedalshia.com
 arabianchicks.com
@@ -48,6 +48,7 @@ carrefouriraq.com
 cdns.grindr.com
 dakakenna.com
 dardarkom.tv
+ddosecrets.com
 disqus.com
 doh-fi.blahdns.com
 ebaumsworld.com
@@ -78,7 +79,6 @@ ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
-international.gc.ca
 iqtp.org
 iraq-businessnews.com
 iraqbet.com
@@ -127,6 +127,7 @@ nuijiraq.org
 okcupid.com
 onlyfans.com
 ooni.torproject.org
+opennet.net
 out.com
 ow.ly
 owfi.info

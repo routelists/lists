@@ -1,10 +1,11 @@
-# Domains blocked in SE per OONI measurements 2026-11-11..2026-12-11 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SE per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
 888casino.com
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
+betfair.com
 bogus.d2a8n1.rootcanary.net
 casinotropez.com
 ddosecrets.com
@@ -29,6 +30,7 @@ limetorrents.pro
 lingo.com
 livejournal.com
 megaproxy.com
+metacrawler.com
 mnr.gov.cn
 mp3.com
 noblogs.org
@@ -52,4 +54,3 @@ venus.com
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net
-yts.lt
