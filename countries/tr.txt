@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -32,15 +32,16 @@ bcc.chat
 beeg.com
 bet-at-home.com
 betfair.com
+betfair.com.au
 bglad.com
 bit.ly
+bitcoin.org
 bitly.com
 blackjackinfo.com
 bluedomepress.com
 bogus.d2a8n1.rootcanary.net
 boykotyap.com
 bravoporn.com
-buddhanet.net
 budweiser.com
 casino.com
 casinotropez.com
@@ -133,6 +134,7 @@ lehighdialogue.org
 leman.com.tr
 lesbiansubmission.com
 lezce.com
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.li
@@ -140,7 +142,6 @@ libgen.me
 libgen.rs
 libgen.st
 libgen.xyz
-limetorrents.pro
 lingo.com
 literotica.com
 livestream.com
@@ -187,10 +188,10 @@ pogo.com
 poker.com
 pokerstars.com
 pornhub.com
-portal.odp.org.tr
 premaritalsex.info
 presearch.org
 privateinternetaccess.com
+proton.me
 protonvpn.com
 psiphon.ca
 purevpn.com
@@ -235,11 +236,9 @@ tunnelbear.com
 turkeypurge.com
 turkishdirect.com
 umutgazetesi42.org
-use-application-dns.net
 vpn-api.proton.me
 weedmaps.com
 wikileaks.org
-wluml.org
 womenonwaves.org
 womenonweb.org
 womenwarpeace.org

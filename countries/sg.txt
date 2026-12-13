@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 123tvnow.com
 1xsinga.com
 22bets.me
@@ -41,6 +41,7 @@ freespeechdebate.com
 friendfinder.com
 globalpolicy.org
 goldenpalace.com
+herdict.org
 ifj.org
 im0-tub-com.yandex.net
 ipair.com
@@ -69,7 +70,6 @@ paddypower.com
 partypoker.com
 penthouse.com
 peoplesvoicesg.com
-pingomatic.com
 playboy.com
 pof.com
 pokerstars.com
@@ -114,5 +114,6 @@ yandexwebcache.net
 yes8sg.com
 ymca.int
 youporn.com
+yts.mx
 zanzu.nl
 zooqle.com

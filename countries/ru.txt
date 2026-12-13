@@ -1,8 +1,9 @@
-# Domains blocked in RU per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
 15minut.org
+1e100.net
 1gay.ru
 1plus1.ua
 200rf.com
@@ -88,7 +89,6 @@ azatliq.org
 azattyq.org
 azattyqasia.org
 b1tv.ro
-babbel.com
 babook.org
 backstage-api.com
 badoo.com
@@ -153,6 +153,7 @@ casinotropez.com
 catholicsforchoice.org
 caucasustimes.com
 cdn-client.medium.com
+cdn.cloudflare.net
 cdn.fbsbx.com
 censor.net
 censor.net.ua
@@ -187,11 +188,11 @@ compromat.ru
 coquette.com
 covidtracking.com
 cpj.org
+credibilitycoalition.org
 crimea-news.info
 cryptpad.fr
 cryptpad.org
 cseindia.org
-csmonitor.com
 current-time.gitlab.io
 currenttime.tv
 cyberghostvpn.com
@@ -201,7 +202,6 @@ d2dj0qptshsals.cloudfront.net
 dailyhotnews.ru
 dailymail.co.uk
 dailymotion.com
-darknet.org.uk
 darpa.mil
 day.kyiv.ua
 daymohk.org
@@ -251,6 +251,7 @@ drugs-forum.com
 dsau.dp.ua
 dw.com
 dwelle.eu
+eastus.cloudapp.azure.com
 ebaumsworld.com
 ecequality.org
 echo.msk.ru
@@ -263,7 +264,6 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
-electrum.org
 elmundo.es
 elpais.com
 eluniversal.com
@@ -338,6 +338,7 @@ freiheit.org
 fri-gate.org
 fronterafundrgv.org
 fsf.org
+ft.com
 ftchinese.com
 fuckingfreemovies.com
 gagadget.com
@@ -348,7 +349,6 @@ gaycity.love
 gazeta.ua
 genderdysphoria.fyi
 genderit.org
-genymotion.com
 geo.orthodoxy.ru
 germanywestcentral.cloudapp.azure.com
 getdrupe.com
@@ -391,7 +391,6 @@ grindr.mobi
 gsc-game.com
 guardster.com
 gubernia.media
-guildwars.com
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -405,6 +404,7 @@ hleb.asia
 hochuzhit.com
 hola.org
 holod.media
+honduras.com
 hootsuite.com
 hornet.com
 hostgator.com
@@ -415,6 +415,7 @@ howtogrowmarijuana.com
 howtouseabortionpill.org
 hrc.org
 hromadske.ua
+hrpublishers.org
 hrw.org
 hs.fi
 humanrightsfirst.org
@@ -430,7 +431,6 @@ iarf.net
 iaru.org
 ichkeria.info
 ici.radio-canada.ca
-icij.org
 icj.org
 idea.int
 idelreal.org
@@ -470,12 +470,14 @@ islam.plus
 islameyat.com
 istories.media
 itarmy.com.ua
+itblogs.ru
 itch.io
 itgetsbetter.org
 itopvpn.com
 itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
+jainworld.com
 jami.net
 jhr.ca
 journlab.online
@@ -506,14 +508,12 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
-kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
 knapsackforhope.org
 knews.kg
 kosa.media
-kraken.com
 krishna.com
 krymsos.com
 kuzpress.ru
@@ -542,6 +542,7 @@ lgbtnewsnow.org
 lgbtqia.space
 lgbtqnation.com
 lgbtru.com
+lgbtvacationplanners.com
 lib.rus.ec
 liberal.ru
 liberation.fr
@@ -560,10 +561,10 @@ linkedin.com
 linktr.ee
 livemy.info
 liveuamap.com
-localmonero.co
 locals.com
 lokinet.org
 lookaside.facebook.com
+looo.ch
 lostfilm.tv
 lotoru.com
 lp-russia.org
@@ -647,7 +648,6 @@ nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
-nemtudo.me
 netaddress.com
 networksolutions.com
 nevnov.ru
@@ -685,6 +685,7 @@ novayapolsha.eu
 novayapolsha.pl
 nr2.com.ua
 nrc.nl
+nsw2u.com
 ntc.party
 nthlink.com
 nuntiare.org
@@ -693,6 +694,7 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
+oca.org
 occrp.org
 ochevidcy.com
 odysee.com
@@ -702,6 +704,7 @@ omsk.com
 omvesti.ru
 onlinegambling.com
 ooni.torproject.org
+oovoo.com
 open.substack.com
 openglobalrights.org
 openmedia.io
@@ -731,6 +734,7 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
+peta.org
 pflag.org
 pinknews.co.uk
 piratpartiet.se
@@ -739,7 +743,6 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
-pn14.info
 podrobnosti.ua
 pof.com
 pokerstars.com
@@ -766,6 +769,7 @@ privacytools.io
 privateinternetaccess.com
 privatevpn.com
 proekt.media
+professionali.ru
 projectbaseline.com
 projectveritas.com
 prolife.com
@@ -779,6 +783,7 @@ protothema.gr
 protv.ro
 provokator.com.ua
 proxify.com
+proxy.i2phides.me
 proxy.org
 psiphon.ca
 psyplants.info
@@ -839,7 +844,6 @@ ru.krymr.com
 ru.rfi.fr
 rueconomics.ru
 rumble.com
-runescape.com
 rupor.info
 rureporter.com
 rus.azattyq.org
@@ -868,7 +872,6 @@ search.aol.com
 search.com
 searchindia.com
 secfirst.org
-seclists.org
 secure.avaaz.org
 securevpn.im
 seed4.me
@@ -878,13 +881,13 @@ severreal.org
 sex.com
 sexandu.ca
 seznamzpravy.cz
+sfsi.org
 shaman.aha.ru
 shia.org
 shram.kiev.ua
 shroomery.org
 shtab.navalny.com
 sibreal.org
-sida.se
 skai.gr
 skat.media
 skiff.com
@@ -986,11 +989,13 @@ torontovka.com
 torproject.org
 towleroad.com
 tr.boell.org
+trafficmanager.net
 transequality.org
 transgendermap.com
 transparency.org
 transparency.org.ru
 transwhiz.com
+trashy.com
 trendsmap.com
 trisquel.info
 truecaller.com
@@ -1020,6 +1025,7 @@ uber.com
 udikov.com
 ukrinform.ua
 uksouth.cloudapp.azure.com
+ultimate-anonymity.com
 ultrasurf.us
 ultravpn.com
 unfe.org
@@ -1028,7 +1034,6 @@ unian.net
 uniongang.net
 unn.com.ua
 unseen.online
-uphold.com
 upload.twitter.com
 upogau.org
 urduvoa.com
@@ -1038,12 +1043,10 @@ uscg.mil
 usrf.us
 utro02.tv
 utronews.org
-vanguardnewsnetwork.com
 vector.im
 verstka.media
 vesma.today
 vesselthefilm.com
-vesti.kg
 viber.com
 vice.com
 video.cdninstagram.com
@@ -1073,12 +1076,12 @@ westeurope.cloudapp.azure.com
 westus.cloudapp.azure.com
 wfrtds.org
 whatsapp.com
+whitepages.com
 wickr.com
 wikianime.club
 witness.org
 wluml.org
 womanadvice.ru
-womenfirstdigital.org
 womeninblack.org
 womenonwaves.org
 womenonweb.org
@@ -1087,6 +1090,7 @@ wonderzine.com
 wordreference.com
 world.comments.ua
 worldcoalition.org
+worldhealth.net
 worldjewishcongress.org
 worldpulse.com
 worldwildlife.org

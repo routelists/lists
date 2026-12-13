@@ -1,4 +1,5 @@
-# Domains blocked in HK per OONI measurements 2026-11-10..2026-12-10 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+8964museum.com
 af.mil
 alliancecanadahk.com
 amp.cloudflare.com
@@ -7,6 +8,7 @@ anonymsurfen.com
 article19.org
 banthis.tv
 bcc.chat
+blockedbyhk.com
 bogus.d2a8n1.rootcanary.net
 bridges.torproject.org
 buddhistmantra.hk
@@ -14,7 +16,6 @@ canna.to
 civicparty.hk
 ddosecrets.com
 demosisto.hk
-dia.mil
 diaoyuislands.org
 doh-fi.blahdns.com
 earth.org.hk
@@ -24,9 +25,7 @@ feedtheminds.org
 fidh.org
 forum.mhut.org
 freespeechdebate.com
-fronterafundrgv.org
 gaymenshealth.org
-hizb-ut-tahrir.org
 hk.asiatatler.com
 hkbayouthcenter.org.hk
 hkccla.org.hk
@@ -51,6 +50,7 @@ libgen.st
 lingo.com
 megaproxy.com
 mensluxe.hk01.com
+metrodaily.hk
 mp3.com
 navy.mil
 nazarene.org
@@ -93,10 +93,8 @@ torproject.org
 usafa.af.mil
 uscg.mil
 viber.com
-wars.vote4.hk
 web.ttm.org.hk
 winemaster.com.hk
 xuite.net
 xxx.lanl.gov
 yandexwebcache.net
-zanzu.nl

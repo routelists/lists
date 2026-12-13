@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -15,7 +15,6 @@ bet365.com
 betbrain.com
 betdaq.com
 betfair.com
-beyondexgay.com
 bglad.com
 blackhat.be
 blackjackinfo.com
@@ -56,7 +55,6 @@ hackforums.net
 hitb.org
 hotgaylist.com
 hotspotshield.com
-huayvips.com
 hustler.com
 ibcbet.com
 im0-tub-com.yandex.net
@@ -147,7 +145,6 @@ wartani.com
 weareallhuman2.info
 williamhill.com
 wishbeer.com
-wluml.org
 xhamster.com
 xn--24-3qi4duc3a1a7o.net
 xnxx.com

@@ -1,4 +1,4 @@
-# Domains blocked in BG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bcc.chat
@@ -22,6 +22,7 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
+luckynugget.com
 megaproxy.com
 mnr.gov.cn
 mondnr.ru
@@ -34,6 +35,7 @@ qhnews.com
 ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+royalvegas.com
 rt.com
 rtr-planeta.com
 secfirst.org
@@ -41,6 +43,8 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
+sportsinteraction.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com

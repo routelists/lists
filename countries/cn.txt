@@ -1,4 +1,4 @@
-# Domains blocked in CN per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CN per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 0-en.net
 0.woxav.com
 001game3.cc
@@ -6,6 +6,7 @@
 001seks.com
 001win4.com
 003205.com
+00557712.com
 005bigo.com
 007game-app1.com
 007game04.win
@@ -52,7 +53,9 @@
 0717green.com
 0735xdjc.com
 0755kaoshi.com
+0755xinguangxin.com
 0773g.com
+0792yyfk.com
 07pb.xyz
 08.eyny.com
 08df6d4ff.ucloud161.xyz
@@ -62,6 +65,7 @@
 094kk.com
 097683002.xyz
 09934.net
+09ag.cc
 0cili.org
 0ess.com
 0porn.info
@@ -75,6 +79,7 @@
 1.pool.ntp.org
 1.vg
 100.daum.net
+100091.com
 1000queen.com
 1000sbdsmvideo.com
 1000waystodie.fandom.com
@@ -84,13 +89,16 @@
 100xporn.shop
 101.docs.google.com
 101boyvideos.com
+1024.fm
 1024wzh.com
 102688.com
+1029viadelapaz.com
 102lou.com
 1043myfm.iheart.com
 1059thebrew.iheart.com
 1061kissfm.iheart.com
 1075theriver.iheart.com
+108.eyny.com
 1080pok.com
 10casinodeposit.com
 10zw.com
@@ -101,6 +109,7 @@
 111.docs.google.com
 1111-w-warp.en.softonic.com
 1111.lbp261111.top
+1111.slp261111.top
 111m9.com
 111webcams.com
 11210.peta2.jp
@@ -138,6 +147,7 @@
 12news.com
 12nightmovie.top
 12play21.com
+12xlesbians.com
 13.docs.google.com
 1311mm.com
 132628.peta2.jp
@@ -157,13 +167,16 @@
 13newsnow.com
 13wx.com
 14.docs.google.com
+141312.best
 141hongkong.com
 144.docs.google.com
 145.docs.google.com
+148law22.com
 149.docs.google.com
 149527.com
 14mj.com
 15.eyny.com
+15286.net
 155.fun
 155p261111.com
 15681666111.com
@@ -177,6 +190,7 @@
 163bb.com
 16530.net
 168.docs.google.com
+1688.com.au
 16889400.com
 168abc.net
 168pojie.com
@@ -187,6 +201,7 @@
 17.live
 171.docs.google.com
 171811.com
+173.docs.google.com
 176.docs.google.com
 177div.ru
 177picyy.com
@@ -235,6 +250,7 @@
 1cili.com
 1freetube.com
 1fuli.one
+1hd.one
 1hez.net
 1huisuo.com
 1k7k.com
@@ -247,6 +263,7 @@
 1pxs.cc
 1s2s3s.com
 1she.com
+1teluguporn.com
 1tgd.com
 1v2v3v.com
 1void-vision2.global.ssl.fastly.net
@@ -296,6 +313,7 @@
 22burlington.com
 22mt.la
 22xxxbluefilm.co.uk
+231.docs.google.com
 231.eyny.com
 23137.peta2.jp
 232.docs.google.com
@@ -334,6 +352,7 @@
 24yed.com
 24zw.net
 250.docs.google.com
+252.docs.google.com
 254.docs.google.com
 256zj.com
 258weishi.com
@@ -344,6 +363,7 @@
 262na.com
 264.docs.google.com
 265.docs.google.com
+265nn.com
 266.docs.google.com
 26a31.cc
 26fun.com
@@ -376,16 +396,19 @@
 2eroticporn.cc
 2fastsurfer.com
 2fchuanqishijiesi.hainanjxjy.com
+2fih13c41ec.com
 2girls1cup.com
 2hbook.com
 2itcn.cc
 2kantxt.com
 2kshu.cc
 2miners.com
+2pnu.com
 2qishu.org
 2rinkan.blog.jp
 2tube.com
 2u91z6.mat6tube.com
+2watchmygf.com
 2xq.ir
 3-229-159-76.nip.io
 3.docs.google.com
@@ -406,6 +429,7 @@
 312.docs.google.com
 312387.eyny.com
 31267.com
+313.docs.google.com
 314.docs.google.com
 319.docs.google.com
 31921.net
@@ -433,6 +457,7 @@
 338go.com
 33kyltbkdyc72qi7jze3t8gz.msk22.com
 33nn.net
+33wx.net
 33yr.com
 34.xbbg.tv
 343.docs.google.com
@@ -447,6 +472,7 @@
 359.docs.google.com
 35ef.com
 35photo.pro
+360doc.cn
 360tingshu.cc
 360xs5.com
 363.docs.google.com
@@ -463,17 +489,18 @@
 369vy.com
 36yzw.com
 370.docs.google.com
+370.eyny.com
 37266p.com
 376.docs.google.com
 379.docs.google.com
 379yg.com
 37ep1w.com
 37kss.cc
-37ksw.net
 37xxxbluefilm.co.uk
 380094.ws0wzsz.xyz
 381.docs.google.com
 383087.com
+383837451.xyz
 384.docs.google.com
 387.docs.google.com
 38860529.com
@@ -487,6 +514,7 @@
 3d-xxxmovies.com
 3d47.com
 3d4b476c56.u22t.com
+3dbestialityxxx.com
 3dporn-xxx.com
 3du.tw
 3dvideohentai.com
@@ -494,6 +522,7 @@
 3g4.net
 3iks.org
 3lib.net
+3littlewordsbook.com
 3movs-porn.cfd
 3movs.digital
 3o3l.com
@@ -568,6 +597,7 @@
 4tubemate.com
 4txs.com
 4wank.com
+4zxs.com
 5-the-gallery.pixels.com
 5.eyny.com
 50-60-plus-wives.co.uk
@@ -580,6 +610,7 @@
 50zw.com
 51-159-188-120.plesk.page
 51.ca
+511758.com
 51294569.com
 5161vip.com
 517time.com
@@ -611,10 +642,13 @@
 51ztw.com
 51zuoti.com
 52-047-42-237.plesk.page
+520shouyou.com
+5238.me
 523dvdtw.net
 524183472.xyz
 5277.cc
 5278.eyny.com
+529.docs.google.com
 52apian.com
 52dy.cc
 52gaoapp.cc
@@ -628,26 +662,31 @@
 543214321432admin.wwwckqghassets.207.148.76.143.nip.io
 54321876543staging.airdubroker.nm.206-189-4-180.nip.io
 543455.eyny.com
+545465.eyny.com
 546716717.xyz
 5493.eyny.com
 54syey.com
 55-play-club.en.softonic.com
 5526b.com
 5555.eyny.com
+555dy.cc
 555dyx1.com
 555mix.en.softonic.com
 558xs.com
 55c1.com
 55club2.in.net
 55club5.in.net
+55games.itch.io
 55ll3344.com
 55ll6.com
 55qq2.com
 55rr.9m2qd.com
 55vod.com
+55yy7.com
 55yy8.com
 56.docs.google.com
 56456465.eyny.com
+565zw.cc
 56611999.com
 56aa.com
 5721004.xyz
@@ -659,6 +698,7 @@
 586.eyny.com
 58xcl.com
 58xs.la
+58zw.com
 59.docs.google.com
 592meiju.com
 5951u2.com
@@ -686,6 +726,7 @@
 5youae.com
 60.docs.google.com
 600442.com
+607rle.com
 60gs6zhh50fvjnlfy6.net
 60plusmilfs.com
 610666.xyz
@@ -693,6 +734,7 @@
 613tube.com
 6163v8.com
 618180.com
+618j.com
 61tc.cn
 61yes.com
 620cd.com
@@ -737,6 +779,7 @@
 69se932.xyz
 69seyu.cc
 69shu.cc
+69shu.info
 69zww.com
 69zww.io
 6annonce.com
@@ -817,6 +860,7 @@
 7dshu.com
 7ee.cc
 7kanxs8.com
+7kvvxx.top
 7kzw.org
 7mo.cc
 7mp.omni7.jp
@@ -839,7 +883,9 @@
 800xs.tv
 800zw.net
 807100.com
+80mcc.com
 80th.chinapress.com.my
+80zw.cc
 81.docs.google.com
 812368.com
 82.docs.google.com
@@ -851,6 +897,7 @@
 84n77.com
 85-202-13-022.plesk.page
 85-215-99-82.plesk.page
+850850.vip
 85guanjia.com
 85mfzz.com
 85ro.com
@@ -871,6 +918,7 @@
 88092.mojim.com
 881903.com
 881dd.click
+881ee.click
 881hs.com
 882bb.click
 882pp.click
@@ -909,6 +957,7 @@
 8qbwoyoeugilmbpiyjx-2cm.net
 8se417.xyz
 8teenxxx.com
+8world.com
 8wswk.com
 8xxs.org
 8y.net
@@ -924,6 +973,7 @@
 91-club-colour-prediction.en.softonic.com
 91-club-wingo.en.softonic.com
 911bl.com
+9199c425.uda7w02y.workers.dev
 91aiaixx.com
 91aise.xyz
 91blv.com
@@ -936,6 +986,7 @@
 91fc.cc
 91ge.cn
 91jav1.com
+91jq577.com
 91jq580.com
 91kds.me
 91p001.com
@@ -957,6 +1008,7 @@
 91xiuzhen.com
 91xsp89.mom
 91zxkp.com
+92.docs.google.com
 920xs.com
 92317.mojim.com
 923676.com
@@ -968,6 +1020,7 @@
 93716.net
 93e7.com
 93yj.com
+94.eyny.com
 942211.log.rutube.ru
 943jackfm.com
 9451mc.com
@@ -990,6 +1043,7 @@
 965655.com
 9666av.com
 96elizabeth.co.za
+96wgame.com
 9737game.com
 97baoliao.com
 98.docs.google.com
@@ -1016,6 +1070,7 @@
 99meichen.com
 99papers.com
 9ani.com
+9av.app
 9binh.com
 9bt0.com
 9bys.com
@@ -1034,6 +1089,7 @@
 9tube.tv
 9wuse.com
 9x111.com
+9xbuddy.in
 9xmovies-watch-movies-tv.en.softonic.com
 9xxss.com
 a-0ne-piece-game.fandom.com
@@ -1062,6 +1118,7 @@ a065qp.com
 a09.eyny.com
 a1.api.bbc.com
 a1.booksamillion.com
+a106cpipe.com
 a1kfrnlra6vqro9y2dfbngnc.ybh168.com
 a2.hentaivox.com
 a2024.co
@@ -1075,6 +1132,8 @@ a38.eyny.com
 a3erf.com
 a3r4p7n7.com
 a9700.com
+a9717.com
+a9744.com
 a9788.com
 a9bbs.net
 a9h3v2.com
@@ -1123,6 +1182,7 @@ abcdoabc.com.br
 abebooks.com
 abff.viber.com
 abgay.tube
+abhijayvuyyuru.substack.com
 abhixalfinzo.vercel.app
 ablink.email.theguardian.com
 ablink.messages.gofundme.com
@@ -1146,8 +1206,10 @@ abxxx.com
 abxz.9dw1c7n.com
 ac.duckduckgo.com
 ac.eyny.com
+ac9293e5fb5d2d1d2.awsglobalaccelerator.com
 academiatecnologica.com
 academy.abeka.com
+academywrestling.com
 acarajepg.vip
 acbro.org
 acc.citex.info
@@ -1158,6 +1220,7 @@ accessconsciousness.com
 accesswdun.com
 account-api.proton.me
 account.7id.omni7.jp
+account.abc.net.au
 account.etsy.com
 account.forbes.com
 account.freevpnplanet.com
@@ -1194,7 +1257,6 @@ accounts.google.se
 accounts.line.me
 accounts.mercari.com
 accounts.shutterstock.com
-accounts.wsj.com
 accounts.x.ai
 accountscenter.facebook.com
 accountscenter.instagram.com
@@ -1243,6 +1305,7 @@ ad-proxy.reward.rakuten.co.jp
 ad-sandbox.perchance.org
 ad-tech.scmp.com
 ad-zolin.com
+ad.gunosy.com
 ad.jp.ap.valuecommerce.com
 ad.parkvv.com
 ad.x.rarible.com
@@ -1286,6 +1349,7 @@ adrienneandco.com
 ads-banner.pay.rakuten.co.jp
 ads-d.viber.com
 ads.gunosy.com
+ads.ok.ru
 ads.pinterest.com
 ads.roku.com
 adservice.google.co.jp
@@ -1293,6 +1357,7 @@ adservice.google.co.kr
 adservice.google.co.uk
 adservice.google.com.ar
 adservice.google.com.co
+adservice.google.de
 adservice.google.hr
 adservice.google.ie
 adsmanager-graph.facebook.com
@@ -1328,6 +1393,8 @@ aesthetics.fandom.com
 afan4life.com
 afcywalzgztlvkcyzhvkvlbfe.tjhun.com
 afengy.app
+afengy.cam
+affiliate.myfans.jp
 affiliate.rakuten.co.jp
 affiliateeye.com
 affirm-app.appspot.com
@@ -1339,6 +1406,7 @@ aforfe.org
 afq002.com
 afrilov.com
 afro-dites.com
+afrodity.sk
 afxfs.com
 ag-cpa.com
 ag-tool-pro.en.softonic.com
@@ -1347,6 +1415,7 @@ agencianova.com
 agenda.diariovasco.com
 agent.pixai.art
 agentprovocateur.com
+aggr16-normal.tiktokv.us
 aghanlshop.my.id
 agi-proxy-dun.vercel.app
 agi-static.indiatimes.com
@@ -1368,6 +1437,7 @@ ahlangs.com
 ahlgfl.com
 ahlmasr.net
 ahlsdjs.com
+ahmovs.com
 ahsenyurt.net
 ahslfsy.com
 ahsljrhj.com
@@ -1401,11 +1471,14 @@ aiden-ic.com
 aidou1134.sbs
 aifaceswapper.io
 aifast.site
+aifukk.com
 aigeneratedhoes.com
+aigirlfriendnow.com
 aigocode.app
 aigocode.com
 aihstam.us.com
 aihuawen.sinchew.com.my
+aihubmix.com
 aijialiang.com
 aikatsu.fandom.com
 aikatuz.jp
@@ -1444,6 +1517,7 @@ aish123.vip
 aisiji.cc
 aisou.pro
 aistudio.facebook.com
+ait.org.tw
 aiv.org.ve
 aiwamov.cc
 aiwxw.com
@@ -1451,7 +1525,6 @@ aixufei.com
 aixx24.com
 aiya8.com
 aiyatv.com
-aizhanshu.com
 aj-item-worth.fandom.com
 aj-vxvadzcbs26gxz.org
 ajenram82.my.id
@@ -1464,6 +1537,7 @@ aka-live-001-0462.delivery.roku.com
 aka-live-001-0519.delivery.roku.com
 akads.my.id
 akankore.doorblog.jp
+akct.com.cn
 akepu.cn
 akfdc.net
 akhbaralaalam.net
@@ -1475,6 +1549,7 @@ akusukalink.us.com
 aladin.co.kr
 alanwake.fandom.com
 alarbda.com
+albadrnet.mixlr.com
 albawaba.com
 ald.my.id
 ale7san.net
@@ -1527,6 +1602,7 @@ almamlakatv.com
 almayadeen.net
 almohafezeen.com
 alnaddy.com
+alohabrowser.com
 alohatubego.com
 alohatubetv.com
 alohatubeuhd.com
@@ -1545,6 +1621,7 @@ alt.com
 alt.rutor.info
 altafsir.com
 altayatli.com
+altcointrader.co.za
 altervista.org
 altyn-orda.kz
 alukah.net
@@ -1565,6 +1642,7 @@ amateuranimalxxx.top
 amateurgirlsuk.com
 amateursex-x.com
 amateurtubegirls.com
+amateurvoyeurforum.com
 amatoralbum.hu
 amatorvideok.top
 amatrys.com
@@ -1607,9 +1685,11 @@ amplitude.bitso.com
 ams58.com
 amscontent.net
 amsterdam.xhamster46.desi
+amtb.tw
 amu.tizam.org
 amuse-osaka.com
 amvyo.com
+anacap.doorblog.jp
 anadil.net
 anakin.ai
 anal-xxx-tubes.com
@@ -1618,6 +1698,7 @@ analers.com
 analnippon.com
 analnoeporno.guru
 analonly.org
+analporngallery.com
 analpornstarpics.com
 analtherapyxxx.com
 analytics.archive.org
@@ -1630,6 +1711,7 @@ analytics.matichon.co.th
 analytics.veepn.com
 anatomyfour.com
 anchoi3.uk
+anchorfree.com
 ancoropipupe.blog.jp
 and.ko-tube.com
 andemedical.com
@@ -1637,6 +1719,7 @@ andrewsullivan.substack.com
 android.apis.google.com
 android.chat.openai.com
 android.googleapis.com
+androidmo.ru
 androidout.com
 anduauto.ru
 ane.tizam.org
@@ -1711,6 +1794,7 @@ antonvideo.com
 antuxuschoolbus.cn
 anuncios-argentina.com
 anunciosescortsex.com
+anwanbao.com
 anwangjq1.wiki
 anybunny.casa
 anycast.dns.nextdns.io
@@ -1718,6 +1802,7 @@ anygay.com
 anyingwang.com
 anymilfpics.com
 anyporn.shop
+anyshemale.com
 anyvoice.net
 anyxxx.video
 ao-ashi.fandom.com
@@ -1737,9 +1822,11 @@ aoxx69.app
 aozhuodq.com
 apcv2013.org
 ape-insight.jp
+apexflight.net
 apexlegends.fandom.com
 api-03.moengage.com
 api-account.kakao.com
+api-app-slow.bitkeep.top
 api-auth.play.jalansuksesberhasil.com
 api-cdn.youversionapi.com
 api-content.dropbox.com
@@ -1747,6 +1834,7 @@ api-core.deriv.com
 api-dev.bitdelta.com
 api-docs.x.rarible.com
 api-f.streamable.com
+api-gateway.meetme.com
 api-kit.snapchat.com
 api-mobi.soundcloud.com
 api-partners.soundcloud.com
@@ -1757,12 +1845,13 @@ api-prod-pinterest-global-map-fastly-net.pinterest.com
 api-shopper.pay.rakuten.co.jp
 api-us.band.us
 api-usw.band.us
-api-v2.solscan.io
 api-v5.alltrails.com
 api.abc.net.au
 api.afr.com
+api.aladhan.com
 api.anime-pictures.net
 api.apptentive.com
+api.ardmediathek.de
 api.bible
 api.bitget.com
 api.chatgpt.com
@@ -1788,6 +1877,7 @@ api.iqoption.com
 api.jup.ag
 api.kompas.com
 api.line.me
+api.live.vkvideo.ru
 api.lulu.com
 api.miluim.idf.il
 api.mod.io
@@ -1798,8 +1888,8 @@ api.nicoad.nicovideo.jp
 api.onthegomap.com
 api.openhistoricalmap.org
 api.openstreetmap.org
+api.openthemagazine.com
 api.oubo.rakuten.co.jp
-api.penguinrandomhouse.com
 api.play.jalansuksesberhasil.com
 api.playbox.com
 api.pokerstars.com
@@ -1808,6 +1898,7 @@ api.qlmf.workers.dev
 api.qwant.com
 api.recordedfuture.com
 api.rule34.gg
+api.seaart.ai
 api.seesaw.abc.net.au
 api.segment.artlist.io
 api.semafor.com
@@ -1883,6 +1974,7 @@ app-config.workers.bsky.app
 app-ex6.tomonavi.xyz
 app-ichiba-gateway.rakuten.co.jp
 app-search.api.bbc.co.uk
+app.binance.com
 app.ceritaapakah.com
 app.citex.info
 app.element.io
@@ -1897,6 +1989,7 @@ app.logoscdn.com
 app.minijob.rakuten.co.jp
 app.muslimpro.com
 app.pixai.art
+app.proatt.my.id
 app.qilindo.com
 app.recordedfuture.com
 app.simplefx.com
@@ -1915,6 +2008,7 @@ apps.n-tv.de
 apps.realtor.com
 appsite.cmoney.tw
 appss.kudwunung.org
+appteka.store
 apptouser-dot-frvr-chatbot.appspot.com
 appultimarkets.com
 appuwang.com
@@ -1922,7 +2016,6 @@ appx.transient.amazon.co.jp
 aptoge.com
 aptoide-mmp.aptoide.com
 aptoide-rtb-client-collector.aptoide.com
-aptoide.com
 aptoide.en.aptoide.com
 aptoide.en.softonic.com
 apyargabar.com
@@ -1941,6 +2034,7 @@ ar.faphouse4k.com
 ar.globalvoices.org
 ar.islamway.net
 ar.m.wikipedia.org
+ar.made.porn
 ar.pinterest.com
 ar.pornhat.video
 ar.tradingview.com
@@ -1959,7 +2053,6 @@ arabiclgbt.blogspot.com
 arabsex.uvrazh.ru
 arabsex1.com
 arabx.tv
-arabx77.com
 arabysexy.com
 arachno.piwigo.com
 aradia4.wtf
@@ -1967,6 +2060,7 @@ aragami.my.id
 araratadvertiser.com.au
 arcade.lemonde.fr
 arcaea.fandom.com
+arcane-lineage.fandom.com
 archive.is
 archive.org
 archive.ph
@@ -2054,6 +2148,7 @@ asiankitties.com
 asiannudestubetv.com
 asianphd.com
 asianporn-love.com
+asianporn-ok.com
 asianporn.link
 asianporncast.com
 asianpornfree.com
@@ -2085,6 +2180,7 @@ asiatimes.com
 asiatin.pics
 asinapornglad.com
 ask.com
+askcialis.com
 askimyavas191.live
 askimyavas198.live
 askimyavas205.live
@@ -2092,6 +2188,7 @@ askimyavas211.live
 asktiava.com
 askzyimg.com
 aslzw.com
+asm8574.wixsite.com
 asmr-200.com
 asmr-300.com
 asmr.pw
@@ -2171,6 +2268,7 @@ atukjhesk.com
 atv-ps-fe.amazon.co.jp
 atvnewsonline.com
 atwelve.itch.io
+au-adl.prod.surfshark.com
 au-bne.prod.surfshark.com
 au.api.iheart.com
 au.video.search.yahoo.com
@@ -2262,6 +2360,7 @@ aviationanalysis.net
 aviator-hack-aviator-signal.en.softonic.com
 aviator-online-game-9qg.en.softonic.com
 aviator-predictor-online.en.softonic.com
+aviator-predictor-tool-app-ai.en.softonic.com
 aviator-predictor.en.softonic.com
 avis-deces.letelegramme.fr
 avisos-colombia.com
@@ -2278,12 +2377,14 @@ avtv.cc
 avxhm.se
 avxlive.com
 avxxx.bz
+avzaa.com
 aw-journal.com
 aw.sc-cdn.net
 awa.wikipedia.org
 awaker.info
 awazthevoice.in
 awebproxy.com
+awmnrs.com
 aws.duplex.snapchat.com
 awtb.cloud
 axetops.com
@@ -2296,6 +2397,7 @@ axp.fox59.com
 axp.kfor.com
 axp.koin.com
 axp.wkbn.com
+axp.woodtv.com
 aya0205.smart-douga.mobi
 aymr.net
 ayomain222.com
@@ -2310,6 +2412,7 @@ azeriporno.org
 azonline.de
 azpatientadvocacy.com
 azuldelzulia.blogspot.com
+azure.citex.info
 b-graph.facebook.com
 b-ok.asia
 b-stream.updatestar.com
@@ -2343,6 +2446,7 @@ ba-sjj.prod.surfshark.com
 ba.afl.rakuten.co.jp
 ba.jw.org
 ba.wikipedia.org
+ba2.rsp.honto.jp
 bababam.com
 babaiswiki.fandom.com
 babatop.org
@@ -2350,6 +2454,7 @@ babatop.xyz
 babe4.com
 babecamshow.com
 babehub.com
+babes.co.il
 babesandstars.com
 babesbang.com
 babesuniversity.com
@@ -2372,6 +2477,7 @@ backyardigans.fandom.com
 bacolled.com
 badanga.ru
 badasstorrents.com
+baddieschicks.com
 badpiggies.global.ssl.fastly.net
 badspire.com
 bagis.bitexen.com
@@ -2453,6 +2559,7 @@ batiactu.com
 batieled.com
 batmantheanimatedseries.fandom.com
 batsa.pro
+batsa1.ru
 battle-through-the-heavens.fandom.com
 battle365-web.vercel.app
 battlebots.fandom.com
@@ -2509,6 +2616,7 @@ bbwphq.com
 bbwpornboom.com
 bbwpussy.net
 bbwpussypics.com
+bbwsky.com
 bbwtubeclub.com
 bbxxav.com
 bbyy1188.com
@@ -2544,6 +2652,7 @@ be.headtopics.com
 beach-buggy-racing.en.softonic.com
 beach-photos.net
 beachvoyeurclips.com
+beacon-recommend.tower.jp
 beacon.dropbox.com
 beamng-drive-mobile.en.softonic.com
 beamng.fandom.com
@@ -2578,6 +2687,7 @@ beer777.com
 bef.latoken.com
 befuck.pro
 beholder.fandom.com
+beian.gov.cn
 beibeinangua.com
 beida100.com
 beidouxin.com
@@ -2587,6 +2697,7 @@ beijingsdka.com
 beijingzhongshan.com
 beikege.com
 beimu.net
+beinginsured.net
 bejoijo-plugins.herokuapp.com
 belajar.dikelasawan.my.id
 belamitour.com
@@ -2639,6 +2750,7 @@ bestpornfilmz.com
 bestpornstories.com
 bestscat.com
 bestselling-books.com
+bestsex.putana74.net
 bestteenxxx.com
 besttitsporn.com
 besttwink.com
@@ -2686,6 +2798,7 @@ bgland24.de
 bglcql.com
 bgm.skr.jp
 bgme.me
+bgmi-lite.en.uptodown.com
 bgn7zxr.com
 bgwx.cc
 bgyxinyiguangchang.com
@@ -2704,7 +2817,9 @@ bi.org
 bi24.cc
 biantaila.com
 biaoterekong.com
+bibamax.org
 bibitie.com
+bible.alpha.org
 bible.lesalut.org
 bible.youversionapi.com
 bibleread.online
@@ -2721,9 +2836,12 @@ biexdiao.com
 big-big-gay.com
 big-bustours.life
 big5.falundafa.org
+biga.com.tw
 bigassporn24.com
 bigasstubes.com
 bigassz.com
+bigboobs.xxx
+bigboobsbeauties.com
 bigboss.video
 bigboxpcgamecollectors.com
 bigcitygreens.fandom.com
@@ -2760,6 +2878,7 @@ binance.tr
 binanceuz.co
 binary.com
 bindasmood.cyou
+bindingofisaacrebirth.fandom.com
 bingbokep.com
 binibit.com
 binorsemok.net
@@ -2838,6 +2957,7 @@ bj771.com
 bj8oky3.com
 bjaimama.com
 bjainbooks.com
+bjchangxing.cn
 bjcptsg.com
 bjdanong.com
 bjdljygg.com
@@ -2862,8 +2982,10 @@ bjupresshomeschool.com
 bjxfhd.com
 bjxxh.com
 bjydl.com
+bk-enterprises.net
 bk111.cc
 bkbbs.net
+bkksmknasionalindramayu.my.id
 bklhmln.com
 bkmkitap.com
 bkpledianti.com
@@ -2873,8 +2995,10 @@ bl-manga.com
 black-mud.kalanibanura.workers.dev
 black-rice-b056.severthailand88.workers.dev
 black-tgirls.com
+blackantfarm.com
 blackbox.ai
 blackclover.fandom.com
+blackmagic-camera.id.uptodown.com
 blackmetalarchives666.com
 blackmilftube.com
 blackmythwukong.fandom.com
@@ -2885,6 +3009,7 @@ blackshemalevideo.com
 blackxxxgalleries.com
 blank-css-template.googlecode.com
 blasphemous.fandom.com
+blautube.com
 blazblue.fandom.com
 blewpass.com
 bleyfro.com
@@ -2904,6 +3029,7 @@ blockchain.com
 blockly-demo.appspot.com
 blog-frontend-zeta-mocha.vercel.app
 blog-imgs-108.fc2.com
+blog-imgs-110.fc2.com
 blog-imgs-111.fc2.com
 blog-imgs-113.fc2.com
 blog-imgs-124.fc2.com
@@ -2924,6 +3050,7 @@ blog-imgs-56.fc2.com
 blog-imgs-63.fc2.com
 blog-imgs-95.fc2.com
 blog.celer.network
+blog.creaders.net
 blog.jezebelcams.com
 blog.jihai88.com
 blog.jlist.com
@@ -2931,6 +3058,7 @@ blog.kakaocdn.net
 blog.myheritage.com
 blog.pixai.art
 blog.wenxuecity.com
+blog.x.com
 blog10.fc2.com
 blog116.fc2.com
 blog133.fc2.com
@@ -3006,6 +3134,7 @@ blue.wane.com
 blue.wreg.com
 blue.wwlp.com
 bluebirdfilms.com
+bluebloodstv.fandom.com
 bluelock.fandom.com
 bluemv.cfd
 bluerockcafe.com
@@ -3017,7 +3146,9 @@ bluesystem.ru
 bluetally-jira-834e2dd7b1c2.herokuapp.com
 bluetooth-driver.en.softonic.com
 blufftontoday.com
+bluuworldthac00landdawesumm.fandom.com
 blzfushi.com
+bm.cari.com.my
 bmanhua.com
 bmo-stg.1wxht.com
 bmo.mercari.jp
@@ -3055,6 +3186,7 @@ bogouyy.com
 bojackhorseman.fandom.com
 bojilighting.com
 bokebhub.quest
+bokebhub.wtf
 bokeboke.net
 bokepbesar.icu
 bokepbox.imgless.xyz
@@ -3077,10 +3209,12 @@ bokepkamu.com
 bokeprare.com
 bokepud.in
 bokepvc.asia
+bokepvirals.com
 bokuhaka-anime.com
 bokunoelog.net
 bol-zeta-tag.s3-ap-northeast-1.amazonaws.com
 bola88situs.us.com
+bolabijak.com
 bolatino.com
 bold-snow-c8d2.mariamiller9581.workers.dev
 bollywoodmaal.com
@@ -3088,6 +3222,7 @@ bolohi.en.softonic.com
 bolt.dropbox.com
 bomb-comics.com
 bomberman.fandom.com
+bona-dea.ru
 bondagecafe.com
 bones.fandom.com
 bongacam.xyz
@@ -3097,6 +3232,7 @@ bongacams3.com
 bongacams36.com
 bongacams55.com
 bongacams71.com
+bongacams75.com
 bongacams82.com
 bongacams91.com
 bongalivecams.com
@@ -3108,13 +3244,14 @@ boobsgallery.com
 boobsporntube.com
 boobsradar.com
 boofox.com
+book.xeleye.com
 bookdepository.com
-bookfoto.com
 booking-loco.kakao.com
 booklistonline.com
 booklive.jp
 bookplus.nikkei.com
 bookqimo.com
+books.google.bi
 books.google.bt
 books.google.by
 books.google.ca
@@ -3162,6 +3299,7 @@ booksee.org
 booksie.com
 booktxt.io
 bookzige.com
+bookzone.cwgv.com.tw
 boomplaymusic.com
 boomproxy.com
 boonga.pl
@@ -3190,16 +3328,20 @@ boxindq.com
 boxun.com
 boy-studio.com
 boyfriend.tv
+boyfriendart.com
+boyfriendcock.com
 boyfriendcop.com
 boyfriendstar.com
 boyfriendtraffic.com
 boyfriendtv.im
 boyfriendtv.net
 boyimage.com
+boyloving.com
 boyouexpo.com
 boypost.com
 boysontube.com
 boysreview.com
+boysxclusive.com
 bp-shop.bplusshop.workers.dev
 bp0.blogger.com
 bp1.blogger.com
@@ -3287,6 +3429,7 @@ brobible-1.disqus.com
 brokenlatinawhores.com
 brokenmedia.net
 brookings.edu
+brooklyn.overdrive.com
 brooklyn99.fandom.com
 broporno.com
 broward.overdrive.com
@@ -3315,6 +3458,7 @@ bsync16-normal-useast8.tiktokv.us
 bt-pbh.prod.surfshark.com
 bt1207so.top
 bt4g.org
+btazhb.com
 btbit.org
 btc.com
 btcbox.co.jp
@@ -3322,6 +3466,7 @@ btcmarkets.net
 btdh5kx.xyz
 btdrlj.com
 btguard.com
+btlymmc.com
 btmulu.live
 btsao.com
 bttmgs.com
@@ -3348,17 +3493,21 @@ build.betaflight.com
 buildbot-dart-2015-04-16-dot-dartlang-pub.appspot.com
 bukdbkl.com
 bukkake.one
+bukkake.plus
 bulkadulttraffic.com
 bullish.com
 bulmp3.net
 bulunhome.net
+bulz.net
 bumingbai.net
 bungeishunju.com
 bunkerbustervpn.com
+bunko.sumikko.info
 bunnylust.com
 bunyodkor-city.vercel.app
 buqkp.net
 burakkaya.net
+burger-ping.de
 burlesqueabc.com
 burnout.fandom.com
 bursakirtasiye.com
@@ -3367,16 +3516,20 @@ bus-simulator-indonesia.en.softonic.com
 buscdn.ink
 busfan.ink
 busfan.shop
+bushkillautos.com
+bushuwang.com
 business-humanrights.org
 business-standard.com
 business.amazon.co.jp
 business.facebook.com
 business.inquirer.net
+business.one.rakuten.co.jp
 business.pinterest.com
 businessdesk.co.nz
 businessemail.rediff.com
 businessghana.com
 businessinsider.com
+businesstoday.com.tw
 businessweekly.com.tw
 businka66.ru
 busty-legends.com
@@ -3425,6 +3578,7 @@ byte100.com
 bytejovencitas.com
 bytick.com
 byzw.cc
+bzm-capi.kakao.com
 bzmqb.com
 bzrisheng.com
 c-2i.org
@@ -3485,6 +3639,7 @@ callofdoody.org
 callofduty.fandom.com
 callsbclive-resmi.langsungjos.us.com
 calm-wood-b278.reiju9249.workers.dev
+cam69.com
 camarads.com
 camase.com
 camboystube.net
@@ -3502,6 +3657,7 @@ campaign-assets-02.moengage.com
 campaign.businessweekly.com.tw
 campaign.jp.mercari.com
 campaignforuyghurs.org
+campamentomestizo.fandom.com
 campograndenews-1.disqus.com
 camprivate.live
 cams.cockyboys.com
@@ -3535,6 +3691,7 @@ cannstatter-zeitung.de
 canopy.cbc.ca
 canva.en.uptodown.com
 canvas.sunmoon.ac.kr
+canvasopedia.org
 cao11.xyz
 cao22.xyz
 caoliuxs9.xyz
@@ -3584,6 +3741,7 @@ cartoonbeatbox-wiki.fandom.com
 cartoonmovement.com
 cartoonnetwork.fandom.com
 cartoonporn.com
+carx-street.en.softonic.com
 carylchessman.com
 casahermosa.net
 cash.rakuten.co.jp
@@ -3591,6 +3749,7 @@ casherfarm.net
 cashier-crypto-iframe.deriv.com
 cashier.deriv.com
 casino.bet365.it
+castbox.fm
 castle.womany.net
 castlecrashers.fandom.com
 castlepharma.co.za
@@ -3603,12 +3762,14 @@ catchgod.com
 catchteeniepingfans.fandom.com
 catchvideo.net
 catday2025.ru
+catfight.com
 cathayplay.com
 catholicnewsagency.com
 catholicphilly.com
 catlove2019.blog.fc2.com
 cato.org
 cav106.com
+cazzofilm.com
 cb-ms.index-exchange-staging.workers.dev
 cb.fhl.net
 cb.ipfs.eu.org
@@ -3657,6 +3818,7 @@ cdjdzl.com
 cdjhkjgs.com
 cdjinbiao.com
 cdjnzx.com
+cdjwhw.com
 cdjzghg.com
 cdmiaomujidi.com
 cdmxjt8qpqdfqr6dzs4yhypscs.ysw55.com
@@ -3671,6 +3833,7 @@ cdn-img1.peekvids.com
 cdn-img1.playvids.com
 cdn-main.plus500.com
 cdn-msp.jmdanjonproxy.xyz
+cdn-msp2.jmdanjonproxy.vip
 cdn-peters.com
 cdn-pic.cc
 cdn-pic.tubev.sex
@@ -3679,9 +3842,9 @@ cdn-revamp.airalo.com
 cdn-static-1.medium.com
 cdn-uploads.huggingface.co
 cdn-v2.leaked.fans
-cdn-v2pstatic.weverse.io
 cdn-vibe.pstatic.net
 cdn-xtech.nikkei.com
+cdn-xtrend.nikkei.com
 cdn.2all.co.il
 cdn.acast.com
 cdn.aiexotic.com
@@ -3726,6 +3889,7 @@ cdn.photoroom.com
 cdn.pixai.art
 cdn.plus500.com
 cdn.podme.com
+cdn.pornamateur.net
 cdn.porncvd.com
 cdn.porno2tube.com
 cdn.pornogratisdiario.com
@@ -3734,6 +3898,7 @@ cdn.radiofrance.fr
 cdn.rmc.contents.rakuten.co.jp
 cdn.rule34.gg
 cdn.sexgify.com
+cdn.sexwabs.com
 cdn.shutterstock.com
 cdn.subsplash.com
 cdn.substack.com
@@ -3776,10 +3941,12 @@ cdn3.cdnme.se
 cdn3.medfoodsafety.com
 cdn3.w1mp.com
 cdn30303425.ahacdn.me
+cdn30851191.ahacdn.me
 cdn31530260.ahacdn.me
 cdn33242270.ahacdn.me
 cdn38974716.ahacdn.me
 cdn40765446.ahacdn.me
+cdn52130432.ahacdn.me
 cdn53360181.ahacdn.me
 cdn55486745.ahacdn.me
 cdn56742613.ahacdn.me
@@ -3791,6 +3958,7 @@ cdn66489868.ahacdn.me
 cdn75208634.ahacdn.me
 cdn77-t.boyfriendtv.com
 cdn77.boyfriend.tv
+cdn77947603.ahacdn.me
 cdn78543876.ahacdn.me
 cdn8.createporn.com
 cdn81910013.ahacdn.me
@@ -3862,6 +4030,7 @@ ch.nicovideo.jp
 ch.pinterest.com
 ch.porncvd.com
 ch.xhamster46.desi
+chabashi.com
 chaebom-landing.vercel.app
 chaguwang.cn
 chai-chat-with-ai-friends.ru.uptodown.com
@@ -3886,6 +4055,7 @@ chaos-giga.com
 chaosads.co.uk
 chaosads.ph
 chaotic.fandom.com
+chaoxi.fun
 chaoxiwfm.com
 chappatte.com
 chaquetrix.fandom.com
@@ -3940,6 +4110,7 @@ chenyongliang.com
 cherrytale4.ero-labs.services
 cherrywoods.net
 cherubime.net
+cheshireelite.com
 cheto-aim-pool-for-8-bal-pool.en.softonic.com
 chevbs.com
 cheveroncars.net
@@ -3999,7 +4170,9 @@ chinaporno.cyou
 chinaqigao.com
 chinatalk.media
 chinaworker.info
+chinaxmovie.com
 chinaxxx.mom
+chinaxxx.shop
 chinese-sex-tube.com
 chinese-xhamster.com
 chinese.aljazeera.net
@@ -4018,8 +4191,10 @@ chinesetaal.org
 chinesevideotube.com
 chinesewinnipeg.com
 chinmaster.com
+chip2chip.ru
 chipmongflo57ra.buzz
 chippay.com
+chirashi.fukuishimbun.co.jp
 chirimenzeyo.ari-jigoku.com
 chizod.com
 chkalovsky-zakamsk.ru
@@ -4029,6 +4204,7 @@ chnaus.com
 chocam.com
 choices-stories-you-play.fandom.com
 chongwunews.com
+chordify.net
 chords.prod.pss.bild.de
 chped.com
 chqxs.com
@@ -4059,6 +4235,7 @@ chukcha.net
 chukou.co
 chunanagodvd2023.com
 chunfiles.com
+chunghong.com
 chunman4.com
 chunopa.com
 chunzhiyu.net
@@ -4073,6 +4250,7 @@ cicin.us.com
 ciciou.net
 cid7.com
 cidfc.com
+cigs.canon
 cihuiwu.com
 ciikazuo.livedoor.blog
 cikoytew.my.id
@@ -4084,11 +4262,13 @@ cincyroyals.com
 cinefil.tokyo
 cinelog-opal.vercel.app
 cinema-in41.tango.me
+cinema-sandy-phi.vercel.app
 cinema-sg41.tango.me
 cinemana.ar.uptodown.com
 cineuropa.org
 cineview.pro
 circleblog.net
+cirebon.org
 cirosantilli.com
 cis2.ntl.edu.tw
 cisco.app.box.com
@@ -4098,12 +4278,14 @@ citicer.info
 citizenlab.ca
 citizenlab.org
 citruslemonnoblhouse.blog.fc2.com
+cits800.com
 citsgx.com
 cittatrasgressive.it
 citynews1130.com
 ciudadanuncios.com.mx
 ciudadanuncios.es
 civilmedia.tw
+civitai.green
 civitai.tech
 cizetv.cc
 cj29fj291.com
@@ -4140,12 +4322,14 @@ click.em.teacherspayteachers.com
 click.email.aclj.org
 click.godaddy.com
 click.nudevista.com
+click4.liftoff.io
 clicks.e.email.abc.net.au
 client-area.thetradingpit.com
 client.dropbox.com
 client.lirunex.com
 client.mhmarkets.com
 clientinform.net
+clientmetrics-augmentum.kik.com
 clients3.google.com
 clients5.google.com
 clientservices.logos.com
@@ -4153,6 +4337,7 @@ climbclimbs.com
 clip.vintagefile.com
 clip2net.com
 clipconverter.cc
+clipmega.com
 clips-cf.phncdn.com
 clips.twitch.tv
 clips18.net
@@ -4178,6 +4363,7 @@ cloud.dify.ai
 cloud.maz.tv
 cloud.redaktion.handelsblatt.com
 cloud01.cdn3x.com
+cloud9or.com
 cloudflare-dns.com
 cloudmestopin.com
 clqc1588.com
@@ -4208,7 +4394,9 @@ cmp.heise.de
 cmp.huffpost.com
 cmp.lemonde.fr
 cmp.podme.com
+cmp.politico.eu
 cms-dot-dcw-data-platform-syntasa-app.ew.r.appspot.com
+cms-public-artifacts.artlist.io
 cms.citex.info
 cms.tougou.hokkaido-np.co.jp
 cms.xmoan.com
@@ -4219,6 +4407,7 @@ cn.akinator.com
 cn.blizzard.com
 cn.gamcore.com
 cn.gravatar.com
+cn.javd.me
 cn.nudogram.com
 cn.nytimes.com
 cn.popyard.space
@@ -4263,6 +4452,7 @@ cnxxx.org
 cnyes.com
 cnypysm.com
 cnztzz.com
+co-fr.facebook.com
 co.citex.info
 co.search.yahoo.com
 coa.immigration.gov.tw
@@ -4324,6 +4514,7 @@ com.disqus.com
 com.nck-cc.appspot.com
 com.webstatsdomain.org
 com.whoisbucket.com
+com.wstub.archive.org
 comaps.app
 comatozze.net
 combot.org
@@ -4332,6 +4523,7 @@ comeuntochrist.org
 comfortkuma.itch.io
 comic.baby
 comicallyincorrect.com
+comicbz.com
 comicthumb-phinf.pstatic.net
 comiteddhhguajira.blogspot.com
 comm.coinbase.com
@@ -4339,6 +4531,7 @@ command-an-army.fandom.com
 comment-cdn.under9.co
 comment-img.under9.co
 comment.youmaker.com
+comments-plugin.perchance.org
 commerce.godaddy.com
 commerceapi.news.com.au
 common.nate.com
@@ -4353,6 +4546,7 @@ community.familysearch.org
 community.logos.com
 compass.bloomberg.com
 compound.finance
+computer-hub.grok.com
 comune.wahas.com
 conduit-production.shiftdigital.workers.dev
 confaab.com
@@ -4378,6 +4572,7 @@ consent.google.co.ug
 consent.google.com.co
 consent.google.com.gh
 consent.google.com.mt
+consent.google.com.np
 consent.google.com.pr
 consent.google.com.sa
 consent.google.com.sg
@@ -4443,6 +4638,7 @@ coussa.anghami.com
 covers1.booksamillion.com
 covid19classaction.it
 covidcon.org
+cowboybebop.fandom.com
 cowtube.net
 cozybatikmakassar.com
 cozycams.com
@@ -4452,7 +4648,6 @@ cpj.org
 cpll-lb.org
 cplpej.org
 cpmvineyardofgrace.org
-cq.ru
 cqcxfsx.com
 cqfhz.com
 cqfllq.com
@@ -4466,10 +4661,12 @@ cqstbzx.com
 cqtk120.com
 cqtygs.com
 cqwsjw.com
+cqxiaowu.com
 cqyhxf.com
 cqyongyuan.com
 cqzhengxin.com
 cr-buildbucket.appspot.com
+cr.beliefnet.com
 craftworldgame.com
 craiyon.com
 crap.hybrows.workers.dev
@@ -4479,7 +4676,6 @@ crazyhome2000.com
 crazyhotfuck.com
 crazyslutz.com
 creaders.net
-creampiedreams.vip
 create.pika.art
 createvision.ai
 creative-comic.tw
@@ -4500,6 +4696,7 @@ cricket-all-stars.en.softonic.com
 cricket-yoddha-2-0.vercel.app
 crickex-bd.en.softonic.com
 crimea-news.info
+criminal-case-official-fanfiction.fandom.com
 criminalcasegame.fandom.com
 criollasx.com
 cris-unamontanadegente.blogspot.com
@@ -4509,7 +4706,6 @@ crjbest.com
 crm.ecmarkets.com
 crosswordkotae.blog.fc2.com
 crossyroad.fandom.com
-crowsxworst.fandom.com
 crp.is
 crud-storage.tradingview.com
 cruxforums.com
@@ -4553,6 +4749,7 @@ cswebhost.com
 csyd88.com
 cszxjx.com
 ctee.com.tw
+cthck.com
 ctilesgcs-il.waze.com
 ctinews.com
 ctinsider.com
@@ -4574,6 +4771,7 @@ curitiba.classificadosdegraca.com
 curlie.org
 currybread.com
 cursor.so
+curve.fi
 curvyteenslut.com
 custodysupport.bitpanda.com
 customercenter.wsj.com
@@ -4592,6 +4790,7 @@ cwgmarkets.com
 cx.bol.com
 cxjlyq.com
 cxmtrading.com
+cxtyc.com
 cy.theyworkforyou.com
 cy1899.top
 cyber-ninja.jp
@@ -4652,6 +4851,7 @@ d2mb2o7pn1g760.cloudfront.net
 d2uvt19t67bxij.cloudfront.net
 d38vv4jt5.com
 d3done.com
+d5c7f.nensbtjv.cc
 d6mb39632ubz4kas62v.net
 d83c33.com
 d8xb4l.com
@@ -4665,6 +4865,7 @@ da345.space
 dabangdc.com
 dabo429.buzz
 dac.gen.xyz
+dachao.cc
 dachutian.com
 dad-api.dcard.tw
 daddyhobby.ru
@@ -4674,6 +4875,7 @@ dag.wikipedia.org
 dagblog.com
 dagelan4dakses.com
 dagen.no
+daily.theepochtimes.com
 dailyclout.io
 dailyfans.net
 dailyhaha.com
@@ -4731,14 +4933,17 @@ darkamora.com
 darkcloud.fandom.com
 darkero.com
 darkestdungeon.fandom.com
+darkhorizons.disqus.com
 darvinbabiuk.substack.com
 darylcagle.com
 das-laufhaus.at
 dashboard-01.moengage.com
 dashboard-02.moengage.com
 dashboard-03.moengage.com
+dashboard.books.rakuten.co.jp
 dashboard.static.subsplash.com
 dashboard.webkeyapp.com
+dashboardloan.my.id
 dasheng.media
 dashjr.org
 dashuiguo.cn
@@ -4771,6 +4976,7 @@ dawanjia8899.com
 dawateislami.net
 dawn-mountain.miadel615.workers.dev
 day-zero-api.day-zero.workers.dev
+daybuy.net
 dayinfang.com
 dayu.ca
 dayuanwang.org
@@ -4778,10 +4984,12 @@ dayusw.com
 dayuwen.net
 db2car.com
 dbcp999.com
+dbcyzf.top
 dbhkt46el5ri0.cloudfront.net
 dbiqu.cc
 dbt.io
 dbtdyd.com
+dbxv2.fandom.com
 dbzsparkingzero.fandom.com
 dc.predict.recordedfuture.com
 dc373.4shared.com
@@ -4815,6 +5023,7 @@ dclpxlbqzn1l4qsls.org
 dcsws.com
 dd.qwant.com
 dd88m6.com
+ddbiquge.net
 ddd288.com
 ddd60.com
 ddddd.site
@@ -4829,6 +5038,7 @@ ddzw.cn
 de-abcdef-wiki.nproxy.org
 de-fra-st005.prod.surfshark.com
 de-vid.com
+de-wikipedia-org.translate.goog
 de.1wxht.com
 de.anygay.com
 de.av4me.cc
@@ -4837,12 +5047,15 @@ de.fapexy.com
 de.fapix.porn
 de.fapnado.com
 de.ivoox.com
+de.leakedmodels.com
 de.mylust.com
+de.myxvideos.org
 de.nudogram.com
 de.okxxx1.com
 de.quora.com
 de.redtube.com
 de.thepornlinks.com
+de.thisvid.com
 de.tradingview.com
 de.trahkino.tube
 de.tranny.one
@@ -4858,6 +5071,7 @@ de.xxxvogue.net
 de198.com
 de267.assetvaultcache.click
 de87.rapidstaticserve.cc
+de89.staticvaultcdn.xyz
 deadinthewaterbook.org
 deadrails.fandom.com
 deadspace.fandom.com
@@ -4868,6 +5082,7 @@ dechipack.cn
 deck.blue
 decollector.net
 dede.city
+dedicated.amac.us
 dedust.io
 deep.ai
 deepai.com
@@ -4875,6 +5090,7 @@ deepanime.ai
 deepseek.ai
 deepseek.chat
 deepthroatlove.com
+deepthroatsirens.com
 deernes.com
 dees.abcdef.wiki
 defengshiye.com
@@ -4905,8 +5121,10 @@ demo.binance.com
 democracynow.org
 democraticunderground.com
 demon-fall.fandom.com
+demonuts.com
 demotywatory.pl
 dendentown.online
+deno.abcdef.wiki
 depic.me
 dept-abcdef-wiki.nproxy.org
 dept.abcdef.wiki
@@ -4923,12 +5141,14 @@ desichudaiporn.com
 desicouplexxx.com
 desigirlxx.work
 design-system.economist.com
+desihotmaal.info
 desihotmms.net
 desihub-live-video-call.updatestar.com
 desihub.gives
 desihub.org
 desihub.store
 desijerk.com
+desileak49.beauty
 desimaals.fun
 desimoja.com
 desimomxxx.com
@@ -4944,6 +5164,7 @@ desisex.kim
 desisexo.com
 desithothub.com
 desithots.com
+desitube.click
 desitube.info
 desixxxhamster.com
 desixxxzone.com
@@ -5003,6 +5224,7 @@ dfwknight.com
 dg-qy.com
 dgav13.com
 dgav28.com
+dghuakai.com
 dgjcwl888.com
 dgjuli888.com
 dgkanal.in.rs
@@ -5016,6 +5238,7 @@ dh.nrk.no
 dhakatribune.com
 dhammakaya.net
 dharmadrum.org
+dharmawheel.net
 dhc3vh87lpglx.cloudfront.net
 dhjhkj.com
 dhnxx.com
@@ -5035,6 +5258,7 @@ diary.ru
 diary0.blog.jp
 dickblogs.com
 dickdrainers.com
+dicketitten.pics
 dicksporno.com
 didatao.com
 die-of-death.fandom.com
@@ -5051,6 +5275,7 @@ diggysadventure.fandom.com
 digi-fans.com
 digi-producers.pbs.org
 digiblogbox.com
+digital-stage.wkbn.com
 digitallover.moe
 dildodave.de
 dilemma-design.ru
@@ -5106,10 +5331,12 @@ dj-name-mixer.en.softonic.com
 dj7gy.com
 djiuzww.com
 djly88.com
+djpcp.84233.net
 dk.1wxht.com
 dk.pinterest.com
 dkcmkj.com
 dkmedia.vercel.app
+dkwsm.com
 dl-a10b-0861.mypikpak.com
 dl-a10b-1193.mypikpak.com
 dl-a10b-1532.mypikpak.com
@@ -5137,6 +5364,7 @@ dlxiangzhou.cn
 dlyamaxun.com
 dlytxl.com
 dlyue.net
+dm84.net
 dmbook4.com
 dmc8.com
 dmiic.com
@@ -5154,6 +5382,7 @@ dms-net.org
 dms-tech.ru
 dmshuzhai.net
 dmtattoostudio.jimdofree.com
+dmwx.org
 dmxleo.dailymotion.com
 dmxq.info
 dmxs.la
@@ -5238,6 +5467,7 @@ docdroid.net
 dockerstatus.com
 docnyc.net
 docoms.com
+docs-editor.proton.me
 docs-google.pp.ru
 docs-lab.com
 docs-test.nicehash.com
@@ -5277,10 +5507,12 @@ doh.xfinity.com
 doh2.gslb2.xfinity.com
 dohainstitute.org
 dohomemadeporn.com
+dojin.dmm.co.jp
 dokufest.com
 dolcevita-ugu.com
 dollsclub.de
 dollsfrance.com
+dollshome.ru
 dollys-factory-official.fandom.com
 dolopo.net
 dolphinmaui.com
@@ -5288,8 +5520,10 @@ domain.glass
 dome.porncvd.com
 dominaland.com
 domino-island.en.aptoide.com
+domino-island.id.aptoide.com
 domzine.com
 donaiyanen.info
+donationalerts-studio.id.uptodown.com
 donations.churchofjesuschrist.org
 donaukurier.de
 dongchew.com
@@ -5305,10 +5539,12 @@ donkeykong.fandom.com
 donkparty.com
 dont-fund-russian.army
 doodhwali.com
+doomgirls.com
 doonroom.blog.jp
 doors-ideas.fandom.com
 doovi.com
 doru.my.id
+dosug-nights.com
 doteenporn.com
 dotmanga.com
 doubleclick.net
@@ -5325,17 +5561,21 @@ douluodaluxs.com
 douyin.ar.uptodown.com
 douyin.id.uptodown.com
 douyin.li
+dova-worker.tracks-cid.workers.dev
+downdrv.com
 downlefts.com
 download.apkpure.com
 download.cnet.com
 download.geofabrik.de
 download.mql5.com
 download.veepn.com
+downloader-by-aftvnews.en.softonic.com
 downloadlagu-gratis.net
 downloadlagu321.mx
 downloadlibrary.overdrive.com
 downloads.coindesk.com
 downloads.teacherspayteachers.com
+downloads2.surfshark.com
 downtonabbey.fandom.com
 downvideo.net
 dozi-prd-research-edit-api-1.appspot.com
@@ -5360,14 +5600,17 @@ drakensang.com
 drama-live.ar.uptodown.com
 drama-live.en.uptodown.com
 drama21.my.id
+dramalife-blues.hatenablog.com
 drawnudes.net
 drbillofhealth.com
 drbokep18.com
 dream-cash.com
 dream-league-soccer-2025.updatestar.com
+dreaminfo.tistory.com
 dreamlike.art
 dreammovies.com
 dreamusic7.web.fc2.com
+dreamzzz-lego.fandom.com
 drive.google.com
 drmml.com
 dropbox.com
@@ -5409,6 +5652,7 @@ duesouth.co.za
 duexxx.com
 duga.link
 duggee.fandom.com
+duhi-razliv.ru
 duihua.org
 dukagjinibooks.com
 duke.fm
@@ -5441,6 +5685,7 @@ dxgnj.com
 dxp1230.com
 dxylp.com
 dy.shrmdqc.com
+dy2055.com
 dy7cd.com
 dycg66.com
 dylansomerfield.com
@@ -5458,6 +5703,7 @@ dyyz.one
 dyzw.net
 dzhrsip.com
 dzmm.ai
+dzssjc.com
 dzstcqrmyy.com
 dzyangfan.com
 e-anzen-ok.com
@@ -5472,9 +5718,11 @@ e.mail.deadline.com
 e.some.porn
 e33d.vmodrrcz.cc
 e43d2.cyou
+e621.net
 e6ma.com
 e860.net
 e993.wlky.com
+ea-sports-cricket.en.softonic.com
 ea-sports-fc-mobile-soccer.ar.uptodown.com
 ea.pp.ru
 eabce.com
@@ -5489,6 +5737,7 @@ earth.google.com
 earthbound.fandom.com
 earthly-p.com
 earthnewsnet.com
+eastaaa.com
 eastasiaforum.org
 eastbabes.com
 eastbocounited.org
@@ -5509,6 +5758,7 @@ ebonycam.org
 ebonycamlive.net
 ebonyfantasies.com
 ebonyshemalevideos.com
+ebook.nlpi.edu.tw
 ebookbao.net
 ebookjapan.yahoo.co.jp
 ebooks-db.net
@@ -5524,6 +5774,8 @@ eccfranciscans.org
 ecchi-comics.com
 ecdmp.momoshop.com.tw
 echo0bat.itch.io
+echobit.com
+echolore.xyz
 eclso.mobi
 eco-oirase.com
 eco.sapo.pt
@@ -5541,13 +5793,14 @@ edayfm.com
 edb02.net
 edenfantasys.com
 edengay.com
+edenmagnet.com.au
 edge-chat.instagram.com
 edge-dgw-shv-01-bcn1.facebook.com
 edge-ev.obega.workers.dev
 edge-mqtt.facebook.com
 edge.platform.latimes.com
 edge.r2.bitvavo.com
-edicola.giornaledibrescia.it
+edisk.cz
 editor-static.pstatic.net
 editor.p5js.org
 edits-an-instagram-app.en.softonic.com
@@ -5579,6 +5832,7 @@ efziqo9lqgsakqmvf.cc
 egachan20141001.blog.fc2.com
 egb.dev.nytimes.com
 egg.shinmai.co.jp
+eggou.com
 eggsov.itch.io
 egl.phncdn.com
 ego.prod.ps.bild.de
@@ -5613,6 +5867,7 @@ eleceed.fandom.com
 elect.setn.com
 elections-2026-live.vercel.app
 electricandhybridmarineworldexpo.com
+elefant.ro
 elementanimation.fandom.com
 elepoch.com
 elergonomista.com
@@ -5621,6 +5876,7 @@ elevenmyanmar.com
 elibrarynj.overdrive.com
 eliewieselfoundation.org
 elinkf88.mail.dailysignal.com
+elitegirl.com.br
 eliterelatos.com
 eljooker.com
 ellinides.net
@@ -5633,6 +5889,7 @@ elovedolls.com
 elpais.com
 elsevilla.net
 elsharq.web.tv
+elyaradine.itch.io
 em-img-04.moengage.com
 em.familysearch.org
 emagazine.rakuten.co.jp
@@ -5640,6 +5897,7 @@ email-10.moengage.com
 email.heygen.com
 email.mg-d0.substack.com
 email.mg-d1.substack.com
+email.mg2.substack.com
 email.prosend.gofundme.com
 emailimagecdnylmo.com
 emang.co.za
@@ -5658,6 +5916,7 @@ emergency-alerts.webservices-group.workers.dev
 emergency-response-liberty-county.fandom.com
 emisoras.top
 eml.wikipedia.org
+emmaporn.wtf
 emmerdale.fandom.com
 emoboymovies.com
 emochi-backend-k8s.flowgpt.com
@@ -5694,6 +5953,7 @@ en.tgchannels.org
 en.uptodown.com
 en.v2rayn.org
 en.wav.tv
+en.wikibooks.org
 en.wikinews.org
 en.wikipedia.com
 en.wikipedia.org
@@ -5706,6 +5966,7 @@ enanyang.my
 encrypted-tbn0.gstatic.com
 encyclopedia.ushmm.org
 end98.com
+endao.co
 enduromedical.com
 energy.rakuten.co.jp
 energysexy.com
@@ -5720,6 +5981,7 @@ englishlads.com
 eninepump.com
 enjoy-pornvideos.com
 enjoyxxxtube.com
+enquwk.com
 enrichest.com
 ensuww.co
 ent-waiting-api.interpark.com
@@ -5759,6 +6021,7 @@ epochtimes.ru
 epochtimes.sg
 eporner-20261110.dgav16.com
 eporner-5566.pornxx02.com
+eporner.co.cz
 eporner.dgav14.com
 eporner.pornxx01.com
 eporner9.com
@@ -5769,10 +6032,10 @@ epunch.net
 epzw.la
 epzww.net
 equalit.ie
+equity-wss.binance.com
 eras-of-wrestling.fandom.com
 erduozhang.cn
 erewbpaz.com
-erewesx.com
 ericladin.com
 ermelo.adsafrica.co.za
 ero-game-lab.blog.jp
@@ -5781,6 +6044,7 @@ ero-one.jp
 ero-peg.com
 ero-sceny.com
 ero-tube.jp
+ero.4av.homes
 eroani.net
 eroanimedougakan1.blog.2nt.com
 erobigtits.info
@@ -5800,6 +6064,7 @@ eromon.net
 eromotors.com
 eroniverse.itch.io
 eroscena.com
+erosdvd.it
 erosexus.com
 erosguia.com
 erothots.co
@@ -5832,10 +6097,12 @@ es.3hentai.net
 es.amateur.tv
 es.aprs.fi
 es.bqsex.com
+es.btdig.com
 es.falundafa.org
 es.fapexy.com
 es.faphouse1.com
 es.fapomania.com
+es.faponic.com
 es.gloria.tv
 es.images.search.yahoo.com
 es.m.wikipedia.org
@@ -5845,7 +6112,9 @@ es.porngames.com
 es.pornozinho.xxx
 es.pornwhite.com
 es.redtube.com
+es.search.yahoo.com
 es.thefap.net
+es.thisvid.com
 es.tradingview.com
 es.video.search.yahoo.com
 es.videosection.com
@@ -5862,6 +6131,7 @@ escortgirlsberlin.com
 escortnews.eu
 escorts.vc
 escorts69.fr
+escortslogy.com
 escuchatorio.net
 escude.co.jp
 esebxx.com
@@ -5876,6 +6146,7 @@ essential-bodyworks.com
 estadao-bi-ga360.appspot.com
 estate.ltn.com.tw
 esu.lol
+et.tgstat.com
 etaa.org.au
 eternal-supreme.fandom.com
 eternalgalaxy.net
@@ -5898,10 +6169,12 @@ eu6.proxysite.com
 eu7.proxysite.com
 eu8.proxysite.com
 eumchurch.net
+eupq89.com
 eurasia.amnesty.org
 eurasiagroup.net
 eurasianet.org
 eurasiareview.com
+euro-truck-simulator-2026.ar.uptodown.com
 eurobabeindex.com
 eurocirc.org
 euronews.com
@@ -5931,6 +6204,7 @@ everiaclub.com
 everydaycum.com
 everydaysexism.com
 everysextube.com
+everythinglubbock.com
 evjaydk4khhrcyhucm2slqwcs.mnwseo.com
 evojav.pro
 evv-hc.appspot.com
@@ -5939,12 +6213,15 @@ ex.810114.xyz
 ex0x40vmi8qyccxq.net
 ex336.com
 exactlyseo.com
+exaltedporn.com
 exam-seat-finder-gules.vercel.app
 exam.smknurisaffandiyah.my.id
+examination.fandom.com
 exc-mobile.dropbox.com
 excellencyteens.website
 exchange-series.com
 exchange.bullish.com
+exchange.exodus.io
 excitemii.com
 exclusivasex.com.br
 exclusivesexclips.com
@@ -5997,6 +6274,7 @@ exwayboard.com
 exwife.net
 eyny.com
 eynywin.com
+eyo976.com
 eyolee.com
 ez.ds.kakao.com
 ezbargaindeals.com
@@ -6007,6 +6285,7 @@ ezqmown.xyz
 ezrooms.net
 eztv.io
 ezwinpoker.com
+ezx.cc
 ezzjown.com
 f-droid.org
 f.start.me
@@ -6031,11 +6310,14 @@ fa.bokepindonesia.icu
 fa.danskesex.com
 fa.dlakavepicke.com
 fa.donnevecchie.top
+fa.mujeresdesnudasenlaplaya.com
 fa.pornicifilmovi.sbs
+fa.pornoenespanolgratis.com
 fa.pornofilme.fun
 fa.pornvidio.top
 fa.porr.monster
 fa.reifensex.com
+fa.sexfilme.vip
 fa.sxfree.top
 fa.szex.monster
 fa.szex.xyz
@@ -6077,6 +6359,7 @@ fallout-archive.fandom.com
 fallstargames.itch.io
 falundafa.org
 fameregistry.com
+families.youtube.com
 family.adventist.org
 family.cloudflare-dns.com
 familyshield.opendns.com
@@ -6152,6 +6435,7 @@ fatakat-n.club
 fatal-fire-studios.itch.io
 fatcyf.org
 fatporntube.com
+faydo.com
 fayerwayer.com
 fb-event-tracker.wazimodev.workers.dev
 fbargqfu.xyz
@@ -6164,6 +6448,7 @@ fc2db.com
 fc2ppvdb.com
 fca.narod.ru
 fcchk.org
+fch100.com
 fcm.googleapis.com
 fcmatch.youtube.com
 fcmpnwz.biz
@@ -6217,6 +6502,7 @@ fengyuxs.info
 fengzhiyi.net
 fenzywet.com
 feroniatw.blog.fc2.com
+fersmedicalretirement.com
 feti072.com
 fetish-island.com
 fetish-sexmovies.com
@@ -6258,6 +6544,7 @@ fi20gi000.com
 fiat-tux.fr
 fictionmania.tv
 fictionrulezforever.fandom.com
+fid.udn.com
 fidh.org
 fido.xhaccess.com
 fido.xhamster46.desi
@@ -6289,6 +6576,7 @@ fileloby.com
 files.cults3d.com
 files.gumroad.com
 files.odbm.org
+files.secure.website
 filipinaamateur.com
 filkhabr.com
 film-app-movies-helper-series-r2n.en.softonic.com
@@ -6328,7 +6616,6 @@ fireball.com
 firebase-cdn.photoroom.com
 firebaseinstallations.googleapis.com
 firefox.dns.nextdns.io
-fireindian.com
 firewall-ohne-root.en.softonic.com
 firewall.citex.info
 firstbco.net
@@ -6393,6 +6680,7 @@ flutrackers.com
 flv-downloader.en.softonic.com
 flybarurl.com
 flycomos.net
+flyinghorsetravel.net
 flyintpro08.com
 flymovie.top
 flzhb.com
@@ -6430,6 +6718,7 @@ foreignpolicy.com
 foresticecream.com
 forever-invoice-7f3788b33844.herokuapp.com
 foreverhan.tistory.com
+foreveryoung.sapo.pt
 form.enq.kadokawa.co.jp
 format-factory.en.softonic.com
 forms.fillout.com
@@ -6490,6 +6779,7 @@ fp.sandiegouniontribune.com
 fpa-events.theintercept.com
 fpa-events.unherd.com
 fphcare.com
+fplayer.cc
 fpmt.org
 fpoxxx1.com
 fpri.org
@@ -6507,8 +6797,10 @@ fr.fapexy.com
 fr.fhchannel.com
 fr.fsicomics.com
 fr.gloria.tv
+fr.headtopics.com
 fr.images.search.yahoo.com
 fr.kobo.com
+fr.made.porn
 fr.mapsofworld.com
 fr.mycandygames.com
 fr.mylust.com
@@ -6578,7 +6870,9 @@ freehentai.me
 freehqporno.com
 freehtmlparser.my.id
 freeimage.host
+freejavbt02.xyz
 freelanceaccounts.co.ke
+freelivec.com
 freemalaysiatoday.com
 freematureporn.xyz
 freemedia.cc
@@ -6586,6 +6880,7 @@ freemenssupport.x.2nt.com
 freemodels.pro
 freemusicdownloads.world
 freenetproject.org
+freeoltv.com
 freeomovie.info
 freeones-com.zproxy.org
 freeones.co.uk
@@ -6608,6 +6903,7 @@ freepornvideos.xxx
 freeproxy.ru
 freeproxylists.net
 freeproxyserver.co
+freeptube.com
 freesafeip.com
 freeservers.com
 freesexcomics.pro
@@ -6660,7 +6956,6 @@ fruitflygenocide.com
 fruitnovel.com
 fs.pstatic.net
 fs0.net
-fs201202.cn
 fsayadoujin.net
 fseastasia.com
 fsfeilan.com
@@ -6721,9 +7016,11 @@ fulltrannytube.com
 fullxxxvideo.net
 fumetsunoanatae.fandom.com
 fun1.cc
+fund.cnyes.com
 fundacionlasalle.org.ve
 fundamentalism.blog54.fc2.com
 fundnavatlas.net
+fundsmart.com.cn
 funnybike.ru
 funnyxxxtube.com
 funxxxtube.com
@@ -6744,12 +7041,14 @@ futurelattice.site
 futures-docs.poloniex.com
 futures.mexc.com
 futures.ourbit.com
+futuresws.citex.info
 futurevoicesofnewmexico.org
 fuuvideogay.blog.2nt.com
 fuwatongzhuang.com
 fux.com
 fuxs.org
 fuxs.top
+fuxs2.cc
 fuxs3.cc
 fuxsb.cc
 fuyin.tv
@@ -6760,16 +7059,19 @@ fve2.com
 fvr456.com
 fwtfam.xyz
 fwzjia.com
+fxempire.com
 fxlba.pics
 fxprimus.com
 fxpro.com
 fxpro.technology
+fxshu.org
 fxsw.cc
 fxtrading.com
 fygl.net
 fyheh.eyny.com
 fyhyl.com
 fyjzqy.com
+fyrxia.com
 fzkltcuiv8ebmmearf1walm5.883559.com
 fzmgf.com
 fzrbt.com
@@ -6779,6 +7081,7 @@ g-wcommunity.pstatic.net
 g-years.com
 g-zclub-phinf.pstatic.net
 g.page
+g.tenor.com
 g0.drtst.com
 g0.vivpsn.com
 g01.api.bookmark.rakuten.co.jp
@@ -6804,7 +7107,6 @@ gacha-life.br.uptodown.com
 gacha-life.uptodown.com
 gacha-message.vercel.app
 gacha-nox-apk.en.softonic.com
-gadgetnews.net
 gadsdentimes.com
 gaellebertoletti.com
 gagaga-eromanga.com
@@ -6825,6 +7127,7 @@ game-kingdom.tistory.com
 game-profit.ru
 game-space-oppo.en.uptodown.com
 game-turbo-40.en.softonic.com
+game.gusnurj7.workers.dev
 game165.com
 gamehsceses.com
 gamelink.com
@@ -6837,10 +7140,12 @@ games.washingtonpost.com
 ganen521.com
 gangjuwang.tv
 gannanw.com
+ganwu123.com
 ganying168.com
 gaolashuwu.com
 gaoliuzxx.com
 gaopinysj.com
+gaoyajiaoguan168.com
 gardarikaperm.ru
 garden-pansy-viora.doorblog.jp
 garena-for-android.en.uptodown.com
@@ -6881,7 +7186,9 @@ gayeasy.click
 gayfamily.cc
 gayfuck.homes
 gayfuckporn.tv
+gayfurrycomics.com
 gayhub.com
+gayjack.com
 gaymaletube.cc
 gaymentubexxx.com
 gaymoka.com
@@ -6895,6 +7202,7 @@ gayporn-movies.com
 gayporn.com
 gayporn.name
 gayporncab.com
+gayporncast.com
 gayporneffect.com
 gaypornfile.com
 gaypornguru21.click
@@ -6924,6 +7232,7 @@ gayvsex.com
 gaywebcams.ru
 gaywire.com
 gayxltube.com
+gayxnow.com
 gayxo.com
 gayxxx-movies.com
 gayxxx.cc
@@ -6969,6 +7278,7 @@ gdwnw.com
 gdwsys.com
 gdxmf.com
 gdxz.net
+gdyukuntang.com
 gdzhipeng.com
 gdzjwl.com
 ge.amp.xhamster46.desi
@@ -6989,13 +7299,14 @@ gemini-home-entertainment.fandom.com
 gemini-prompts.vercel.app
 gemini.google.com
 gemini.ru.uptodown.com
+geminiproxy.p.projectsegfau.lt
 gemitai.com
 genai.works
+genius.com
 genmono2.wiki.fc2.com
 genmono2xx.wiki.fc2.com
 genshin-impact.fandom.com
 genyt.net
-geo.dailymotion.com
 geo.life.church
 geo.tv
 geocode.arcgis.com
@@ -7055,6 +7366,7 @@ ggttj.com
 gh38vh4.com
 ghibli.fandom.com
 ghj540.eyny.com
+ghmmjd.com
 ghoghnoos.org
 ghost-dark-aura-panel-ff.en.softonic.com
 ghost-mathmulti.zeoghost.workers.dev
@@ -7062,12 +7374,15 @@ ghost580.com
 ghostbusters.fandom.com
 ghostfranchise.fandom.com
 ghostgrey.jruco.workers.dev
+ghoulp.com
 ghrd.org
 ghyxw.com
 giaitri09.com
 giantdick.vip
 giantessfan.com
 giaoducgioitinh.online
+gif-show.en.uptodown.com
+gif-tenor.starmakerstudios.com
 gifhq.com
 gifnew.com
 gifscollection.com
@@ -7093,6 +7408,7 @@ girlcamreviews.com
 girldh.com
 girlfriendvids.net
 girls-and-asses.com
+girls-x-movies.com
 girls54.club
 girlsgonehypnotized.com
 girlsolotouch.com
@@ -7101,6 +7417,7 @@ girlstop.info
 gist.github.com
 git.io
 git.wayes.workers.dev
+github.com
 github.zerozr99.workers.dev
 gitlab.com
 gitlab.matrix.org
@@ -7140,6 +7457,7 @@ globalvoices.org
 gloohoo.com
 glspfk.com
 glsqgc.com
+gltjp.com
 glucosa.top
 gluecksdreh.bild.de
 glzzx.com
@@ -7161,6 +7479,7 @@ go.nudevintage.com
 go.stripchatgirls.com
 go2av.com
 go4mentalhealth.com
+goagame.picme.in.net
 gobangmagazine.com
 gobokep.com
 goby-painel-vagas.vercel.app
@@ -7173,10 +7492,12 @@ goforporn.com
 gofuker.cc
 gofundme.com
 gogirlsp.com
+gogorummy.in.net
 gokayajin.blog.jp
 goldenkamuy.fandom.com
 goldenlampstand.org
 goldenslut.com
+goldmilf.com
 goldpornfilms.com
 goldpornsite.net
 goldtrina.com
@@ -7184,6 +7505,7 @@ goldxxxsex.com
 goldxxxtube.com
 goloe.me
 golosislama.com
+gom.wikipedia.org
 gon2rdiet.vip
 gongkeyuan.com
 good-gay.com
@@ -7198,6 +7520,7 @@ goodwordnews.com
 google-doodles.appspot.com
 google-flow.en.uptodown.com
 google-play.br.uptodown.com
+google-play.fr.uptodown.com
 google.18789066745.workers.dev
 google.ae
 google.am
@@ -7208,6 +7531,7 @@ google.cf
 google.ch
 google.ci
 google.cl
+google.co.in
 google.co.jp
 google.co.ke
 google.co.kr
@@ -7227,6 +7551,7 @@ google.com.pe
 google.com.pg
 google.com.pr
 google.com.py
+google.com.sb
 google.com.tj
 google.com.ua
 google.com.uy
@@ -7265,6 +7590,7 @@ gorebox-animosity.en.softonic.com
 gorebox.fandom.com
 gorecenter.com
 goresee.com
+gorstufa.ru
 gosexpod.com
 gostosas.blog
 got1shop.com
@@ -7308,6 +7634,7 @@ grand-theft-auto-san-andreas-windows-10.en.softonic.com
 grand-xxxvideos.com
 grandgayporn.com
 grandmasex.club
+grandmomporn.com
 granma.cu
 granny-remake-mobile.en.softonic.com
 granny.en.softonic.com
@@ -7339,6 +7666,7 @@ gratis-fickbilder.net
 gratispornofilmen.net
 gratonresortcasino.com
 gravatar.com
+gravedigger.fandom.com
 gravelmap.com
 grayporn.org
 greasyfork.dpdns.org
@@ -7476,6 +7804,7 @@ gxckad.com
 gxdeen.com
 gxgwuxe.com
 gxhmtz.com
+gxjzqc.com
 gxlztzlxx.com
 gxnnlc.com
 gxnte.com
@@ -7493,6 +7822,7 @@ gysanny.com
 gywlc.com
 gzbeiyouqu.com
 gzcenview.com
+gzdemi.com
 gzhfbt.com
 gzhuicheng.net
 gzjat.com
@@ -7537,7 +7867,9 @@ haek.info
 haezdev.itch.io
 hahito.com
 haida-alu.com
+haigesy.com
 haihuatelecom.com
+haij.cc
 haijiao.ai
 haijiao.com
 haijiao1.buzz
@@ -7551,6 +7883,7 @@ hainanwz.com
 haingoaiphiemdam.com
 hair-sola.net
 hairybush-videos.com
+hairybushgirls.com
 hairyerotica.com
 hairyfilm.com
 hairygirlpussy.net
@@ -7561,6 +7894,7 @@ haitang41.com
 haitangshuku.com
 haitangsk.com
 haitbook.com
+hajiaotong.com
 hajime-no-ippo-fighting-souls.en.uptodown.com
 hajj.nusuk.sa
 hakkanews.tw
@@ -7578,11 +7912,15 @@ handdukstork.net
 handyfreeporn.com
 handyhardcore.com
 hangeul.pstatic.net
+hanime-cdn.com
 hanime.moe
+hanime.watch
 hanimeplus.com
 hanimestream.com
+hanimetv.top
 hanking-plastic.com
 hankjd.com
+hanmod.my.id
 hanni-phone.vercel.app
 hannibalkingmusic.com
 hanniubook.com
@@ -7609,6 +7947,7 @@ hardanalpics.com
 hardclassicfuck.com
 hardcorecams.me
 hardcoreluv.com
+hardcoremovies7.com
 hardcorepornpussy.com
 hardcorerelease.com
 hardcorexxx.top
@@ -7653,10 +7992,12 @@ hbhs1688.com
 hbjhds.com
 hbjjnjyxgs.com
 hbkby.com
+hbkjsj.com
 hbltbc.com
 hblx.net.cn
 hbmcys.com
 hbo.com
+hboav.com
 hbook.sbs
 hbqgsl.org
 hbquanfangwei.com
@@ -7674,6 +8015,7 @@ hbyang.com
 hbyhmj.com
 hbyjrc.com
 hbysxsgg.com
+hbyzcm.com
 hc-it.cn
 hc3y2ukh.ink
 hcaptcha-assets-prod.suno.com
@@ -7703,6 +8045,7 @@ hdmaths.com
 hdmatureporn.com
 hdmaturetube.com
 hdmmovies.xxx
+hdmomtube.tv
 hdmtyy.com
 hdnakedgirls.com
 hdnewsw.com
@@ -7737,6 +8080,7 @@ he.xhamster.desi
 he.xhamster2.com
 headshot-ff.vi.uptodown.com
 headtopics.com
+health.einnews.com
 health.ltn.com.tw
 health.udn.com
 heatmap-tracking-do-to-s3-worker-prod.flipdesk.workers.dev
@@ -7799,6 +8143,7 @@ hentaianime.tv
 hentaiarabi.com
 hentaiasmr.moe
 hentaiblue.net
+hentaicomics.me
 hentaicomics.pro
 hentaidatia.com
 hentaienglish.com
@@ -7817,6 +8162,7 @@ hentaivid.net
 hentaivideoworld.com
 hentaiworld.stream
 hentaizap.com
+hepingzyy120.com
 hepsiburada.com
 herbert.3zuc2q7o.workers.dev
 herbline-essentials.com
@@ -7827,6 +8173,7 @@ heritage.org
 heroes-and-villain.fandom.com
 heroic-productions.fandom.com
 herominers.com
+hervo.top
 hesfood.com
 heshuixian.com
 hetemov.cc
@@ -7842,17 +8189,20 @@ hfqcdc.com
 hfrmwl.com
 hfsgtjs.com
 hftdwx.com
+hfwx.net
 hfxiaoshuoa.com
 hfyfsm.com
 hfzmgt.com
 hg663399.com
 hgjbj.com
+hgtdcgw.com
 hguaw.com
 hh2.amazon.co.jp
 hh620.com
 hhatc.com
 hhdjj.com
 hhfgkonvd.cc
+hhhbook.com
 hhs61.net
 hhssxx.shop
 hhtyn.com
@@ -7861,6 +8211,7 @@ hi-rank.com
 hi-ranks.com
 hi-wife.com
 hi-zips.com
+hi.bqsex.com
 hi.pizdegoale.net
 hi.pornicifilmovi.sbs
 hi3d.ai
@@ -7868,6 +8219,8 @@ hi5tv.fandom.com
 hi99.com
 hiapi8.cc
 hibox.hinet.net
+hidden-tool.com
+hidden-zone.com
 hiddencameratapes.com
 hide.me
 hidebuzz.us
@@ -7891,6 +8244,7 @@ hilizi.com
 hillbillydeluxguide.com
 hillclimbracing2.fandom.com
 himablo.xyz
+himachalabhiabhi.com
 himachalpatrika.com
 himalayanart.org
 himang.my.id
@@ -7925,6 +8279,7 @@ hittaporr.eu
 hitv.en.uptodown.com
 hivejs.org
 hiwatchpro.en.softonic.com
+hiype.net
 hizb-turkiye.com
 hizb-ut-tahrir.info
 hizb-ut-tahrir.nl
@@ -7943,6 +8298,7 @@ hk01.com
 hk123.site
 hkbookcity.com
 hkbs.org.hk
+hkbsjw.com
 hkej.com
 hket.com
 hkfront.org
@@ -8038,6 +8394,7 @@ honkaiimpact3.fandom.com
 honor-of-kings.fandom.com
 honotruck.id.uptodown.com
 honsan922.com
+hook-net.jp
 hootsuite.com
 hopperk.com
 horizon.stellar.org
@@ -8091,6 +8448,7 @@ hotindiansexy.com
 hotlinemiami.fandom.com
 hotmilfass.com
 hotmomsinbed.com
+hotmomsvideos.com
 hotmovs.me
 hotmyfreecams.com
 hotntubes-com.nproxy.org
@@ -8102,6 +8460,7 @@ hotporngals.com
 hotporntubes.com
 hotsexcam.net
 hotsexstory.net
+hotsexvideo.vip
 hotsexxx.pro
 hotsexytimes.com
 hotspotshield.com
@@ -8116,12 +8475,15 @@ houjijicheng.com
 houoner.com
 house.goo.ne.jp
 house.udn.com
+how-login.com
 hoxx.com
 hp.peraichi.com
 hpindigo.net
 hqasias.com
 hqbigboobs.com
 hqcrab.com
+hqjcw.com
+hqmilfpics.com
 hqmp4.com
 hqnana.com
 hqpornero.com
@@ -8135,6 +8497,7 @@ hqtubebank2.com
 hr-hr.facebook.com
 hr.economictimes.indiatimes.com
 hr.gloria.tv
+hr.xhaccess.com
 hr.xhamster46.desi
 hr.youtubers.me
 hradecka.drbna.cz
@@ -8189,6 +8552,8 @@ htx.com.ec
 htx.net.im
 hu-abcdef-wiki.nproxy.org
 hu.amlar.top
+hu.euronews.com
+hu.mrporn.cam
 hu.nudogram.com
 hu.smpixie.com
 hu.xhamster.desi
@@ -8210,7 +8575,6 @@ huanlebuluo.com
 huanyuweishi.com
 huaren.us
 huarenbang.us
-huarenjie.com
 huawei-health.en.softonic.com
 huaxingsk.com
 huaxingyanxue.com
@@ -8258,14 +8622,15 @@ huxt.net
 huzz-rng.fandom.com
 hvdb.me
 hvg.disqus.com
+hw.citex.info
 hw01.images.pwidownload.com
-hwadzan.com
 hwjq.lol
 hwnj2017.com
 hxgaokao.com
 hxgjzx.com
 hxgyfp.com
 hxhd.net
+hxhx9.com
 hxjx666.com
 hxlietou.net
 hxrwlds.com
@@ -8294,6 +8659,7 @@ hzidg.com
 hzjiayang.com
 hzjzr.com
 hzmydb.com
+hzmyfs.cn
 hzpulu.com
 hzquanyi.com
 hzshifeng.com
@@ -8318,6 +8684,7 @@ i.bybit.com
 i.chaofanshe.com
 i.dailymail.co.uk
 i.getmovie.jp
+i.huffpost.com
 i.iheart.com
 i.iimmgg.com
 i.im.ge
@@ -8329,6 +8696,7 @@ i.pximg.net
 i.ytimg.com
 i053.radikal.ru
 i0s.top
+i1.28hse.com
 i147.photobucket.com
 i2p2.de
 i3.momoshop.com.tw
@@ -8341,6 +8709,7 @@ i4cc.ca
 i4hanoi.com
 i4xzs.cn
 i6r9zz.com
+i6s8un8.com
 i7758.com
 i7phun.imagetwist.com
 i7wfynpwwrhmrq9jen1709g9sd.mdz88.com
@@ -8362,6 +8731,7 @@ ia600807.us.archive.org
 ia600900.us.archive.org
 ia600907.us.archive.org
 ia600909.us.archive.org
+ia601003.us.archive.org
 ia601404.us.archive.org
 ia601408.us.archive.org
 ia601502.us.archive.org
@@ -8418,6 +8788,7 @@ iask.ai
 iatraf.co.il
 ibagchina.com
 ibanez.fandom.com
+ibbs.pro
 ibiquge.com
 ibispaint-x.en.uptodown.com
 ibispaint-x.uptodown.com
@@ -8486,6 +8857,7 @@ idw-online.de
 idytv.com
 ie-dub.prod.surfshark.com
 ie.pinterest.com
+iefaqp.cc
 iepl.io
 ierodoules.com
 ieyznkv.com
@@ -8502,11 +8874,14 @@ ig.com
 ig.wikipedia.org
 igao-prod-herokuapp-com.global.ssl.fastly.net
 igaytube.tv
+igboshrine.com
 ighgs.cc
 igi-2-covert-strike.en.softonic.com
 iglite-d.instagram.com
 iglite-z.instagram.com
+igoodtv.com
 igszone.my.id
+iheart.com
 ihh.org.tr
 ihrc.org.uk
 ii660.com
@@ -8529,6 +8904,7 @@ il.akinator.com
 il.tradingview.com
 ilemle.ru
 ilga-europe.org
+illawiki.com
 ilovexs.com
 ilpsg.com
 ilsaperecirendeliberi.altervista.org
@@ -8539,6 +8915,7 @@ im.binance.com
 im.pstatic.net
 image-06.moengage.com
 image-blz.moengage.com
+image-media.gloria.tv
 image.artistshot.com
 image.bokus.com
 image.cdn2.seaart.me
@@ -8577,6 +8954,7 @@ images.dailycaller.com
 images.dirtypantysex.com
 images.forbes.com
 images.ft.com
+images.generated.photos
 images.google.co.jp
 images.google.co.uk
 images.google.com.br
@@ -8631,12 +9009,14 @@ img.hentai2.net
 img.house.goo.ne.jp
 img.huffingtonpost.com
 img.kitapyurdu.com
+img.liveinternet.ru
 img.lvv2.com
 img.lzzyimg.com
 img.meetme.com
 img.news.goo.ne.jp
 img.picbf.com
 img.porntasia.app
+img.pvvstream.pro
 img.rl0.ru
 img.rts.ch
 img.shopping.friday.tw
@@ -8647,6 +9027,7 @@ img.undernavi.com
 img.welt.de
 img.xxxvideo.blog
 img.yumpu.com
+img0.joyreactor.cc
 img0.pixhost.to
 img01.mt-static.com
 img08.rl0.ru
@@ -8667,6 +9048,7 @@ img251.imagetwist.com
 img3.qy0.ru
 img33.imagetwist.com
 img35.imagetwist.com
+img4.gelbooru.com
 img67.imagetwist.com
 img7.mynet.com
 imgk.timesnownews.com
@@ -8732,6 +9114,7 @@ indiansex.click
 indiansex.fun
 indiansexbar.com
 indiansexvideo.xxx
+indiansexvideohd.net
 indianxclips.com
 indianxporn.net
 indianxxx.rodeo
@@ -8754,6 +9137,7 @@ inetprivacy.com
 inetproduce.ru
 infamous.fandom.com
 inferno.iheart.com
+inferot.net
 inffuse-platform.appspot.com
 infinitetube.com
 infinox.com
@@ -8780,10 +9164,12 @@ injustice-mobile.fandom.com
 inklingsnews.com
 inkscape.en.softonic.com
 inmediahk.net
+innlay-tv-pro.updatestar.com
 inoreader.com
 inoue-kanae.blog.jp
 inquirer.net
 inshot-video-photo-editor.en.softonic.com
+inside.com.tw
 insidelooktv.net
 inspectpcb.com
 instaforex.com
@@ -8820,12 +9206,12 @@ inv.7o7.cx
 inv.vaze.dev
 inv2.nadeko.net
 inv4.nadeko.net
-inved.my.id
 invest.us.moomoo.com
 investbrother.com
 invidious.rosantum.net
 invigilatorapp.herokuapp.com
 invite-wagroup-c6.vercel.app
+invite.duolingo.com
 inzest.me
 io.wikipedia.org
 ionedrone.com
@@ -8863,6 +9249,7 @@ ip296886406.ahcdn.com
 ip315918428.ahcdn.com
 ip322888670.ahcdn.com
 ip344553056.ahcdn.com
+ip358359416.ahcdn.com
 ip358363419.ahcdn.com
 ip365389154.ahcdn.com
 ip381263082.ahcdn.com
@@ -8931,6 +9318,7 @@ ipylon.com
 iqia6two1k.execute-api.ap-southeast-1.amazonaws.com
 iqiupi.com
 iqiwx.net
+iqmetrics.manager-magazin.de
 iqmetrics.org
 iqoption.com
 iqqah.com
@@ -9028,6 +9416,7 @@ ixiporn.top
 ixs.cc
 ixxx.su
 ixxx4.com
+ixxxtv.com
 iyouport.org
 iyxdm.live
 izetta.jp
@@ -9054,6 +9443,7 @@ jabcomix.com
 jacketsinla.com
 jackpot-world.com
 jadwal-sholat.tirto.id
+jagoanip.my.id
 jalispace.my.id
 jam5apt.com
 jameataleman.org
@@ -9071,6 +9461,7 @@ japaneseasianxxx.com
 japaneseincest.pro
 japaneseporn.one
 japaneseporn.xxx
+japanesepregnant.vip
 japangaysex.com
 japanhub.me
 japanporn-agent.com
@@ -9125,6 +9516,7 @@ javfull.blog
 javget.com
 javguru.top
 javhd.fit
+javhd.limited
 javhdpro.stream
 javhdx.co.uk
 javheroine.com
@@ -9150,17 +9542,20 @@ javpussy.net
 javrate.com
 javsakura.com
 javsb.com
+javshy.com
 javstreams.mobi
 javsubindo.tv
 javtenshi.com
 javtiful.today
 javtip24.org
+javvideoporn.com
 javwhores.mobi
 javx.cc
 javx357.com
 javxx.com
 javxxx.me
 javzips.com
+jawaker.ar.uptodown.com
 jawapos.com
 jaya-betting.com.atlaq.com
 jaya-slot-apk.en.softonic.com
@@ -9176,6 +9571,7 @@ jcip.net
 jcout.com
 jcsszw.com
 jcstreetmission.com
+jd-smart.net
 jd56214vn.com
 jdccwwwo.cn
 jdddj.com
@@ -9217,10 +9613,10 @@ jhl501.com
 jhsports.net
 jhwbhdf.com
 jhwx.net
-jhwyled.com
 jhzjzx.com
 jiahezhidi.com
 jian-an.net.cn
+jianbaoshoucang.com
 jiangluoyun.com
 jiangyuandao8.com
 jiangzuojituan.com
@@ -9274,6 +9670,7 @@ jiuerte.com
 jiuhaoaolai.com
 jiujiubook.com
 jiukaishipin.com
+jiupinshenghuo.com
 jiuse.xxx
 jiuse356.xyz
 jiuse50.site
@@ -9310,7 +9707,6 @@ jjxs.cc
 jjxs.org
 jjxz100.com
 jk-cloud.net
-jkikki.de
 jkmlh.com
 jknnxx.com
 jknnxx.shop
@@ -9327,6 +9723,7 @@ jluol.com
 jlxmkx.com.cn
 jm-sanqing.com
 jmc-jiansuji.com
+jmcomic-app.shop
 jmdanjonproxy.xyz
 jmhfhb.com
 jmly7.com
@@ -9348,6 +9745,7 @@ jo-jo.ru
 job0766.com
 jobeh.com
 jobs.bild.de
+joesagliano.com
 joeysfeetgirls.com
 jogaeparty179.com
 johannesburgnorth.adsafrica.co.za
@@ -9359,6 +9757,7 @@ join.nookies.com
 join.zeffy.com
 joinclubhouse.com
 joinmastodon.org
+jointaobao.com
 jojo.fandom.com
 joke-battles.fandom.com
 joker004.blog.fc2.com
@@ -9367,11 +9766,13 @@ jolinivy.com
 jollys-fantasy-world.fandom.com
 jonhnlewis.com
 jonpleasedwimmin.com
+joporn.center
 jornaldacidadeonline.com.br
 josex.name
 josex1.name
 joshiananews.livedoor.blog
 journal-news.com
+journals.openedition.org
 joutsenapteekkioulu.net
 jovencitas.gratis
 jowtakr.com
@@ -9402,6 +9803,7 @@ jpfiles.net
 jpg.telrock.net
 jpgjingpinx1.top
 jphoo.net
+jpsbfry.xyz
 jpvy.org
 jpxs123.cc
 jrdk.net
@@ -9409,6 +9811,8 @@ jrspd.cn
 jrszbw.com
 jrzxzx.com
 js.booksamillion.com
+js.juicyads.com
+js0tb1b.com
 js57.net
 js83188.com
 jsb16-normal-useastred.tiktokv.eu
@@ -9421,6 +9825,7 @@ jsfeishui.com
 jshubao.com
 jsjbt.com
 json-update-button.eytvd.workers.dev
+json.bselivefeeds.indiatimes.com
 json2.dcinside.com
 jss.theguardian.com
 jssywhcb.com
@@ -9436,6 +9841,7 @@ jtsnm8105197.xyz
 jtz26rpaypy9qa40.51-254-125-38.plesk.pag224.113.nip.io
 jtzmv.33lordfilm.ru
 jtzw.org
+ju11.co
 ju3y74.com
 ju988.com
 juddcooney.com
@@ -9485,6 +9891,7 @@ jweilai.com
 jx014.com
 jx933.com
 jx950.com
+jxahls.com
 jxfudao.com
 jxfzbyy.com
 jxjiuling.com
@@ -9496,7 +9903,9 @@ jxsenmu.com
 jxsx.net
 jxsxnyyz.com
 jxwazx.com
+jxytccn.com
 jxzb9999.com
+jy-fengji.com
 jy4f.com
 jybez.cn
 jydglcj.com
@@ -9507,6 +9916,7 @@ jysail.com
 jyxchina.com
 jyystz.com
 jyyx6.com
+jyyxs.cc
 jz27.com
 jz96.com
 jzalh.com
@@ -9556,6 +9966,7 @@ kakaocorp.com
 kakaomobility.com
 kakedashi-antenna.net
 kakoshiru.com
+kalshi.com
 kaltokan.com
 kamababa.top
 kamiprolab.blog.fc2.com
@@ -9576,6 +9987,7 @@ kannadapornvideos.com
 kannewyork.com
 kano.is
 kanqizw.org
+kansascity.com
 kanshuge.cc
 kanshuxs.com
 kanshuzw.com
@@ -9619,8 +10031,10 @@ kbnmbn.com
 kcjmgg.com
 kcna.kp
 kdclgc.pchome.com.tw
+kdizcjblr.cc
 kdpreports.amazon.co.jp
 kds-power.com
+kdxz369.com
 kdy.kitapyurdu.com
 kecks.toonkor353.com
 kedahg.com
@@ -9674,6 +10088,8 @@ khskywalkpark.com
 ki1.cc
 kibice.fandom.com
 kickasstorrents.to
+kiddogamplay.vercel.app
+kids.youtube.com
 kidspot.news.com.au
 kidzbop.fandom.com
 kiff.fandom.com
@@ -9712,6 +10128,7 @@ kiosque.letelegramme.fr
 kiporno.cc
 kir2kos.net
 kirazlar.org
+kissjav.com
 kissjav.li
 kissjav.net
 kitanomaru.net
@@ -9720,12 +10137,14 @@ kitchentrend.net
 kitesurf-nordsee.com
 kitofficial.com
 kitolmek.itch.io
+kitpanelas-tiktok.vercel.app
 kitsplace.net
 kittypics.fun
 kiwi-browser-fast-quiet.en.softonic.com
 kiyowayxxx.com
 kj-28.vip
 kj8.org
+kjcircuit.x0.com
 kji233.com
 kjvholybiblebook.com
 kk697.com
@@ -9747,6 +10166,7 @@ klerksdorp.adsafrica.co.za
 klowdtv.com
 klr680.com
 klxsw.cc
+km.bqsex.com
 km.meisjeneuken.net
 kmacgw.com
 kmgxez.com
@@ -9755,6 +10175,7 @@ kmpeijia.com
 kmshu.com
 kn.m.wikipedia.org
 kn.quora.com
+knbhb.semiugnl.org
 kndsjjx.com
 kneng.net
 knifetact.com
@@ -9792,6 +10213,7 @@ konyaambari.com
 koohenour.com
 koohong.com
 kookporn.com
+kopanmonastery.org
 kopipe2011.blog116.fc2.com
 korea-trademark.com
 koreanvsex.com
@@ -9804,6 +10226,7 @@ kost1035.iheart.com
 kostenlosexxx.com
 kotaku.com
 kotoha4311.blog48.fc2.com
+kotovo-cottage77.ru
 kouax.com
 koursaros.net
 kozaczek.pl
@@ -9841,6 +10264,7 @@ ksit.in.net
 ksjia.com
 ksjierji.com
 ksl-v1-2-3-beta.en.uptodown.com
+ksmh.net
 ksou.tv
 ksou5.com
 ksou6.com
@@ -9899,8 +10323,8 @@ kxic.iheart.com
 kxmanhua.com
 kxsbook.com
 kxshu.com
-kyankanshu.com
 kyc.mql5.com
+kynotek.com
 kyosui.net
 kyotoporn.com
 kyrena.club
@@ -9939,6 +10363,7 @@ ladize.com
 ladybanana.co.uk
 ladyboyandshemale.com
 ladyboycocks.net
+ladyboyfilm.com
 ladyboypussy.com
 ladyboysfuckedbareback.com
 ladyfucktube.com
@@ -9947,6 +10372,7 @@ ladyx.top
 laestocada.cl
 laestokada.cl
 lagatar24.com
+lagooncompany.fandom.com
 laiaiai.com
 lain.bgm.tv
 laishuge.com
@@ -9970,6 +10396,7 @@ lanyangmark.com
 laogairesearch.org
 laogewen1866.xyz
 laotiangz.com
+laowang08424.xyz
 laowang084huf.xyz
 laowang8942.xyz
 laowangjecyrs.com
@@ -10004,11 +10431,13 @@ laufhaus-puchenau.sexy
 laufhaus-valentin.at
 laufhaus-zeltweg.at
 lauj.net
+launch.godaddy.com
 launchgro.com
 lausanne.org
 lawrence.eyny.com
 laxrzj.com
 lazbereg74.ru
+lazybayou.com
 lazytown.fandom.com
 lb-api.polymarket.com
 lb.wikipedia.org
@@ -10039,8 +10468,10 @@ learn.biblemesh.com
 learning.aljazeera.net
 learning.recordedfuture.com
 learningenglish.voanews.com
+lebaixin168.com
 lebophone.com
 ledger.com
+ledns.eu
 leduwu.net
 leen-nam.net
 left-4-dead-2-l4d2-mobile.en.softonic.com
@@ -10064,6 +10495,7 @@ lemonapi16-normal-useast5.tiktokv.us
 lemonapi19-normal-useast5.tiktokv.us
 lemoncams.com
 lemonde.fr
+lemonparty.org
 lemonup.jp
 lemonwire.com
 lenasia.adsafrica.co.za
@@ -10104,12 +10536,14 @@ lf16-pitaya-pkg-sign.tiktokcdn-us.com
 lf16-third-landing-page.tiktokcdn-us.com
 lf16-tiktok-web.tiktokcdn-us.com
 lf19-geckocdn.tiktokcdn-us.com
+lfhaopeng.com
 lfjjpj.com
 lfrlmf.com
 lfxgb.com
 lgbt-grani.livejournal.com
 lgbt.ie
 lgbtcleveland.org
+lgbtqcenteroc.org
 lgbtvacationplanners.com
 lgbtyouth.org.uk
 lgis.de
@@ -10117,6 +10551,7 @@ lgsrdy.com
 lgzw.cc
 lh3.ggpht.com
 lh4.ggpht.com
+lh5.ggpht.com
 lhentai.com
 lhjzzgszhaotong.com
 lhohq.info
@@ -10201,6 +10636,7 @@ linkmetube.com
 linkpot.net
 links.e1.nytimes.com
 links.huffpost.com
+links.indigo.ca
 links.mail.crunchyroll.com
 links.message.bloomberg.com
 links.services.disqus.com
@@ -10306,6 +10742,7 @@ lms.quranacademy.edu.pk
 lms.smandayu.my.id
 lms.smkn1arahan.my.id
 lms.uqu.edu.sa
+lmshu.cc
 lmy61w.com
 lmzhuanji.com
 ln.ameba.jp
@@ -10371,11 +10808,13 @@ longtenad.com
 longtengzw.com
 longwarjournal.org
 longyou100.net
+lonxuns.com
 lookaside.facebook.com
 lookbqg.com
 lookism.fandom.com
 lookpic.com
 looksrare.org
+lookup.housing.com
 lookxz.com
 looneytunesshow.fandom.com
 lordofthemysteries-fanon.fandom.com
@@ -10390,6 +10829,7 @@ lounge-phinf.pstatic.net
 lounge.game.line.me
 love-leaked.niyo-92d.workers.dev
 love-live.fandom.com
+love-rummy.en.softonic.com
 love-scatology.com
 love2bbs.com
 love74.com
@@ -10399,10 +10839,10 @@ loveforlife.com.au
 loveinterest.fandom.com
 loveisland.fandom.com
 lovelyclips.com
+lovesita.com
 lovexs.com
 lowefire.net
 lowellsun.com
-lowowo.com
 lowyinstitute.org
 loyalty-agw.hepsiburada.com
 lp2.squad3.workers.dev
@@ -10416,6 +10856,7 @@ lrgg888.com
 lrt.lt
 ls.xvideos.help
 lscycy.com
+lshzn.net
 lsl.com
 lsmm.shop
 lsqcfw.com
@@ -10490,6 +10931,7 @@ lxwx1.cc
 lyblvshi.com
 lycl.top
 lydingpin.com
+lyfh002.art
 lyfh002.fyi
 lyfzzxc.com
 lygjhxw.com
@@ -10529,7 +10971,6 @@ m.630read.com
 m.69shu.io
 m.7thaaf.com
 m.85zeu7qb-583518com.xyz
-m.8xxs.org
 m.94004.com
 m.absoluporn.com
 m.ave.ai
@@ -10540,6 +10981,7 @@ m.bqg11.com
 m.bqu200.com
 m.bsk.la
 m.caihezi.com
+m.ccchina.org
 m.chinatnt.net
 m.cn.investing.com
 m.cnyes.com
@@ -10547,6 +10989,7 @@ m.creaders.net
 m.deyuxs.cc
 m.discuss.com.hk
 m.diyibanzhu.website
+m.diyibanzhu1.top
 m.dongtaiwang.com
 m.dsxs.cc
 m.enjoy11my.online
@@ -10555,6 +10998,7 @@ m.erolium2.com
 m.etoday.co.kr
 m.fiecc.com
 m.fortune.nate.com
+m.fsrnhs.com
 m.fuxs1.com
 m.g4999.net
 m.gamer.com.tw
@@ -10573,6 +11017,7 @@ m.mutuonapoli.com
 m.my.mail.ru
 m.news.nate.com
 m.nova88.in
+m.oa369.com
 m.ok.ru
 m.pchome.com.tw
 m.pfwx.org
@@ -10612,6 +11057,7 @@ m.w88lacrang.com
 m.w88score.com
 m.wearn.com
 m.wenxinge6.com
+m.wxs.la
 m.x.fc2.com
 m.xinbooks.net
 m.xjzhaoban.com
@@ -10627,6 +11073,7 @@ m1.javmoa.co
 m1lfs.com
 m2.melon.com
 m2023.cari.com.my
+m3.today
 m3k8v2.com
 m4.cffjpg.com
 m4.cffpic.com
@@ -10642,6 +11089,7 @@ maadhaar.en.softonic.com
 maaqm.com
 mabyeong-s4-zeta.vercel.app
 mac.gov.tw
+macaubusiness.com
 macauonjourney.com
 macinblog.com
 macro-headshot-gfx-tool.en.softonic.com
@@ -10680,12 +11128,14 @@ madurashd.com
 maestrailaria0.altervista.org
 maestrailaria20.altervista.org
 maestramile.altervista.org
+mafiagame.fandom.com
 mag.japaaan.com
 mag2.com
 magersandquinn.com
 maggie.3zuc2q7o.workers.dev
 magi.fandom.com
 magicalescorts.com
+magicdesi.com
 magisterium.com
 magnifissance.com
 magnumknights.com
@@ -10697,6 +11147,7 @@ mahua.pro
 mahua188.com
 maid.my.id
 maidianfuzhuang.com
+mail-api.proton.me
 mail-archive.com
 mail.1wxht.com
 mail.dailysignal.com
@@ -10705,6 +11156,7 @@ mail.google.com
 mail.kakao.com
 mail.nifty.com
 mail.proton.me
+mail.pstatic.net
 mail.rediff.com
 mail.sapo.pt
 mail.taiwanus.net
@@ -10728,8 +11180,10 @@ maktel.mk
 makthes.gr
 malagasyclubdefrance.com
 malaymail.com
+malaysex.cc
 malaysia.kinokuniya.com
 malaysia.news.search.yahoo.com
+malaysiakini.com
 malespank.com
 mall99.us.cc
 malluboobs.com
@@ -10742,6 +11196,7 @@ mamasassistedliving.com
 maminirecepti.com
 mamtt.com
 managementboek.nl
+manager.review.rakuten.co.jp
 mandala.exchange
 mandurahmail.com.au
 manforhire.co.za
@@ -10770,6 +11225,7 @@ manpowergroup.com
 mansionintl.com
 manwaqs.cc
 manwari.cc
+maocaiwu.com
 maomaoks.com
 maoshicom.com
 maouc.com
@@ -10792,6 +11248,7 @@ maps.google.com.gt
 maps.google.com.ly
 maps.google.com.mt
 maps.google.com.mx
+maps.google.com.py
 maps.google.com.sb
 maps.google.com.ua
 maps.google.de
@@ -10844,8 +11301,10 @@ marone.my.id
 maruhigoodslabo.jp
 maruzenjunkudo.co.jp
 marvelousgirls.eu
+marvels-spider-man-2-mobile.en.softonic.com
 marxist.tw
 marxists.org
+mary.net.ru
 masalaseen.media
 mashlife.doorblog.jp
 maspiai.com
@@ -10896,6 +11355,7 @@ matureporncenter.com
 maturepornpics.pro
 maturepornpower.com
 maturepornshow.com
+maturepornstage.shop
 matureporntube.tv
 maturesex-class.com
 maturesex.me
@@ -10910,6 +11370,7 @@ maturetubehere.com
 maturetubevideos.net
 maturevision.com
 maturewomenfucks.com
+maturexl.com
 maturexxxarchive.com
 maturexxxphoto.com
 maturexxxpics.xyz
@@ -10960,6 +11421,7 @@ mcshu.com
 mcusercontent.com
 md-boe-spending.herokuapp.com
 md.camsoda.com
+md02.cc
 md1y.com
 mdbdy.com
 mdhlg.cn
@@ -10976,6 +11438,7 @@ mech-arena.en.aptoide.com
 mechanicexpert.herokuapp.com
 media-arn2-1.cdn.whatsapp.net
 media-dev.bitdelta.com
+media-hls.wral.com
 media-justina.gloria.tv
 media.13wmaz.com
 media.api.viber.com
@@ -10985,6 +11448,7 @@ media.babesource.com
 media.blockchain.com
 media.camsoda.com
 media.craiyon.com
+media.eroticbeauties.net
 media.fevn1-1.fna.whatsapp.net
 media.gettr.com
 media.hugendubel.de
@@ -11001,6 +11465,7 @@ media.tango.me
 media.tenor.com
 media.viber.com
 media.wbur.org
+media.whas11.com
 media.wltx.com
 media.wwltv.com
 media.wzzm13.com
@@ -11009,6 +11474,7 @@ media13.bigtitslust.com
 media13.sortporn.com
 media2.twimg.cc.cd
 media4.sortporn.com
+mediacx.com
 mediafreakcity.com
 mediaite.disqus.com
 mediasrv.churchofjesuschrist.org
@@ -11050,22 +11516,28 @@ mehta-dms-prod.herokuapp.com
 meibanban.com
 meide999.com
 meijuntu.com
+meimoai12.com
 meinemuschibilder.com
 meiwasuisan.com
 meixueav.xyz
 meiyateam.com
 meiyaya.org
+meizhite.com
 mejav.cc
+mekeji.com
 mekuruto.nishinippon.co.jp
 melanie-martinez.fandom.com
 melapelogays.com
 melbet.fr.uptodown.com
 meld.en.uptodown.com
 melhoresdestinos.disqus.com
+meli-melo.blog.jp
 melon-gateway-useast.immomo.com
 melon365.com
 melonstube.com
 mem-c-t.sc-cdn.net
+mem-c.sc-cdn.net
+mem-d-t.sc-cdn.net
 mem-h-t.sc-cdn.net
 member.bookwalker.jp
 member.daum.net
@@ -11078,6 +11550,7 @@ membership-api.businessinsider.com
 membership.kakao.com
 membership.latimes.com
 meme.chat
+meme.fandom.com
 memedata.com
 memes.tw
 memurnet.com
@@ -11098,6 +11571,7 @@ mera-ration.en.softonic.com
 mercari.jp
 mercariapp.com
 merchantcontent-api-external.hepsiburada.com
+mercury.books.com.tw
 meressere.blogspot.com
 mergedragons.fandom.com
 merit-times.com.tw
@@ -11107,6 +11581,7 @@ meritkinggunceli.com
 merx.citex.info
 merylnass.substack.com
 mes.newsbreak.com
+message.my.rakuten.co.jp
 message.rms.rakuten.co.jp
 messages.google.com
 messenger-lite.en.softonic.com
@@ -11117,6 +11592,7 @@ metalfamily.fandom.com
 metalheroes.fandom.com
 metanomal.herokuapp.com
 metatrader4.com
+metaweep.com
 metodaluminumjoinery.com
 metrics-prod.suno.com
 metrics.coindesk.com
@@ -11136,7 +11612,6 @@ mgboss.com
 mggxmicro.com
 mgjsm.cc
 mgklp.cn
-mgnb.club
 mgnyo.com
 mh2kaiseki.web.fc2.com
 mh5f2.cyou
@@ -11148,6 +11623,7 @@ mhxgfkmh.cc
 mhzw.net
 mi-drop.en.softonic.com
 mi.bet365.com
+miamiherald.com
 mianfeixiaoshuo.com
 mianhuatan5.com
 miaodagift.com
@@ -11176,6 +11652,7 @@ middleeasteye.net
 mideastyouth.com
 midnight.com
 midnightamora.com
+midrand.adsafrica.co.za
 midshfdgna.blog.fc2.com
 miel-soft.com
 mightandmagic.fandom.com
@@ -11200,6 +11677,7 @@ milfpornpics.xxx
 milfpornstar.com
 milfpreality.com
 milfsbeach.com
+milfspics.com
 milfsplease.com
 milfsporn.top
 milfssexy.com
@@ -11215,6 +11693,8 @@ mimgnews.pstatic.net
 mimihui.com
 mimisenlin.baby
 mimpibasah.baby
+min-h.com
+mindmatters.ai
 minds.com
 mindtrick.xyz
 mindustry-unofficial.fandom.com
@@ -11252,6 +11732,7 @@ minyu-net.com
 minzhuzhongguo.org
 miobt.com
 mip.fgpt.cc
+miraimind.ai
 mirandolinacucina.altervista.org
 mirmhz.com
 miro.medium.com
@@ -11272,6 +11753,8 @@ missav123.asia
 missav123.to
 missav888.ws
 missavt.com
+missavtv.com
+missing-frame.d2series.workers.dev
 mission-render-main.crescendo-ai.workers.dev
 missionary.churchofjesuschrist.org
 missionsetrangeres.com
@@ -11324,6 +11807,7 @@ mmb.moneycontrol.com
 mmbuake.com
 mmcap.cn
 mmdconnect.appspot.com
+mmdyw173.club
 mmehafe.com
 mmemall.com
 mmfporn.com
@@ -11351,6 +11835,7 @@ mo.be
 moabsen-km.mcorpdev.my.id
 moba-legends-5v5.en.uptodown.com
 mobiappnews.appspot.com
+mobifap.com
 mobile-config.opensea.io
 mobile-data.tradingview.com
 mobile-edge17.bcvcdn.com
@@ -11367,12 +11852,14 @@ mobile.eyny.com
 mobile.facebook.com
 mobile.rakuten.co.jp
 mobile.softpedia.com
+mobile.wattpad.com
 mobile01.com
 mobileapi.hepsiburada.com
 mobileapi.logos.com
 mobilecdn.kugou.com
 mobilematureporn.com
 mobileporn-videos.com
+mobileticket.interpark.com
 mobilism.me
 mobpage.net
 mobuseka.fandom.com
@@ -11392,6 +11879,7 @@ modspalace.carcitysharing.workers.dev
 moduinterest-phinf.pstatic.net
 modulous.huffpost.com
 moedu.gov.bd
+moellerproducts.com
 moevremy.ru
 mofapai.com
 mofcom.gov.cn
@@ -11406,6 +11894,7 @@ molang007.com
 molihua.org
 mollysdailykiss.com
 moltbook.com
+mom-hd.com
 mom-panties.com
 momboy.love
 momboyfuck.org
@@ -11420,6 +11909,7 @@ mompornpics.xyz
 momsex.biz
 momsgator.com
 momtits.tube
+momxl.com
 momxxx.org
 mon-va.tiktokv.com.ttdns2.com
 mon16-normal-no1a.tiktokv.eu
@@ -11434,6 +11924,7 @@ moneydj.com
 moneynet.co.kr
 moneystory-phinf.pstatic.net
 moneyweekly.com.tw
+mongercash.com
 monica.im
 monicawebcam.com
 monikavesela.fr
@@ -11448,6 +11939,7 @@ monsterface.net
 monstersofcock.com
 montana.overdrive.com
 montoxx.xyz
+montpellier.sanslendemain.net
 moo18.com
 moodydeer.com
 mookichuu.itch.io
@@ -11480,7 +11972,10 @@ moto-cds.appspot.com
 moto-wheelie-3d.br.uptodown.com
 motopay-backend.uc.r.appspot.com
 mousebin.com
+moustique.be
+move-2026-driver-progress.poteto-1109-y.workers.dev
 movec.ru
+movements.org
 movie-downloader.en.softonic.com
 movie-jav69.ubuntumysec.workers.dev
 movie.sanook.com
@@ -11500,7 +11995,6 @@ moxing.app
 moxing.chat
 moza-nashi.com
 mozilla.cloudflare-dns.com
-mp.mewe.com
 mp3-world.us
 mp3.n-tv.de
 mp3.tubidy.ke
@@ -11540,6 +12034,7 @@ ms398.com
 ms707.com
 ms9dg926.com
 msav28.com
+msav86.com
 msbnetworks.net
 mscdms.com
 msdoujin.com
@@ -11560,6 +12055,7 @@ mt-zapchasti.ru
 mt.de
 mt2.maturetubehere.com
 mt5-demo-web.deriv.com
+mta.wahas.com
 mtky88.com
 mtlav.com
 mtntrak.org
@@ -11572,6 +12068,7 @@ mtzy1.com
 mubasher.aljazeera.net
 mubi.com
 mucbbs.com
+mudpiemamas.com
 muftah.org
 mug9wgcw7engmvmohh1madmgb.gramg.com
 mugaa.com
@@ -11582,6 +12079,7 @@ mulangyiqi.com
 mulherespeladasvip.com
 mulkincars.com
 mullvad.net
+multcoesml.z13.web.core.windows.net
 multi-gaysex.com
 multi-maritime.com
 mum5co04vr.info
@@ -11594,6 +12092,7 @@ musasvenezuela.blogspot.com
 musculahq.appspot.com
 music-302.boomplaymusic.com
 music-312.boomplaymusic.com
+music-downloader-zkx.en.softonic.com
 music-player-v9g.en.softonic.com
 music-tw.line.me
 music.line.me
@@ -11606,6 +12105,7 @@ muslimpro.com
 mustapha-game.en.softonic.com
 muswellbrookchronicle.com.au
 mux.pornhub.com
+muzdans.net
 muzhiwan.com
 muzixs.cc
 mvgl1ne40s65srdtnlc.info
@@ -11634,6 +12134,7 @@ my.nukinavi-toukai.com
 my.po-kaki-to.com
 my.urbandictionary.com
 my.walls.io
+my.wikipedia.org
 my.xhamster2.com
 my.xhamster46.desi
 my18pussy.com
@@ -11654,6 +12155,7 @@ mybuh.top
 mycamtube.com
 mycard.moe
 mycssweb.com
+mydadcrush.com
 mydarling.ru
 mydesi-rent.zproxy.org
 mydesi.cyou
@@ -11687,6 +12189,7 @@ mymatureclip.com
 mymaturegranny.com
 mymaturetubes.com
 mymemory.translated.net
+mymilf.live
 mymilfpics.com
 mymusic.net.tw
 mynovel.my.id
@@ -11724,12 +12227,14 @@ myvido1.com
 mywibes.com
 myxs168.com
 myxtyhg.com
+mzansipornxxx.com
 mzansitok.com
 mzansixxx.com
 mzllw04.sbs
 mzllw08.sbs
 mzn.wikipedia.org
 mzxge.com
+n-jav.com
 n-lug.ru
 n-tv.de
 n.novelia.cc
@@ -11741,6 +12246,7 @@ na1400.info
 nacktsonnen.com
 nafeza2world.com
 nagabet4.vip
+nags.fandom.com
 naifeitv.vip
 naijatape.com
 nairobiraha.com
@@ -11783,10 +12289,12 @@ nardok.ru
 narod.ru
 naroomanewsonline.com.au
 nartier.itch.io
+naruto-ol.ar.uptodown.com
 naruto-ol.en.uptodown.com
 nasser-alyamani.org
 nastymatureporn.shop
 nastypornpics.com
+nathanielblow.mixlr.com
 nathansokalski.com
 nationalheraldindia.com
 nationalinterest.org
@@ -11798,10 +12306,12 @@ naughty-capy.itch.io
 naughty-usa.com
 naughtynatural.com
 naughtywomenpics.com
+naugieo.com
 nautilus.citex.info
 navalny.livejournal.com
 navratdoreality.cz
 naxizk.com
+nayjest.ru
 nazarene.org
 nazarm.com
 nazvonki.do.am
@@ -11822,11 +12332,14 @@ nc580.com
 ncdigital.overdrive.com
 nchrd.org
 nchzyl.cn
+ncis.fandom.com
 ncjxzz.com
 nckk.itch.io
 ncnky.com
 ncqfiiq35k6yxvfyfvyjm4dgv.733xi.com
 nctlj.com.cn
+ncwwxn.com
+ncxmgg.com
 ncxs8.com
 nczhongchuang.com
 ndemiccreations.com
@@ -11844,6 +12357,7 @@ needss.link
 neexna.com
 negerin.pics
 nehemiah-theolibrary.org
+neiqiutv.com
 nekokamasu.blog.jp
 nekopara-sekai-connect.fandom.com
 nekopoi.ws
@@ -11914,6 +12428,7 @@ newreleases.io
 newresu1.blog.fc2.com
 newroyalgroup.com
 news-in.feednews.com
+news-xzixaja.info
 news.bahai.org
 news.bet365.com
 news.bet365.it
@@ -11941,9 +12456,11 @@ news.wfsu.org
 news.yorkbbs.ca
 news23vip.livedoor.blog
 news24.talk2.news.com.au
+newsblur.com
 newsbytesapp.com
 newscentermaine.com
 newsdig.tbs.co.jp
+newsdigest.jp
 newsdrum.in
 newser.com
 newsexdump.com
@@ -11951,6 +12468,7 @@ newsgater.com
 newshemaletube.com
 newshour-tc.pbs.org
 newsin.asia
+newsintervention.com
 newsletter.pixlr.com
 newsroom.ap.org
 newsroom.churchofjesuschrist.org
@@ -12002,6 +12520,7 @@ ngu-idle.fandom.com
 ngyl.top
 nh.overdrive.com
 nhacmp3youtube.com
+nhanh.org
 nhanuudainew88.zinabc.workers.dev
 nhentai.sbs
 nhk-ondemand.jp
@@ -12030,8 +12549,10 @@ nifkuji.nifty.com
 nifty.org
 niftymower.org
 night-fox-works.itch.io
+nightdreambabe.com
 nightvoyagex.com
 nihaozhai.com
+niinko.itch.io
 nijie.info
 nijifan.net
 nijuwk.com
@@ -12048,10 +12569,12 @@ nipun-dashboard-rose.vercel.app
 nirsoft.net
 nishinippon.co.jp
 nishispo.nishinippon.co.jp
+nitgatas.com.br
 nitter.click
 nitter.freedit.eu
 nitter.kareem.one
 nitter.net
+nitter.xnand.xyz
 niuniu60.com
 niva.sh
 nivagate.com
@@ -12060,6 +12583,7 @@ nixnet.services
 nizarblog.com
 nj534.sbs
 njav.fun
+njherald.com
 njlbhg.com
 njshhbc.com
 njwdjxsb.com
@@ -12087,11 +12611,14 @@ nlch.itch.io
 nlt-media.com
 nlt01.hdsex.org
 nlt02.xxxvogue.net
+nmcc-china.com
 nmgmthb.cn
 nmims-mess-menu.vercel.app
 nmmcetoo.com
 nmxs56.com
 nnaap-ococ.org
+nncdapf.com
+nndaijian.com
 nng-phinf.pstatic.net
 nnhm7.com
 nnn.co.jp
@@ -12115,6 +12642,7 @@ nocebo-launcher.en.uptodown.com
 node1.digprod.express.co.uk
 nodeassets.nbcnews.com
 nodeclass.com
+nodevice.com
 nodle.com
 noemamag.com
 nogizaka46link.blog.jp
@@ -12138,6 +12666,7 @@ nookthem.com
 noqqeu.com
 norbulingka.org
 norcalpublicmedia.org
+nordnews.md
 nordrus.info
 nordvpn.com
 northbeam.theepochtimes.com
@@ -12157,6 +12686,7 @@ notes.hkjc.com
 notfans.net
 notgeil18.com
 nothingames.com
+notiar.com.ar
 notice-ec.citex.info
 notif-api.under9.co
 notification.oneindia.com
@@ -12180,6 +12710,7 @@ novena-9-palavras.vercel.app
 novinhas.blog
 novinhost.org
 now-queue-el-mokattam.vercel.app
+now.asharq.com
 now.com
 now.im
 nozar-avi-20261030-hold.noztestcfg.workers.dev
@@ -12236,6 +12767,7 @@ nudetits.net
 nudetube.com
 nudevista.com
 nudezz.com
+nudify.online
 nudifyai.com
 nudist-colony.org
 nudist-resorts.org
@@ -12262,6 +12794,7 @@ nwen.net
 nwxs19.com
 nwxs33.com
 nwxs42.cfd
+nwxs9.cc
 nxjhzs.com
 nxsjqmm.com
 nxxx.one
@@ -12299,9 +12832,9 @@ oberhessische-zeitung.de
 obiring.com
 objectified-comic.fandom.com
 objectshowfanonpedia.fandom.com
+objkt.com
 obluda.fandom.com
 obscure-escarpment-2240.herokuapp.com
-observatorio-arendt.org
 observatoryihr.org
 observerbd.com
 observers.rfi.fr
@@ -12325,6 +12858,7 @@ od4us.com
 odbm.org
 oddaya.com
 oddssafari.gr
+odos.xyz
 odysee.com
 oe-trust-pilot.vercel.app
 oecd.ai
@@ -12433,6 +12967,7 @@ onanthebarbarian.com
 onboarding.hallow.com
 ondedapraconversar.vercel.app
 ondotube.com
+one-chicago-fbi.fandom.com
 one-million-team.mixlr.com
 one-piece-fighting-path.en.uptodown.com
 one-state.ar.uptodown.com
@@ -12497,6 +13032,7 @@ open.qobuz.com
 open.substack.com
 openaip.net
 openapi.citex.info
+openapi.ctrader.com
 openart.ai
 openchat-phinf.pstatic.net
 openchat.line.me
@@ -12561,6 +13097,7 @@ osovideos.com
 osservatoriodiritti.it
 osul.com.br
 otc.365huo.xyz
+otc.greentreeone.com
 otczh.com
 otoo.otosxesesxxsppornsxs.sbs
 otravista.net
@@ -12598,6 +13135,7 @@ ovojav21.cc
 oxfordscholarship.com
 oxtoon.icu
 oxtube.cc
+oxyizhgwne.me
 oyuce.com
 oyuzh.me
 oyuzh.net
@@ -12606,6 +13144,7 @@ ozcjh.com
 ozejt.com
 ozpolitic.com
 p-articles.com
+p-userpic.livejournal.com
 p-voyage.ru
 p-world.co.jp
 p.pixnet.net
@@ -12617,18 +13156,25 @@ p16-capcut-useast8.tiktokcdn-us.com
 p16-comment-sign-useast8.tiktokcdn-us.com
 p16-comment-va-sign.tiktokcdn-us.com
 p16-commonlite.tiktokcdn-us.com
+p16-fun-resource.tiktokcdn-us.com
 p16-lemon8-sign-useast5.tiktokcdn-us.com
 p16-minis-report-sign-useast5.tiktokcdn-us.com
 p16-music-useast8.tiktokcdn-us.com
+p16-oec-partner.tiktokcdn-us.com
+p16-oec-tracks-picture-sign-useast5.tiktokcdn-us.com
 p16-otters.tiktokcdn-us.com
 p16-pu-sign-useast8.tiktokcdn-us.com
+p16-ssop.tiktokcdn-us.com
 p16-tako-img-gen-useast5.tiktokcdn-us.com
 p16-tiktok-dm-sticker-sign-useast8.tiktokcdn-us.com
 p16-tiktok-ls-merchant2-sign.tiktokcdn-us.com
 p16-tiktokyoyou.tiktokcdn-us.com
+p16-ttbulletin-sign-useast5.tiktokcdn-us.com
 p16-ttls-product-sign-useast5.tiktokcdn-us.com
 p16-ttls-product-sign-useast8.tiktokcdn-us.com
+p16-webcast-row-useast5.tiktokcdn-us.com
 p19-capcut-useast5.tiktokcdn-us.com
+p19-cspttp-sign.tiktokcdn-us.com
 p19-dm-public-image-sign-useast5.tiktokcdn-us.com
 p19-highlight-sign-useast5.tiktokcdn-us.com
 p19-highlight-sign.tiktokcdn-us.com
@@ -12637,6 +13183,7 @@ p19-oec-useast8.tiktokcdn-us.com
 p19-pu-sign-useast8.tiktokcdn-us.com
 p19-search1-sign.tiktokcdn-us.com
 p19-tiktok-poi-picture-sign.tiktokcdn-us.com
+p19.tiktokcdn-us.com
 p1c90rq.mom
 p1vown0.mom
 p1zda.com
@@ -12702,6 +13249,7 @@ panorama.pstatic.net
 panst.jp
 pantarai.com
 panthercap.us-east.host.bsky.network
+panty-place.com
 pantyhosecam.org
 pantymagazine.com
 pantyxpic.com
@@ -12718,6 +13266,7 @@ paramountcartoons.fandom.com
 paranomal.blog.jp
 parasprunki.fandom.com
 parastapornoa.com
+parejas.net
 parentaltube.com
 parkplatzsex.dating
 parni.online
@@ -12726,6 +13275,7 @@ paroki-blokb.org
 parshakov.com
 parsi.euronews.com
 partner.ihh.org.tr
+partner.mercari.com
 partnercenter-phinf.pstatic.net
 partnerplatform.bol.com
 partners.camsoda.com
@@ -12766,6 +13316,7 @@ pbc.nypost.com
 pbc.realtor.com
 pbg1j7l.mom
 pbpbv.com
+pbs.org
 pbs.twimg.com
 pbtdyp.com
 pbtimes.net
@@ -12819,6 +13370,7 @@ penguinrandomhouse.com
 pengxiang.cc
 pengxinzk.com
 pengzhidao.com
+penpal-gate.net
 people.digital.idf.il
 peoplenewstoday.com
 pepperandvetiver.com
@@ -12836,6 +13388,7 @@ perpignan.sanslendemain.net
 perplexity.ai
 persecution.org
 personal-finance.rakuten.co.jp
+personalisation-api.ft.com
 personality-database.com
 personalization.bloomberg.com
 personalization.bloomberg.com.shared.bloomberga.com
@@ -12899,6 +13452,7 @@ photos.google.com
 photos.wapoz.info
 photowoo.com
 phpdaima.com
+phpmyadmin.net
 phxx.cc
 phynatura.blogspot.com
 physics-wallah.en.softonic.com
@@ -12927,6 +13481,7 @@ picnob.com
 picospace-industries.itch.io
 pics.craiyon.com
 pics.livejournal.com
+picsart-estudio.ar.uptodown.com
 picstate.com
 pictab.art
 picv2-c160.cdn.fetlife.com
@@ -12952,6 +13507,7 @@ pingguojiage.com
 pingkangmeirong.com
 pingporn.ru
 pingtiance.org
+pingtompark.org
 pingu.fandom.com
 pinkcherry.ca
 pinkcherry.com
@@ -12961,6 +13517,7 @@ pinkpark-tv.com
 pinkvelvetvault.com
 pinkviral.media
 pinnipedlab.org
+pinshu.us
 pinterest.at
 pinterest.ca
 pinterest.co.uk
@@ -13014,6 +13571,7 @@ pkoazxz.mom
 pl-gdn.prod.surfshark.com
 pl-hentai.net
 pl-pl.prod.facebook.com
+pl.akinator.com
 pl.m.wikipedia.org
 pl.made.porn
 pl.pinterest.com
@@ -13034,11 +13592,13 @@ platform.nexo.com
 platform.tumblr.com
 platform.twitter.com
 platform.vox.com
+play-cloud.games.dmm.co.jp
 play-lh.googleusercontent.com
 play.app.goo.gl
 play.google.com
 play.googleapis.com
 play.mousebin.com
+playav.tv
 playbokep.monster
 playboylive.com
 playcrazygame.com
@@ -13064,6 +13624,7 @@ plumpersworld.com
 plumpslut.com
 plurk.com
 plus.character.ai
+pluto-1.web.telegram.org
 plxs.cc
 plyrj.com
 pmeyh3762o9xvh4xw.re1bh1qtfgszai0ti9.workers.dev
@@ -13133,6 +13694,7 @@ popjav.tv
 popme.my.id
 popo.tw
 popoba8.com
+popplers5.bandcamp.com
 popularshemale.com
 popup-handoff.q7m4v9kx.workers.dev
 popyard.org
@@ -13144,6 +13706,7 @@ porn-free-hub.com
 porn-fucksex.com
 porn-hot-tube.com
 porn-id.com
+porn-ok.com
 porn-ring.com
 porn-sex-world.com
 porn-sex.video
@@ -13162,11 +13725,13 @@ porn1080plus.shop
 porn13.com
 porn2012.com
 porn247hd.shop
+porn24v.shop
 porn300.club
 porn365x.shop
 porn40.com
 porn4kv.shop
 porn555.me
+porn6.vip
 porn69.one
 porn69v.shop
 porn6tube.com
@@ -13180,7 +13745,6 @@ pornbean.com
 pornbestpics.com
 pornbimbo.com
 pornbimbo.sativa-health.co.uk
-pornblogreview.com
 pornbos.com
 pornbrow.com
 pornbus.com
@@ -13188,6 +13752,7 @@ porncam.biz
 porncasino.co
 porncastlex.com
 pornceptual.com
+porncheaper.com
 pornchu.com
 porncide.pro
 pornclipsasian.com
@@ -13202,6 +13767,7 @@ porndd.com
 porndead.art
 porndead.org
 pornderful.ai
+porndiff.com
 porndiq.com
 porndouble.com
 porndr.asia
@@ -13217,6 +13783,7 @@ pornfamilytaboo.com
 pornfesta.com
 pornfilm.click
 pornflicktube.com
+pornfree.wiki
 pornfreenow.com
 porngames.com
 porngangg.com
@@ -13229,6 +13796,7 @@ porngo.xxx
 porngold.eu
 porngrey.net
 pornhat.yachts
+pornhat24.rest
 pornhd.com
 pornhegemon.com
 pornhero.com
@@ -13264,7 +13832,9 @@ pornmage.com
 pornmature.eu
 pornmd.online
 pornmode.com
+pornmoviesdot.com
 pornmoviesg.com
+pornmoviesover.com
 pornnight.net
 porno-ebli.com
 porno-gratis.pro
@@ -13313,6 +13883,7 @@ pornolomka3.com
 pornomaniac.fr
 pornomax.hu
 pornomesto.cc
+pornopaulista.com
 pornoperso.com
 pornoplentyxxxlinks.com
 pornoporevo.ru
@@ -13342,18 +13913,23 @@ pornpinay.tv
 pornpk.me
 pornplayvideos.com
 pornpouch.com
+pornprobe.com
 pornpropeller.com
 pornprosnetwork.com
 pornq.com
 pornqt.com
+pornrancho.com
 pornreap.com
 pornreap.online
 pornreap.space
 pornrips.to
+pornsearchtube.com
 pornsexteen.net
 pornsfind.com
 pornshelter.cam
+pornshot.rest
 pornsites.com
+pornsize.com
 pornspoil.com
 pornstarlove.com
 pornstarplatinum.com
@@ -13383,9 +13959,11 @@ pornvideosprovide.com
 pornvideoswatch.net
 pornvidio.top
 pornway.com
+pornway.net
 pornweek.pro
 pornwhite.com
 pornxk.com
+pornxo.xxx
 pornxp.xyz
 pornxsvids.com
 pornxvideos.top
@@ -13409,6 +13987,7 @@ postguam.com
 postimage.io
 postpone.app
 postyourasian.com
+postyourbeaver.com
 postyourtits.com
 potato.im
 potawatomidistrict.com
@@ -13462,6 +14041,7 @@ preisvergleich.heise.de
 premiohomofobia.blogspot.com
 premium-beauty.com
 prenumerera.expressen.se
+presentation.youversionapi.com
 presets-for-lightroom-mobile-koloro.en.softonic.com
 press.ajunews.com
 press24.net
@@ -13478,6 +14058,7 @@ prgjg.com
 pri.org
 priceactionformula.com
 pricealerts.tradingview.com
+primal.net
 prime.amazon.co.jp
 prime.coinbase.com
 primeindianporn.com
@@ -13493,6 +14074,7 @@ privacy-dns.pw
 privacy.axios.com
 privacy.teacherspayteachers.com
 privacyguides.org
+privat-nn.ru
 private-st.my.id
 private.canadianshield.cira.ca
 privateinternetaccess.com
@@ -13503,7 +14085,6 @@ prn2026.sinchew.com.my
 pro-api-3.invideo.io
 pro.btcturk.com
 proatt.my.id
-prod-breakingnews.the-express.com
 prod-dot-carussel-dwt.appspot.com
 prod-fastly-ap-northeast-2.video.pscp.tv
 prod-fastly-p.video.pscp.tv
@@ -13514,10 +14095,12 @@ prod.instagram.com
 prod.pinterest.global.map.fastly.net
 prod20070.fxf774.com
 prod20412-th.fxf774.com
+prodata.tradingview.com
 prodigyroleplay.fandom.com
 product.kadokawa.co.jp
 productionmusic.fandom.com
 productivity.api.godaddy.com
+proemail.gofundme.com
 profile.ameba.jp
 profilewidgets.youtube.com
 profismart.biz
@@ -13531,6 +14114,7 @@ projectbloodstrike.en.uptodown.com
 projectjav.com
 projectlabels.herokuapp.com
 promisemeamerica.com
+promo.appstream.in.net
 promomonster.cartoonstock.com
 promotion.hepsiburada.com
 prompthunt.com
@@ -13573,11 +14157,13 @@ prsi.org
 prsyb.com
 prudentialbache.com
 prumsvb.mom
+ps.1lib.sk
 ps.nikkei.com
 ps.userapi.com
 ps8318.com
 psapi.nrk.no
 psbattles.fandom.com
+pse08e3.mom
 psegazu.xyz
 psevs1n.mom
 psi.zdf.de
@@ -13702,13 +14288,16 @@ pvc-app.herokuapp.com
 pvideos.org
 pvstreaming.zdf.de
 pvzf.itch.io
+pw.president.jp
 pw2g.com
 pw86.ru
+pwcwine.com
 pwjbl.cc
 px.radio.garden
 px.washingtonpost.com
 pxbros.com
 pxfat.com
+pxjg-bj.com
 pxp.cool
 pxp.pink
 pxp.pizza
@@ -13721,6 +14310,7 @@ pynancun.com
 pythondoc.com
 pythontab.com
 pzd.rakuten.co.jp
+pzudtbn.mom
 pzxn365.com
 q107.com
 q3u9z5b1.com
@@ -13762,6 +14352,7 @@ qihuikeji.com
 qikancn.net
 qikuxs.com
 qimengbaby.com
+qindi.cc
 qingheks.com
 qingju.org
 qinglanhua.com
@@ -13782,6 +14373,7 @@ qiuyuehua.com
 qiuyunfeng1993.com
 qiwenkd.com
 qiyenashui.com
+qiyepaihang.com
 qiyuan0769.com
 qizhia.com
 qizhongjism.com
@@ -13793,9 +14385,11 @@ qlyhongmu.com
 qmbbs18.com
 qmking.com
 qmp4.com
+qmpcf1.com
 qmxdlw.com
 qmyjsj.com
 qnlusfl.com
+qnxs.cc
 qognvtzku-x.global.ssl.fastly.net
 qoo-app.com
 qoshe.com
@@ -13819,6 +14413,7 @@ qqxs9.com
 qqxsw.in
 qqxsw.tv
 qqxzai.com
+qr.net
 qrais.blog.jp
 qrcode.in.net
 qsbook.top
@@ -13850,6 +14445,7 @@ quickprox.com
 quickswap.exchange
 quimyes.com
 quiquersson.itch.io
+quiz-maker.com
 qumingo.com
 qunxingxs.com
 quora.com
@@ -13857,6 +14453,7 @@ quranonline.net
 quranreflect.com
 quwj.eyny.com
 quwuji.cn
+qvyue.com
 qwant.com
 qwer.4c1za8r.com
 qws-us-prod.qobuz.com
@@ -13874,6 +14471,7 @@ qzjfsn.com
 qzjyrfl.com
 qzpages.com
 qzrskqn.com
+qzxxcz.com
 r-liminal-rooms.fandom.com
 r.appspot.com
 r.tapatalk.com
@@ -13887,6 +14485,7 @@ r5q6.86jkm.com
 r6z8kmd.com
 r947v0sn.cfd
 rabbitgo.pro
+rabbitpro.online
 rabbitsreviews.com
 rabten.eu
 racheldrawsthis.itch.io
@@ -13917,6 +14516,7 @@ radiobonn.de
 radiocomunitariala.wixsite.com
 radiodresden.de
 radioedit.iheart.com
+radioeins.com
 radioeuskirchen.de
 radiofrance.fr
 radiogong.de
@@ -13944,6 +14544,7 @@ rainradar.smartnews.com
 raja-luck-games-manship.en.softonic.com
 raja-togel.in.net
 rajahentai.com
+raksasatogel.akses.us.com
 rakuten.co.jp
 rakuten.com.tw
 ramses.xyz
@@ -13988,6 +14589,7 @@ rawstory.disqus.com
 raxy.rakuten.co.jp
 rb.gy
 rbaaaa.com
+rblx-decaying-winter.fandom.com
 rbms-mdu.vercel.app
 rbreezy.xyz
 rbx-derelict.fandom.com
@@ -13996,9 +14598,11 @@ rcdn.psmcdn.net
 rczl.org
 rd-dp.rmp.rakuten.co.jp
 rd4f2.cyou
+rdmxs.com
 rdpmo.com
 rdr2-companion-android.en.softonic.com
 re-actor.net
+react-tweet.vercel.app
 read.svscomics.com
 reader.ebooks.com
 reader.exacteditions.com
@@ -14057,6 +14661,7 @@ redhdtube.xxx
 redirect-shopee.vercel.app
 reditube.com.br
 redlandcitybulletin.com.au
+redleafstone.com
 redlib.nohost.network
 redlib.reallyaweso.me
 redporn.asia
@@ -14064,6 +14669,7 @@ redporntube.video
 redstockings.org
 redtube.com
 redtubeporno.net
+reface.app
 reference.bahai.org
 referrer.disqus.com
 refind.com
@@ -14082,6 +14688,7 @@ regressor-instruction-manual.fandom.com
 regus.com
 rei-sun.com
 rekimato.blog.jp
+reku.id
 relatoerotico.net
 relatorios-rsm.vercel.app
 relatoseroticos-gratis.com
@@ -14120,12 +14727,12 @@ repo-2025horror.fandom.com
 reports.viber.com
 republicworld.com
 rere.api.nos.nl
+rerec.godaddy.com
 rerege.click
 rerege.quest
 res.booklive.jp
 reservations-staging.gslb.nos.nl
 reseuro.magzter.com
-resilientwaters.org
 resilio.com
 resize.indiatvnews.com
 resmi88.totototo04.workers.dev
@@ -14153,6 +14760,7 @@ revelationmedia.com
 revistablogurilor.ro
 revistaporno.org
 revolution-i.net
+rexpornmovs.com
 rexxx.co
 rezmoa.com
 rf.flirt888.com
@@ -14178,6 +14786,7 @@ ride-a-pet.fandom.com
 riescorts.com
 riezone.overdrive.com
 rigaescortgirls.lv
+rightace.com
 rightplus.org
 righttodie.ca
 rigpawiki.org
@@ -14222,7 +14831,9 @@ robert-bales.pixels.com
 robertocavada.com
 robin.etherscan.io
 robinhobbelderlings.fandom.com
+roblox-blood-iron.fandom.com
 roblox-game.en.aptoide.com
+roblox-game.vn.aptoide.com
 roblox-is-unbreakable.fandom.com
 roblox-medved.fandom.com
 roblox-mermaid-isle.fandom.com
@@ -14267,6 +14878,7 @@ rosetemizlik.com
 roshdrc.org
 rosi123.com
 roten315.com
+rou-video.zproxy.org
 roughbbc.com
 roughhentai.com
 roughporn.me
@@ -14275,6 +14887,7 @@ rourou.tv
 rourouwu.xyz
 rourouwu13.com
 rourouwu4.com
+rouse8.com
 roushuwo.com
 route.js.zonos.com
 rouwen.me
@@ -14285,6 +14898,7 @@ rouwenwu4.com
 rouwenwu7.com
 roxtube.mobi
 royou.net
+rp.nytimes.com
 rpc.mainnet.near.org
 rpg-maker-plugin-for-joiplay.en.uptodown.com
 rpmperformance.co.za
@@ -14295,6 +14909,7 @@ rr1---sn-2o4wg5-5c.c.youtube.com
 rr1---sn-2o5ua5-53.c.youtube.com
 rr1---sn-2o5ua5-5g.c.youtube.com
 rr1---sn-2oaig5-59.c.youtube.com
+rr1---sn-2oaig5-5t.c.youtube.com
 rr1---sn-2oaig5-c5.c.youtube.com
 rr1---sn-2obg05-ja.c.youtube.com
 rr1---sn-2obg05-jp.c.youtube.com
@@ -14328,6 +14943,7 @@ rr1---sn-9gv7dn7e.c.youtube.com
 rr1---sn-a5mekndk.c.youtube.com
 rr1---sn-a5meknsd.c.youtube.com
 rr1---sn-a5meknzr.c.youtube.com
+rr1---sn-a5meknzs.c.youtube.com
 rr1---sn-a5mlrnlz.c.youtube.com
 rr1---sn-a5msen7z.c.youtube.com
 rr1---sn-a5msenle.c.youtube.com
@@ -14366,6 +14982,7 @@ rr1---sn-bg0e6nlz.c.youtube.com
 rr1---sn-bg0s7nlr.c.youtube.com
 rr1---sn-bg0s7nly.c.youtube.com
 rr1---sn-f5f7kn7e.c.youtube.com
+rr1---sn-gpv7ynes.c.youtube.com
 rr1---sn-h557sns7.c.youtube.com
 rr1---sn-h557snsl.c.youtube.com
 rr1---sn-h5q7kne6.c.youtube.com
@@ -14400,8 +15017,10 @@ rr1---sn-oj5hn5-59.c.youtube.com
 rr1---sn-oj5hn5-5m.c.youtube.com
 rr1---sn-ojhoai-5i.c.youtube.com
 rr1---sn-ojnpo5-5j.c.youtube.com
+rr1---sn-ojq4f5-1f.c.youtube.com
 rr1---sn-ojq4f5-59.c.youtube.com
 rr1---sn-ojq4f5-5v.c.youtube.com
+rr1---sn-ojq4f5-c3.c.youtube.com
 rr1---sn-ojq4f5-c9.c.youtube.com
 rr1---sn-ojq4f5-cn.c.youtube.com
 rr1---sn-ojvgq5-51.c.youtube.com
@@ -14433,6 +15052,7 @@ rr1---sn-qja5mc-5j.c.youtube.com
 rr1---sn-qjp5q5-5x.c.youtube.com
 rr1---sn-qxaelnek.c.youtube.com
 rr1---sn-qxo7rne7.c.youtube.com
+rr1---sn-tt1e7nl6.c.youtube.com
 rr1---sn-tt1e7nlz.c.youtube.com
 rr1---sn-u15hn5-50.c.youtube.com
 rr1---sn-u15hn5-5m.c.youtube.com
@@ -14462,6 +15082,8 @@ rr2---sn-2obg05-c0.c.youtube.com
 rr2---sn-2obg05-cq.c.youtube.com
 rr2---sn-2obg05-ji.c.youtube.com
 rr2---sn-2obg0c-qj.c.youtube.com
+rr2---sn-2obg0c-qq.c.youtube.com
+rr2---sn-2ocvb5-5i.c.youtube.com
 rr2---sn-2of5f5-5p.c.youtube.com
 rr2---sn-2oh555-53.c.youtube.com
 rr2---sn-2ohpa5-5c.c.youtube.com
@@ -14521,6 +15143,7 @@ rr2---sn-f5fz7n7s.c.youtube.com
 rr2---sn-h557sn66.c.youtube.com
 rr2---sn-h557snsl.c.youtube.com
 rr2---sn-h5q7kne6.c.youtube.com
+rr2---sn-h5qzen7d.c.youtube.com
 rr2---sn-hgn7rne7.c.youtube.com
 rr2---sn-hgn7yn76.c.youtube.com
 rr2---sn-hgn7yn7e.c.youtube.com
@@ -14538,11 +15161,13 @@ rr2---sn-npoeenez.c.youtube.com
 rr2---sn-npoldn7l.c.youtube.com
 rr2---sn-npoldne7.c.youtube.com
 rr2---sn-ntqe6n7k.c.youtube.com
+rr2---sn-nv47lns6.c.youtube.com
 rr2---sn-nv47lnsk.c.youtube.com
 rr2---sn-o097znsz.c.youtube.com
 rr2---sn-o097znzd.c.youtube.com
 rr2---sn-o097znzr.c.youtube.com
 rr2---sn-oguelnzz.c.youtube.com
+rr2---sn-oj5hn5-59.c.youtube.com
 rr2---sn-ojhc5u-5x.c.youtube.com
 rr2---sn-ojhgnc-59.c.youtube.com
 rr2---sn-ojhgnc-5c.c.youtube.com
@@ -14552,6 +15177,7 @@ rr2---sn-ojnja5-5x.c.youtube.com
 rr2---sn-ojnpo5-5j.c.youtube.com
 rr2---sn-ojnpo5-5w.c.youtube.com
 rr2---sn-ojq4f5-11.c.youtube.com
+rr2---sn-ojq4f5-5f.c.youtube.com
 rr2---sn-ojq4f5-ca.c.youtube.com
 rr2---sn-ojq4f5-ch.c.youtube.com
 rr2---sn-ojq4f5-cv.c.youtube.com
@@ -14564,6 +15190,7 @@ rr2---sn-p5qddn7z.c.youtube.com
 rr2---sn-p5qlsn6z.c.youtube.com
 rr2---sn-p5qlsn76.c.youtube.com
 rr2---sn-p5qlsndz.c.youtube.com
+rr2---sn-p5qs7n6y.c.youtube.com
 rr2---sn-p5qs7nsk.c.youtube.com
 rr2---sn-q4fl6n66.c.youtube.com
 rr2---sn-q4fl6n6y.c.youtube.com
@@ -14571,6 +15198,7 @@ rr2---sn-q4fl6nd6.c.youtube.com
 rr2---sn-q4fl6nd7.c.youtube.com
 rr2---sn-q4fl6nds.c.youtube.com
 rr2---sn-q4fl6ns7.c.youtube.com
+rr2---sn-q4flrnee.c.youtube.com
 rr2---sn-q4flrnl6.c.youtube.com
 rr2---sn-q4fzener.c.youtube.com
 rr2---sn-q4fzenes.c.youtube.com
@@ -14591,12 +15219,14 @@ rr2---sn-u1hp55-5h.c.youtube.com
 rr2---sn-u1npoc-52.c.youtube.com
 rr2---sn-u1npoc-5n.c.youtube.com
 rr2---sn-u1qxac-53.c.youtube.com
+rr2---sn-u1qxac-ca.c.youtube.com
 rr2---sn-u1qxo5-5c.c.youtube.com
 rr2---sn-u1ua85-5b.c.youtube.com
 rr2---sn-u1ua85-5i.c.youtube.com
 rr2---sn-vgqskn66.c.youtube.com
 rr2---sn-vgqsknd7.c.youtube.com
 rr2---sn-vgqskndl.c.youtube.com
+rr2---sn-vgqsknzz.c.youtube.com
 rr2---sn-vgqsrn66.c.youtube.com
 rr2---sn-vgqsrn6k.c.youtube.com
 rr2---sn-vgqsrnde.c.youtube.com
@@ -14633,6 +15263,7 @@ rr3---sn-4g5lznsl.c.youtube.com
 rr3---sn-4wg7ln7k.c.youtube.com
 rr3---sn-4wg7lne6.c.youtube.com
 rr3---sn-4wg7lnez.c.youtube.com
+rr3---sn-5hne6nsd.c.youtube.com
 rr3---sn-5hne6nz6.c.youtube.com
 rr3---sn-5uaezn6z.c.youtube.com
 rr3---sn-5uaezny6.c.youtube.com
@@ -14641,6 +15272,7 @@ rr3---sn-5ualdnz7.c.youtube.com
 rr3---sn-5ualdnzd.c.youtube.com
 rr3---sn-5ualdnzk.c.youtube.com
 rr3---sn-5ualdnzl.c.youtube.com
+rr3---sn-a5msenes.c.youtube.com
 rr3---sn-ab5l6nrr.c.youtube.com
 rr3---sn-ab5l6nry.c.youtube.com
 rr3---sn-ab5sznld.c.youtube.com
@@ -14680,10 +15312,12 @@ rr3---sn-bg0e6ne6.c.youtube.com
 rr3---sn-bg0e6ned.c.youtube.com
 rr3---sn-bg0e6nee.c.youtube.com
 rr3---sn-gpv7yne6.c.youtube.com
+rr3---sn-h557snsl.c.youtube.com
 rr3---sn-h5q7dns7.c.youtube.com
 rr3---sn-h5q7knes.c.youtube.com
 rr3---sn-h5qzen7s.c.youtube.com
 rr3---sn-h5qzen7y.c.youtube.com
+rr3---sn-hgn7yn7s.c.youtube.com
 rr3---sn-hp57ynee.c.youtube.com
 rr3---sn-hp57yns6.c.youtube.com
 rr3---sn-hp57yns7.c.youtube.com
@@ -14725,10 +15359,12 @@ rr3---sn-ojun55-54.c.youtube.com
 rr3---sn-ojvgq5-54.c.youtube.com
 rr3---sn-ojvgq5-55.c.youtube.com
 rr3---sn-ojvgq5-5b.c.youtube.com
+rr3---sn-ojvgq5-5j.c.youtube.com
 rr3---sn-ojvgq5-5t.c.youtube.com
 rr3---sn-ojvgq5-c8.c.youtube.com
 rr3---sn-p5qddn7z.c.youtube.com
 rr3---sn-p5qlsn76.c.youtube.com
+rr3---sn-q4fl6nd6.c.youtube.com
 rr3---sn-q4fl6nds.c.youtube.com
 rr3---sn-q4fl6ndz.c.youtube.com
 rr3---sn-q4fl6nlz.c.youtube.com
@@ -14770,12 +15406,14 @@ rr3---sn-vgqsrnd7.c.youtube.com
 rr3---sn-vgqsrndl.c.youtube.com
 rr3---sn-vgqsrnds.c.youtube.com
 rr3---sn-vgqsrnl6.c.youtube.com
+rr3---sn-woc7kn7r.c.youtube.com
 rr3---sn-woc7kne7.c.youtube.com
 rr4---sn-2imeyn7r.c.youtube.com
 rr4---sn-2o5ua5-5b.c.youtube.com
 rr4---sn-2o5ua5-5g.c.youtube.com
 rr4---sn-2oab55-5b.c.youtube.com
 rr4---sn-2oaig5-5m.c.youtube.com
+rr4---sn-2obg05-co.c.youtube.com
 rr4---sn-2obg05-j3.c.youtube.com
 rr4---sn-2obg05-ja.c.youtube.com
 rr4---sn-2obg05-jp.c.youtube.com
@@ -14808,6 +15446,7 @@ rr4---sn-a5msen7z.c.youtube.com
 rr4---sn-a5msenes.c.youtube.com
 rr4---sn-a5msenle.c.youtube.com
 rr4---sn-ab5l6ndr.c.youtube.com
+rr4---sn-ab5l6ndy.c.youtube.com
 rr4---sn-ab5l6nkd.c.youtube.com
 rr4---sn-ab5l6nrd.c.youtube.com
 rr4---sn-ab5l6nrz.c.youtube.com
@@ -14823,15 +15462,18 @@ rr4---sn-ajf5f5-5p.c.youtube.com
 rr4---sn-ajgpv5-52.c.youtube.com
 rr4---sn-ajgpv5-5q.c.youtube.com
 rr4---sn-ajh555-5b.c.youtube.com
+rr4---sn-ajhc55-55.c.youtube.com
 rr4---sn-ajhju5-5o.c.youtube.com
 rr4---sn-ajhp55-5q.c.youtube.com
 rr4---sn-ajhp55-5x.c.youtube.com
 rr4---sn-ajoguc-cb.c.youtube.com
+rr4---sn-ajoguc-cc.c.youtube.com
 rr4---sn-bg0e6nee.c.youtube.com
 rr4---sn-bg0e6nlz.c.youtube.com
 rr4---sn-bg0s7n7l.c.youtube.com
 rr4---sn-bg0s7nse.c.youtube.com
 rr4---sn-bg0s7nsl.c.youtube.com
+rr4---sn-cvb7lnee.c.youtube.com
 rr4---sn-cvh7kn6s.c.youtube.com
 rr4---sn-f5f7lnly.c.youtube.com
 rr4---sn-gpv7yne6.c.youtube.com
@@ -14839,11 +15481,14 @@ rr4---sn-gpv7ynel.c.youtube.com
 rr4---sn-h5576nsd.c.youtube.com
 rr4---sn-h557sn66.c.youtube.com
 rr4---sn-h5qzen7d.c.youtube.com
+rr4---sn-h5qzen7l.c.youtube.com
 rr4---sn-hgn7rn7r.c.youtube.com
+rr4---sn-hgn7rne7.c.youtube.com
 rr4---sn-hp57knkl.c.youtube.com
 rr4---sn-hp57ynee.c.youtube.com
 rr4---sn-hpa7kn76.c.youtube.com
 rr4---sn-hxa7zn7s.c.youtube.com
+rr4---sn-nja7sne6.c.youtube.com
 rr4---sn-npoe7ndr.c.youtube.com
 rr4---sn-npoe7ney.c.youtube.com
 rr4---sn-npoeeney.c.youtube.com
@@ -14854,6 +15499,7 @@ rr4---sn-npoldn7s.c.youtube.com
 rr4---sn-nx5e6nl7.c.youtube.com
 rr4---sn-o097znsz.c.youtube.com
 rr4---sn-ojcvb5-59.c.youtube.com
+rr4---sn-ojhc5u-55.c.youtube.com
 rr4---sn-ojhoai-5b.c.youtube.com
 rr4---sn-ojn4v5-5q.c.youtube.com
 rr4---sn-ojnja5-5b.c.youtube.com
@@ -14866,6 +15512,7 @@ rr4---sn-ojnpo5-ca.c.youtube.com
 rr4---sn-ojnpo5-cb.c.youtube.com
 rr4---sn-ojq4f5-18.c.youtube.com
 rr4---sn-ojq4f5-1m.c.youtube.com
+rr4---sn-ojq4f5-5f.c.youtube.com
 rr4---sn-ojq4f5-5n.c.youtube.com
 rr4---sn-ojq4f5-5v.c.youtube.com
 rr4---sn-ojq4f5-ch.c.youtube.com
@@ -14878,6 +15525,7 @@ rr4---sn-p5qlsnd6.c.youtube.com
 rr4---sn-p5qlsndr.c.youtube.com
 rr4---sn-p5qs7nd7.c.youtube.com
 rr4---sn-q4fl6n6s.c.youtube.com
+rr4---sn-q4fl6nd7.c.youtube.com
 rr4---sn-q4fl6ndz.c.youtube.com
 rr4---sn-q4fl6ns7.c.youtube.com
 rr4---sn-q4flrne6.c.youtube.com
@@ -14901,6 +15549,7 @@ rr4---sn-qjp5q5-54.c.youtube.com
 rr4---sn-qjp5q5-5b.c.youtube.com
 rr4---sn-u14g55-cc.c.youtube.com
 rr4---sn-u15hn5-5h.c.youtube.com
+rr4---sn-u1npoc-5p.c.youtube.com
 rr4---sn-u1npoc-cq.c.youtube.com
 rr4---sn-u1ntq5-52.c.youtube.com
 rr4---sn-u1qxo5-5c.c.youtube.com
@@ -14910,6 +15559,7 @@ rr4---sn-vgqskn66.c.youtube.com
 rr4---sn-vgqskn6z.c.youtube.com
 rr4---sn-vgqsknd7.c.youtube.com
 rr4---sn-vgqsknz6.c.youtube.com
+rr4---sn-vgqsknz7.c.youtube.com
 rr4---sn-vgqsknzs.c.youtube.com
 rr4---sn-vgqsrndl.c.youtube.com
 rr4---sn-vgqsrnds.c.youtube.com
@@ -14925,6 +15575,7 @@ rr5---sn-2oab55-5i.c.youtube.com
 rr5---sn-2oaig5-5f.c.youtube.com
 rr5---sn-2obg05-j5.c.youtube.com
 rr5---sn-2obg0c-qc.c.youtube.com
+rr5---sn-2ocvb5-5i.c.youtube.com
 rr5---sn-2ocvb5-5p.c.youtube.com
 rr5---sn-2ohpa5-55.c.youtube.com
 rr5---sn-2ohpa5-5o.c.youtube.com
@@ -14947,6 +15598,7 @@ rr5---sn-5ualdnle.c.youtube.com
 rr5---sn-5ualdns6.c.youtube.com
 rr5---sn-5ualdnsl.c.youtube.com
 rr5---sn-5ualdnz7.c.youtube.com
+rr5---sn-5ualdnzk.c.youtube.com
 rr5---sn-9gv7dn7e.c.youtube.com
 rr5---sn-a5meknd6.c.youtube.com
 rr5---sn-a5meknds.c.youtube.com
@@ -14979,6 +15631,7 @@ rr5---sn-ajnv4c-5h.c.youtube.com
 rr5---sn-ajogu5-5v.c.youtube.com
 rr5---sn-ajoguc-5t.c.youtube.com
 rr5---sn-ajun55-54.c.youtube.com
+rr5---sn-ajun55-5b.c.youtube.com
 rr5---sn-apn7en7e.c.youtube.com
 rr5---sn-bg0e6nlz.c.youtube.com
 rr5---sn-bg0s7n7r.c.youtube.com
@@ -15018,9 +15671,12 @@ rr5---sn-ojcvb5-59.c.youtube.com
 rr5---sn-ojhoai-5a.c.youtube.com
 rr5---sn-ojnpo5-5b.c.youtube.com
 rr5---sn-ojnpo5-5h.c.youtube.com
+rr5---sn-ojnpo5-5w.c.youtube.com
 rr5---sn-ojnpo5-5x.c.youtube.com
 rr5---sn-ojnpo5-c3.c.youtube.com
 rr5---sn-ojq4f5-11.c.youtube.com
+rr5---sn-ojq4f5-1f.c.youtube.com
+rr5---sn-ojq4f5-5v.c.youtube.com
 rr5---sn-ojq4f5-c2.c.youtube.com
 rr5---sn-ojq4f5-c9.c.youtube.com
 rr5---sn-ojq4f5-cp.c.youtube.com
@@ -15032,6 +15688,7 @@ rr5---sn-ojvgq5-5t.c.youtube.com
 rr5---sn-p5qlsndk.c.youtube.com
 rr5---sn-p5qs7nsk.c.youtube.com
 rr5---sn-q4fl6nd7.c.youtube.com
+rr5---sn-q4fl6ndz.c.youtube.com
 rr5---sn-q4flrnl6.c.youtube.com
 rr5---sn-q4flrnl7.c.youtube.com
 rr5---sn-q4flrnlz.c.youtube.com
@@ -15055,6 +15712,7 @@ rr5---sn-t0aedn7e.c.youtube.com
 rr5---sn-u125g5-5b.c.youtube.com
 rr5---sn-u125g5-5i.c.youtube.com
 rr5---sn-u14g55-58.c.youtube.com
+rr5---sn-u14g55-cb.c.youtube.com
 rr5---sn-u15hn5-58.c.youtube.com
 rr5---sn-u15hn5-5a.c.youtube.com
 rr5---sn-u15hn5-5o.c.youtube.com
@@ -15062,6 +15720,7 @@ rr5---sn-u1gpv5-54.c.youtube.com
 rr5---sn-u1hp55-5c.c.youtube.com
 rr5---sn-u1hp55-5o.c.youtube.com
 rr5---sn-u1ntq5-5g.c.youtube.com
+rr5---sn-u1woc5-5n.c.youtube.com
 rr5---sn-vgqskn6y.c.youtube.com
 rr5---sn-vgqskndl.c.youtube.com
 rr5---sn-vgqsknze.c.youtube.com
@@ -15072,6 +15731,7 @@ rr5---sn-vgqsrndl.c.youtube.com
 rr5---sn-vgqsrnlk.c.youtube.com
 rr5---sn-vgqsrnsr.c.youtube.com
 rr5---sn-vgqsrnsy.c.youtube.com
+rr5---sn-vgqsrnzs.c.youtube.com
 rr5---sn-woc7kn7r.c.youtube.com
 rr5---sn-woc7knek.c.youtube.com
 rredesx.com
@@ -15122,6 +15782,7 @@ ru.thisvid.com
 ru.tubedupe.com
 ru.uniform-porn.net
 ru.uptodown.com
+ru.usersporn.com
 ru.wikipedia.org
 ru.wikiquote.org
 ru.wiktionary.org
@@ -15145,6 +15806,7 @@ rules-of-survival.en.aptoide.com
 rumanhua.org
 rumble.com
 rumeetandfuck.com
+rummy-888.en.softonic.com
 rummy-ares-scf.en.softonic.com
 rummy-golds.en.softonic.com
 rummy-perfect-i3g.en.softonic.com
@@ -15182,6 +15844,7 @@ russmature.mobi
 rusty-lake.fandom.com
 ruswife.en.aptoide.com
 ruten.com.tw
+rutor.info
 rutracker.org
 rutube.ru
 rutubet.info
@@ -15210,6 +15873,7 @@ s.newtalk.tw
 s.pinimg.com
 s.severstroysnab.ru
 s.sexmup.blog
+s.thestar.com
 s.xnngkhthiphyxaksr.workers.dev
 s004.radikal.ru
 s008.radikal.ru
@@ -15217,6 +15881,7 @@ s011.radikal.ru
 s015.radikal.ru
 s018.radikal.ru
 s1.3hentai.net
+s1.bycsi.com
 s1.freebeacon.com
 s1.qwant.com
 s1.ripple.com
@@ -15235,6 +15900,8 @@ s3.feedly.com
 s3xd.com
 s4.3hentai.net
 s43.radikal.ru
+s47.radikal.ru
+s4p5ms8r4z8907j9o.app
 s4wqnrx20lhzlnd1b8nmpklk.ysw55.com
 s5.radio.co
 s51.radikal.ru
@@ -15244,6 +15911,7 @@ s57.radikal.ru
 s5tz26oct.com
 s5xj.com
 s657.altervista.org
+s666.altervista.org
 s7.depic.me
 s725.com
 s8cn.com
@@ -15261,6 +15929,7 @@ sadayacco.com
 sadezeiza.net
 sadfd.eyny.com
 sadkuhausd.vercel.app
+saex.io
 safada.fun
 safeguarddefenders.com
 safelove.ir
@@ -15282,9 +15951,11 @@ sakura-school-simulator-deleted-students.fandom.com
 sakura-school-simulator.en.uptodown.com
 sakura-school-simulator.fandom.com
 sakura-stand.fandom.com
+salda.ws
 saligia.fandom.com
 salon-patrice.de
 salon.beauty.rakuten.co.jp
+saltwire.pressreader.com
 samaracenter.org
 samimg.com
 samizdat.nytimes.com
@@ -15304,6 +15975,7 @@ sanjiangg.com
 sanook.com
 sansanyq.com
 sansenpaint.net
+sanshahyg.com
 sanshengsy.com
 santa-api.appspot.com
 santaclara.overdrive.com
@@ -15342,6 +16014,7 @@ sbs.com.au
 sbt88.net
 sbtxx.lat
 sbxgcc.com
+sc-sjzs.com
 sc.pages05.net
 sc5owtdb.com
 sc70zhan.com
@@ -15367,10 +16040,12 @@ scholar.google.bg
 scholar.google.co.th
 scholar.google.com.bo
 scholar.google.com.br
+scholar.google.com.my
 scholar.google.com.pk
 scholar.google.com.tr
 scholar.google.cz
 scholar.google.dk
+scholar.google.lu
 scholar.google.no
 scholar.social
 school-boy-runaway.fandom.com
@@ -15428,6 +16103,7 @@ scontent-vie1-1.cdninstagram.com
 scontent-zrh1-1.cdninstagram.com
 scontent.cdninstagram.com
 scontent.xx.fbcdn.net
+scooptw.com
 scopalasfidasoluzioni.altervista.org
 scopemarkets.com
 scoreland2.com
@@ -15444,6 +16120,7 @@ screenshots.yaeby.channel
 scribblediffusion.com
 script-api.zetpay.my.id
 scripts.dailymail.co.uk
+scripts.dkmedia.vercel.app
 scrooms.fandom.com
 scrubs.fandom.com
 scrumball.com
@@ -15457,6 +16134,7 @@ scum.fandom.com
 scv.band.us
 scxjmm.com
 scxlygg.com
+scyhdb.com
 scykcbjc.com
 scyshu.com
 scyxlawyer.com
@@ -15468,6 +16146,7 @@ sdbf-real.fandom.com
 sdcxxfjx.com
 sddcjszp.com
 sddythj.com
+sdftxetn.com
 sdhhiso.cn
 sdhuanghelong.com
 sdjhhg.com
@@ -15488,7 +16167,9 @@ sdvqy.cn
 sdzbjqr.com
 sdzkbm.com
 se.fapello.com
+se.headtopics.com
 se.nudogram.com
+se.sweetpornos.com
 se.wankoz.com
 seacliffhb.com
 seahorseplanet.net
@@ -15509,6 +16190,7 @@ seastonemedtek.com
 seattlecenter.com
 sec-discuss-phinf.pstatic.net
 secfirst.org
+secoloditalia.it
 secretchina.com
 sectretsclips.com
 secuexchina.com
@@ -15575,6 +16257,7 @@ senfang.net
 seniorenportal.de
 seniorwings.jpn.org
 senoras.monster
+senouakuochisaimin.com
 sensi-e-b-g-r-ffh4x-turbo.en.softonic.com
 senthil.in.net
 sentidovih.blogspot.com
@@ -15623,6 +16306,7 @@ sex-videos.best
 sex-videos.kim
 sex.com
 sex.fr
+sex0098.com
 sex4arab.xxx
 sex5x.com
 sex8zy.com
@@ -15635,6 +16319,7 @@ sexbabesvr.com
 sexbea.com
 sexblack.net
 sexbw.net
+sexcams-joy.com
 sexcash.com
 sexchat.name
 sexchinahd.com
@@ -15645,6 +16330,7 @@ sexcraf.com
 sexdead.online
 sexdesitube.com
 sexdiaryzz.top
+sexdiscountcode.com
 sexdollshop.ru
 sexe-model.net
 sexeintime.com
@@ -15683,6 +16369,7 @@ sexlive.site
 sexlove.site
 sexmalishki.ru
 sexmama.pornotv.mobi
+sexmama.sportbud.org
 sexmerci.com
 sexmex.xxx
 sexmithausfrauen.net
@@ -15736,6 +16423,7 @@ sextubeset.com
 sextubish.com
 sexuality.org
 sexuporn.com
+sexvid.pro
 sexvideo-tubes.com
 sexvideo.asia
 sexvideo.autos
@@ -15760,6 +16448,7 @@ sexxnv.life
 sexxxtape.net
 sexxxtube.net
 sexxxydesiporn.com
+sexy-babe-pics.com
 sexy-egirls.com
 sexy-parade.com
 sexy-tipp.to
@@ -15770,6 +16459,7 @@ sexybf.cc
 sexyboyz.net
 sexycandidgirls.com
 sexychat.site.pro
+sexyclips.online
 sexyclube.uol.com.br
 sexyeroticos.com
 sexyfeet.tv
@@ -15779,6 +16469,7 @@ sexyincest.com
 sexyindiansex.com
 sexylesbian69.com
 sexylesbiangalleries.com
+sexylola.net
 sexymixlist.top
 sexymoms.best
 sexymovie.name
@@ -15802,6 +16493,7 @@ sf16-videoarch-live-tos-sign.tiktokcdn-us.com
 sf19-sign.tiktokcdn-us.com
 sfera-uslug39.ru
 sficam.com
+sfour-s4.itch.io
 sfw.vc
 sg-sng-st007.prod.surfshark.com
 sg-sng-st010.prod.surfshark.com
@@ -15821,7 +16513,9 @@ shabbyvirgins.com
 shadowhunters.fandom.com
 shadowsocks.org
 shahuanbo.com
+shaibaoj.com
 shaixuandashi.com
+shaktima.ru
 shakypussy.com
 shalaxs.com
 shallchic.com
@@ -15867,6 +16561,7 @@ shemalebot.com
 shemalecocktube.com
 shemalefuck.xyz
 shemalefuckgirl.xyz
+shemalegape.net
 shemalehere.com
 shemalekiss.com
 shemaleleaks.com
@@ -15876,6 +16571,7 @@ shemalepics.net
 shemalepop.com
 shemaleptv.com
 shemales.com
+shemalestrokers.com
 shemalevids.org
 shemalevidstube.com
 shenghuo114.net
@@ -15889,6 +16585,7 @@ sheppnews.com.au
 sherigparkhang.com
 shfhb.com
 shhjhhjjjhhhhhh.eu.cc
+shhongdingwu.com.cn
 shib20.vip
 shibainudonguri.blog.jp
 shibatoken.com
@@ -15941,6 +16638,7 @@ shu404.com
 shu7.net
 shu8.info
 shuaito.wiki
+shuangzhouhulan.com
 shuba123.com
 shubao2s.com
 shuchaoks.com
@@ -15953,6 +16651,7 @@ shuj.shu.edu.tw
 shuku.app
 shulouwang.com
 shulphink.com
+shumiao.lat
 shumige.com
 shumiqu.com
 shumiwen.com
@@ -15994,6 +16693,7 @@ sifa114.com
 sigma-ff.en.softonic.com
 sigmapics.com
 sigmapics.net
+sign.dropbox.com
 signal.org
 signaler-pa.youtube.com
 signals-new.civitai.com
@@ -16001,6 +16701,7 @@ sigpool.com
 sijishes.com
 sikefei.com
 sikim.org
+sikkim-game.en.softonic.com
 sikorin.com
 sila.vpizde.cc
 silatbk.dinaspendidikan.my.id
@@ -16019,6 +16720,7 @@ simklinik.puskesad.my.id
 simonandschuster.ca
 simonandschuster.co.uk
 simonandschuster.com
+simontok-app.id.aptoide.com
 simp3.top
 simp6.cuckcapital.cr
 simple-vast-server.appspot.com
@@ -16065,6 +16767,7 @@ situsdoksli.vercel.app
 siveatchaar.co.za
 siweijiaoyu.net
 sizzge.com
+sjs66.net
 sjtfd.cn
 sjxs.cc
 sjzgszx.com
@@ -16083,6 +16786,7 @@ skrbtso.top
 sks.snapchat.com
 sky-music.herokuapp.com
 skyapi.onedrive.live.com
+skykiwi.com
 sl.tubev.sex
 slamdunk.fandom.com
 slate.com
@@ -16110,6 +16814,7 @@ slideshare.net
 slim4k.com
 slimerancher.fandom.com
 slimta.org
+slnnwo.com
 slog.pp.ru
 slopes.amo.co
 sloppydicks.com
@@ -16144,6 +16849,7 @@ smite.fandom.com
 smktrisaktitulangan.my.id
 sml.snl.no
 smldf.org
+smmiw.com
 smmys.com
 smobserved.com
 smooche-geo.hello4768.workers.dev
@@ -16220,9 +16926,11 @@ solomontimes.com
 solosuck.com
 solscan.io
 som2nypost.com
+somersetwest.adsafrica.co.za
 somnis-engine.fandom.com
 sonarfestival.co.uk
 songdh.com
+songfacts.com
 sono-bisque-doll-wa-koi-wo-suru.fandom.com
 sony.co.uk
 sooinsoo.com
@@ -16306,6 +17014,7 @@ spidey-and-his-amazing-friends.fandom.com
 spiegel.de
 spiele.nzz.ch
 spin-harta-vlo.en.softonic.com
+spin-harta.en.softonic.com
 spinpalace.com
 spinpasta.fandom.com
 spintheblog.com
@@ -16337,6 +17046,7 @@ sportsbookreviewapp.com
 sportsnet.org.tw
 sportwetten.bild.de
 spotfund-prod.herokuapp.com
+spotify-muzik-dan-podcast.en.aptoide.com
 spotify.com
 spotlight.fantia.jp
 spreadingtheseed.com
@@ -16359,6 +17069,7 @@ squishmallowsquad.fandom.com
 sqxfdd.com
 sqzw.org
 sr.m.wikipedia.org
+src.matureguru.com
 srf.ch
 srg.pp.ru
 srnnews.com
@@ -16377,6 +17088,7 @@ ssl.1.damoh.welt.de
 ssl.2.damoh.welt.de
 ssl.bootytape.com
 ssl.pstatic.net
+ssl.zdf.de
 sslah.com
 sslzhijia.com
 ssmh182.com
@@ -16405,6 +17117,7 @@ st.mubi.com
 st.welib.org
 st1-20.vkvideo.ru
 st1-22.vkvideo.ru
+st1-24.vkvideo.ru
 st1-27.vkvideo.ru
 st1-30.vkvideo.ru
 st1-84.vkvideo.ru
@@ -16424,6 +17137,9 @@ st8.x-video.tube
 st9.x-video.tube
 sta-reality2.1gr.cz
 stable.dl2.discordapp.net
+stack.imgur.com
+stackpath.bootstrapcdn.my.id
+stafaband-76.com
 staff.livedoor.blog
 stage.bbc.co.uk
 staging-blox.deriv.com
@@ -16447,6 +17163,7 @@ star-sports-one-live-cricket-lit.en.softonic.com
 star-sports-one-live-cricket-pro.en.softonic.com
 star-sports-star-cricket-tv-ten-sports-information.en.softonic.com
 star.setn.com
+starb.on.coocan.jp
 starfield.fandom.com
 starling-ttp2.tiktokv.eu
 starling.tiktokv.us
@@ -16476,6 +17193,7 @@ static-landing-assets.project1content.com
 static-like.pstatic.net
 static-safeweb-nid.pstatic.net
 static-tiles.openhistoricalmap.org
+static.a-ads.com
 static.abc.es
 static.abplive.com
 static.affiliate.rakuten.co.jp
@@ -16518,6 +17236,7 @@ static.xx.fbcdn.net
 static01-cms-fame.gammacdn.com
 static01.nytimes.com
 static03-cms-fame.gammacdn.com
+static1.straitstimes.com.sg
 static2.iodonna.it
 statics.solscan.io
 statics.tver.jp
@@ -16545,6 +17264,8 @@ stephenking.fandom.com
 stepmoms.click
 stepmomstube.com
 stereoscopy.com
+steven-universe.fandom.com
+stevenuniverso.fandom.com
 stevos-gem-eras-roleplay.fandom.com
 stg-frontend.poloniex.com
 stg-sapi.poloniex.com
@@ -16561,6 +17282,7 @@ stjamesmonticelloga.org
 stlpcb.com
 stlryy.com
 stmg-prod.express.co.uk
+stock-learners-vip.vercel.app
 stock-reward.moomoo.com
 stockhead.com.au
 stockingsporn.pro
@@ -16585,6 +17307,7 @@ store.onlyfans.com
 store.rms.rakuten.co.jp
 store.shopping.yahoo.co.jp
 storemapper-herokuapp-com.global.ssl.fastly.net
+storenvy.com
 stories.youversionapi.com
 storm.eyny.com
 storm.mg
@@ -16596,10 +17319,12 @@ straightlinelogic.com
 straliasports.com
 strange-grief-wants-to-retire.fandom.com
 stranger.kompas.tv
+strann.org
 strategus.appspot.com
 stratfordtoday.ca
 stratnewsglobal.com
 stray-kids.fandom.com
+strayaspark.com
 streaks.youversionapi.com
 stream-bak.starmakerstudios.com
 stream-cf.bitgetapp.com
@@ -16607,6 +17332,7 @@ stream.binance.com
 stream.binance.us
 stream.bitget.com
 stream.radiofrance.fr
+stream.tranny.one
 streamer.radio.co
 streamflix-movies-tv-shows-izv.en.softonic.com
 streaming-media-qos.starmakerstudios.com
@@ -16642,12 +17368,14 @@ styles.redditmedia.com
 suanning.com
 subcul.sirouto-siritai.com
 submilf.com
+submissivecuckolds.com
 submit.shutterstock.com
 subscribe.free.fr
 subscription.api.character.ai
 subscriptions.theglobeandmail.com
 subsplash.com
 substack.com
+subtaboo.com
 subtitlecat.com
 subway-princess-runner.en.softonic.com
 subway-surfer-city.fandom.com
@@ -16659,6 +17387,7 @@ suchiachi.blog.fc2.com
 suedostschweiz.ch
 sugardaddyporn.com
 suggestions.4shared.com
+sugi69693.xyz
 suimeng.co
 suimeng.me
 suits.fandom.com
@@ -16680,6 +17409,7 @@ sun1-20.userapi.com
 sun1-27.userapi.com
 sun1-30.userapi.com
 sun1-47.userapi.com
+sun1-54.userapi.com
 sun1-57.userapi.com
 sun1-57.vkuserphoto.ru
 sun1-84.vkuserphoto.ru
@@ -16712,7 +17442,11 @@ sun9-15.vkuserphoto.ru
 sun9-16.userapi.com
 sun9-19.vkuserphoto.ru
 sun9-2.userapi.com
+sun9-23.userapi.com
 sun9-24.vkuserphoto.ru
+sun9-3.userapi.com
+sun9-31.userapi.com
+sun9-37.vkuserphoto.ru
 sun9-39.vkuserphoto.ru
 sun9-4.userapi.com
 sun9-45.userapi.com
@@ -16775,6 +17509,7 @@ supertvb.com
 supervideo.vpizde.cc
 supervpn-free-vpn-client.ar.uptodown.com
 superweb999.com
+suplaxd.com
 support.api.openai.com
 support.bitpanda.com
 support.delta.chat
@@ -16803,6 +17538,7 @@ survey-north.com
 survey.zohopublic.com
 susan-rissi-tregoning.pixels.com
 susjlm.com
+suspendedxs.com
 susukino-h.com
 suxiaobook.com
 suxx1.com
@@ -16839,6 +17575,7 @@ swordburst2.fandom.com
 swordmasters-youngest-son.fandom.com
 swothouse.com
 swr.de
+swse.fandom.com
 swtimes.com.au
 swtor.fandom.com
 sx3cjniwo1bmtqs0vlj-va2f.app
@@ -16862,6 +17599,7 @@ sy-zhengbang.com
 syf7.com
 syhfw.com
 sylvanianfamilies.fandom.com
+symmetry-hanpan.kcyboy123.workers.dev
 syncpundit.io
 syrybj.com
 syshtz.com
@@ -16879,6 +17617,7 @@ szdhh.com
 szex24.hu
 szexbook.hu
 szexfilmek.com
+szexkepek.net
 szexplaza.net
 szghkyj.com
 szhajc.com
@@ -16930,17 +17669,21 @@ t57.pixhost.to
 t65.pixhost.to
 t66y-com.zproxy.org
 t66y.com
+t6g42.cyou
 t7.cdn3x.com
 t7.lustfulpics.com
 t76.btc760.com
 t77.pixhost.to
 t79.pixhost.to
+t7t-al7zam.com
+t93.pixhost.to
 t99.pixhost.to
 t9n7p9.com
 ta.bqsex.com
 ta.chicasmas.net
 ta.quora.com
 ta.troiemamme.com
+ta.xxxtubeasia.com
 taakalka.vip
 tabee3iil7ad.blogspot.com
 table.media
@@ -16952,6 +17695,7 @@ tachido.mx
 tachikawa-saisyuusyou.com
 tacosaltos.com
 tadalafilusi.com
+tag.analysis.tw
 taginfo.openstreetmap.org
 tagmanager.yodobashi.com
 tags.focus.de
@@ -16987,6 +17731,7 @@ tamahime.com
 tamatoysdirect.tma.co.jp
 tamil.literotica.com
 tamilsex.city
+tamilyogi-tamil-movies.updatestar.com
 tanam.thefap.net
 tandiaoyu.com
 tangled.fandom.com
@@ -17007,6 +17752,7 @@ tapnow.ai
 tarasq.com
 tarenoi.com
 tarlhzb.com
+tarpit.fun
 tartecosmetic.us.com
 tasindia.com
 tast.eyny.com
@@ -17032,6 +17778,7 @@ tcn2kf.com
 tcnn.org.tw
 tcv.org.in
 tcy.wikipedia.org
+tdcwyxgs.com
 tdgall.com
 tdm.com.mo
 tdmsoft.com
@@ -17091,6 +17838,7 @@ teensxxxvideos.net
 teensyoung.com
 teenvideos.onl
 teenworldsex.com
+teenxxx-tube.com
 teenxxxhub.com
 teenyounggirl.com
 teguild.com
@@ -17121,6 +17869,7 @@ telim.net
 telochki.org
 telugusex.xyz
 temagay.org.es
+tempatbokep.com
 tempi.it
 templeinstitute.org
 templerealtors.com
@@ -17151,14 +17900,19 @@ terbang-tinggi.robintogeel88.my.id
 terminus2049.github.io
 terms.my.id
 terraria-archive.fandom.com
+terraria.uptodown.com
 terrariamods.fandom.com
 terrespezzate.altervista.org
+terrible-mouse.fandom.com
 teslame.com
 test.159i.net
 test.1wxht.com
 test.wahas.com
 teststope.com
+tet.wikipedia.org
+teteh-ingga.my.id
 tether.to
+tetonas.icu
 tetrahedronsci.com
 tetro-danganronpa.fandom.com
 textbookx.com
@@ -17168,7 +17922,9 @@ tffislami.dibaadm.com
 tflawyer.net
 tfm.co.jp
 tg.cool
+tgcng.com
 tgdoraemon.vercel.app
+tgjlcgq.com
 tgp.bangbrosnetwork.com
 tgpfreaks.com
 tgpmachine.org
@@ -17191,12 +17947,14 @@ thanju.com
 thanks.nifty.com
 thats-not-my-neighbor.fandom.com
 thbattle.net
+thbur.fmrzw.com
 the-amazing-spider-man-2.en.softonic.com
 the-bear.fandom.com
 the-dere-types.fandom.com
 the-end-of-time.itch.io
 the-express.com
 the-fnaf-fan-game.fandom.com
+the-forest.fandom.com
 the-freak-circus.fandom.com
 the-hundred-line.fandom.com
 the-king-of-fighters-97-emulator.en.softonic.com
@@ -17217,7 +17975,9 @@ the-spike.en.uptodown.com
 the-strongest-battlegrounds-rblx.fandom.com
 the-sun.on.cc
 the-true-baby-einstein.fandom.com
+the-ultimate-evil.fandom.com
 the-xnxx.icu
+the-xxx-video.site
 the100.fandom.com
 the3danimeporn.com
 thea.cn
@@ -17234,6 +17994,7 @@ thebigclits.com
 thebill.fandom.com
 thebittimes.com
 thebjav.com
+theblaze.com
 theblue.social
 theborn.appspot.com
 thebureau.news
@@ -17242,6 +18003,7 @@ thecareerplatform.com
 thechronliar.com
 thecollectivehk.com
 theconversation.com
+thecumtube.com
 thedancenovel.com
 thedayhascom.tistory.com
 thedecorum.co.za
@@ -17252,6 +18014,7 @@ theepochtimes.com
 theescapists.fandom.com
 thefamilysextube.com
 thefappeninggirls.com
+thefeedshop.co.za
 thefilmcatalogue.com
 thefrontierpost.com
 theglobalherald.com
@@ -17259,6 +18022,7 @@ theglobalist.com
 theglobeandmail.com
 theguardian.com
 thehansindia.com
+thehiddenbay.com
 thehindu.com
 thehitavada.com
 thehonestmealproject.com
@@ -17270,6 +18034,7 @@ theins.press
 theins.ru
 theintercept.com
 theinterview.asia
+thekingjoke.com
 thekittenranch.com
 thelallantop.com
 thelands.itch.io
@@ -17281,6 +18046,7 @@ themanna.app
 thematureladies.com
 theme-store-u8h.en.softonic.com
 themes.wdfiles.com
+themetart.com
 themilfmovies.com
 themis.binance.com
 themis.binance.info
@@ -17291,6 +18057,7 @@ thenewsmen.co.in
 thenewsmill.com
 thenewsvault.com
 theodosius.itch.io
+theoldermature.com
 theparadise.ng
 thepeoplesmap.net
 thepipiw.itch.io
@@ -17299,11 +18066,15 @@ theplantique.com
 thepointsguy.global.ssl.fastly.net
 thepornarea.com
 thepornator.com
+theporncall.com
+theporndude.com
 thepornlist.net
 thepornmap.com
 theprint.in
 thequint.com
 theraloawam.net
+therealanthonyfaucimovie.com
+therealworkout.com
 therecord.com
 theriver973.iheart.com
 thesanghakommune.org
@@ -17338,7 +18109,9 @@ thirdway.org
 thisav.work
 thjpg14.vip
 thjpg16.vip
+thjrjt.com
 thlbbs.cc
+thmzmye17ekhcmpwstpw6vs7a.733xi.com
 thoodie-draws.itch.io
 thoptvs.top
 thotalert.com
@@ -17406,6 +18179,7 @@ tienve.org
 tightly.itch.io
 tik-tok.ar.uptodown.com
 tiknetvpn.net
+tiktok-lite-musically-go.en.uptodown.com
 tiktok.com
 tiktok49.com
 tiktokpornstar.com
@@ -17430,6 +18204,7 @@ tiosam.com
 tiraiimalam.store
 tirtilgiyim.com
 titis.org
+tits2.top
 titshits.com
 tittag.com
 titzworld.com
@@ -17441,6 +18216,8 @@ tjbd.cn
 tjbjss.com
 tjct8888.com
 tjfjgg.com
+tjhxct.com
+tjjfx.com
 tjjhkk.com
 tjjhwb.com
 tjldgzn.com
@@ -17471,6 +18248,7 @@ tms-monitoring-dot-project-id-4181994499646779312.ew.r.appspot.com
 tmvod.com
 tmyssj.com
 tmz.disqus.com
+tmzyz.com
 tn.barfuck.com
 tn.oralhoes.com
 tn.perttits.com
@@ -17519,6 +18297,7 @@ tommys-bookmarks.com
 tomodachi.fandom.com
 tomodachishare.com
 tomoyo.eyny.com
+ton-0.twimg.com
 ton.twitter.com
 tonburi7.blog.fc2.com
 toncentfba.net
@@ -17565,12 +18344,15 @@ topxxx.vip
 topxxxhd.com
 tor.eff.org
 tor07.com
+tora-ana.jp
 torc.ai
 torinoerotica.com
 tornin.com
 toronto08.blog.fc2.com
 torontopubliclibrary.ca
 torproject.org
+torrentdownloads.pro
+torrentfunk2.com
 torrentkitty.asia
 torrentkitty.best
 torrentkitty.cam
@@ -17596,6 +18378,7 @@ tour.smartnews.com
 tour.theflourishxxx.com
 towardsunity.org
 tower-of-hell.fandom.com
+toyagumon.tistory.com
 tpe.dropbox.com
 tpe.twagoda.com
 tpeiyin.com
@@ -17605,6 +18388,7 @@ tple.co.kr
 tpof.org
 tpop.fandom.com
 tpschem.com
+tpwheel.com
 tqlaser99.com
 tr.1lib.sk
 tr.airnavradar.com
@@ -17669,6 +18453,7 @@ translate.google.com.co
 translate.google.com.kh
 translate.google.com.my
 translate.google.com.pk
+translate.google.com.tw
 translate.google.es
 translate.google.fr
 translate.google.ge
@@ -17699,6 +18484,7 @@ travellers-rest.fandom.com
 travelnata.ru
 travelspiritclub.ru
 travelwithlisaonline.com
+travnet.org
 trbanker.com
 trbinance.com
 trdlg.tradingview.com
@@ -17808,6 +18594,7 @@ tubeanalporn.me
 tubecharm.com
 tubecucumber.com
 tubefree.com
+tubegalore.com
 tubegangsta.com
 tubegaysex.info
 tubegoose.com
@@ -17837,6 +18624,7 @@ tubevideo8k.com
 tubevideoporn.com
 tubevintageporn.com
 tubexclips.com
+tubexxxfind.com
 tubezonia.mobi
 tubget.com
 tubi-tv.ar.uptodown.com
@@ -17845,6 +18633,7 @@ tubidy.biz.pl
 tubidy.org
 tubidy.pro
 tubidydownloaders.com
+tubimusicza.co.za
 tuboff.com
 tuboporno.net
 tucson.com
@@ -17911,6 +18700,7 @@ tw.wahas.com
 tw.xhamster2.com
 tw321.com
 twagoda.com
+twaslnews1.twaslnews.com
 twewy.fandom.com
 twinangels.rdy.jp
 twinery.org
@@ -17926,6 +18716,7 @@ twjintuo.com
 twnlocalismfront.tumblr.com
 two-player-rb.vercel.app
 two-point-museum.fandom.com
+twoandahalfmen.fandom.com
 twoandahalfstudios.itch.io
 twreporter.org
 tx.me
@@ -17941,6 +18732,7 @@ txvhh.com
 txxx-porn.yachts
 txxx.party
 ty-us-storage30.s3.dualstack.us-west-2.amazonaws.com
+tyacgg.com
 tyblggs.com
 tygjqh.com
 tylsjt.com
@@ -17960,6 +18752,7 @@ tzpycg.com
 tzqsyd.com
 tzrzjx.com
 tzyaoteng.com
+u-deliclub.com
 u-liang.com
 u-ls.com
 u.eyny.com
@@ -18000,6 +18793,7 @@ udbdf.apkpure.com
 ue.flipboard.com
 ueuisx9rksmswf2xcyhsvsxv6w.dacaibaobei.com
 uf-cfvt.com
+uf838r.com
 ufa-murmur.com
 ufxro.cn
 ufxxnv16cd.click
@@ -18013,6 +18807,7 @@ uhdtubevideos.com
 uhopic.blog.2nt.com
 uhrp.org
 uhxtube.com
+ui-api.cart.step.rakuten.co.jp
 uie.data.cbc.ca
 uip.godaddy.com
 ujizz.xxx
@@ -18026,9 +18821,11 @@ uk39.rapidstaticserve.cc
 ukhumanrightsblog.com
 ukpartner24.ru
 ukrainewebcams.com
+ultimamarkets.com
 ultimatefreehost.in
 ultoporn.com
 ultra-custom-night.fandom.com
+ultrasexhub.com
 ultrasurf.us
 ultraviewer.en.softonic.com
 ultravpn.com
@@ -18050,6 +18847,7 @@ unblockit.win
 unblockstreaming.com
 unblockvideos.com
 uncensored.jp
+uncensoredhomemade.com
 unclothy.com
 uncyclopedia.tw
 understandquran.com
@@ -18077,6 +18875,7 @@ universitariasclub.com.br
 universul.net
 unpo.org
 unterkunfte.net
+until-dawn.fandom.com
 unusualfish.itch.io
 unusualpornx.com
 unwatch.org
@@ -18095,15 +18894,19 @@ upi.com
 upic.me
 upload.app.box.com
 upload.docs.google.com
+upload.imagefap.com
 upload.perchance.org
 upload.twitter.com
 uploadandwatch.com
 uploader.cloud.mail.ru
+uploads.citex.info
 upopli3de2.com
 upperroom.org
 upr-info-database.uwazi.io
+uproxy.org
 upslut.com
 upto5k.com
+uptodown-android.br.uptodown.com
 uptodown-android.ru.uptodown.com
 uptodown-android.uptodown.com
 uptodown-apk-installer.en.uptodown.com
@@ -18128,6 +18931,7 @@ us-central1-genericchatapp-4d046.cloudfunctions.net
 us-chi.prod.surfshark.com
 us-dal.prod.surfshark.com
 us-dtw.prod.surfshark.com
+us-east-1-bitmoji.api.snapchat.com
 us-east1-aws-acc.api.snapchat.com
 us-events.api.iheart.com
 us-gcp-pm.band.us
@@ -18137,6 +18941,7 @@ us-nyc-st001.prod.surfshark.com
 us-nyc-st005.prod.surfshark.com
 us-ore-00003.s3.dualstack.us-west-2.amazonaws.com
 us-primary.money.x.com
+us-sfo.prod.surfshark.com
 us-west-1.xhamster2.com
 us-west-1.xhamster46.desi
 us-west-2.xhaccess.com
@@ -18182,6 +18987,7 @@ usqiao.com
 ustoday.news
 usw-gcp-pm.band.us
 uswebproxy.com
+usworldnews.net
 ut293.com
 utahaero.net
 utau.fandom.com
@@ -18219,6 +19025,7 @@ v.calameo.com
 v.playbokep.cv
 v.whatsapp.com
 v.wpimg.pl
+v.xn--xhq326aj6yqpw.com
 v1.5.3.js.zonos.com
 v1.x3arabi.com
 v1.zona-lagu.net
@@ -18314,6 +19121,7 @@ veooz.com
 verashop.com.au
 verda.city
 vergewaltigungsporno.pro
+vergon.win
 verityminecraft.fandom.com
 verkkouutiset.fi
 verlagshaus-jaumann.de
@@ -18324,6 +19132,7 @@ vertical.pstatic.net
 very-love.net
 ves-lishnij.ru
 vesta-1.web.telegram.org
+veypi.ru
 vf5sbx.com
 vg-gamemedia-kamigame-enquete.appspot.com
 vgreennet.asia
@@ -18334,6 +19143,7 @@ vi.falundafa.org
 vi.faphouse1.com
 vi.m.wikipedia.org
 vi.mogenfitta.com
+vi.pornovelhas.com
 vi.rfi.fr
 vi.stripchatgirls.com
 vi.thepornlinks.com
@@ -18379,6 +19189,7 @@ videocdn.pollo.ai
 videodownloader.net
 videofilmerotique.com
 videoincest.net
+videoindirxa.net
 videoporn2020.com
 videorussian.com
 videos.apornstories.com
@@ -18406,6 +19217,7 @@ videyindo.space
 vidkidz.tistory.com
 vidmate.en.uptodown.com
 vidproxy.com
+vidsamatr.com
 vidsgal.com
 vidsl.com
 vidssex.com
@@ -18413,6 +19225,7 @@ viet69.be
 viet69hay.club
 vietsex.org
 viettan.org
+view.nate.com
 viewer-subscription.bookwalker.jp
 viewfinder.com.tw
 viewtube.io
@@ -18426,6 +19239,7 @@ vimeo.com
 vimg.xvideos-hd.blog
 vimg.xvideosporno.blog.br
 vinlandsaga.fandom.com
+vintage-baby.net
 vintage-dental.net
 vintage-erotic.net
 vintage8mmporn.com
@@ -18434,6 +19248,7 @@ vintagepornfetish.com
 vintagepornfun.com
 vintagepplanet.com
 vintagesextop.com
+vintagewiki.com
 vip-blog.com
 vip-porn.video
 vip-zh5-storage.proton.me
@@ -18463,6 +19278,7 @@ visaskw.com
 visit-x.net
 vita-ptz.ru
 vivahentai4u.net
+vivat.de
 vividtranny.com
 viviendaenred.net
 vixdax.com
@@ -18539,6 +19355,7 @@ vpngate.net
 vpodv.harpercollins.com
 vporn.fun
 vpro.nl
+vps402.strip2.co
 vq-app.vercel.app
 vr.hnt.co.jp
 vr1p.com
@@ -18562,6 +19379,7 @@ vulvaok.com
 vupload-edge.facebook.com
 vutjsf0sd9sdqt2rkzvgzv9a.org
 vv2.abxxx.com
+vvdey.my.id
 vvv-88.com
 vvvdata.com
 vvvhv.com
@@ -18574,6 +19392,7 @@ w.eyny.com
 w.srf.ch
 w0.eyny.com
 w09776.com
+w1111.net
 w1116.a2507app.com
 w2o8k6.com
 w2world.net
@@ -18586,6 +19405,7 @@ w7777.en.softonic.com
 w823.a2507app.com
 w88quanthanh.com
 w88x2.com
+w95q70sr.com
 w9a.com
 wa.gunosy.com
 wa.viber.com
@@ -18608,7 +19428,9 @@ wallpaperengineapi.com
 walterpaul-bebirian.pixels.com
 wananxs.net
 wananxs.tw
+wandering-swan-gqzvlj.gamma.app
 wangming.org
+wangwang-7mv.pages.dev
 wanhongjie.com
 wanjsq.com
 wank8.com
@@ -18625,6 +19447,7 @@ wantindia.com
 wanwan11.com
 wanwenge.net
 wanyhg.com
+wanyig83.com
 wap.cxreggae.com
 wap.nudography.com
 wap.rouwen8.com
@@ -18652,6 +19475,7 @@ watch.islamchannel.tv
 watchout.tw
 watchpeopledie.tv
 watchpornfree.info
+wate.com
 waterstones.com
 watoday.com.au
 waveform.mixcloud.com
@@ -18673,6 +19497,7 @@ wbtc.network
 wbtdyw.com
 wbxwx.com
 wbyx.net
+wcnjq5275469.buzz
 wcp.us.com
 wcpadult.com
 wct4.com
@@ -18685,6 +19510,7 @@ wdfxw.net
 wdgn.eyny.com
 wdio.com
 we.riseup.net
+wealth.com.tw
 wealth.hket.com
 wearegreenbay.com
 wearehairy.com
@@ -18731,6 +19557,7 @@ webby.co
 webcache.googleusercontent.com
 webcamera24.com
 webcamhours.com
+webcamrecording.org
 webcamsdot.net
 webcamvice.com
 webcamvids.org
@@ -18777,6 +19604,7 @@ weights.gg
 weiguancks.com
 weihaisulu.com
 weiliaos.org
+weixiaozs.com
 welib.st
 wellstar.com.cn
 weltexpresso.de
@@ -18810,7 +19638,6 @@ wfaa.com
 wfjgl.com
 wfjyxxg.com
 wfxrtv.com
-wfyytgqc.com
 wg365.org
 wgetcloud.ltd
 wgi888.com
@@ -18837,12 +19664,14 @@ white-plus.net
 white-tooth-85b1.wellsrobertsonkmlt.workers.dev
 whitebit.com
 whm.77-221-149-15.127-0-0-1.nip.io
+whnt.com
 who.is
 who13.com
 whoami-api.prod.ps.welt.de
 whogovernstw.org
 whois.domaintools.com
 wholesale-pricing-now.herokuapp.com
+whoop-status-worker-prod.whoop.workers.dev
 whqlhg.com
 whrdic.org
 whtc.com
@@ -18859,9 +19688,11 @@ widget.cryptal.com
 widget.deezer.com
 widget.spreaker.com
 widget.writesonic.com
+widgets.kalshi.com
 widgets.tradingview-widget.com
 wiesbadener-kurier.de
 wife-room.net
+wifeanimalporn.fun
 wifefuckpics.com
 wifewoman.com
 wifi-password-show-master-app-s6n.en.softonic.com
@@ -18900,6 +19731,7 @@ wind-inc.com
 windermeresun.com
 windmillvpn.site
 windows-11.en.softonic.com
+windows.apkpure.com
 windowslatest.disqus.com
 windscribe.com
 wine-inn.net
@@ -18914,6 +19746,7 @@ winporn.net
 winrar.en.softonic.com
 winter-haze-5345.mdcninbu.workers.dev
 winterhavenschool.org
+winterus.net
 wiod.iheart.com
 wire.com
 wirediagramace.malaysiawest.cloudapp.azure.com
@@ -18927,12 +19760,14 @@ witchsextube.com
 with.in
 withered-tree-e695.paul-f22.workers.dev
 wiwiwiki.kfd.me
+wixmp-92eb3b984feffc0bcefd53d5.appspot.com
 wixvorlagen.tv
 wizard.bpb-panel.workers.dev
 wjhl.com
 wjk52.eyny.com
 wjtv.com
 wjvod.com
+wk920.com
 wk980.com
 wkbn.com
 wkbs-pbs-kids.fandom.com
@@ -18947,8 +19782,8 @@ wltx.com
 wluml.org
 wlxiaoshuo.com
 wmlia.com
-wmsp.cc
 wmtv15news.com
+wmxiaoshuo.cc
 wmyiren.com
 wn001.cfd
 wn002.cfd
@@ -19015,6 +19850,7 @@ worldpoliticsreview.com
 worldsex8.com
 worldstockmarket.net
 worldtimes.co.jp
+worldtrigger.fandom.com
 wormser-zeitung.de
 wotuliangcang.com
 wow.xxx
@@ -19034,6 +19870,7 @@ wreckitralph.fandom.com
 wreg.com
 wrestlingmale.com
 wric.com
+write-box.appspot.com
 write.as
 writee.org
 writinglife.kobo.com
@@ -19086,6 +19923,7 @@ wujiwenxue.com
 wukanshu.cc
 wukong5408.top
 wulonghxc.com
+wumaobi.com
 wunanbooks.com.tw
 wusanzw.com
 wuxia8.com
@@ -19104,6 +19942,7 @@ ww07.eyny.com
 ww25.citex.info
 ww38.ucloud132.xyz
 ww38.ucloud140.xyz
+ww4.etherscan.io
 ww56.eyny.com
 wwbbsp.com
 wwdw39.eyny.com
@@ -19141,6 +19980,7 @@ www2.hkej.com
 www2.illinois.gov
 www2.wahas.com
 www2.xxxpostpic.org
+www2203.eyny.com
 www23145.eyny.com
 www251.eyny.com
 www288.eyny.com
@@ -19166,6 +20006,7 @@ www53.wahas.com
 www5348.eyny.com
 www5353.eyny.com
 www54687.eyny.com
+www5471.eyny.com
 www576.eyny.com
 www612.eyny.com
 www670.eyny.com
@@ -19175,6 +20016,7 @@ www7158.eyny.com
 www76484.eyny.com
 www7889.eyny.com
 www8.eyny.com
+www83.eyny.com
 www83949.eyny.com
 www8452.eyny.com
 www8893939351.eyny.com
@@ -19200,10 +20042,12 @@ wwwimg-cna.cdn.hinet.net
 wwwjn.eyny.com
 wwwm.eyny.com
 wwwo.eyny.com
+wwwoo.eyny.com
 wwwopm.eyny.com
 wwwq.eyny.com
 wwwsexvideos.click
 wwwuu.eyny.com
+wwww02.eyny.com
 wwwwwwwww.eyny.com
 wwwxvideos.cc
 wwwzsh.eyny.com
@@ -19221,6 +20065,7 @@ wxliya.com
 wxthyhb.com
 wxzhiqu.cc
 wxzysh.com
+wy881688.com
 wybmr.cn
 wydzx.net
 wyfjyzx.com
@@ -19254,6 +20099,7 @@ x1.chudai.video
 x1.ecoporno.cc
 x123.one
 x1hub.com
+x1lgs.com
 x25108.com
 x2download.com
 x2s4.siyuyafei.com
@@ -19272,6 +20118,7 @@ xaglrshl.com
 xahongcheng.net
 xaiww.com
 xajm668.com
+xamyxjj.com
 xamzgjedu.com
 xanga.com
 xapi.juicyads.com
@@ -19293,6 +20140,8 @@ xbk50.com
 xblog.tv
 xblognetwork.com
 xbolivianas.net
+xbqhhsyxx.com
+xbrxqt.com
 xburma.app
 xbx.mobi
 xbxwx.co
@@ -19318,8 +20167,10 @@ xdnt.net
 xebut.com
 xemphimheo.org
 xemsex99.net
+xender.en.softonic.com
 xenosaga.fandom.com
 xetube.com
+xf1885.com
 xf3.mom
 xfakes.one
 xfapix.com
@@ -19350,6 +20201,7 @@ xhh005.com
 xhmaster.name
 xhqporno.com
 xhtzgg.com
+xhxnt.com
 xhxx.pro
 xhzb.tw
 xiadaoby.com
@@ -19364,6 +20216,7 @@ xiangjiaosp.wiki
 xianxia.org
 xianyuwangluo.icu
 xiaochez.com
+xiaohuangniao.me
 xiaolon.com
 xiaomi-security.en.softonic.com
 xiaomiyingyin.cc
@@ -19381,6 +20234,7 @@ xiayexy.com
 xieshu.org
 xiexingchina.com
 xigua1100.com
+xigua321.com
 xiguaks.com
 xiguashuwu3.com
 xiguashuwu5.com
@@ -19408,6 +20262,7 @@ xinweibiotech.com
 xinxinshu.com
 xinxiu025.com
 xinyangmaojiancha.org
+xinyuanludeng.com
 xinyuehouse.com
 xinzhongnews.com
 xinzhumeironghuiguan-885cca.webnode.page
@@ -19436,6 +20291,7 @@ xjgjzsw.com
 xjmes.org
 xjradd8jh91ggyzybdmwfpkm.mnwseo.com
 xjzwj.cn
+xkanshuwu.com
 xkdyyy.com
 xkk258.com
 xl-ku.my.id
@@ -19453,8 +20309,10 @@ xlxx.mobi
 xlxx.stream
 xlydh.com
 xm0451.com
+xmaduras.com
 xmag.com
 xmapi.com
+xmasti.lol
 xmaturemix.com
 xmaturepornpics.com
 xmcntrader.technology
@@ -19481,7 +20339,6 @@ xn--3-5wf2bubl3iwbf1f5e8d.com
 xn--3-5wf2bzb9dyfc.com
 xn--49sq15btnijvp.xn--fiqs8s
 xn--4gq62f52gdss.com
-xn--56-lqi2a1d7a3mzb.com
 xn--72c0aarl7gxb5hqa7c4a.net
 xn--72cm8an6ed3b4dwe6bh.cc
 xn--72czpfe7gxb9cveycua.tv
@@ -19542,6 +20399,8 @@ xnxxsexarab.com
 xnxxtubevideos.com
 xnxxtv.top
 xnxxx.blue
+xnxxx.online
+xnxxx.xyz
 xnxxxgays.com
 xnxxxvids.com
 xoco.vip
@@ -19604,12 +20463,14 @@ xunyiask.com
 xuyebz.com
 xv-ru.com
 xv01-app.com
+xvapp04.com
 xvedo.net
 xvideo-sexo.com
 xvideo999.com
 xvideos-ar.com
 xvideos-hd.com
 xvideos-india.com
+xvideos-tube.icu
 xvideos-zoo.com
 xvideos.casa
 xvideos.co.cz
@@ -19620,7 +20481,7 @@ xvideos08.com
 xvideos1.club
 xvideos10.ru
 xvideos18.blog.br
-xvideos33.ru
+xvideos300.com
 xvideos51.com
 xvideosdog.com
 xvideoslesbicas.com.br
@@ -19638,6 +20499,7 @@ xvv1deos.com
 xvx-video-download-pro.en.softonic.com
 xw0vq7mhbi.execute-api.ap-southeast-1.amazonaws.com
 xwolfpack.com
+xx.knit.bid
 xxb.mobi
 xxb222.com
 xxb457.com
@@ -19645,6 +20507,7 @@ xxb529.com
 xxbiquge.org
 xxbrits.co.uk
 xxbrits.gg
+xxetz.com
 xxhcyle.com
 xxhj.com
 xxl-freeporn.com
@@ -19679,6 +20542,7 @@ xxx-vids.pro
 xxx.com.ro
 xxx.diet
 xxx.porno365s.page
+xxx.se-video.com
 xxx18teen.com
 xxx4.pro
 xxx5porn.online
@@ -19690,6 +20554,7 @@ xxxbfvideo.net
 xxxblackbook.com
 xxxbollywoodnude.com
 xxxbolts.com
+xxxbpvideo.com
 xxxchineseporn.com
 xxxcom.work
 xxxcomix.pro
@@ -19702,6 +20567,7 @@ xxxfollow.com
 xxxfree.win
 xxxfreemovies.cc
 xxxfunk.com
+xxxgay.site
 xxxhdhindi.com
 xxxhentaipics.com
 xxxhentaipics.pro
@@ -19804,6 +20670,7 @@ xzruilongbj.com
 xzsj56.com
 y1zs.com
 y2mate.com
+y2mate.en.uptodown.com
 y3k9f8d.com
 y9m7yr8h6j2stxh1na5vy.com
 yaanren.net
@@ -19847,6 +20714,7 @@ ybsccapital.com
 ybsqbqh.com
 ybswo.com
 yc-sme.com
+ycdianqi.com
 ycwswh.com
 ycxs.cc
 ydhmhw.com
@@ -19876,6 +20744,7 @@ yesmomporn.com
 yesporn.vip
 yespornplease.com
 yespornplease.xxx
+yeswegays.com
 yezzclips.com
 ygft01.com
 yginfo.net
@@ -19912,6 +20781,7 @@ yipinxiaoshuo.com
 yipinzw.cc
 yiqp88.com
 yiren025.life
+yirongyanxuan.com
 yishanic.com
 yitongjiayou.com
 yizec.com
@@ -19943,6 +20813,8 @@ ynxlkj.net
 ynyxcdc.com
 ynzh999.com
 yo-sex.com
+yodayo.com
+yodobashi.com
 yogabbagabba.fandom.com
 yohaus2.com
 yokomaru1091.blog51.fc2.com
@@ -19951,6 +20823,7 @@ yomidas.yomiuri.co.jp
 yomou.syosetu.com
 yonghefoods.com
 yono-games.en.softonic.com
+yono-maha-game.en.softonic.com
 yono-rummy-games.en.softonic.com
 yono-rummy-store-1.en.softonic.com
 yono-vip-games.en.softonic.com
@@ -19960,6 +20833,7 @@ yooo2.com
 yooyer.com
 yorck.de
 york028.com
+yorkbbs.ca
 yoshiko-sakurai.jp
 yoshopee.com
 yotesmark.itch.io
@@ -19971,6 +20845,7 @@ youfanghulian.com
 yougemc.com
 youizleo.sbs
 youjiaoplus.com
+youjiutv.com
 youjizz.club
 youjizz.com
 youjo-senki.fandom.com
@@ -19997,6 +20872,7 @@ yourerie.com
 yourjockstraps.com
 yournews.com
 yourprimer.com
+yoursmokingfetish.com
 yourvalley.net
 yourxxxvideos.pro
 youseimaru.blog.fc2.com
@@ -20029,8 +20905,10 @@ youtube.com.pt
 youtube.com.qa
 youtube.com.ro
 youtube.com.sv
+youtube.com.ua
 youtube.com.uy
 youtube.id.uptodown.com
+youtube.uptodown.com
 youtube4kdownloader.com
 youtubei.googleapis.com
 youtubemp3free.com
@@ -20043,6 +20921,7 @@ ypypa.com
 ypzx88.com
 yqdpjt.com
 yqhhy.org
+yqjr.net
 yqshu.net
 yqufida.com
 yqzuji.com
@@ -20058,6 +20937,7 @@ ys508.com
 ysdqww.com
 yshiw.com
 yshuashi.com
+ysiam.ccbbm.com
 ysloutlet.us.com
 yssj88.com
 ystdzkj.com
@@ -20067,7 +20947,6 @@ yt.omada.cafe
 yt1s.com
 yt1z.in.net
 yt3.ggpht.com
-yt4.ggpht.com
 ytdfjy.com
 ytecongdong.net
 yteshs.com
@@ -20079,7 +20958,12 @@ ytri.org
 ytsyjxx.com
 ytxinchangda.com
 ytyler.tistory.com
+yuan-ke.com
+yuanchuangyuedu.com
+yuanhenglizhen.com
 yuansasi.com
+yuanyangzhuangshi.com
+yuanzunxs.com
 yubaiku.com
 yubit.com
 yubojixie.net
@@ -20094,6 +20978,7 @@ yuequzhineng.com
 yueshu.us
 yuezhi.cc
 yugioh.fandom.com
+yuhuage.win
 yukunscl.com
 yuleooo.com
 yulinlg.com
@@ -20102,8 +20987,10 @@ yumegumi.net
 yumenikki.fandom.com
 yumeships.fandom.com
 yumixs.com
+yumpu.com
 yundouxs.com
 yunerm.com
+yunfansks.com
 yunshanyiyuan.com
 yunxiaoge.org
 yunxuange.cc
@@ -20157,6 +21044,7 @@ yyrere.com
 yyuubb.com
 yyxiaoshuo.net
 yyyyyyyyyyyyyyyyyyyyyyyyyyyyyy.eyny.com
+yyzw.cc
 yzalikx.com
 yzchengrui.com
 yzdtgl.com
@@ -20174,6 +21062,7 @@ z-library.bz
 z-m-gateway-fallback.facebook.com
 z-m-lookaside-fallback.facebook.com
 z-m-rupload.facebook.com
+z-m.facebook.com
 z-m.fallback.c10r.facebook.com
 z-p3-graph-fallback.facebook.com
 z-p3-rupload-fallback.facebook.com
@@ -20181,6 +21070,7 @@ z-p4-gateway-fallback.facebook.com
 z-p42.www.instagram.com
 z.eyny.com
 z.xx1t.com
+z100.iheart.com
 z120119.com
 z16vip.com
 z2.bet365.com
@@ -20212,6 +21102,8 @@ zaowu.net
 zaporn.org
 zapper.fi
 zapya.en.softonic.com
+zarabotok24skachat.ru
+zarchiver.ar.uptodown.com
 zarchiver.uptodown.com
 zaroel.itch.io
 zatchbell.fandom.com
@@ -20231,6 +21123,7 @@ zbwoye.com
 zbylcy.com
 zbyongzhi.com
 zbzcdz.com
+zcdzk.cn
 zcyw7mxz6r0jzuvdddrlor.net
 zczyzs.com
 zddyw.com
@@ -20242,6 +21135,7 @@ zebawy.hatenablog.com
 zebelarab.com
 zec.2miners.com
 zeffy.com
+zeige-deine-sexbilder.com
 zeitung.sueddeutsche.de
 zejicert.com
 zelda.fandom.com
@@ -20262,6 +21156,7 @@ zfp173.buzz
 zfu4n4kxgmx32hsqg.cc
 zgchj.com
 zgcl8.com
+zgdyxh.com
 zgfy.org
 zggjbz.com
 zgmy.net
@@ -20303,6 +21198,7 @@ zhbooks.com
 zhdfree.com
 zhduanzao.com
 zhengxumedia.com
+zhenhuanluo.com
 zhenmeick.com
 zhestko.xyz
 zhezhier.com
@@ -20318,6 +21214,7 @@ zhongjiao.net
 zhongjingcl.com
 zhongtongzhiyi.com
 zhongyulonghua.com
+zhongzaidezhong.com
 zhongziso.com
 zhonshida.com
 zhs.globalvoices.org
@@ -20385,15 +21282,18 @@ zoophil.club
 zooporn.pro
 zooporn.us.com
 zoopornvideo.com
+zoosexfarm.com
 zooskoolvideos.com
 zootopia.fandom.com
 zootube4.com
 zooxxxsexporn.red
 zoozooporn.com
+zoozoosexporn.com
 zophar.net
 zougla.disqus.com
 zpool.ca
 zqbzc.com
+zqjfr.com
 zqxs.net
 zqyljx.com
 zqyxwj.com
@@ -20427,6 +21327,7 @@ zw5.net
 zwa925.com
 zwdu.net
 zwjvbnvhnzme.heise.de
+zws1.web.telegram.org
 zwwzw.com
 zxbxgtj.com
 zxhm.net
@@ -20437,7 +21338,7 @@ zyesu.com
 zyjdzg.com
 zyjx888.com
 zyqba.cn
-zyscyl.com
+zytxkj.com
 zz8e.com
 zzdushu.com
 zzgbo.com

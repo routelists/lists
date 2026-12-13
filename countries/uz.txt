@@ -1,6 +1,5 @@
-# Domains blocked in UZ per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 888casino.com
-abpr2.railfan.net
 absinth.com
 adultfriendfinder.com
 adventist.org
@@ -134,6 +133,7 @@ scientology.org
 scribd.com
 secfirst.org
 seedjah.com
+sex.com
 shaman.aha.ru
 shia.org
 shram.kiev.ua

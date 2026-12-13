@@ -1,10 +1,11 @@
-# Domains blocked in IE per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 casinotropez.com
+cdns.grindr.com
 ddosecrets.com
 deepseek.ai
 dit.whatsapp.net
@@ -28,14 +29,12 @@ pingomatic.com
 planetromeo.com
 presearch.org
 qhnews.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rt.com
 secfirst.org
 socom.mil
 sputnikglobe.com
 sputniknews.com
 surfeasy.com
-t.co
 wluml.org
 xxx.lanl.gov
 yandexwebcache.net

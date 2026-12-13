@@ -1,5 +1,0 @@
-# Domains blocked in IS per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
-forum.mhut.org
-libgen.is
-libgen.rs
-libgen.st

@@ -1,6 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
-1337x.st
-1337x.to
+# Domains blocked in FR per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1red.com
 1red2.com
 1red24.com
@@ -12,9 +10,9 @@ arabic.rt.com
 banthis.tv
 bcc.chat
 betflip.io
+cbet.gg
 copwatch.org
 cuscocasino.com
-ddosecrets.com
 de.rt.com
 doh-fi.blahdns.com
 excite.com
@@ -43,8 +41,8 @@ libgen.lc
 libgen.li
 libgen.rs
 libgen.st
+libgen.tw
 limetorrents.lol
-limetorrents.pro
 lingo.com
 livetv.sx
 luckyblock.top
@@ -94,7 +92,6 @@ vesti.ru
 vgtrk.ru
 watchpeopledie.tv
 win-ma-chance.casino
-wluml.org
 x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net

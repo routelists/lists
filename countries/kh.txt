@@ -1,10 +1,13 @@
-# Domains blocked in KH per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
+airvpn.org
 amp.cloudflare.com
 ananzi.co.za
+api.protonvpn.ch
 banthis.tv
 cambodiadaily.com
 camnews.org
+carafem.org
 cdn.fbsbx.com
 ddosecrets.com
 deepseek.ai
@@ -52,6 +55,7 @@ privatevpn.com
 qhnews.com
 qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
+quora.com
 rfa.org
 scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
@@ -69,6 +73,7 @@ ultimate-anonymity.com
 unfe.org
 upload.twitter.com
 video.cdninstagram.com
+video.twimg.com
 vodenglish.news
 vodhotnews.com
 vodkhmer.news

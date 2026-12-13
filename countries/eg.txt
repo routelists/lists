@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -56,6 +56,7 @@ alscene.com
 alshaab.com
 altagamoa.org
 althawrah.ye
+altibbi.com
 alwasatparty.com
 amlalommah.net
 amp.cloudflare.com
@@ -82,13 +83,13 @@ arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
-archive.ph
 archive.ubuntu.com
 ardmasr.com
 arij.net
 ask.com
 asrararabiya.com
 assabeel.net
+aswatmag.com
 aswatmasriya.com
 atozproxy.com
 auduboninternational.org
@@ -129,6 +130,7 @@ connect.rom.miui.com
 connectivitycheck.android.com
 coptic-cairo.com
 coptic-history.org
+coptic.net
 copticedu.org
 copts-united.com
 coquette.com
@@ -204,6 +206,7 @@ freedominfo.org
 freeexpression.org
 freehomepage.com
 freenom.link
+freeproxy.ru
 freeproxylists.net
 freeservers.com
 freespeechdebate.com
@@ -239,11 +242,13 @@ granma.cu
 greennet.org.uk
 gsrc-mena.org
 guardster.com
+gulf-times.com
 gwady.net
 hanes.com
 harmees.com
 hayaparty.org
 hebdo.ahram.org.eg
+helem.net
 hide.me
 hidebuzz.us
 hideme.be
@@ -267,6 +272,7 @@ http-tunnel.com
 huffpost.com
 humanrightsfirst.org
 humum.net
+hurriyetdailynews.com
 i2p2.de
 iaf.org.il
 iaffe.org
@@ -307,6 +313,7 @@ judaismconversion.org
 justicewomen.com
 kabobfest.com
 kcna.kp
+keptprivate.com
 khaberni.com
 khatab38.blogspot.com
 khilafah.net
@@ -329,6 +336,8 @@ legal-agenda.com
 lemonde.fr
 lesbiansubmission.com
 letsencrypt.org
+lgbtarabic.com
+lgbtmuslimretreat.com
 lgbtvacationplanners.com
 liberties.aljazeera.com
 libertyvpn.net
@@ -361,6 +370,7 @@ matsda2sh.com
 medanelakhbar.com
 medecinsdumonde.org
 medicinenet.com
+meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
@@ -380,6 +390,7 @@ mousematrix.com
 movizland.online
 mp3.com
 mubasher.aljazeera.net
+mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
 nato.int
@@ -507,6 +518,7 @@ sexandu.ca
 shadowsocks.org
 shahid4.com
 shamash.org
+sharkiaonline.com
 shbabmisr.com
 shia.org
 shinto.org
@@ -514,6 +526,7 @@ silence.im
 sina.com.cn
 site2unblock.com
 siyassa.org.eg
+skype.com
 slideshare.net
 slotland.com
 slsknet.org
@@ -606,6 +619,7 @@ waraa-elahdath.com
 washingtontimes.com
 washwasha.org
 wataninet.com
+watanserb.com
 web.cedare.org
 webbox.com
 webproxy.to
@@ -624,13 +638,16 @@ xitenow.com
 xitesite.com
 xxlmag.com
 xxx.lanl.gov
+yahosein.com
 yanairgate.net
 yandexwebcache.net
 your-freedom.net
 zalmos.com
 zawia3.com
 zeit.de
+zello.com
 zendproxy.com
+zenmate.com
 zenvpn.net
 zeronet.io
 zzn.com

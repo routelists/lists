@@ -1,6 +1,5 @@
-# Domains blocked in IR per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1337x.to
-15min.lt
 1tv.ru
 20speed.co
 24chasa.bg
@@ -78,6 +77,7 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
+ansar.org
 antivigilancia.org
 aop.gov.af
 api.protonvpn.ch
@@ -196,8 +196,10 @@ centcom.mil
 cerveja.com
 cervezas.com
 ceskatelevize.cz
+cesr.org
 ch1.cc
 chantelle.com
+chekhabar.com
 chinatimes.com
 christianity.com
 christianitytoday.com
@@ -234,13 +236,13 @@ darkmovie.info
 darknet.org.uk
 darsahn.org
 dartcenter.org
-dashjr.org
 date.com
 dating.com
 datpiff.com
 dd-sunnah.net
 ddosecrets.com
 deathmetal.org
+deepseek.ai
 dehnamaki.blogfa.com
 delbara.com
 delfi.ee
@@ -286,8 +288,6 @@ efe.com
 eharmony.com
 ehda.sbmu.ac.ir
 element.io
-elmundo.es
-elpais.com
 emruznews.com
 episcopalchurch.org
 etsy.com
@@ -315,7 +315,6 @@ farsi.alarabiya.net
 farsi.euronews.com
 farsicrc.com
 fastmail.com
-faz.net
 fbcdn.net
 fedoramagazine.org
 feedtheminds.org
@@ -381,7 +380,6 @@ glwiz.com
 gmhc.org
 go-text.me
 goarch.org
-godalone.org
 godhatesfags.com
 gog.com
 goldenpalace.com
@@ -432,7 +430,6 @@ howtogrowmarijuana.com
 hra-news.org
 hraicp.org
 hrc.org
-hrea.org
 hro-kurd.net
 hrw.org
 http-tunnel.com
@@ -469,7 +466,6 @@ independentpersian.com
 indiatimes.com
 indiewatch.net
 inetprivacy.com
-information.dk
 inminds.co.uk
 insecure.org
 instagram.com
@@ -504,6 +500,7 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
+iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -513,6 +510,7 @@ iranpresswatch.org
 iranrevival.com
 iranrights.org
 iranshahrnewsagency.com
+iransocialforum.org
 iranwire.com
 iranx.net
 irarz.com
@@ -543,7 +541,7 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
-judaismconversion.org
+juof7.com
 justice4iran.org
 justicewomen.com
 jw.org
@@ -552,7 +550,6 @@ kala724.net
 kaleme.com
 kampain.info
 kaosgl.org
-kasr-alsanam.com
 katcr.to
 kayhan.london
 kelisayejame.org
@@ -577,7 +574,6 @@ kurdistanhumanrights.org
 kurdistanmedia.com
 kwai.com
 la-croix.com
-la7.it
 lambdalegal.org
 lanacion.com.ar
 lantern.io
@@ -586,8 +582,10 @@ last.fm
 lastampa.it
 lds.org
 learningpartnership.org
+leaseweb.com
 lemonde.fr
 lesbiansubmission.com
+letsencrypt.org
 lgbt.foundation
 lgbtqia.space
 lh3.ggpht.com
@@ -701,7 +699,6 @@ nex1music.ir
 niacouncil.org
 nifty.org
 nmap.org
-nmrc.org
 noblogs.org
 nordvpn.com
 nourizadeh.com
@@ -710,7 +707,6 @@ nsdapao.info
 nshrs.com
 ntc.party
 nurizad.info
-o0.ingest.sentry.io
 observers.rfi.fr
 oe24.at
 ohmynews.com
@@ -752,6 +748,7 @@ pbs.twimg.com
 pcusa.org
 pdki.org
 peace-mark.org
+peacefire.org
 persecution.org
 persian.kamangir.net
 persianbahaimedia.org
@@ -787,14 +784,13 @@ prism-break.org
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
+projectveritas.com
 protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
-proxytools.sourceforge.net
 psiphon.ca
 pubg.com
-publico.pt
 purevpn.com
 pyknet.net
 qhnews.com
@@ -824,7 +820,6 @@ razhavaniazha.com
 rbf.org
 reddit.com
 reference.bahai.org
-repubblica.it
 resourcematters.org
 rezapahlavi.org
 rferl.org
@@ -840,8 +835,6 @@ royalvegas.com
 rsf.org
 rtarabic.com
 rte.ie
-rtp.pt
-rtve.es
 rumble.com
 russia.tv
 rutube.ru
@@ -849,6 +842,7 @@ sabq.org
 safelove.ir
 safervpn.com
 sahamnews.net
+sakhr.com
 salam.ir
 samaa.org
 samesexmarriage.ca
@@ -864,6 +858,7 @@ scontent.cdninstagram.com
 scontent.xx.fbcdn.net
 scribd.com
 scruff.com
+search.com
 secfirst.org
 seclists.org
 secondlife.com
@@ -893,7 +888,6 @@ shazam.com
 sheida.com
 shetabdehi.com
 shia.org
-shinto.org
 shoe.org
 shroomery.org
 shura.gov.sa
@@ -925,14 +919,12 @@ sportingbet.com
 sportsinteraction.com
 spys.one
 st1.zoom.us
-start.ubuntu.com
 startmail.com
 startpage.com
 static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
-stirileprotv.ro
 strongvpn.com
 stupidcensorship.com
 sunni-news.net
@@ -1028,7 +1020,6 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
-uscg.mil
 ushareit.com
 ushmm.org
 vaislamah.com
@@ -1100,7 +1091,6 @@ yarikurd.net
 yarsanmedia.org
 yekpanjare.blogspot.com
 yekupload.ir
-yle.fi
 ymca.int
 youjizz.com
 youporn.com

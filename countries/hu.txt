@@ -1,4 +1,4 @@
-# Domains blocked in HU per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -43,9 +43,6 @@ spinpalace.com
 sportsinteraction.com
 surfeasy.com
 teologusnok.hu
-tvc.ru
-vesti.ru
 webshop.soptei.hu
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

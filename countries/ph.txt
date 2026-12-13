@@ -1,4 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
@@ -11,7 +11,6 @@ doh-fi.blahdns.com
 dweb.link
 excite.com
 feedtheminds.org
-flirt.com
 forum.mhut.org
 freehomepage.com
 freespeechdebate.com
@@ -37,7 +36,6 @@ noblogs.org
 nsw2u.com
 ntc.party
 online.worldcasinodirectory.com
-pcepsdi.org.ph
 pof.com
 premaritalsex.info
 presearch.org

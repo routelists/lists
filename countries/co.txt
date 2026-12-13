@@ -1,4 +1,4 @@
-# Domains blocked in CO per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CO per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -34,6 +34,7 @@ jackpotcitycasino1.com
 justicewomen.com
 knapsackforhope.org
 lalinternaazul.info
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -54,13 +55,13 @@ partypoker.com
 pokerstars.com
 premaritalsex.info
 presearch.org
+qhnews.com
 revistaarcadia.com
 riverbelle.com
 royalvegas.com
 rushbet.co
 secfirst.org
 shia.org
-sinmiedo.com.co
 slotland.com
 socom.mil
 somosenlace.laotrajuventud.org

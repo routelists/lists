@@ -1,4 +1,4 @@
-# Domains blocked in FI per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 adguard-vpn.com
 afpforum.com
@@ -7,12 +7,9 @@ archive.is
 archive.ph
 banthis.tv
 bcc.chat
-centcom.mil
-cis.minsk.by
-darpa.mil
+craigslist.org
 daymohk.org
 ddosecrets.com
-dia.mil
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -23,7 +20,6 @@ inetprivacy.com
 jsf.mil
 justicewomen.com
 khilafah.net
-knapsackforhope.org
 lens.google.com
 libgen.is
 libgen.lc
@@ -37,11 +33,9 @@ mp3.com
 navy.mil
 noblogs.org
 ntc.party
-pacom.mil
 partypoker.com
 presearch.org
 qhnews.com
-quantico.marines.mil
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org

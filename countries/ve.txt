@@ -1,5 +1,6 @@
-# Domains blocked in VE per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 6topoder.com
+abpr2.railfan.net
 absinth.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -7,7 +8,6 @@ airtm.com
 airtm.io
 airvpn.org
 alekboyd.blogspot.co.uk
-alqassam.ps
 amp.cloudflare.com
 api.tunnelbear.com
 armando.info

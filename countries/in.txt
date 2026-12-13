@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -8,6 +8,7 @@
 5movierulz.lgbt
 888casino.com
 9gag.tv
+abpr2.railfan.net
 acefile.co
 adultfriendfinder.com
 adultwork.com
@@ -21,6 +22,7 @@ anonymouse.org
 appairbrush.com
 apusapps.com
 arynews.tv
+ashams.com
 azaadmic.com
 baidu.com
 bannedthought.net
@@ -70,7 +72,6 @@ download.cnet.com
 dowrycalculator.com
 du-recorder.com
 dubai2020.us
-dunyanews.tv
 environicsindia.in
 envis.nic.in
 estrongs.com
@@ -91,12 +92,11 @@ hdmaza.pk
 helo-app.com
 heroes.99.com
 himachalqueerfoundation.org
-hinduhumanrights.org
 hindutvawatch.org
-http-tunnel.com
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
+imgbox.com
 imqq.com
 indiahatelab.com
 inetprivacy.com
@@ -117,6 +117,7 @@ kraken.com
 ksczma.karnataka.gov.in
 kwai.com
 lalamove.com
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -203,6 +204,7 @@ speeddater.co.uk
 spinpalace.com
 sports.samaa.tv
 ssc.nic.in
+standupamericanow.org
 standwithkashmir.org
 streamplay.to
 streamsport365.com

@@ -1,4 +1,4 @@
-# Domains blocked in MX per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MX per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 bcc.chat
@@ -9,7 +9,6 @@ data.inmujeres.cdmx.gob.mx
 ddosecrets.com
 diagonalperiodico.net
 doh-fi.blahdns.com
-elsur.mx
 excite.com
 feedtheminds.org
 forum.mhut.org

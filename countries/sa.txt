@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -104,6 +104,7 @@ casinoarbi.com
 casinoelarab.com
 casinotropez.com
 casinotunisia.com
+cb.gov.qa
 cdhr-ap.com
 cdl.com.lb
 cdns.grindr.com
@@ -137,6 +138,7 @@ expressvpn.com
 f-list.net
 fantasiawear.com
 farfeshplus.com
+feedtheminds.org
 fj-p.com
 forum.grasscity.com
 forum.mhut.org
@@ -185,7 +187,6 @@ irinn.ir
 irna.ir
 isa.gov.il
 islameyat.com
-islaminstitut.de
 islamion.com
 islamtimes.org
 islamtoday.net
@@ -240,7 +241,6 @@ mykalimag.com
 nabaa.tv
 neonjoint.com
 news-ksa.com
-nfdhr.org
 nifty.org
 no-ip.com
 noblogs.org
@@ -295,6 +295,7 @@ secure.avaaz.org
 secure.hi5.com
 securevpn.com
 sendspace.com
+series4watch.online
 sex.com
 sexalarab.com
 sexetc.org
@@ -357,7 +358,6 @@ vpngate.net
 watan.com
 watanserb.com
 weedmaps.com
-wluml.org
 xhamster.com
 xlovecam.com
 xnxx.com

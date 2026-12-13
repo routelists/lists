@@ -1,4 +1,5 @@
-# Domains blocked in JO per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+absinth.com
 akhbarek.com
 al-akhbar.com
 alhudood.net
@@ -108,7 +109,6 @@ templeinstitute.org
 terrorism-info.org.il
 tiktok.com
 tinyurl.com
-transwhiz.com
 tunnelbear.com
 tx.me
 v16-webapp.tiktok.com

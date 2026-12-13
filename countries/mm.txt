@@ -1,4 +1,4 @@
-# Domains blocked in MM per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1221cd.org
 1337x.st
 1800respect.org.au
@@ -31,6 +31,7 @@ banthis.tv
 bawa101.com
 bcc.chat
 beintheknow.org
+bestfreetube.xxx
 bhrn.org.uk
 birmanie.ch
 bitcomet.com
@@ -65,14 +66,12 @@ chinforum.org
 citizensclimatelobby.org
 clintonfoundation.org
 cloudflare-dns.com
-cmsmdy.blogspot.com
 coronavirus.app
 cpj.org
 creativecommons.org
 crphmyanmar.org
 cyberghostvpn.com
 dailyporn.club
-ddosecrets.com
 deepseek.ai
 democracyforburma.wordpress.com
 digg.com
@@ -86,7 +85,6 @@ dra.gov.mm
 dreamhost.com
 drkokogyi.wordpress.com
 drkokogyi9.wordpress.com
-drlunswe.blogspot.com
 ecequality.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
@@ -96,10 +94,8 @@ english.dvb.no
 ente.io
 eprpinformation.org
 equal-eyes.org
-equalitymyanmar.org
 excite.com
 exgay.com
-explorer.ooni.org
 expressvpn.com
 external.xx.fbcdn.net
 facebook.com
@@ -167,6 +163,7 @@ janesdueprocess.org
 jmarshall.com
 jobsinmyanmar.com
 jobsinyangon.com
+join.allpornsitespass.com
 journals.lww.com
 journals.thithtoolwin.com
 justassociates.org
@@ -197,7 +194,6 @@ letpandailynews.com
 libgen.is
 libgen.rs
 libgen.st
-lingo.com
 login.tailscale.com
 lookaside.facebook.com
 lostfootsteps.org
@@ -250,7 +246,6 @@ mrattkthu.com
 msh.org
 msichoices.org
 mullvad.net
-myanmar-housing.com
 myanmar-image.com
 myanmar-now.org
 myanmar.anglican.org
@@ -270,6 +265,8 @@ nclrights.org
 ndi.org
 nenow.in
 networkmyanmar.org
+newsvsinformation.com
+newsweek.com
 noblogs.org
 nordvpn.com
 nptcouncil.gov.mm
@@ -296,6 +293,9 @@ patreon.com
 pbs.twimg.com
 persecution.org
 pflag.org
+phothutaw.com
+phpmyadmin.net
+ping.archlinux.org
 pinknews.co.uk
 plancpills.org
 pornhub.com
@@ -303,6 +303,7 @@ pps.whatsapp.net
 premaritalsex.info
 presearch.com
 presearch.org
+pridemedia.com
 prism-break.org
 privacyinternational.org
 privacytools.io
@@ -316,8 +317,8 @@ protonvpn.com
 proxytools.sourceforge.net
 psiphon.ca
 pslftnla.org
+publiuspundit.com
 purevpn.com
-qhnews.com
 qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
 quora.com
@@ -330,7 +331,9 @@ reprouncensored.org
 resurj.org
 rfa.org
 riftgame.com
+rohingya.org
 rohingyakhobor.com
+rohingyanewsbank.com
 rsf.org
 safe2choose.org
 safervpn.com
@@ -369,9 +372,12 @@ status.im
 strongvpn.com
 surfeasy.com
 surfshark.com
+sycbcongress.blogspot.com
 t.co
 taangwomen.org
+tachileik.net
 tacticaltech.org
+teafund.org
 techlore.tech
 textsecure-service.whispersystems.org
 thanlwintimes.com
@@ -385,6 +391,7 @@ thunder.free-signal.com
 thutazone.org
 tipsmyanmarnews.com
 tni.org
+topdrawers.com
 torproject.org
 transequality.org
 trend.lwinpyin.com
@@ -392,10 +399,12 @@ trueamateurs.com
 trustvpn.me
 tunnelbear.com
 twitter.com
+u4.no
 ultimate-anonymity.com
 ultravpn.com
 unfe.org
 upload.twitter.com
+uscampaignforburma.org
 usdp.org.mm
 veracrypt.fr
 video.cdninstagram.com
@@ -418,7 +427,6 @@ xxx.lanl.gov
 xxx4hindi.com
 yandex.com
 yandexwebcache.net
-yangononlinestore.com
 yellowhammerfund.org
 yelwinoo.com
 youporn.com
@@ -426,6 +434,8 @@ yourls.org
 yoyarlay.com
 ywcamyanmar.org
 zalen.info
+zeit.de
 zenvpn.net
+zinaye.blogspot.com
 zzgays.com
 zzn.com

@@ -1,5 +1,6 @@
-# Domains blocked in MD per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MD per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1tv.ru
+888casino.com
 abpr2.railfan.net
 actiunea2012.ro
 aif.ru
@@ -7,6 +8,9 @@ amp.cloudflare.com
 banthis.tv
 basarabia91.net
 bcc.chat
+bestlibrary.ru
+betfair.com
+blackjackinfo.com
 chisinau.mae.ro
 customs.tiraspol.net
 ddosecrets.com
@@ -16,6 +20,7 @@ excite.com
 feedtheminds.org
 filecrop.com
 fondfbr.ru
+forum.mhut.org
 freespeechdebate.com
 game.portal.md
 grenada.md
@@ -26,7 +31,10 @@ khilafah.net
 kp.md
 kp.ru
 lens.google.com
+libgen.is
 libgen.lc
+libgen.rs
+libgen.st
 lingo.com
 logos.press.md
 love.gay.ru
@@ -36,23 +44,33 @@ mediafax.ro
 megaproxy.com
 minfin-pmr.org
 mobil.ru
+mp3.com
+ng.ru
 noblogs.org
 ntc.party
+ntv.ru
 olvia.idknet.com
 orthodox-christianity.org
+ournet.md
 pan.md
+pmrdom.com
 presearch.org
 qhnews.com
+radiomayak.ru
 ren.tv
 ria.ru
 rtr-planeta.com
+rutube.ru
 searchindia.com
 secfirst.org
+shia.org
 smotrim.ru
+socom.mil
 spinpalace.com
 sputnikglobe.com
 sputniknews.com
 surfeasy.com
+tiraspol.net
 un.md
 veracrypt.fr
 vgtrk.ru

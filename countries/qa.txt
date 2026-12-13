@@ -1,4 +1,8 @@
-# Domains blocked in QA per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in QA per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 aletejahtv.com
 arabanticorruption.org
 bahai-writings.org
+freespeechdebate.com
+ikhwantube.com
+justicewomen.com
+kwirmedia.com

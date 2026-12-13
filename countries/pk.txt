@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 8kun.top
@@ -41,6 +41,7 @@ betfair.com
 bglad.com
 bi.org
 bibleprobe.com
+bier.com
 biere.com
 blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
@@ -81,6 +82,7 @@ embassies.mofa.gov.sa
 equal-eyes.org
 excite.com
 expressvpn.com
+eyenewsnetwork.com
 eztv.ag
 factfocus.com
 faithfreedom.org
@@ -94,14 +96,18 @@ freeservers.com
 freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
+friendfinder.com
 frontlinedefenders.org
 fuckingfreemovies.com
 gayegypt.com
 gayguide.net
 gayscape.com
+gaystarnews.com
 gaytoday.com
 getsession.org
+globalgayz.com
 globalvillagespace.com
+globalvoicesonline.org
 goaskalice.columbia.edu
 godhatesfags.com
 gotgayporn.com
@@ -146,6 +152,7 @@ khyber.org
 knapsackforhope.org
 kproxy.com
 kraken.com
+lesbiansubmission.com
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
@@ -154,6 +161,7 @@ lingo.com
 literotica.com
 liveleak.com
 lushstories.com
+mail.proton.me
 mail.ru
 mashaalradio.com
 megaproxy.com
@@ -176,6 +184,7 @@ noblogs.org
 nordvpn.com
 ntc.party
 onlyfans.com
+outlookindia.com
 pakistanchristianpost.com
 pakistanmediawatch.com
 pakistanporntube.net
@@ -192,7 +201,6 @@ premaritalsex.info
 presearch.org
 pridesource.com
 privatevpn.com
-proton.me
 protonvpn.com
 proxify.de
 proxyboost.net
@@ -205,8 +213,6 @@ raftar.com
 rangonoor.com
 recircle.life
 republicworld.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
 samaa.tv

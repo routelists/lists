@@ -1,4 +1,6 @@
-# Domains blocked in IT per OONI measurements 2026-11-12..2026-12-12 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+0dt.net
+0eb.net
 123movies.is
 123movies.to
 123savemp3.net
@@ -282,7 +284,6 @@ watchseries.ag
 watchserieshd.eu
 wizhdsports.com
 wizhdsports.to
-wluml.org
 womenhelp.org
 wrzuta.pl
 x1337x.eu
