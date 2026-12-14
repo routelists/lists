@@ -1,4 +1,4 @@
-# Domains blocked in MD per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MD per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1tv.ru
 888casino.com
 abpr2.railfan.net
@@ -17,7 +17,6 @@ ddosecrets.com
 deca.md
 doh-fi.blahdns.com
 excite.com
-feedtheminds.org
 filecrop.com
 fondfbr.ru
 forum.mhut.org

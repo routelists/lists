@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 8kun.top
@@ -184,7 +184,6 @@ noblogs.org
 nordvpn.com
 ntc.party
 onlyfans.com
-outlookindia.com
 pakistanchristianpost.com
 pakistanmediawatch.com
 pakistanporntube.net
@@ -201,6 +200,7 @@ premaritalsex.info
 presearch.org
 pridesource.com
 privatevpn.com
+proton.me
 protonvpn.com
 proxify.de
 proxyboost.net
@@ -209,6 +209,7 @@ publictv.in
 purevpn.com
 pyo.org.pk
 qadiani.org
+queerty.com
 raftar.com
 rangonoor.com
 recircle.life

@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -281,6 +281,7 @@ dzen.ru
 eafworld.com
 ebaumsworld.com
 edaalat.org
+edf.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
@@ -366,16 +367,17 @@ gaystarnews.com
 gaytoday.com
 gearthblog.com
 geti2p.net
+getintra.org
 getlantern.org
 getoutline.org
 getsession.org
+ghasemjafari.ir
 ghoghnoos.org
 ghost.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
-glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -541,6 +543,7 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
+judaismconversion.org
 juof7.com
 justice4iran.org
 justicewomen.com
@@ -555,7 +558,6 @@ kayhan.london
 kelisayejame.org
 keriomaker.com
 khanehamn.org
-kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -682,6 +684,7 @@ myabortionstory.tumblr.com
 myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
+nature.com
 nazarene.org
 nazarnews.com
 nbc.com
@@ -762,6 +765,7 @@ pflag.org
 photobucket.com
 pinkcupid.com
 pinterest.co.uk
+plancpills.org
 planetromeo.com
 plannedparenthood.org
 playboy.com
@@ -781,6 +785,7 @@ presearch.org
 pri.org
 pridesource.com
 prism-break.org
+privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -842,7 +847,6 @@ sabq.org
 safelove.ir
 safervpn.com
 sahamnews.net
-sakhr.com
 salam.ir
 samaa.org
 samesexmarriage.ca
@@ -868,6 +872,7 @@ securevpn.com
 securevpn.im
 securityinabox.org
 senario.net
+sendspace.com
 sex.com
 sex0098.com
 sexandu.ca
@@ -953,6 +958,7 @@ telegra.ph
 telegram.me
 telegram.org
 telegraph.co.uk
+termux.org
 test-ipv6.com
 textra.me
 tgp.babesnetwork.com

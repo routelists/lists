@@ -1,4 +1,4 @@
-# Domains blocked in SK per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SK per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 betfair.com
@@ -9,11 +9,11 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gambling.com
-hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
 knapsackforhope.org
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -38,5 +38,6 @@ spinpalace.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net

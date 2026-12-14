@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -26,6 +26,7 @@ dolartoday.com
 elitegol.tv
 elitegoltv.me
 elitegoltv.org
+elloza.com
 excite.com
 eztv.re
 feedtheminds.org
@@ -89,6 +90,7 @@ premaritalsex.info
 presearch.org
 qhnews.com
 qr.io
+r2.cloudflarestorage.com
 rargb.to
 redstreamsport.online
 referendum.pau.fm
@@ -99,7 +101,6 @@ revistacloud.com
 ria.ru
 rifty.lol
 rojadirectaenvivo.es
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rss.2lopez.es
 rt.com
 sansat.net
@@ -116,7 +117,6 @@ sputniknews.com
 surfeasy.com
 tabmega.com
 tamago2000.com
-thepiratebay.org
 threedots.tech
 tinygs.com
 todocvcd.com

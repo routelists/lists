@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1prime.ru
 1tv.com
@@ -64,7 +64,6 @@ europaplus.ru
 events.wmtransfer.com
 exchanger.money
 excite.com
-fairhost.ru
 fast-torrent.ru
 feedtheminds.org
 files.wmtransfer.com
@@ -100,6 +99,7 @@ knapsackforhope.org
 kommersant.ru
 kremlin.ru
 lenta.ru
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -225,6 +225,7 @@ socom.mil
 spbu.ru
 speeddater.co.uk
 spinpalace.com
+sputnikglobe.com
 sputniknews.com
 spzh.eu
 surfeasy.com
@@ -242,7 +243,6 @@ trkmillet.ru
 tv.rbc.ru
 tvc.ru
 tvzvezda.ru
-ucoz.ru
 ukraina.ru
 use-application-dns.net
 vesti.ru

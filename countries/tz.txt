@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 4chan.org
 8kun.top
 abs.twimg.com
@@ -7,17 +7,19 @@ adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
 afterellen.com
+aljazeera.com
 amp.cloudflare.com
 api.protonvpn.ch
+archive.ph
 bcc.chat
 beeg.com
 betternet.co
 blog.counter-strike.net
 bogus.d2a8n1.rootcanary.net
+bongacams.com
 bravoporn.com
 briarproject.org
 bridges.torproject.org
-casino.com
 change.org
 clubhouse.com
 clubhouse.pubnub.com
@@ -28,10 +30,12 @@ digest.tz
 discord.com
 doh-fi.blahdns.com
 dweb.link
+easypdfcombine.com
 ebaumsworld.com
 excite.com
 f-list.net
 familyequality.org
+fark.com
 feedtheminds.org
 fordfoundation.org
 forum.mhut.org
@@ -105,7 +109,6 @@ pinkcupid.com
 pinknews.co.uk
 planetromeo.com
 planetromeofoundation.org
-playboy.com
 porn.com
 pornhub.com
 premaritalsex.info

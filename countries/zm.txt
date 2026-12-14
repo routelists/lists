@@ -1,4 +1,4 @@
-# Domains blocked in ZM per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZM per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
@@ -9,7 +9,6 @@ forum.mhut.org
 freespeechdebate.com
 hh-zambia.com
 im0-tub-com.yandex.net
-inbox.com
 inetprivacy.com
 justicewomen.com
 kalemba.news

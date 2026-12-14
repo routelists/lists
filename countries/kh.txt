@@ -1,7 +1,6 @@
-# Domains blocked in KH per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 airvpn.org
-amp.cloudflare.com
 ananzi.co.za
 api.protonvpn.ch
 banthis.tv
@@ -29,7 +28,6 @@ i.instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 isscr.org
 justassociates.org
-justicewomen.com
 kamnotra.io
 khmernote.com
 kick.com
@@ -69,6 +67,7 @@ staticxx.facebook.com
 surfeasy.com
 ticambodia.org
 torproject.org
+tunnelbear.com
 ultimate-anonymity.com
 unfe.org
 upload.twitter.com
@@ -78,6 +77,7 @@ vodenglish.news
 vodhotnews.com
 vodkhmer.news
 vpngate.net
+vpnunlimited.com
 web.facebook.com
 whatsapp.com
 xxx.lanl.gov

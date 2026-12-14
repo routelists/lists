@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -10,6 +10,7 @@
 aa.com.tr
 aadr.network
 abc.go.com
+abpr2.railfan.net
 absinth.com
 absolut.com
 aceproxy.com
@@ -20,7 +21,6 @@ afteegypt.org
 ahewar.org
 ahram.org.eg
 akhbarak.net
-akhbaralaalam.net
 akhbaralsabah.com
 akhbarturkiya.com
 al-ahaly.com
@@ -83,6 +83,7 @@ arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
+archive.ph
 archive.ubuntu.com
 ardmasr.com
 arij.net
@@ -105,9 +106,11 @@ beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bitcomet.com
+biz.ly
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
+blogsome.com
 bo7a.blogsome.com
 buddhanet.net
 budweiser.com
@@ -172,6 +175,7 @@ egyptwindow.net
 egyrep.com
 egysdp.com
 eigportal.com
+el-zamalek.com
 eladl.org
 elbadil.com
 elbadil.net
@@ -237,6 +241,7 @@ globalr2p.org
 gmhc.org
 godalone.org
 goldenfrog.com
+goldenrivieracasino.com
 gotgayporn.com
 granma.cu
 greennet.org.uk
@@ -276,6 +281,7 @@ hurriyetdailynews.com
 i2p2.de
 iaf.org.il
 iaffe.org
+iavi.org
 ibvpn.com
 iconnecthere.com
 icrw.org
@@ -284,8 +290,13 @@ idea.int
 iea.org
 ifge.org
 ifj.org
+ihr.org
+iico.org
 ikhwan.net
+ikhwanonline.com
 ikhwanpress.com
+ikhwantube.com
+ikhwanwiki.com
 im0-tub-com.yandex.net
 imdb.com
 imo.im
@@ -301,6 +312,7 @@ ipvanish.com
 irna.ir
 isiswomen.org
 islameyat.com
+islamicity.com
 islamist-movements.com
 ispunblock.com
 isscr.org
@@ -309,6 +321,7 @@ jadaliyya.com
 jeem.me
 jesussaves.cc
 jhr.ca
+judaism.com
 judaismconversion.org
 justicewomen.com
 kabobfest.com
@@ -346,7 +359,6 @@ libgen.li
 libgen.rs
 libgen.st
 limetorrents.pro
-lingo.com
 linkmetube.com
 linphone.org
 listproxysites.com
@@ -365,6 +377,7 @@ marsadpress.net
 masr11.com
 masralarabia.com
 masralekhbaria.com
+masreiat.com
 masrmix.com
 matsda2sh.com
 medanelakhbar.com
@@ -390,6 +403,7 @@ mousematrix.com
 movizland.online
 mp3.com
 mubasher.aljazeera.net
+muhammadanism.com
 mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
@@ -419,7 +433,6 @@ oneworld.net
 online-dating.org
 online-translator.com
 onlybingo.com
-oovoo.com
 opec.org
 openarab.net
 openpgp.org
@@ -522,6 +535,7 @@ sharkiaonline.com
 shbabmisr.com
 shia.org
 shinto.org
+siecus.org
 silence.im
 sina.com.cn
 site2unblock.com
@@ -592,16 +606,20 @@ ultimate-anonymity.com
 ultimatebirthcontrol.com
 ultrasawt.com
 ultrasurf.us
+umc.org
 unblock123.com
 unblockaccess.com
 unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
+unep.org
+upci.org
 uproxy.org
 usafa.af.mil
 uscg.mil
 uswebproxy.com
 vanguardnewsnetwork.com
+vatican.va
 venus.com
 vibe.com
 videounblocker.net
@@ -620,6 +638,7 @@ washingtontimes.com
 washwasha.org
 wataninet.com
 watanserb.com
+wcicc.org
 web.cedare.org
 webbox.com
 webproxy.to
@@ -632,6 +651,7 @@ wluml.org
 wnd.com
 womensmediacenter.com
 worldcoalition.org
+worldjewishcongress.org
 xanga.com
 xinhuanet.com
 xitenow.com
@@ -641,11 +661,11 @@ xxx.lanl.gov
 yahosein.com
 yanairgate.net
 yandexwebcache.net
+ymca.int
 your-freedom.net
 zalmos.com
 zawia3.com
 zeit.de
-zello.com
 zendproxy.com
 zenmate.com
 zenvpn.net

@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 123tvnow.com
 1xsinga.com
 22bets.me
@@ -38,7 +38,6 @@ feedtheminds.org
 forum.grasscity.com
 forum.mhut.org
 freespeechdebate.com
-friendfinder.com
 globalpolicy.org
 goldenpalace.com
 herdict.org
@@ -101,12 +100,12 @@ stratcom.mil
 surfeasy.com
 the-cloak.com
 transitioning.org
+transwhiz.com
 unibet.com
 usafa.af.mil
 uscg.mil
 venus.com
 williamhill.com
-wluml.org
 xhamster.com
 xnxx.com
 xxx.lanl.gov

@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -14,7 +14,6 @@
 4genderjustice.org
 5.ua
 888casino.com
-8kun.top
 9tv.co.il
 abc.go.com
 abc.net.au
@@ -124,6 +123,7 @@ bitmask.net
 bitnet.ru
 bittorrent.com
 blackberry.com
+blackjackinfo.com
 blackseanews.net
 blackseango.org
 blackseatv.com
@@ -140,6 +140,7 @@ bridges.torproject.org
 brookings.edu
 browsec.com
 bsky.app
+btggaming.com
 bumble.com
 cactusvpn.com
 cameleo.xyz
@@ -193,6 +194,7 @@ crimea-news.info
 cryptpad.fr
 cryptpad.org
 cseindia.org
+csmonitor.com
 current-time.gitlab.io
 currenttime.tv
 cyberghostvpn.com
@@ -222,7 +224,6 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
-digital.globalclimatestrike.net
 digitalocean.com
 diken.com.tr
 disabilityrightsfund.org
@@ -248,6 +249,7 @@ dreamhost.com
 dron.media
 drudgereport.com
 drugs-forum.com
+drugsdata.org
 dsau.dp.ua
 dw.com
 dwelle.eu
@@ -264,6 +266,7 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
+elhosting.ru
 elmundo.es
 elpais.com
 eluniversal.com
@@ -338,7 +341,6 @@ freiheit.org
 fri-gate.org
 fronterafundrgv.org
 fsf.org
-ft.com
 ftchinese.com
 fuckingfreemovies.com
 gagadget.com
@@ -349,6 +351,7 @@ gaycity.love
 gazeta.ua
 genderdysphoria.fyi
 genderit.org
+genymotion.com
 geo.orthodoxy.ru
 germanywestcentral.cloudapp.azure.com
 getdrupe.com
@@ -391,6 +394,7 @@ grindr.mobi
 gsc-game.com
 guardster.com
 gubernia.media
+hackmd.io
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -479,7 +483,6 @@ jackpotcitycasino1.com
 jahforum.org
 jainworld.com
 jami.net
-jhr.ca
 journlab.online
 jsf.mil
 judaism.com
@@ -508,6 +511,7 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
+kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -653,7 +657,6 @@ networksolutions.com
 nevnov.ru
 nevzorov.tv
 new-rutor.org
-newinform.com
 newnownext.com
 news.google.com
 news.liga.net
@@ -745,6 +748,7 @@ play.google.com
 plug-mirror.rcac.purdue.edu
 podrobnosti.ua
 pof.com
+poker.com
 pokerstars.com
 poligon.media
 poligonmedia.io
@@ -860,6 +864,7 @@ safe2choose.org
 sakharov.world
 samesexmarriage.ca
 samizdatonline.org
+satp.org
 saverudata.online
 sbs.com.au
 scontent-ams4-1.cdninstagram.com
@@ -872,6 +877,7 @@ search.aol.com
 search.com
 searchindia.com
 secfirst.org
+seclists.org
 secure.avaaz.org
 securevpn.im
 seed4.me
@@ -982,6 +988,7 @@ thunder.free-signal.com
 timesofmalta.com
 tinder.com
 tjournal.ru
+tmz.com
 tochka.net
 topdrawers.com
 tor.eff.org
@@ -995,7 +1002,6 @@ transgendermap.com
 transparency.org
 transparency.org.ru
 transwhiz.com
-trashy.com
 trendsmap.com
 trisquel.info
 truecaller.com
@@ -1027,10 +1033,10 @@ ukrinform.ua
 uksouth.cloudapp.azure.com
 ultimate-anonymity.com
 ultrasurf.us
-ultravpn.com
 unfe.org
 unian.info
 unian.net
+unicef.org
 uniongang.net
 unn.com.ua
 unseen.online
@@ -1040,9 +1046,9 @@ urduvoa.com
 usa.one
 usafa.af.mil
 uscg.mil
+ushmm.org
 usrf.us
 utro02.tv
-utronews.org
 vector.im
 verstka.media
 vesma.today
@@ -1076,11 +1082,9 @@ westeurope.cloudapp.azure.com
 westus.cloudapp.azure.com
 wfrtds.org
 whatsapp.com
-whitepages.com
 wickr.com
 wikianime.club
 witness.org
-wluml.org
 womanadvice.ru
 womeninblack.org
 womenonwaves.org

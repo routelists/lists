@@ -1,4 +1,4 @@
-# Domains blocked in IE per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
@@ -10,6 +10,7 @@ ddosecrets.com
 deepseek.ai
 dit.whatsapp.net
 doh-fi.blahdns.com
+douyin.com
 excite.com
 feedtheminds.org
 forum.mhut.org
@@ -25,7 +26,6 @@ megaproxy.com
 mp3.com
 noblogs.org
 ntc.party
-pingomatic.com
 planetromeo.com
 presearch.org
 qhnews.com
@@ -35,6 +35,6 @@ socom.mil
 sputnikglobe.com
 sputniknews.com
 surfeasy.com
-wluml.org
+t.co
 xxx.lanl.gov
 yandexwebcache.net

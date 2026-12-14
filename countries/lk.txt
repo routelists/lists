@@ -1,4 +1,4 @@
-# Domains blocked in LK per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LK per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
@@ -6,11 +6,8 @@ excite.com
 feedtheminds.org
 freespeechdebate.com
 im0-tub-com.yandex.net
-inetprivacy.com
 justicewomen.com
-knapsackforhope.org
 lingo.com
-megaproxy.com
 noblogs.org
 ntc.party
 presearch.org
@@ -18,4 +15,5 @@ secfirst.org
 shia.org
 spinpalace.com
 surfeasy.com
+vigasapuwath.blogspot.com
 xxx.lanl.gov

@@ -1,9 +1,11 @@
-# Domains blocked in FR per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+1337x.st
 1red.com
 1red2.com
 1red24.com
 1tv.ru
 4shared.com
+abpr2.railfan.net
 actualidad.rt.com
 amp.cloudflare.com
 arabic.rt.com
@@ -15,6 +17,7 @@ copwatch.org
 cuscocasino.com
 de.rt.com
 doh-fi.blahdns.com
+doh.centraleu.pi-dns.com
 excite.com
 fcstream.cc
 feedtheminds.org
@@ -43,6 +46,7 @@ libgen.rs
 libgen.st
 libgen.tw
 limetorrents.lol
+limetorrents.pro
 lingo.com
 livetv.sx
 luckyblock.top
@@ -67,6 +71,7 @@ rivieracasino.fr
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
+russia.tv
 sci-hub.ee
 sci-hub.shop
 sci-hub.st
@@ -88,6 +93,7 @@ tsargrad.tv
 turbobit.net
 tvc.ru
 vave.com
+venus.com
 vesti.ru
 vgtrk.ru
 watchpeopledie.tv

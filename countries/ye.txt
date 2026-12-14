@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -10,6 +10,7 @@ altnmiapress.com
 amp.cloudflare.com
 ansarweb.net
 arabanticorruption.org
+arabian-live-casino.com
 bahai-books.org
 bahai-devotions.org
 bahai-readings.org
@@ -17,6 +18,7 @@ bahai-writings.org
 bcc.chat
 bglad.com
 bogus.d2a8n1.rootcanary.net
+bramjzone.com
 centralbank.gov.ye
 champress.net
 cima4u.tv
@@ -36,10 +38,8 @@ ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
 instaview.me
-investinyemen.org
 ipna.gov.ye
 irinn.ir
-justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs
@@ -52,13 +52,13 @@ megaproxy.com
 mnr.gov.cn
 mofa.gov.ye
 moi.gov.sa
-moit.gov.ye
 mot.gov.ye
 mp3.com
 mwe.gov.ye
 mykalimag.com
 nabdalsharea.com
 newsline-ye.com
+nfdhr.org
 noblogs.org
 nsaem.net
 ntc.party
@@ -69,6 +69,7 @@ sa.sahafahn.net
 sadaaden.com
 sasapost.com
 secfirst.org
+sfp.gov.ye
 shaabaljazeera.net
 shia.org
 shiaonlinelibrary.com
@@ -76,9 +77,11 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
+teenhealthfx.com
 toshkanews.net
 turk-now.com
 weizmann.ac.il
+xn--mgbaad5cxb7deyuu.com
 xxx.lanl.gov
 yandexwebcache.net
 yemen-press.com
@@ -90,4 +93,6 @@ yemen.sahafahn.net
 yemenparliament.gov.ye
 yemensaeed.net
 yemenvoice.net
+yipo.gov.ye
 yrsgisc.gov.ye
+zawgaty.com

@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -59,7 +59,6 @@ bitchute.com
 bitmask.net
 blackjackinfo.com
 bravoporn.com
-bridges.torproject.org
 bumble.com
 buydutchseeds.com
 casino.com
@@ -85,7 +84,6 @@ feedtheminds.org
 feeld.co
 freenetproject.org
 gambling.com
-gayscape.com
 gaytoday.com
 gc4hr.org
 geti2p.net
@@ -94,6 +92,7 @@ gohod.net
 goldenpalace.com
 grindr.com
 grindr.mobi
+helem.net
 hide.me
 hidemyass.com
 hola.org
@@ -140,7 +139,9 @@ mousematrix.com
 movizland.online
 mullvad.net
 multiproxy.org
+mykalimag.com
 nasser-yamani.com
+nifty.org
 noblogs.org
 noonpost.net
 nordvpn.com
@@ -189,6 +190,7 @@ surfeasy.com
 surfshark.com
 talkyou.me
 tango.me
+teenhealthfx.com
 textsecure-service-ca.whispersystems.org
 the-good-way.com
 thegailygrind.com
@@ -218,7 +220,6 @@ watan.com
 watanserb.com
 weedmaps.com
 wikileaks.org
-wluml.org
 xhamster.com
 xnxx.com
 xvideos.com

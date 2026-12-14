@@ -1,5 +1,5 @@
-# Domains blocked in GB per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
-abpr2.railfan.net
+# Domains blocked in GB per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+1337x.st
 afp.com
 amp.cloudflare.com
 banthis.tv
@@ -40,6 +40,5 @@ socom.mil
 speeddater.co.uk
 sputniknews.com
 surfeasy.com
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

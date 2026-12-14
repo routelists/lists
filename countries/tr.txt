@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -61,6 +61,7 @@ direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
+dns.adguard.com
 dnsleaktest.com
 doh-fi.blahdns.com
 dunya.tv
@@ -73,6 +74,7 @@ expressvpn.com
 feedtheminds.org
 feeld.co
 fethullahgulen.com
+fidh.org
 firatnews.com
 flickr.com
 forum.mhut.org
@@ -110,6 +112,7 @@ hotspotshield.com
 howtogrowmarijuana.com
 howtouseabortionpill.org
 hustler.com
+ifge.org
 im0-tub-com.yandex.net
 inetprivacy.com
 infinitetube.com
@@ -128,6 +131,7 @@ kasaum.ankara.edu.tr
 kitapokuyorum.org
 knapsackforhope.org
 kurdishdailynews.org
+kurdishherald.com
 kurdishrights.org
 lambdaistanbul.org
 lehighdialogue.org
@@ -237,6 +241,7 @@ turkeypurge.com
 turkishdirect.com
 umutgazetesi42.org
 vpn-api.proton.me
+vpngate.net
 weedmaps.com
 wikileaks.org
 womenonwaves.org

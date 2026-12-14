@@ -1,11 +1,10 @@
-# Domains blocked in NO per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 888casino.com
 adultfriendfinder.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 betfair.com
-blackhat.be
 bogus.d2a8n1.rootcanary.net
 btggaming.com
 casino.com

@@ -1,6 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
-0dt.net
-0eb.net
+# Domains blocked in IT per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 123movies.is
 123movies.to
 123savemp3.net
@@ -151,7 +149,6 @@ livetvcdn.net
 lshunter.net
 luckynugget.com
 marapcana.com
-marapcana.org
 mask-h2.icloud.com
 mask.icloud.com
 masmp3s.com
@@ -216,7 +213,6 @@ poker.com
 pokerstars.com
 portalehd.net
 portalzuca.com
-portalzuca.net
 premaritalsex.info
 presearch.org
 psychocydd.co.uk

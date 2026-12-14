@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -241,6 +241,7 @@ mykalimag.com
 nabaa.tv
 neonjoint.com
 news-ksa.com
+nfdhr.org
 nifty.org
 no-ip.com
 noblogs.org

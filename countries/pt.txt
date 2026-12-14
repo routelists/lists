@@ -1,4 +1,4 @@
-# Domains blocked in PT per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PT per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 amp.cloudflare.com
@@ -38,6 +38,7 @@ smotrim.ru
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sputniknews.com
 surfeasy.com
 thepiratebay.org
 xxx.lanl.gov

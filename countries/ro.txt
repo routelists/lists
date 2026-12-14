@@ -1,4 +1,4 @@
-# Domains blocked in RO per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RO per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 alqassam.ps
 amp.cloudflare.com
 ask.com
@@ -58,6 +58,5 @@ teenhealthfx.com
 thepiratebay.org
 tvc.ru
 use-application-dns.net
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,5 +1,6 @@
-# Domains blocked in JO per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
 absinth.com
+aflamsexhd.com
 akhbarek.com
 al-akhbar.com
 alhudood.net
@@ -10,11 +11,13 @@ alshoub.tv
 amman1.net
 amp.cloudflare.com
 api.protonvpn.ch
+arab-army.com
 arabi21.com
 bcc.chat
 bravoporn.com
 censorship.no
 cima4u.tv
+cimaclub.com
 clubhouse.com
 clubhouse.pubnub.com
 clubhouseapi.com
