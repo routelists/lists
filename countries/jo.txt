@@ -1,4 +1,4 @@
-# Domains blocked in JO per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 absinth.com
 aflamsexhd.com
 akhbarek.com
@@ -10,9 +10,9 @@ almejharnews.com
 alshoub.tv
 amman1.net
 amp.cloudflare.com
-api.protonvpn.ch
 arab-army.com
 arabi21.com
+aroundtowncities.com
 bcc.chat
 bravoporn.com
 censorship.no
@@ -25,6 +25,7 @@ dinarak.com
 doh-fi.blahdns.com
 douyin.com
 elections.rasedjo.org
+eqtisadnews.com
 excite.com
 expressvpn.com
 f-secure.com
@@ -117,6 +118,7 @@ tx.me
 v16-webapp.tiktok.com
 vmweb-va.byteoversea.com
 webcast.tiktok.com
+xn--mgbaad5cxb7deyuu.com
 xvideos.com
 xxx.lanl.gov
 yandexwebcache.net

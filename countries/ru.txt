@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -14,6 +14,7 @@
 4genderjustice.org
 5.ua
 888casino.com
+8kun.top
 9tv.co.il
 abc.go.com
 abc.net.au
@@ -67,7 +68,6 @@ antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
 aport.ru
-app.developer.here.com
 app.wire.com
 app.zcatt.net
 archive.is
@@ -122,6 +122,7 @@ bitfinex.com
 bitmask.net
 bitnet.ru
 bittorrent.com
+bl.ink
 blackberry.com
 blackjackinfo.com
 blackseanews.net
@@ -177,7 +178,6 @@ chronicles.media
 church.ua
 cia.gov
 cinselsiddetlemucadele.org
-circumcision.org
 citizenlab.ca
 climaterealityproject.org
 cloudapp.azure.com
@@ -186,6 +186,7 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
+copticchurch.net
 coquette.com
 covidtracking.com
 cpj.org
@@ -224,10 +225,12 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
+digital.globalclimatestrike.net
 digitalocean.com
 diken.com.tr
 disabilityrightsfund.org
 discord.com
+dissernet.org
 dit.whatsapp.net
 dn42.dev
 dns.adguard.com
@@ -263,6 +266,7 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
+eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -340,7 +344,7 @@ freevpnplanet.com
 freiheit.org
 fri-gate.org
 fronterafundrgv.org
-fsf.org
+ft.com
 ftchinese.com
 fuckingfreemovies.com
 gagadget.com
@@ -435,11 +439,13 @@ iarf.net
 iaru.org
 ichkeria.info
 ici.radio-canada.ca
+icij.org
 icj.org
 idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
+ifj.org
 ihr.org
 ikhwanonline.com
 ilga-europe.org
@@ -474,7 +480,6 @@ islam.plus
 islameyat.com
 istories.media
 itarmy.com.ua
-itblogs.ru
 itch.io
 itgetsbetter.org
 itopvpn.com
@@ -529,7 +534,6 @@ lantern.io
 lastampa.it
 latimes.com
 lb.ua
-lbry.com
 lbry.org
 lemonde.fr
 lentachel.ru
@@ -583,6 +587,7 @@ magicjack.com
 maidan.org.ua
 mail.proton.me
 mailchi.mp
+mainichi.co.jp
 maltatoday.com.mt
 mamacash.org
 manas.news
@@ -699,6 +704,7 @@ obozrevatel.com
 observador.pt
 oca.org
 occrp.org
+oceanconservancy.org
 ochevidcy.com
 odysee.com
 oe24.at
@@ -723,6 +729,7 @@ ovdinfo.org
 ow.ly
 oxfam.org
 pacom.mil
+paltalk.com
 panties.com
 pap.pl
 paperpaper.io
@@ -742,10 +749,12 @@ pflag.org
 pinknews.co.uk
 piratpartiet.se
 pixabay.com
+plancpills.org
 planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
+pn14.info
 podrobnosti.ua
 pof.com
 poker.com
@@ -814,10 +823,10 @@ rargb.to
 rdo.rs
 re-russia.net
 rebellion.global
+redapes.org
 redkollegia.org
 redshieldvpn.com
 reforum.io
-refugeesinternational.org
 reporter-ua.com
 repubblica.com
 repubblica.it
@@ -862,6 +871,7 @@ rutor.org
 rutracker.org
 safe2choose.org
 sakharov.world
+salvationarmy.org
 samesexmarriage.ca
 samizdatonline.org
 satp.org
@@ -894,6 +904,7 @@ shram.kiev.ua
 shroomery.org
 shtab.navalny.com
 sibreal.org
+sida.se
 skai.gr
 skat.media
 skiff.com
@@ -989,6 +1000,7 @@ timesofmalta.com
 tinder.com
 tjournal.ru
 tmz.com
+tobacco.org
 tochka.net
 topdrawers.com
 tor.eff.org
@@ -1002,6 +1014,7 @@ transgendermap.com
 transparency.org
 transparency.org.ru
 transwhiz.com
+trashy.com
 trendsmap.com
 trisquel.info
 truecaller.com
@@ -1033,6 +1046,7 @@ ukrinform.ua
 uksouth.cloudapp.azure.com
 ultimate-anonymity.com
 ultrasurf.us
+ultravpn.com
 unfe.org
 unian.info
 unian.net
@@ -1040,6 +1054,7 @@ unicef.org
 uniongang.net
 unn.com.ua
 unseen.online
+uphold.com
 upload.twitter.com
 upogau.org
 urduvoa.com
@@ -1049,10 +1064,13 @@ uscg.mil
 ushmm.org
 usrf.us
 utro02.tv
+utronews.org
+vanguardnewsnetwork.com
 vector.im
 verstka.media
 vesma.today
 vesselthefilm.com
+vesti.kg
 viber.com
 vice.com
 video.cdninstagram.com
@@ -1081,17 +1099,19 @@ weedmaps.com
 westeurope.cloudapp.azure.com
 westus.cloudapp.azure.com
 wfrtds.org
+wftucentral.org
 whatsapp.com
+whitepages.com
 wickr.com
 wikianime.club
 witness.org
 womanadvice.ru
+womenfirstdigital.org
 womeninblack.org
 womenonwaves.org
 womenonweb.org
 womenpeacemakersprogram.org
 wonderzine.com
-wordreference.com
 world.comments.ua
 worldcoalition.org
 worldhealth.net
@@ -1115,7 +1135,9 @@ xxx.lanl.gov
 yandexwebcache.net
 yesilgazete.org
 yle.fi
+yola.com
 youporn.com
+yourls.org
 youtu.be
 youtube.com
 yt3.ggpht.com

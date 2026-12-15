@@ -1,8 +1,7 @@
-# Domains blocked in IQ per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
-4helal.co
 8kun.top
 about.riot.im
 abpr2.railfan.net
@@ -36,7 +35,6 @@ bglad.com
 bicommunitynews.co.uk
 bit.ly
 bitly.com
-bizturkmeniz.com
 bme.com
 bogus.d2a8n1.rootcanary.net
 bramjzone.com
@@ -47,6 +45,7 @@ buzzfeed.com
 cannaweed.com
 carrefouriraq.com
 cdns.grindr.com
+censorship.no
 dakakenna.com
 dardarkom.tv
 ddosecrets.com
@@ -70,10 +69,8 @@ gaytoday.com
 glaad.org
 glgamesh.com
 gotgayporn.com
-granma.cu
 grindr.com
 grindr.mobi
-herdict.org
 hidemyass.com
 hornet.com
 hotgaylist.com
@@ -82,6 +79,7 @@ ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
+international.gc.ca
 iqtp.org
 iraq-businessnews.com
 iraqbet.com
@@ -108,6 +106,7 @@ m-alhassanain.com
 mailinator.com
 makingpolicies.org
 matrix.to
+mediall1.com
 mega.io
 megaproxy.com
 mfa.gov.il
@@ -125,6 +124,7 @@ nifty.org
 njal.la
 noblogs.org
 nostraightnews.com
+nsaem.net
 ntc.party
 nuijiraq.org
 okcupid.com
@@ -197,7 +197,6 @@ ultimatebirthcontrol.com
 uruknews.net
 video-preview.s3.yandex.net
 w.cima4u.tv
-wluml.org
 xhamster.com
 xn--mgbaad5cxb7deyuu.com
 xnxx.com

@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -60,7 +60,6 @@ libgen.li
 libgen.rs
 libgen.st
 limetorrents.lol
-limetorrents.pro
 lingo.com
 mamahd.org
 marianorajoy.cat
@@ -73,7 +72,6 @@ motoresearch-uva.es
 mp3.com
 newalbumreleases.net
 noblogs.org
-nosololinux.es
 nsw2u.com
 ntc.party
 openlibro.com
@@ -88,7 +86,6 @@ pokerstars.com
 polymarket.com
 premaritalsex.info
 presearch.org
-qhnews.com
 qr.io
 r2.cloudflarestorage.com
 rargb.to
@@ -125,7 +122,6 @@ tsunamidemocratic.cat
 tsunamidemocratic.github.io
 ubports.com
 ubuntuhandbook.org
-use-application-dns.net
 video-edge-234aaa.mad02.abs.hls.ttvnw.net
 wimeo.com
 wow-cms.com

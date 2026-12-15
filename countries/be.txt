@@ -1,4 +1,4 @@
-# Domains blocked in BE per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -6,6 +6,7 @@
 abpr2.railfan.net
 adultfriendfinder.com
 amp.cloudflare.com
+ananzi.co.za
 banthis.tv
 bcc.chat
 betfair.com
@@ -19,7 +20,6 @@ doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
-freeexpression.org
 freespeechdebate.com
 goldenpalace.com
 im0-tub-com.yandex.net
@@ -43,6 +43,7 @@ nifty.org
 noblogs.org
 ntc.party
 ntv.ru
+pingomatic.com
 premaritalsex.info
 presearch.org
 qhnews.com

@@ -1,4 +1,4 @@
-# Domains blocked in CZ per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
 1tv.ru
 1x-02.com
@@ -33,12 +33,11 @@
 1xbet51.com
 1xbet6.com
 1xbet63.com
-1xbet64.com
 1xbet65.com
 1xbet7.com
 1xbet75.com
-1xbet78.com
 1xbet8.com
+1xbet87.com
 1xbet9.com
 1xbet95.com
 1xhov.xyz
@@ -90,14 +89,12 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
-sputnikglobe.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com
 svobodnenoviny.eu
 teenhealthfx.com
 webmoneycasino.com
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net
 zvedavec.org

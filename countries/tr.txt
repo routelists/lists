@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -22,6 +22,7 @@ anonymouse.org
 antakyasokak.e-monsite.com
 antstores.com
 api.protonvpn.ch
+appzplanet.com
 archive.ph
 aseansec.org
 atfa.us
@@ -53,11 +54,9 @@ cinselsiddetlemucadele.org
 coinex.com
 com.cy
 coronavirus.app
-cyber-pirates.org
 cyberghostvpn.com
 ddosecrets.com
 dialogueplatform.eu
-direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
@@ -74,9 +73,7 @@ expressvpn.com
 feedtheminds.org
 feeld.co
 fethullahgulen.com
-fidh.org
 firatnews.com
-flickr.com
 forum.mhut.org
 fountainmagazine.com
 freespeechdebate.com
@@ -111,8 +108,8 @@ hotgaylist.com
 hotspotshield.com
 howtogrowmarijuana.com
 howtouseabortionpill.org
+http-tunnel.com
 hustler.com
-ifge.org
 im0-tub-com.yandex.net
 inetprivacy.com
 infinitetube.com
@@ -155,7 +152,6 @@ luckynugget.com
 lushstories.com
 marksistteori.org
 matchbook.com
-mediafire.com
 medyaradar.com
 megaproxy.com
 memleketpartisi.org.tr
@@ -195,11 +191,9 @@ pornhub.com
 premaritalsex.info
 presearch.org
 privateinternetaccess.com
-proton.me
 protonvpn.com
 psiphon.ca
 purevpn.com
-qhnews.com
 riverbelle.com
 roblox.com
 romhaber.com
@@ -233,7 +227,6 @@ tango.me
 tccnh.org
 teenhealthfx.com
 thepiratebay.org
-transsexual.org
 trendsmap.com
 trisquel.info
 tunnelbear.com

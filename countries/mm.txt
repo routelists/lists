@@ -1,4 +1,4 @@
-# Domains blocked in MM per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1221cd.org
 1337x.st
 1800respect.org.au
@@ -27,6 +27,7 @@ asiantribune.com
 athanmyanmar.org
 aungttant.com
 ayinepan.com
+bacardi.com
 banthis.tv
 bawa101.com
 bcc.chat
@@ -52,6 +53,7 @@ burmamission.org
 burmawatch.org
 burmese.dvb.no
 burmese.kachinnews.com
+burmese.monnews.org
 burmese.narinjara.com
 business-humanrights.org
 carafem.org
@@ -67,6 +69,7 @@ chinforum.org
 citizensclimatelobby.org
 clintonfoundation.org
 cloudflare-dns.com
+cmsmdy.blogspot.com
 coronavirus.app
 creativecommons.org
 crphmyanmar.org
@@ -85,6 +88,7 @@ dra.gov.mm
 dreamhost.com
 drkokogyi.wordpress.com
 drkokogyi9.wordpress.com
+drlunswe.blogspot.com
 ecequality.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
@@ -195,6 +199,7 @@ lantern.io
 lbry.com
 lbry.org
 letpandailynews.com
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -245,7 +250,6 @@ mol.nugmyanmar.org
 monnews.org
 monrec.nugmyanmar.org
 mopfi.nugmyanmar.org
-mormon.org
 mowyca.nugmyanmar.org
 mrattkthu.com
 msh.org
@@ -274,12 +278,11 @@ newsvsinformation.com
 newsweek.com
 noblogs.org
 nordvpn.com
-nptcouncil.gov.mm
 ntc.party
 nugmyanmar.org
 numun.fund
 nwayoomyanmar.com
-nyeinchan.com
+nyilynnseck.blogspot.com
 oceanconservancy.org
 omct.org
 onekyat.com
@@ -366,6 +369,7 @@ shwe.org
 signal.org
 socom.mil
 solar-aid.org
+soundcloud.com
 sourceforge.net
 speedify.com
 springrevolution.xyz

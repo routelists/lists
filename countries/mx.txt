@@ -1,4 +1,4 @@
-# Domains blocked in MX per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MX per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 bcc.chat
@@ -19,6 +19,7 @@ islaminstitut.de
 justicewomen.com
 knapsackforhope.org
 laopinionpuebla.com
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs

@@ -1,4 +1,4 @@
-# Domains blocked in AU per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AU per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 amp.cloudflare.com
@@ -28,6 +28,7 @@ libgen.st
 limetorrents.lol
 limetorrents.pro
 lingo.com
+mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
 mnr.gov.cn
@@ -36,6 +37,7 @@ noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org
+qhnews.com
 rargb.to
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
@@ -44,7 +46,6 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-subscene.com
 surfeasy.com
 thepiratebay.org
 x1337x.eu

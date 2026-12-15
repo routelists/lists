@@ -1,8 +1,10 @@
-# Domains blocked in PK per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
+888casino.com
 8kun.top
 9gag.com
+abcunderwear.com
 absinth.com
 account.proton.me
 adultfriendfinder.com
@@ -54,6 +56,7 @@ budweiser.com
 cannaweed.com
 casino.com
 cdns.grindr.com
+cerveja.com
 cervezas.com
 chantelle.com
 chasevaluecentre.com
@@ -114,12 +117,10 @@ gotgayporn.com
 grindr.com
 grindr.mobi
 guerrillagirls.com
-hackforums.net
 hazara.net
 hide.me
 hidemyass.com
 hightimes.com
-hinduonnet.com
 hindustantimes.com
 hizb-pakistan.com
 hizb-ut-tahrir.info
@@ -226,7 +227,6 @@ sex.com
 sex.xxx
 sexandu.ca
 sexetc.org
-sfsi.org
 shia.org
 siasat.pk
 socom.mil
@@ -255,6 +255,7 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
+trashy.com
 truecaller.com
 tumblr.com
 tunnelbear.com

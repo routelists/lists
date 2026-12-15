@@ -1,5 +1,6 @@
-# Domains blocked in MA per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MA per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 adaminstitute.org.il
+alqassam.ps
 amb-rasd.org
 amp.cloudflare.com
 bcc.chat
@@ -9,6 +10,7 @@ faithfreedom.org
 feedtheminds.org
 interieur.gov.dz
 justicewomen.com
+lgbtarabic.com
 libgen.lc
 lingo.com
 mdn.dz
@@ -20,6 +22,9 @@ polisario.e-monsite.com
 premaritalsex.info
 presearch.org
 qhnews.com
+sahab.net
+shia.org
 shiaonlinelibrary.com
+speeddater.co.uk
 surfeasy.com
 vendo.ma

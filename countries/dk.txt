@@ -1,4 +1,4 @@
-# Domains blocked in DK per OONI measurements 2026-11-13..2026-12-13 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DK per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -13,6 +13,7 @@ excite.com
 eztv.ag
 eztv.re
 feedtheminds.org
+forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -23,15 +24,20 @@ knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
+libgen.st
 limetorrents.lol
+limetorrents.pro
 lingo.com
 megaproxy.com
+mnr.gov.cn
+mp3.com
 newalbumreleases.net
 noblogs.org
 ntc.party
 ntv.ru
 premaritalsex.info
 presearch.org
+qhnews.com
 rapidgator.net
 rargb.to
 ren.tv
@@ -46,12 +52,14 @@ secfirst.org
 shia.org
 smotrim.ru
 socom.mil
+speeddater.co.uk
 spinpalace.com
 sputnikglobe.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 tvc.ru
 vesti.ru
 vgtrk.ru
@@ -60,4 +68,5 @@ x1337x.eu
 xxx.lanl.gov
 y2mate.com
 yandexwebcache.net
+yts.lt
 yts.mx

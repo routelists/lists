@@ -1,7 +1,8 @@
-# Domains blocked in LV per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LV per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 888casino.com
+account.proton.me
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -16,6 +17,7 @@ freespeechdebate.com
 hotgaylist.com
 im0-tub-com.yandex.net
 inetprivacy.com
+ipair.com
 islaminstitut.de
 justicewomen.com
 khilafah.net
@@ -27,7 +29,6 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
-livejournal.com
 luckynugget.com
 lv.sputniknews.ru
 mail.ru
@@ -52,13 +53,11 @@ rt.com
 rtr-planeta.com
 russia.tv
 rutube.ru
-searchindia.com
 secfirst.org
 shia.org
 smotrim.ru
 socom.mil
 speeddater.co.uk
-spinpalace.com
 sputniknews.cn
 surfeasy.com
 thepiratebay.org

@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1prime.ru
 1tv.com
@@ -12,6 +12,7 @@ aeroflot.ru
 afisha.yandex.ru
 aif.ru
 akm.ru
+alco-korobbka.com.ua
 allcrimea.net
 amp.cloudflare.com
 anna-news.info
@@ -25,6 +26,7 @@ betfair.com
 bogus.d2a8n1.rootcanary.net
 bride.ru
 buddhism.org.ru
+buddhism.ru
 buddhist.ru
 c-eho.info
 c-inform.info
@@ -58,13 +60,12 @@ duma.gov.ru
 dzen.ru
 e-news.su
 ecom-info.spb.ru
-ej.ru
 eng.yabloko.ru
 europaplus.ru
 events.wmtransfer.com
 exchanger.money
 excite.com
-fast-torrent.ru
+fairhost.ru
 feedtheminds.org
 files.wmtransfer.com
 fondfbr.ru
@@ -126,6 +127,7 @@ memo.ru
 merchant.webmoney.ru
 merchant.wmtransfer.com
 mgb-dnr.ru
+mid.ru
 mil.ru
 minfindnr.ru
 minfinlnr.su
@@ -175,7 +177,7 @@ plainnews.ru
 pochta.ru
 poehali.tv
 pof.com
-politcentr.ru
+pokerstars.com
 politnavigator.net
 pornoborshch.com
 pravda.ru
@@ -244,7 +246,6 @@ tv.rbc.ru
 tvc.ru
 tvzvezda.ru
 ukraina.ru
-use-application-dns.net
 vesti.ru
 vgtrk.ru
 video-preview.s3.yandex.net

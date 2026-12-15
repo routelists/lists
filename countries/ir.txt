@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 20speed.co
@@ -223,6 +223,7 @@ coquette.com
 coreos.com
 cpimlm.org
 cpj.org
+credibilitycoalition.org
 cultdeadcow.com
 currenttime.tv
 cyberfreehost.com
@@ -277,6 +278,7 @@ donyayebahai.org
 douyin.com
 dr-azizi.ir
 dw.com
+dweb.link
 dzen.ru
 eafworld.com
 ebaumsworld.com
@@ -371,13 +373,13 @@ getintra.org
 getlantern.org
 getoutline.org
 getsession.org
-ghasemjafari.ir
 ghoghnoos.org
 ghost.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
+glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -512,7 +514,6 @@ iranpresswatch.org
 iranrevival.com
 iranrights.org
 iranshahrnewsagency.com
-iransocialforum.org
 iranwire.com
 iranx.net
 irarz.com
@@ -765,7 +766,6 @@ pflag.org
 photobucket.com
 pinkcupid.com
 pinterest.co.uk
-plancpills.org
 planetromeo.com
 plannedparenthood.org
 playboy.com
@@ -794,11 +794,11 @@ protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
+proxytools.sourceforge.net
 psiphon.ca
 pubg.com
 purevpn.com
 pyknet.net
-qhnews.com
 qombol.com
 qph.fs.quoracdn.net
 queerty.com
@@ -844,9 +844,11 @@ rumble.com
 russia.tv
 rutube.ru
 sabq.org
+safe2choose.org
 safelove.ir
 safervpn.com
 sahamnews.net
+sakhr.com
 salam.ir
 samaa.org
 samesexmarriage.ca
@@ -862,12 +864,14 @@ scontent.cdninstagram.com
 scontent.xx.fbcdn.net
 scribd.com
 scruff.com
+sea-watch.org
 search.com
 secfirst.org
 seclists.org
 secondlife.com
 secure.avaaz.org
 secure.hi5.com
+securenym.net
 securevpn.com
 securevpn.im
 securityinabox.org
@@ -906,6 +910,7 @@ signal.org
 simplex.chat
 sina.com.cn
 sites.google.com
+slate.com
 slideshare.net
 slotland.com
 snapchat.com
@@ -923,6 +928,7 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
+ssd.eff.org
 st1.zoom.us
 startmail.com
 startpage.com
@@ -951,6 +957,7 @@ tapesh.com
 tasna.ir
 tavaana.org
 tech.tavaana.org
+technorati.com
 ted.com
 teenhealthfx.com
 teensource.org

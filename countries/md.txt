@@ -1,4 +1,4 @@
-# Domains blocked in MD per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MD per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1tv.ru
 888casino.com
 abpr2.railfan.net
@@ -47,7 +47,6 @@ mp3.com
 ng.ru
 noblogs.org
 ntc.party
-ntv.ru
 olvia.idknet.com
 orthodox-christianity.org
 ournet.md
@@ -70,6 +69,7 @@ sputnikglobe.com
 sputniknews.com
 surfeasy.com
 tiraspol.net
+tvc.ru
 un.md
 veracrypt.fr
 vgtrk.ru

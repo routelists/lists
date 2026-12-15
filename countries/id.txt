@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -96,7 +96,6 @@ dewabioskop21.org
 disdukcapil.kutaikartanegarakab.go.id
 doh-fi.blahdns.com
 dongengbudaya.wordpress.com
-doubleclick.net
 dramaserial.xyz
 duckduckgo.com
 duniamalam88.com
@@ -193,6 +192,7 @@ kucoin.com
 lesbiansubmission.com
 lewdgamer.com
 lgbtnewsnow.org
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -338,6 +338,7 @@ use-application-dns.net
 usedhaiti.com
 vimeo.com
 warungbebas.com
+wluml.org
 womenwarpeace.org
 worldsex.com
 worldsingles.com

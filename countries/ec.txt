@@ -1,6 +1,5 @@
-# Domains blocked in EC per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EC per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
-afreesms.com
 amoryfortaleza.org
 amp.cloudflare.com
 animefenix.com
@@ -31,7 +30,10 @@ ntc.party
 pandrama.com
 presearch.org
 qhnews.com
+redstateaccess.com
+secfirst.org
 shia.org
 surfeasy.com
+votolgbt.com
 xxx.lanl.gov
 yandexwebcache.net

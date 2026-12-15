@@ -1,30 +1,23 @@
-# Domains blocked in HR per OONI measurements 2026-11-14..2026-12-14 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HR per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
 1tv.ru
-888casino.com
 amp.cloudflare.com
 bcc.chat
-casino.com
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
 knapsackforhope.org
 lgbtvacationplanners.com
-luckynugget.com
 megaproxy.com
 ntc.party
 ntv.ru
-premaritalsex.info
 presearch.org
 ren.tv
-riverbelle.com
-royalvegas.com
 rt.com
 rtr-planeta.com
 russia.tv
 secfirst.org
 smotrim.ru
-spinpalace.com
 sputniknews.com
 surfeasy.com
 xxx.lanl.gov
