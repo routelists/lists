@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -62,6 +62,7 @@ bip.com
 bitchute.com
 bitmask.net
 blackjackinfo.com
+boi.org.il
 bravoporn.com
 bumble.com
 buydutchseeds.com
@@ -79,6 +80,7 @@ cocaine.org
 cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
+diwan.gov.qa
 doh-fi.blahdns.com
 elarabcasino.com
 elbadil.info
@@ -218,6 +220,7 @@ torproject.org
 transequality.org
 transfemscience.org
 truecaller.com
+tubev.sex
 tunnelbear.com
 turkeyalaan.net
 uae71.com
@@ -236,7 +239,9 @@ wikileaks.org
 xhamster.com
 xnxx.com
 xvideos.com
+xxxnxx.me
 yamanyoon.com
 youporn.com
 yts.lt
+zawgaty.com
 zenvpn.net

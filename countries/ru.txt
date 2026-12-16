@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -10,6 +10,7 @@
 20khvylyn.com
 24chasa.bg
 24tv.ua
+2shared.com
 444.hu
 4genderjustice.org
 5.ua
@@ -67,7 +68,7 @@ antivigilancia.org
 antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
-aport.ru
+app.developer.here.com
 app.wire.com
 app.zcatt.net
 archive.is
@@ -88,6 +89,7 @@ azatliq.org
 azattyq.org
 azattyqasia.org
 b1tv.ro
+babbel.com
 babook.org
 backstage-api.com
 badoo.com
@@ -167,6 +169,8 @@ cert.kz
 cerveja.com
 cervezas.com
 ceskatelevize.cz
+chantelle.com
+chat-gpt.org
 cherta.media
 chess.com
 chezasite.com
@@ -186,7 +190,6 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
-copticchurch.net
 coquette.com
 covidtracking.com
 cpj.org
@@ -266,7 +269,6 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
-eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -355,12 +357,12 @@ gaycity.love
 gazeta.ua
 genderdysphoria.fyi
 genderit.org
-genymotion.com
 geo.orthodoxy.ru
 germanywestcentral.cloudapp.azure.com
 getdrupe.com
 getlantern.org
 getoutline.org
+getsession.org
 gijn.org
 girlsnotbrides.org
 glaad.org
@@ -398,7 +400,6 @@ grindr.mobi
 gsc-game.com
 guardster.com
 gubernia.media
-hackmd.io
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -439,12 +440,12 @@ iarf.net
 iaru.org
 ichkeria.info
 ici.radio-canada.ca
-icij.org
 icj.org
 idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
+ifc.org
 ifj.org
 ihr.org
 ikhwanonline.com
@@ -476,10 +477,12 @@ ipvanish.com
 ipvnews.org
 irishtimes.com
 is.fi
+isa.org.jm
 islam.plus
 islameyat.com
 istories.media
 itarmy.com.ua
+itblogs.ru
 itch.io
 itgetsbetter.org
 itopvpn.com
@@ -534,6 +537,7 @@ lantern.io
 lastampa.it
 latimes.com
 lb.ua
+lbry.com
 lbry.org
 lemonde.fr
 lentachel.ru
@@ -575,7 +579,6 @@ lookaside.facebook.com
 looo.ch
 lostfilm.tv
 lotoru.com
-lp-russia.org
 lrt.lt
 lrytas.lt
 lsm.lv
@@ -602,6 +605,7 @@ mbk.news
 mcclgbt.com
 mdif.org
 mdz-rus.github.io
+med2000.ru
 meddaily.ru
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -702,7 +706,6 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
-oca.org
 occrp.org
 oceanconservancy.org
 ochevidcy.com
@@ -749,7 +752,6 @@ pflag.org
 pinknews.co.uk
 piratpartiet.se
 pixabay.com
-plancpills.org
 planeta.press
 planetromeo.com
 play.google.com
@@ -791,6 +793,7 @@ propublica.org
 prosleduet.media
 protokol.band
 proton.me
+protonapps.com
 protonvpn.com
 protothema.gr
 protv.ro
@@ -804,6 +807,7 @@ publico.pt
 publicverdict.org
 purevpn.com
 pushkindol.ru
+put.io
 putin-itogi.ru
 putinbog.wordpress.com
 qha.com.ua
@@ -857,6 +861,7 @@ ru.krymr.com
 ru.rfi.fr
 rueconomics.ru
 rumble.com
+runescape.com
 rupor.info
 rureporter.com
 rus.azattyq.org
@@ -871,7 +876,6 @@ rutor.org
 rutracker.org
 safe2choose.org
 sakharov.world
-salvationarmy.org
 samesexmarriage.ca
 samizdatonline.org
 satp.org
@@ -887,7 +891,6 @@ search.aol.com
 search.com
 searchindia.com
 secfirst.org
-seclists.org
 secure.avaaz.org
 securevpn.im
 seed4.me
@@ -904,7 +907,6 @@ shram.kiev.ua
 shroomery.org
 shtab.navalny.com
 sibreal.org
-sida.se
 skai.gr
 skat.media
 skiff.com
@@ -1054,7 +1056,6 @@ unicef.org
 uniongang.net
 unn.com.ua
 unseen.online
-uphold.com
 upload.twitter.com
 upogau.org
 urduvoa.com
@@ -1064,7 +1065,6 @@ uscg.mil
 ushmm.org
 usrf.us
 utro02.tv
-utronews.org
 vanguardnewsnetwork.com
 vector.im
 verstka.media
@@ -1121,7 +1121,6 @@ worldwildlife.org
 wpengine.com
 write.as
 wsjournal.ru
-wsws.org
 wupj.org
 wwf.panda.org
 x.com

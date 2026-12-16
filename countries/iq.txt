@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -31,10 +31,12 @@ aswatmag.com
 badoo.com
 bcc.chat
 beeg.com
+beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bit.ly
 bitly.com
+bizturkmeniz.com
 bme.com
 bogus.d2a8n1.rootcanary.net
 bramjzone.com
@@ -79,6 +81,7 @@ ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
 inetprivacy.com
+instaview.me
 international.gc.ca
 iqtp.org
 iraq-businessnews.com
@@ -118,7 +121,6 @@ myabortionstory.tumblr.com
 mykalimag.com
 nahrain.com
 najaf.org
-nayomi.com
 nazarene.org
 nifty.org
 njal.la
@@ -198,7 +200,6 @@ uruknews.net
 video-preview.s3.yandex.net
 w.cima4u.tv
 xhamster.com
-xn--mgbaad5cxb7deyuu.com
 xnxx.com
 xnxxx.cc
 xvideos.com

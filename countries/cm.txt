@@ -1,12 +1,10 @@
-# Domains blocked in CM per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
-agcfreeambazonia.org
+# Domains blocked in CM per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 ambaland.com
 ambazoniafoundation.org
 amp.cloudflare.com
 astalavista.box.sk
 bcc.chat
 bogus.d2a8n1.rootcanary.net
-cameroonvoice.com
 censorship.no
 dailynewscameroon.com
 doh-fi.blahdns.com
@@ -40,7 +38,6 @@ ntc.party
 openpgp.org
 premaritalsex.info
 presearch.org
-pridesource.com
 ransbiz.com
 secfirst.org
 shia.org

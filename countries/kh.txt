@@ -1,6 +1,7 @@
-# Domains blocked in KH per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 airvpn.org
+amnezia.org
 ananzi.co.za
 api.protonvpn.ch
 banthis.tv
@@ -25,6 +26,7 @@ fbcdn.net
 feminist.org
 foursquare.com
 freemuse.org
+fteproxy.org
 fundtexaschoice.org
 getlantern.org
 getoutline.org
@@ -41,6 +43,7 @@ khmernote.com
 kick.com
 lalgbtcenter.org
 lantern.io
+lgbtvacationplanners.com
 lookaside.facebook.com
 mailinator.com
 makeamazonpay.com
@@ -54,16 +57,30 @@ msichoices.org
 nclrights.org
 ndi.org
 noblogs.org
+nordvpn.com
 ntc.party
 omct.org
+ooni.org
+ooni.torproject.org
+openvpn.net
 opera.com
+orbot.app
 pbs.twimg.com
+pflag.org
 presearch.org
+prism-break.org
 privatevpn.com
+proton.me
+protonvpn.com
+proxytools.sourceforge.net
+psiphon.ca
 qhnews.com
 qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
 quora.com
+radiofreel.gitlab.io
+reproductiverights.org
+resurj.org
 rfa.org
 scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
@@ -89,5 +106,6 @@ vodkhmer.news
 vpngate.net
 web.facebook.com
 whatsapp.com
+x.com
 xxx.lanl.gov
 zenvpn.net

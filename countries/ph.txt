@@ -1,4 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
@@ -19,11 +19,10 @@ excite.com
 feedtheminds.org
 flirt.com
 forum.mhut.org
-freehomepage.com
 freespeechdebate.com
-frontlineaids.org
 goldenpalace.com
 goldenrivieracasino.com
+hacktivismo.com
 im0-tub-com.yandex.net
 inetprivacy.com
 insecure.org
@@ -45,12 +44,11 @@ lingo.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
+nmrc.org
 noblogs.org
 nsw2u.com
 ntc.party
 online.worldcasinodirectory.com
-pcepsdi.org.ph
-pingomatic.com
 pof.com
 premaritalsex.info
 presearch.org
@@ -67,7 +65,6 @@ spinpalace.com
 surfeasy.com
 tblop.com
 telegra.ph
-tripod.lycos.com
 use-application-dns.net
 we.riseup.net
 xxx.lanl.gov

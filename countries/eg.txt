@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -135,6 +135,7 @@ com.cy
 connect.rom.miui.com
 connectivitycheck.android.com
 connectivitycheck.gstatic.com
+cool-proxy.net
 coptic-cairo.com
 coptic-history.org
 coptic.net
@@ -647,6 +648,7 @@ uswebproxy.com
 vanguardnewsnetwork.com
 vatican.va
 venus.com
+vesti.ru
 vibe.com
 videounblocker.net
 vidproxy.com

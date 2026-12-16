@@ -1,4 +1,4 @@
-# Domains blocked in GR per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GR per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -44,8 +44,8 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 tvc.ru
-wluml.org
 x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net

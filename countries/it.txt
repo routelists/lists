@@ -1,4 +1,6 @@
-# Domains blocked in IT per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+0dt.net
+0eb.net
 123movies.is
 123movies.to
 123savemp3.net
@@ -124,6 +126,7 @@ katcr.to
 kickasstorrents.to
 knapsackforhope.org
 levidia.ch
+lgbtvacationplanners.com
 liberostreaming.net
 libgen.fun
 libgen.gs
@@ -150,6 +153,7 @@ livetvcdn.net
 lshunter.net
 luckynugget.com
 marapcana.com
+marapcana.org
 mask-h2.icloud.com
 mask.icloud.com
 masmp3s.com

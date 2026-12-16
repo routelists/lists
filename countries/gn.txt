@@ -1,5 +1,4 @@
-# Domains blocked in GN per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
-absinth.com
+# Domains blocked in GN per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 binance.com

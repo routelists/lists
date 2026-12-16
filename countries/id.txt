@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -90,6 +90,7 @@ crito.jw.lt
 cultoferotica.com
 cyberthreat.id
 date.com
+dd-rd.ca
 ddosecrets.com
 delicates.co.uk
 dewabioskop21.org

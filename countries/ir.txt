@@ -1,5 +1,6 @@
-# Domains blocked in IR per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.to
+15min.lt
 1tv.ru
 20speed.co
 24chasa.bg
@@ -237,6 +238,7 @@ darkmovie.info
 darknet.org.uk
 darsahn.org
 dartcenter.org
+dashjr.org
 date.com
 dating.com
 datpiff.com
@@ -278,7 +280,6 @@ donyayebahai.org
 douyin.com
 dr-azizi.ir
 dw.com
-dweb.link
 dzen.ru
 eafworld.com
 ebaumsworld.com
@@ -341,6 +342,7 @@ forum.grasscity.com
 forum.mhut.org
 fotki.com
 fotolog.com
+foursquare.com
 foxnews.com
 fozoolemahaleh.com
 francemediasmonde.com
@@ -373,12 +375,14 @@ getintra.org
 getlantern.org
 getoutline.org
 getsession.org
+ghasemjafari.ir
 ghoghnoos.org
 ghost.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
+globalpressjournal.com
 glsen.org
 glwiz.com
 gmhc.org
@@ -591,6 +595,7 @@ lesbiansubmission.com
 letsencrypt.org
 lgbt.foundation
 lgbtqia.space
+lgbtvacationplanners.com
 lh3.ggpht.com
 lh4.ggpht.com
 liberation.fr
@@ -620,6 +625,7 @@ mafnews.de
 mahmoudsadeghi.com
 mailinator.com
 majidzohari.com
+makeamazonpay.com
 manhub.com
 manototv.com
 marde-rooz.com
@@ -785,7 +791,6 @@ presearch.org
 pri.org
 pridesource.com
 prism-break.org
-privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -840,6 +845,7 @@ royalvegas.com
 rsf.org
 rtarabic.com
 rte.ie
+rtp.pt
 rumble.com
 russia.tv
 rutube.ru
@@ -848,7 +854,6 @@ safe2choose.org
 safelove.ir
 safervpn.com
 sahamnews.net
-sakhr.com
 salam.ir
 samaa.org
 samesexmarriage.ca
@@ -871,7 +876,6 @@ seclists.org
 secondlife.com
 secure.avaaz.org
 secure.hi5.com
-securenym.net
 securevpn.com
 securevpn.im
 securityinabox.org
@@ -907,7 +911,6 @@ sibestaan.malakut.org
 sibzamini-dagh.blogspot.com
 siecus.org
 signal.org
-simplex.chat
 sina.com.cn
 sites.google.com
 slate.com
@@ -930,12 +933,14 @@ sportsinteraction.com
 spys.one
 ssd.eff.org
 st1.zoom.us
+start.ubuntu.com
 startmail.com
 startpage.com
 static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
+stirileprotv.ro
 strongvpn.com
 stupidcensorship.com
 sunni-news.net

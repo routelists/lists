@@ -1,13 +1,14 @@
-# Domains blocked in DK per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DK per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
 amp.cloudflare.com
 banthis.tv
 bcc.chat
-beyondexgay.com
+bogus.d2a8n1.rootcanary.net
 casinotropez.com
 ddosecrets.com
+dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
 eztv.ag
@@ -63,7 +64,6 @@ transwhiz.com
 tvc.ru
 vesti.ru
 vgtrk.ru
-wluml.org
 x1337x.eu
 xxx.lanl.gov
 y2mate.com

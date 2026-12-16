@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bahigo.com
@@ -8,6 +8,7 @@ bet-at-home.com
 bet365.com
 betclic.com
 betworld1.com
+betworld13.com
 betworld2.com
 betworld3.com
 betworld4.com
@@ -22,7 +23,6 @@ deepseek.ai
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
-fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 hide.me

@@ -1,5 +1,6 @@
-# Domains blocked in UA per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 100kwt.com
+1c-bitrix.ru
 1prime.ru
 1tv.com
 1tv.ru
@@ -75,11 +76,11 @@ freespeechdebate.com
 fsb.ru
 gazeta.ru
 gazetacrimea.ru
-gej.ru
 genocid.net
 glazev.ru
 government.ru
 gtrklnr.com
+hateit.ru
 hi.dn.ua
 hosting.rbc.ru
 i-mult.tlum.ru
@@ -115,6 +116,7 @@ liveinternet.ru
 livejournal.com
 lnr.media
 login.wmtransfer.com
+loveplanet.ru
 luckynugget.com
 lug-info.com
 mail.ru
@@ -197,8 +199,6 @@ rian.ru
 riarating.ru
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rossiyasegodnya.com
 royalvegas.com
 rsport.ria.ru
 rt.com

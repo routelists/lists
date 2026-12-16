@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -211,6 +211,7 @@ lesbiansubmission.com
 lgbt.foundation
 lgbtarabic.com
 lgbtqnation.com
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -236,6 +237,7 @@ moqawama.org
 mossad.gov.il
 mp3.com
 mullvad.net
+muslima.com
 mykalimag.com
 nabaa.tv
 neonjoint.com
@@ -359,6 +361,7 @@ watanserb.com
 weedmaps.com
 xhamster.com
 xlovecam.com
+xn--mgbaad5cxb7deyuu.com
 xnxx.com
 xvideos.com
 xvidzz.com
@@ -373,3 +376,4 @@ youporn.com
 zawgaty.com
 zbporn.com
 zenvpn.net
+zohradating.com

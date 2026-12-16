@@ -1,5 +1,4 @@
-# Domains blocked in MD per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
-1tv.ru
+# Domains blocked in MD per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 actiunea2012.ro
@@ -25,7 +24,6 @@ game.portal.md
 grenada.md
 im0-tub-com.yandex.net
 interfax.ru
-justicewomen.com
 khilafah.net
 kp.md
 kp.ru
@@ -47,6 +45,7 @@ mp3.com
 ng.ru
 noblogs.org
 ntc.party
+ntv.ru
 olvia.idknet.com
 orthodox-christianity.org
 ournet.md
@@ -72,6 +71,5 @@ tiraspol.net
 tvc.ru
 un.md
 veracrypt.fr
-vgtrk.ru
 xxx.lanl.gov
 yandexwebcache.net

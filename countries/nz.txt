@@ -1,4 +1,4 @@
-# Domains blocked in NZ per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NZ per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -10,6 +10,7 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
+granma.cu
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
@@ -21,6 +22,7 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
+mail.yandex.ru
 megaproxy.com
 mnr.gov.cn
 mp3.com

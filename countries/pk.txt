@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -7,11 +7,10 @@
 abcunderwear.com
 absinth.com
 account.proton.me
+acidviolence.org
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
-ahmadiyya-islam.org
-ahmadiyya.ca
 ahmadiyya.org.au
 alifailaan.pk
 alislam.org
@@ -19,7 +18,6 @@ aljazeera.com
 allthefallen.moe
 alt.com
 amp.cloudflare.com
-anonymizer.nntime.com
 anonymouse.org
 anonymouse.ws
 api.protonvpn.ch
@@ -110,9 +108,9 @@ gaytoday.com
 getsession.org
 globalgayz.com
 globalvillagespace.com
-globalvoicesonline.org
 goaskalice.columbia.edu
 godhatesfags.com
+goldenpalace.com
 gotgayporn.com
 grindr.com
 grindr.mobi
@@ -133,6 +131,7 @@ hotspotshield.com
 hujiko.com
 hustler.com
 icq.com
+ifge.org
 im0-tub-com.yandex.net
 imo.im
 implantinfo.com
@@ -147,7 +146,6 @@ islam-watch.org
 jalsasalana.org
 jamatdawa.org
 justicewomen.com
-kcna.kp
 khabrain.com
 khyber.org
 knapsackforhope.org
@@ -204,7 +202,6 @@ privatevpn.com
 proton.me
 protonvpn.com
 proxify.de
-proxyboost.net
 pticandidates.com
 publictv.in
 purevpn.com

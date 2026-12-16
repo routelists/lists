@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 6topoder.com
 abpr2.railfan.net
 absinth.com
@@ -32,7 +32,6 @@ cyberghostvpn.com
 d1zjwmfdso4x7i.cloudfront.net
 d3l0kqj5h9z9zs.cloudfront.net
 ddosecrets.com
-deepseek.ai
 demacedoniaconamor.com
 diariometropolitano.com.ve
 dnsleaktest.com
@@ -47,6 +46,7 @@ drugsense.org
 elecciones2024venezuela.com
 elinformador.com.ve
 elnorte.com.ve
+elregionaldelzulia.com
 es.statista.com
 evtv.online
 expressvpn.com
@@ -56,6 +56,7 @@ flujotv.la
 flujotvapp.app
 flujotvla.com
 flujotvoficial.net
+freespeechdebate.com
 fundacionlasalle.org.ve
 ganovzla.com
 gaytoday.com
@@ -71,9 +72,9 @@ infobae.com
 infodio.com
 inspirulina.com
 international.gc.ca
+ioda.caida.org
 ipair.com
 ipvanish.com
-isiswomen.org
 islaminstitut.de
 itopvpn.com
 ivpn.net
@@ -128,7 +129,7 @@ resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-search.brave.com
+secfirst.org
 speedify.com
 spinpalace.com
 sportsinteraction.com

@@ -1,9 +1,8 @@
-# Domains blocked in LT per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LT per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 365sb.com
 888sport.com
 amp.cloudflare.com
 bcc.chat
-bet365.com
 betfair.com
 betway.com
 casinotropez.com
@@ -42,7 +41,6 @@ sputniknews.lt
 surfeasy.com
 thepiratebay.org
 unibet.com
-vk.com
 weibo.com
 williamhill.com
 xxx.lanl.gov

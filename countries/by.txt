@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -66,8 +66,8 @@ media-polesye.com
 minsk.prostitutki-red.in
 mirror.cyberbits.eu
 mod.gov.lv
+mogilev.media
 moladzbel.org
-monacogoldcasino.com
 motolko.help
 nash-dom.info
 nashaniva.com
@@ -85,6 +85,7 @@ pof.com
 politnavigator.net
 pornhub.com
 posteo.de
+pr-belarus.org
 presearch.org
 protivpytok.org
 protonvpn.com
@@ -101,7 +102,6 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rsml.med.by
 ru.belsat.eu
 safervpn.com
-sbobet.com
 slideshare.net
 spinpalace.com
 spring96.org

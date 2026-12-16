@@ -1,6 +1,5 @@
-# Domains blocked in MM per OONI measurements 2026-11-15..2026-12-15 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
 1221cd.org
-1337x.st
 1800respect.org.au
 3wishes.com
 7day.news
@@ -28,10 +27,7 @@ athanmyanmar.org
 aungttant.com
 ayinepan.com
 bacardi.com
-banthis.tv
-bawa101.com
 bcc.chat
-beintheknow.org
 bestfreetube.xxx
 bhrn.org.uk
 birmanie.ch
@@ -72,12 +68,14 @@ cloudflare-dns.com
 cmsmdy.blogspot.com
 coronavirus.app
 creativecommons.org
+crisisgroup.org
 crphmyanmar.org
 cyberghostvpn.com
 dailyporn.club
 deepseek.ai
 democracyforburma.wordpress.com
 digg.com
+disabilityrightsfund.org
 dit.whatsapp.net
 dl.acm.org
 dmediag.com
@@ -89,6 +87,7 @@ dreamhost.com
 drkokogyi.wordpress.com
 drkokogyi9.wordpress.com
 drlunswe.blogspot.com
+earthaction.org
 ecequality.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
@@ -104,6 +103,7 @@ explorer.ooni.org
 expressvpn.com
 external.xx.fbcdn.net
 facebook.com
+fastmail.com
 fbcdn.net
 feminist.com
 feminist.org
@@ -123,7 +123,6 @@ fteproxy.org
 fundtexaschoice.org
 gaggaalliance.org
 gandawunshwebagan.com
-gatesfoundation.org
 gaylifeformyanmar.blogspot.com
 genderit.org
 generation96.blogspot.com
@@ -145,7 +144,6 @@ hola.org
 hootsuite.com
 hotporntubes.com
 hotspotshield.com
-howtouseabortionpill.org
 humanrightsactioncenter.com
 i.instagram.com
 icrw.org
@@ -196,6 +194,7 @@ kyaukphrunet.wordpress.com
 kyipaypar.xyz
 lalgbtcenter.org
 lantern.io
+last.fm
 lbry.com
 lbry.org
 letpandailynews.com
@@ -224,7 +223,6 @@ medium.com
 megaproxy.com
 merhrom.wordpress.com
 messenger.com
-metacrawler.com
 mideastyouth.com
 miro.medium.com
 mirror.cyberbits.eu
@@ -262,26 +260,30 @@ myanmar.savethechildren.net
 myanmarinternet.info
 myanmarload.com
 myanmarmp3.net
+myanmarmpha.org
 myanmarnews.net
 mydoctor.com.mm
 myehtut.com
 myitkyinanewsjournal.com
 myporngay.com
-namecoin.org
 narinjara.com
 nationthailand.com
+ncgub.net
 nclrights.org
 ndi.org
 nenow.in
 networkmyanmar.org
+newalbumreleases.net
 newsvsinformation.com
 newsweek.com
 noblogs.org
 nordvpn.com
+nptcouncil.gov.mm
 ntc.party
 nugmyanmar.org
 numun.fund
 nwayoomyanmar.com
+nyeinchan.com
 nyilynnseck.blogspot.com
 oceanconservancy.org
 omct.org
@@ -299,6 +301,7 @@ palaungland.org
 paowomensunion.wordpress.com
 patreon.com
 pbs.twimg.com
+peacefire.org
 persecution.org
 pflag.org
 phothutaw.com
@@ -333,6 +336,7 @@ qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
 quora.com
 radiofreel.gitlab.io
+radiofreetexas.com
 ran.org
 refugeesinternational.org
 reproductiverights.org
@@ -344,10 +348,12 @@ rohingya.org
 rohingyakhobor.com
 rohingyanewsbank.com
 rsf.org
+s.gr-assets.com
 safe2choose.org
 safervpn.com
 sanooaung.wordpress.com
 santhitsa.net
+savefrom.net
 savemyanmar.org
 savethechildren.net
 sbs.com.au
@@ -361,7 +367,6 @@ secfirst.org
 securevpn.com
 securevpn.im
 seemygf.com
-sendspace.com
 sexandu.ca
 shadowsocks.org
 shia.org
@@ -390,6 +395,7 @@ tachileik.net
 tacticaltech.org
 teafund.org
 techlore.tech
+test-ipv6.com
 textsecure-service.whispersystems.org
 thanlwintimes.com
 thatinhman.com
@@ -429,7 +435,6 @@ web.facebook.com
 wfrtds.org
 whatsapp.com
 whynotbi.com
-wluml.org
 x.com
 xhamster.com
 xinhuanet.com
