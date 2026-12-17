@@ -1,5 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
-2shared.com
+# Domains blocked in PH per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 banthis.tv
@@ -35,7 +34,6 @@ lgbtvacationplanners.com
 liberal.ph
 libgen.is
 libgen.lc
-libgen.me
 libgen.rs
 libgen.st
 libgen.tw
@@ -46,7 +44,6 @@ mnr.gov.cn
 mp3.com
 nmrc.org
 noblogs.org
-nsw2u.com
 ntc.party
 online.worldcasinodirectory.com
 pof.com

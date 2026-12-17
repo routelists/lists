@@ -1,11 +1,10 @@
-# Domains blocked in FR per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1red.com
 1red2.com
 1red24.com
 1tv.ru
 4shared.com
-abpr2.railfan.net
 actualidad.rt.com
 amp.cloudflare.com
 arabic.rt.com
@@ -13,12 +12,10 @@ banthis.tv
 bcc.chat
 betflip.io
 cbet.gg
-centcom.mil
 copwatch.org
 cuscocasino.com
 ddosecrets.com
 de.rt.com
-dia.mil
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
 excite.com
@@ -71,6 +68,7 @@ rivieracasino.fr
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
+russia.tv
 sci-hub.ee
 sci-hub.shop
 sci-hub.st

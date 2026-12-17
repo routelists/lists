@@ -1,4 +1,4 @@
-# Domains blocked in IE per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 888casino.com
 amp.cloudflare.com
 banthis.tv
@@ -8,7 +8,6 @@ ddosecrets.com
 deepseek.ai
 dit.whatsapp.net
 doh-fi.blahdns.com
-douyin.com
 excite.com
 feedtheminds.org
 forum.mhut.org

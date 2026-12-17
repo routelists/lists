@@ -1,4 +1,4 @@
-# Domains blocked in GB per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GB per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 afp.com
@@ -16,10 +16,12 @@ im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
 knapsackforhope.org
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.lol
 lingo.com
 mask-h2.icloud.com
 mask.icloud.com
@@ -38,7 +40,7 @@ secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
-sputniknews.com
 surfeasy.com
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net

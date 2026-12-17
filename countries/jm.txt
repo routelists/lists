@@ -1,14 +1,13 @@
-# Domains blocked in JM per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JM per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-cwgl.rutgers.edu
 ddosecrets.com
 doh-fi.blahdns.com
 excite.com
+forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-kcna.kp
 knapsackforhope.org
 lingo.com
 megaproxy.com

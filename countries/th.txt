@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -38,14 +38,12 @@ elect.in.th
 en.wikipedia.org
 enlightened-jurists.com
 excite.com
-fb.watch
 feedtheminds.org
 fnst.org
 forum.mhut.org
 freedomforthai.carrd.co
 freespeechdebate.com
 fuckingfreemovies.com
-gayscape.com
 gaytoday.com
 gboysiam.com
 goldenrivieracasino.com
@@ -63,7 +61,6 @@ imp.free.fr
 inetprivacy.com
 int.soccerway.com
 isranews.org
-justicewomen.com
 knapsackforhope.org
 konthaiuk.com
 ladbrokes.com
@@ -79,6 +76,7 @@ lottovip.com
 lovepattaya.com
 lucabet168.com
 luckynugget.com
+mask.icloud.com
 mega.nz
 megaproxy.com
 mekonginfo.org
@@ -125,6 +123,7 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
+sports.gamebookers.com
 sportsinteraction.com
 surfeasy.com
 taknai.com

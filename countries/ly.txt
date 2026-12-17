@@ -1,7 +1,8 @@
-# Domains blocked in LY per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 amin.org
 amp.cloudflare.com
 bcc.chat
+beyondexgay.com
 bglad.com
 doh-fi.blahdns.com
 dolcefood.com
@@ -10,7 +11,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gayscape.com
-hrlibrary.umn.edu
 ikhwan.net
 im0-tub-com.yandex.net
 inetprivacy.com

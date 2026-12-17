@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -79,9 +79,7 @@ anonymouse.org
 anonymsurfen.com
 ansaaar.com
 ansar.org
-antivigilancia.org
 aop.gov.af
-api.protonvpn.ch
 apis.google.com
 app.element.io
 app.wire.com
@@ -212,7 +210,6 @@ cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
-code.jquery.com
 codeberg.org
 coinbase.com
 coinex.com
@@ -224,9 +221,7 @@ coquette.com
 coreos.com
 cpimlm.org
 cpj.org
-credibilitycoalition.org
 cultdeadcow.com
-currenttime.tv
 cyberfreehost.com
 cyberghostvpn.com
 cyberpolice.ir
@@ -284,7 +279,6 @@ dzen.ru
 eafworld.com
 ebaumsworld.com
 edaalat.org
-edf.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
@@ -453,6 +447,7 @@ i.instagram.com
 i.pinimg.com
 i.ytimg.com
 i2p2.de
+i2pd.website
 ici.radio-canada.ca
 icq.com
 iew.ir
@@ -548,7 +543,6 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
-judaismconversion.org
 juof7.com
 justice4iran.org
 justicewomen.com
@@ -717,6 +711,7 @@ nsdapao.info
 nshrs.com
 ntc.party
 nurizad.info
+o0.ingest.sentry.io
 observers.rfi.fr
 oe24.at
 ohmynews.com
@@ -791,6 +786,7 @@ presearch.org
 pri.org
 pridesource.com
 prism-break.org
+privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -850,7 +846,6 @@ rumble.com
 russia.tv
 rutube.ru
 sabq.org
-safe2choose.org
 safelove.ir
 safervpn.com
 sahamnews.net
@@ -870,7 +865,6 @@ scontent.xx.fbcdn.net
 scribd.com
 scruff.com
 sea-watch.org
-search.com
 secfirst.org
 seclists.org
 secondlife.com
@@ -933,7 +927,6 @@ sportsinteraction.com
 spys.one
 ssd.eff.org
 st1.zoom.us
-start.ubuntu.com
 startmail.com
 startpage.com
 static.cdninstagram.com

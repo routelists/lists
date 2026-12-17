@@ -1,7 +1,9 @@
-# Domains blocked in HU per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
+blackhat.be
+bogus.d2a8n1.rootcanary.net
 com.cy
 deepseek.ai
 doh-fi.blahdns.com
@@ -31,7 +33,9 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+online-dating.org
 partypoker.com
+pof.com
 pokerstars.eu
 premaritalsex.info
 presearch.org
@@ -48,6 +52,9 @@ sputniknews.com
 surfeasy.com
 teologusnok.hu
 transwhiz.com
+tvc.ru
+use-application-dns.net
+vesti.ru
 webshop.soptei.hu
 xxx.lanl.gov
 yandexwebcache.net

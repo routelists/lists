@@ -1,4 +1,4 @@
-# Domains blocked in AU per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AU per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 amp.cloudflare.com
@@ -38,7 +38,6 @@ noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org
-qhnews.com
 rargb.to
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
@@ -52,3 +51,4 @@ thepiratebay.org
 x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
+yts.lt

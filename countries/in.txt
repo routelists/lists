@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -14,6 +14,7 @@ adultwork.com
 alfafile.net
 aliexpress.com
 alipay.com
+alqassam.ps
 americansforkashmir.org
 amp.cloudflare.com
 animeflix.live
@@ -73,6 +74,7 @@ download.cnet.com
 dowrycalculator.com
 du-recorder.com
 dubai2020.us
+dunyanews.tv
 environicsindia.in
 envis.nic.in
 estrongs.com
@@ -141,7 +143,6 @@ megaproxy.com
 meitu.com
 melbet.com.in
 mgtv.com
-micous.com
 mnr.gov.cn
 mobilelegends.com
 mod.gov.pk
@@ -154,7 +155,6 @@ newgrounds.com
 njal.la
 noblogs.org
 ntc.party
-nutaku.net
 ok.ru
 online-dating.org
 originalelf.com
@@ -228,15 +228,15 @@ transwhiz.com
 tribune.com.pk
 turbobit.net
 ucweb.com
+ultimate-anonymity.com
 ushareit.com
 vegamovies.yt
-vigovideo.net
 vimple.ru
 vivavideo.tv
+voicenet.in
 vyke.com
 watchcric.org
 web.wechat.com
-wechat.com
 weibo.com
 weiyun.com
 wemeet.net

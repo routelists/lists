@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -21,7 +21,6 @@ alalam.ir
 alalamtv.net
 alarabiya24.com
 alaraby.co.uk
-alaraby.tv
 albawaba.com
 alef.ir
 aletejahtv.com
@@ -29,7 +28,6 @@ alhakk.net
 alhayat.tv
 aljyyosh.com
 alkarama.org
-alkhaleejonline.net
 allthefallen.moe
 almaaref.org
 almanar.com.lb
@@ -61,10 +59,8 @@ answering-islam.org
 appzplanet.com
 aqaed.com
 ar.islamway.net
-ar.vpnmentor.com
 ara.privateinternetaccess.com
 arabcasinohex.com
-arabi21.com
 arabian-live-casino.com
 arabian-roulette.com
 arabianbetting.com
@@ -138,6 +134,7 @@ expressvpn.com
 f-list.net
 fantasiawear.com
 farfeshplus.com
+feedtheminds.org
 fj-p.com
 forum.grasscity.com
 forum.mhut.org
@@ -204,7 +201,6 @@ khamenei.ir
 khilafah.net
 knapsackforhope.org
 krishna.com
-kwirmedia.com
 lahjnews.net
 lavaplace.com
 lesbiansubmission.com

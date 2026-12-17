@@ -1,4 +1,5 @@
-# Domains blocked in BG per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+76crimes.com
 abpr2.railfan.net
 amp.cloudflare.com
 bcc.chat
@@ -11,10 +12,12 @@ forum.mhut.org
 freespeechdebate.com
 fsb.ru
 goldenrivieracasino.com
+guardster.com
 i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
+kcna.kp
 knapsackforhope.org
 libgen.is
 libgen.lc
@@ -37,7 +40,6 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rt.com
-rtr-planeta.com
 secfirst.org
 shia.org
 socom.mil
@@ -49,6 +51,5 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 transwhiz.com
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

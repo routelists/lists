@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1prime.ru
@@ -61,6 +61,7 @@ duma.gov.ru
 dzen.ru
 e-news.su
 ecom-info.spb.ru
+elitalco.net
 eng.yabloko.ru
 europaplus.ru
 events.wmtransfer.com
@@ -94,7 +95,6 @@ jabber.ru
 jokercasino.com.ua
 justicewomen.com
 karusel-tv.ru
-kcna.kp
 kianews24.ru
 kinopoisk.ru
 knapsackforhope.org
@@ -199,6 +199,7 @@ rian.ru
 riarating.ru
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rsport.ria.ru
 rt.com
@@ -240,11 +241,11 @@ tigerweb.ru
 tnt-online.ru
 translate.ru
 translate.yandex.ru
-transwhiz.com
 trkmillet.ru
 tv.rbc.ru
 tvc.ru
 tvzvezda.ru
+ucoz.ru
 ukraina.ru
 vesti.ru
 vgtrk.ru

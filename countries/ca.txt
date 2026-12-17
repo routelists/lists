@@ -1,4 +1,4 @@
-# Domains blocked in CA per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
@@ -24,7 +24,6 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-gold.myiptvplanet.com
 goldtv.ca
 groups.msn.com
 im0-tub-com.yandex.net
@@ -33,6 +32,7 @@ islaminstitut.de
 justicewomen.com
 kcna.kp
 knapsackforhope.org
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs

@@ -1,5 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
-1oman.com
+# Domains blocked in OM per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 4chan.org
 4online-gambling.com
 888casino.com

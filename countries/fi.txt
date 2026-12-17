@@ -1,6 +1,5 @@
-# Domains blocked in FI per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
-adguard-vpn.com
 amp.cloudflare.com
 archive.is
 archive.ph
@@ -27,6 +26,7 @@ knapsackforhope.org
 lens.google.com
 libgen.is
 libgen.lc
+libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
@@ -46,12 +46,14 @@ ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
+rtr-planeta.com
 secfirst.org
 sex.com
 shia.org
 socom.mil
 southcom.mil
 speeddater.co.uk
+sputniknews.com
 stratcom.mil
 surfeasy.com
 transwhiz.com

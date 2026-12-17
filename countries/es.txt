@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -11,6 +11,7 @@ amp.cloudflare.com
 api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
+banthis.tv
 bcc.chat
 cantabriaradio.com
 clinicamedea.com
@@ -35,6 +36,8 @@ forum.mhut.org
 forums.ubports.com
 freecourse.io
 freespeechdebate.com
+gateway.ipfs.io
+goalsport.info
 gulagcleaner.com
 heltec.org
 homeassistant.verlax.es
@@ -53,6 +56,7 @@ kickasstorrents.to
 knapsackforhope.org
 laligagate.com
 lenovobatterystore.es
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.li

@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -20,7 +20,6 @@
 abc.go.com
 abc.net.au
 abcunderwear.com
-abortion.eu
 abortionno.org
 abortoinfosegura.com
 abpr2.railfan.net
@@ -68,7 +67,7 @@ antivigilancia.org
 antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
-app.developer.here.com
+aport.ru
 app.wire.com
 app.zcatt.net
 archive.is
@@ -113,7 +112,6 @@ belsat.pl
 berlingske.dk
 betfair.com
 betternet.co
-beyondexgay.com
 bi.org
 bier.com
 biere.com
@@ -124,7 +122,6 @@ bitfinex.com
 bitmask.net
 bitnet.ru
 bittorrent.com
-bl.ink
 blackberry.com
 blackjackinfo.com
 blackseanews.net
@@ -182,6 +179,7 @@ chronicles.media
 church.ua
 cia.gov
 cinselsiddetlemucadele.org
+circumcision.org
 citizenlab.ca
 climaterealityproject.org
 cloudapp.azure.com
@@ -269,6 +267,7 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
+eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -346,6 +345,7 @@ freevpnplanet.com
 freiheit.org
 fri-gate.org
 fronterafundrgv.org
+fsf.org
 ft.com
 ftchinese.com
 fuckingfreemovies.com
@@ -445,7 +445,6 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
-ifc.org
 ifj.org
 ihr.org
 ikhwanonline.com
@@ -464,6 +463,7 @@ infidels.org
 inforeactor.ru
 information.dk
 informator.ua
+inopressa.ru
 instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
@@ -585,7 +585,6 @@ lsm.lv
 luckynugget.com
 lurkmore.media
 m.youtube.com
-macfound.org
 magicjack.com
 maidan.org.ua
 mail.proton.me
@@ -605,7 +604,6 @@ mbk.news
 mcclgbt.com
 mdif.org
 mdz-rus.github.io
-med2000.ru
 meddaily.ru
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -639,6 +637,7 @@ mombian.com
 motor1.com
 moz.gov.ua
 mp3.com
+msf.org
 msn.com
 mstdn.io
 mstdn.jp
@@ -747,7 +746,7 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
-peta.org
+peta.xxx
 pflag.org
 pinknews.co.uk
 piratpartiet.se
@@ -861,7 +860,6 @@ ru.krymr.com
 ru.rfi.fr
 rueconomics.ru
 rumble.com
-runescape.com
 rupor.info
 rureporter.com
 rus.azattyq.org
@@ -982,7 +980,6 @@ telegram.org
 telegraph.co.uk
 tf1info.fr
 the-village.ru
-theatlantic.com
 thebell.io
 theepochtimes.com
 theglobalobservatory.org
@@ -1017,7 +1014,6 @@ transparency.org
 transparency.org.ru
 transwhiz.com
 trashy.com
-trendsmap.com
 trisquel.info
 truecaller.com
 trust.zone
@@ -1121,6 +1117,7 @@ worldwildlife.org
 wpengine.com
 write.as
 wsjournal.ru
+wsws.org
 wupj.org
 wwf.panda.org
 x.com
@@ -1130,7 +1127,9 @@ xgay.ru
 xhamster.com
 xnxx.com
 xvideos.com
+xxlmag.com
 xxx.lanl.gov
+y2mate.com
 yandexwebcache.net
 yesilgazete.org
 yle.fi

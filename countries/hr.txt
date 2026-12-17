@@ -1,4 +1,4 @@
-# Domains blocked in HR per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HR per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 bcc.chat
@@ -22,4 +22,5 @@ sputniknews.com
 surfeasy.com
 tvc.ru
 vesti.ru
+vgtrk.ru
 xxx.lanl.gov

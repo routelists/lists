@@ -1,2 +1,2 @@
-# Domains blocked in TN per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TN per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 alwatannews.tn

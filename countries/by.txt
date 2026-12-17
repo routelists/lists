@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -58,11 +58,15 @@ katolik.life
 lawtrend.org
 legin.info
 lens.google.com
+lib.rus.ec
 libgen.lc
 lingo.com
 livejournal.com
 mail.yandex.ru
+malanka.media
 media-polesye.com
+mediazonaby.com
+meduza.io
 minsk.prostitutki-red.in
 mirror.cyberbits.eu
 mod.gov.lv
@@ -72,14 +76,15 @@ motolko.help
 nash-dom.info
 nashaniva.com
 naviny.by
+nexta.tv
 noblogs.org
+novychas.online
 ntc.party
 ooni.torproject.org
 opentenders.tech
 orsha.eu
 palitviazni.info
-patreon.com
-penbelarus.org
+parniplus.com
 phpmyadmin.net
 pof.com
 politnavigator.net
@@ -119,7 +124,6 @@ torproject.org
 torrentbus.com
 torturesbelarus2020.org
 tsepkalo.com
-tvrain.ru
 udf.name
 virtualbrest.by
 vitebskspring.org

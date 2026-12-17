@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -6,7 +6,6 @@ al-naba.net
 aletejahtv.com
 algomhoriah.net
 almeshkat.net
-altnmiapress.com
 amp.cloudflare.com
 ansarweb.net
 arabanticorruption.org
@@ -20,6 +19,7 @@ bglad.com
 bogus.d2a8n1.rootcanary.net
 bramjzone.com
 centralbank.gov.ye
+champress.net
 cima4u.tv
 cyemen.com
 directory.ye
@@ -77,6 +77,7 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
+syria.press
 tawahihost.com
 toshkanews.net
 turk-now.com

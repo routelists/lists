@@ -1,6 +1,5 @@
-# Domains blocked in UG per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-bcc.chat
 cfi.co.ug
 doh-fi.blahdns.com
 excite.com
@@ -15,14 +14,11 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
-lookaside.facebook.com
-megaproxy.com
 mp3.com
 noblogs.org
 ntc.party
 presearch.org
 proggie.ug
-secfirst.org
 shia.org
 socom.mil
 spinpalace.com
@@ -30,12 +26,10 @@ staticxx.facebook.com
 strategypage.com
 surfeasy.com
 teenhealthfx.com
-thegrapevine.co.ug
 web.facebook.com
 wikisexguide.com
 witnesstalkradio.org
 worldescortindex.com
 xnxx.com
 xvideos.com
-xxx.lanl.gov
 yandexwebcache.net

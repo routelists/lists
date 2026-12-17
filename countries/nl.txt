@@ -1,4 +1,4 @@
-# Domains blocked in NL per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 888casino.com
@@ -26,12 +26,14 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 fuckingfreemovies.com
+globalvoices.org
 gotgayporn.com
 hightimes.com
 im0-tub-com.yandex.net
 imrussia.org
-inetprivacy.com
 justicewomen.com
+kamikadze-d.net
+kasyanov.ru
 katcr.to
 khilafah.net
 kickasstorrents.to
@@ -39,6 +41,7 @@ knapsackforhope.org
 lens.google.com
 lentachel.ru
 liberal.ru
+liberation.fr
 libgen.is
 libgen.lc
 libgen.rs
@@ -69,7 +72,6 @@ rtp.pt
 sakharov.world
 secfirst.org
 seed4.me
-seznamzpravy.cz
 shia.org
 socom.mil
 speeddater.co.uk

@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 4chan.org
 8kun.top
 abs.twimg.com
@@ -37,6 +37,7 @@ familyequality.org
 fark.com
 feedtheminds.org
 fordfoundation.org
+formercatholic.com
 forum.mhut.org
 freespeechdebate.com
 galsporttz.com
@@ -66,7 +67,6 @@ kcna.kp
 knapsackforhope.org
 lalgbtcenter.org
 lambdalegal.org
-lgbt.foundation
 lgbtmap.org
 lgbtqnation.com
 lgbtvacationplanners.com
@@ -74,14 +74,13 @@ lgbtvoicetz.org
 libgen.is
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 literotica.com
-livejournal.com
 lushstories.com
 m-bet.co.tz
 mamacash.org
 mambaonline.com
-match.com
 megaproxy.com
 mkito.com
 mnr.gov.cn
@@ -150,7 +149,6 @@ twitter.com
 tx.me
 upload.twitter.com
 video.twimg.com
-vk.com
 worldofwarcraft.com
 x.com
 xhamster.com

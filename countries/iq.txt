@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -21,13 +21,11 @@ angryarab.blogspot.com
 ansarweb.net
 app.element.io
 aqaedalshia.com
-arabianchicks.com
 arabiclgbt.blogspot.com
 archive.is
 archive.ph
 assabeel.net
 astalavista.box.sk
-aswatmag.com
 badoo.com
 bcc.chat
 beeg.com
@@ -55,9 +53,11 @@ disqus.com
 doh-fi.blahdns.com
 ebaumsworld.com
 element.io
+eurobicon.org
 excite.com
 eye-n.com
 f-list.net
+faithfreedom.org
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
@@ -71,8 +71,10 @@ gaytoday.com
 glaad.org
 glgamesh.com
 gotgayporn.com
+granma.cu
 grindr.com
 grindr.mobi
+herdict.org
 hidemyass.com
 hornet.com
 hotgaylist.com
@@ -153,7 +155,6 @@ rargb.to
 rights-iq.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-russia.tv
 rutube.ru
 saidshuhada.com
 sasapost.com
@@ -200,6 +201,7 @@ uruknews.net
 video-preview.s3.yandex.net
 w.cima4u.tv
 xhamster.com
+xn--mgbaad5cxb7deyuu.com
 xnxx.com
 xnxxx.cc
 xvideos.com

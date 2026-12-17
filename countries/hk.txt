@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 8964museum.com
 af.mil
 alliancecanadahk.com
@@ -9,6 +9,7 @@ article19.org
 banthis.tv
 bcc.chat
 blockedbyhk.com
+blogsome.com
 bogus.d2a8n1.rootcanary.net
 bridges.torproject.org
 buddhistmantra.hk
@@ -18,10 +19,13 @@ cuhk.edu.hk
 darpa.mil
 ddosecrets.com
 demosisto.hk
+dia.mil
 diaoyuislands.org
 doh-fi.blahdns.com
 earth.org.hk
+edge-chat.instagram.com
 excite.com
+fbcdn.net
 fbl.itb.gov.hk
 feedtheminds.org
 fidh.org
@@ -34,6 +38,7 @@ hkccla.org.hk
 hkimperium.com
 hola.org
 hongkonglit.com
+i.instagram.com
 ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -50,6 +55,7 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
+lookaside.facebook.com
 megaproxy.com
 mensluxe.hk01.com
 metrodaily.hk
@@ -73,6 +79,9 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 satp.org
 scontent-ams4-1.cdninstagram.com
 scontent-frt3-2.cdninstagram.com
+scontent-vie1-1.cdninstagram.com
+scontent.cdninstagram.com
+scontent.xx.fbcdn.net
 secfirst.org
 securevpn.im
 sexandu.ca
@@ -84,19 +93,26 @@ southcom.mil
 speeddater.co.uk
 spinpalace.com
 sscem.org
+static.cdninstagram.com
+static.xx.fbcdn.net
 staticxx.facebook.com
 stratcom.mil
 strongvpn.com
 surfeasy.com
 surfychinaz.com
+telegram.me
 tgr.org.hk
 theglobalobservatory.org
 thisav.com
 torproject.org
+upload.twitter.com
 usafa.af.mil
 uscg.mil
+video.cdninstagram.com
 wars.vote4.hk
+web.facebook.com
 web.ttm.org.hk
 xuite.net
 xxx.lanl.gov
 yandexwebcache.net
+zanzu.nl

@@ -1,4 +1,4 @@
-# Domains blocked in BE per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -14,19 +14,20 @@ bogus.d2a8n1.rootcanary.net
 briarproject.org
 casino.com
 casinotropez.com
-cis.minsk.by
 ddosecrets.com
-dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
+gaytoday.com
 goldenpalace.com
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
+khilafah.net
 knapsackforhope.org
+lgbtvacationplanners.com
 libgen.fun
 libgen.gs
 libgen.is
@@ -48,6 +49,8 @@ premaritalsex.info
 presearch.org
 ren.tv
 ria.ru
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+rt.com
 rtr-planeta.com
 russia.tv
 samesexmarriage.ca

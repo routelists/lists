@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-16..2026-12-16 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -162,7 +162,6 @@ liveleak.com
 lushstories.com
 mail.proton.me
 mail.ru
-mashaalradio.com
 megaproxy.com
 michellemalkin.com
 mirror.cyberbits.eu
@@ -171,13 +170,11 @@ moeedpirzada.pk
 mofa.gov.pk
 mp3.com
 mullvad.net
-muslim.org
 myspace.com
 mywebtunnel.com
 nazarene.org
 ndtv.com
 newindianexpress.com
-newnownext.com
 nifty.org
 noblogs.org
 nordvpn.com
@@ -225,6 +222,7 @@ sex.xxx
 sexandu.ca
 sexetc.org
 shia.org
+shoe.org
 siasat.pk
 socom.mil
 spinpalace.com
