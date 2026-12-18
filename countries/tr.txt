@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -6,7 +6,6 @@
 4online-gambling.com
 4shared.com
 888casino.com
-8kun.top
 90min.com
 absinth.com
 adultfriendfinder.com
@@ -36,10 +35,10 @@ betfair.com
 betfair.com.au
 bglad.com
 bit.ly
-bitcoin.org
 bitly.com
 blackjackinfo.com
 bluedomepress.com
+bogus.d2a8n1.rootcanary.net
 boykotyap.com
 bravoporn.com
 budweiser.com
@@ -56,12 +55,13 @@ coronavirus.app
 cyberghostvpn.com
 ddosecrets.com
 dialogueplatform.eu
+direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
-dns.adguard.com
 dnsleaktest.com
 doh-fi.blahdns.com
+doh.opendns.com
 dunya.tv
 eksisozluk1923.com
 embracerelief.org

@@ -1,4 +1,4 @@
-# Domains blocked in GE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 com.cy
 ddosecrets.com
@@ -9,7 +9,6 @@ fso.gov.ru
 government.ru
 ipair.com
 libgen.lc
-libgen.rs
 lingo.com
 marneulifm.ge
 mtredi.com

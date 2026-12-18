@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -69,7 +69,6 @@ mediazonaby.com
 meduza.io
 minsk.prostitutki-red.in
 mirror.cyberbits.eu
-mod.gov.lv
 mogilev.media
 moladzbel.org
 motolko.help
@@ -78,13 +77,16 @@ nashaniva.com
 naviny.by
 nexta.tv
 noblogs.org
+novayagazeta.ru
 novychas.online
 ntc.party
+occrp.org
 ooni.torproject.org
 opentenders.tech
 orsha.eu
 palitviazni.info
 parniplus.com
+penbelarus.org
 phpmyadmin.net
 pof.com
 politnavigator.net
@@ -100,6 +102,7 @@ qhnews.com
 rada.fm
 rada.vision
 radabnr.org
+rbc.ua
 regnum.ru
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net

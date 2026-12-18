@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1prime.ru
@@ -9,6 +9,7 @@
 5-tv.ru
 7ya.ru
 888casino.com
+abpr2.railfan.net
 aeroflot.ru
 afisha.yandex.ru
 aif.ru
@@ -61,13 +62,13 @@ duma.gov.ru
 dzen.ru
 e-news.su
 ecom-info.spb.ru
-elitalco.net
 eng.yabloko.ru
 europaplus.ru
 events.wmtransfer.com
 exchanger.money
 excite.com
 fairhost.ru
+fast-torrent.ru
 feedtheminds.org
 files.wmtransfer.com
 fondfbr.ru
@@ -86,12 +87,12 @@ hi.dn.ua
 hosting.rbc.ru
 i-mult.tlum.ru
 icq.com
+id.bigmir.net
 im0-tub-com.yandex.net
 inetprivacy.com
 inosmi.ru
 interfax.ru
 islam.ru
-jabber.ru
 jokercasino.com.ua
 justicewomen.com
 karusel-tv.ru

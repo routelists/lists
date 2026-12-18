@@ -1,6 +1,5 @@
-# Domains blocked in HK per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 8964museum.com
-af.mil
 alliancecanadahk.com
 amp.cloudflare.com
 anonymizer.ru
@@ -29,8 +28,10 @@ fbcdn.net
 fbl.itb.gov.hk
 feedtheminds.org
 fidh.org
+flowhongkong.net
 forum.mhut.org
 freespeechdebate.com
+fronterafundrgv.org
 gaymenshealth.org
 hk.asiatatler.com
 hkbayouthcenter.org.hk
@@ -43,7 +44,6 @@ ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
 jsf.mil
-justicewomen.com
 kaleidoscopetrust.com
 khilafah.net
 knapsackforhope.org

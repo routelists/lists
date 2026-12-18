@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -9,6 +9,7 @@
 88bola.com
 8kun.top
 9nagatangkas.com
+abpr2.railfan.net
 adugames.com
 adultfriendfinder.com
 agenbola.com
@@ -89,7 +90,6 @@ crito.jw.lt
 cultoferotica.com
 cyberthreat.id
 date.com
-dd-rd.ca
 ddosecrets.com
 delicates.co.uk
 dewabioskop21.org

@@ -1,10 +1,11 @@
-# Domains blocked in MY per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
 4chan.org
 888casino.com
 abpr2.railfan.net
+absinth.com
 admiralmarkets.com
 adultfriendfinder.com
 agendadaily.com
@@ -39,7 +40,6 @@ fanfiction.net
 feedtheminds.org
 financetwitter.com
 forum.mhut.org
-freedns.afraid.org
 freespeechdebate.com
 gambling.com
 gaystarnews.com
@@ -95,6 +95,7 @@ onlyfans.com
 pakatanharapan.my
 pedang.fun
 planetromeo.com
+playboy.com
 pof.com
 pogo.com
 pokerstars.com
@@ -104,6 +105,7 @@ premaritalsex.info
 presearch.org
 qhnews.com
 qiqi.world
+rarbggo.org
 rargb.to
 royalvegas.com
 saidila.com

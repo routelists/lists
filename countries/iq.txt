@@ -1,10 +1,11 @@
-# Domains blocked in IQ per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
 8kun.top
 about.riot.im
 abpr2.railfan.net
+absinth.com
 adultfriendfinder.com
 advocate.com
 aflamsexhd.com
@@ -21,6 +22,7 @@ angryarab.blogspot.com
 ansarweb.net
 app.element.io
 aqaedalshia.com
+arabianchicks.com
 arabiclgbt.blogspot.com
 archive.is
 archive.ph
@@ -104,6 +106,7 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
+limetorrents.lol
 lingo.com
 literotica.com
 lushstories.com
@@ -119,7 +122,6 @@ mnr.gov.cn
 mobile.element.io
 mombian.com
 mp3.com
-myabortionstory.tumblr.com
 mykalimag.com
 nahrain.com
 najaf.org
@@ -142,7 +144,6 @@ pastebin.com
 patreon.com
 peacefire.org
 peta.xxx
-planetromeo.com
 playboy.com
 poker.com
 pop-iraq.org
@@ -155,6 +156,7 @@ rargb.to
 rights-iq.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+rtr-planeta.com
 rutube.ru
 saidshuhada.com
 sasapost.com
@@ -196,6 +198,7 @@ tse1.explicit.bing.net
 tubev.sex
 turbobit.net
 turkmeneli.org.tr
+u4.no
 ultimatebirthcontrol.com
 uruknews.net
 video-preview.s3.yandex.net

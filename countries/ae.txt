@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -6,7 +6,6 @@
 8kun.top
 adenalyoum.com
 adultfriendfinder.com
-aflamsexhd.com
 ahewar.org
 ahwaa.org
 airvpn.org
@@ -21,7 +20,6 @@ alkhaleejonline.net
 almanar.com.lb
 almasirah.net
 almayadeen.net
-alsindibad.com
 alsudanalyoum.com
 alt.com
 altamkeen.net
@@ -33,10 +31,6 @@ api.protonvpn.ch
 ara.privateinternetaccess.com
 arabanticorruption.org
 arabatheistbroadcasting.com
-arabcasino.co
-arabcasinohex.com
-arabianbetting.com
-arabianchicks.com
 arabicpost.net
 arabseed.me
 arabseed.tv
@@ -65,7 +59,6 @@ buydutchseeds.com
 casino.com
 casinoar.com
 casinocairo.com
-casinoelarab.com
 casinotropez.com
 cawtar.org
 cdns.grindr.com
@@ -75,10 +68,10 @@ cima4u.tv
 cocaine.org
 cyberghostvpn.com
 dawnmena.org
+ddosecrets.com
 detainedindubai.org
 diwan.gov.qa
 doh-fi.blahdns.com
-elarabcasino.com
 elbadil.info
 emiratesleaks.com
 emirati-affairs.com
@@ -87,7 +80,6 @@ expressvpn.com
 eztv.ag
 feedtheminds.org
 feeld.co
-finalarab.com
 freenetproject.org
 gambling.com
 gaytoday.com
@@ -137,7 +129,6 @@ mahdi-alumma.com
 masralarabia.com
 meetme.com
 mepanorama.net
-moqawama.org
 motabaat.com
 mousematrix.com
 movizland.online
@@ -145,14 +136,12 @@ mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
-nifty.org
 noblogs.org
 noonpost.net
 nordvpn.com
 nsaem.net
 odysee.com
 okcupid.com
-online-casino-arabic.com
 onlinegambling.com
 onlyfans.com
 ooni.torproject.org
@@ -183,11 +172,7 @@ scruff.com
 secure.hi5.com
 series4watch.online
 sevenuae.blogspot.com
-sexalarab.com
 sexetc.org
-sexjk.com
-sexsaoy.com
-sharekomry.com
 slotland.com
 spinpalace.com
 stonewall.org.uk
@@ -212,7 +197,6 @@ torproject.org
 transequality.org
 transfemscience.org
 truecaller.com
-tubev.sex
 tunnelbear.com
 turkeyalaan.net
 uae71.com
@@ -231,9 +215,7 @@ wikileaks.org
 xhamster.com
 xnxx.com
 xvideos.com
-xxxnxx.me
 yamanyoon.com
 youporn.com
 yts.lt
-zawgaty.com
 zenvpn.net

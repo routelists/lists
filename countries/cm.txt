@@ -1,4 +1,4 @@
-# Domains blocked in CM per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CM per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 ambaland.com
 ambazoniafoundation.org
 amp.cloudflare.com
@@ -8,28 +8,25 @@ bogus.d2a8n1.rootcanary.net
 censorship.no
 dailynewscameroon.com
 doh-fi.blahdns.com
-dweb.link
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-i2pd.website
 icc-cpi.int
 im0-tub-com.yandex.net
 inetprivacy.com
-ipfs.io
 islaminstitut.de
 journaldikalo.info
 justicewomen.com
 knapsackforhope.org
 lanouvelleexpression.info
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
 lingo.com
 livestream.com
-massbrowser.cs.umass.edu
 megaproxy.com
 mnr.gov.cn
 mp3.com

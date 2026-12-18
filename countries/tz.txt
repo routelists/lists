@@ -1,4 +1,5 @@
-# Domains blocked in TZ per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+3wishes.com
 4chan.org
 8kun.top
 abs.twimg.com
@@ -6,10 +7,11 @@ acwf.or.tz
 adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
+afrointroductions.com
 afterellen.com
+agentprovocateur.com
 aljazeera.com
 amp.cloudflare.com
-api.protonvpn.ch
 archive.ph
 bcc.chat
 beeg.com
@@ -19,6 +21,7 @@ bogus.d2a8n1.rootcanary.net
 bravoporn.com
 briarproject.org
 bridges.torproject.org
+casino.com
 change.org
 clubhouse.com
 clubhouse.pubnub.com
@@ -43,6 +46,7 @@ freespeechdebate.com
 galsporttz.com
 glaad.org
 globalfundforwomen.org
+globalgiving.org
 glsen.org
 gotgayporn.com
 grindr.com
@@ -67,6 +71,7 @@ kcna.kp
 knapsackforhope.org
 lalgbtcenter.org
 lambdalegal.org
+lgbt.foundation
 lgbtmap.org
 lgbtqnation.com
 lgbtvacationplanners.com
@@ -81,6 +86,7 @@ lushstories.com
 m-bet.co.tz
 mamacash.org
 mambaonline.com
+match.com
 megaproxy.com
 mkito.com
 mnr.gov.cn
@@ -106,6 +112,7 @@ pinkcupid.com
 pinknews.co.uk
 planetromeo.com
 planetromeofoundation.org
+playboy.com
 porn.com
 pornhub.com
 premaritalsex.info
@@ -115,6 +122,8 @@ privateinternetaccess.com
 protonvpn.com
 qhnews.com
 queerty.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 runescape.com
 scruff.com
 secfirst.org
@@ -154,6 +163,7 @@ x.com
 xhamster.com
 xnxx.com
 xvideos.com
+xxlmag.com
 xxx.lanl.gov
 yandexwebcache.net
 youporn.com

@@ -1,4 +1,4 @@
-# Domains blocked in DK per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DK per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -17,6 +17,7 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
+jabber.ru
 justicewomen.com
 katcr.to
 kickasstorrents.to

@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -134,7 +134,6 @@ expressvpn.com
 f-list.net
 fantasiawear.com
 farfeshplus.com
-feedtheminds.org
 fj-p.com
 forum.grasscity.com
 forum.mhut.org
@@ -194,7 +193,6 @@ jazannews.org
 jensaneya.org
 jihadwatch.org
 joinclubhouse.com
-justicewomen.com
 kayhan.ir
 khabir.net
 khamenei.ir
@@ -300,7 +298,6 @@ sexjk.com
 sexsaoy.com
 sfsi.org
 shadowsocks.org
-shehabnews.com
 sheikhcasinos.com
 shia.org
 shiavoice.com
@@ -338,6 +335,7 @@ topdrawers.com
 tor.eff.org
 torproject.org
 transsexual.org
+transwhiz.com
 trashy.com
 trtarabi.com
 truecaller.com

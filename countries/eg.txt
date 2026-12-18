@@ -1,9 +1,10 @@
-# Domains blocked in EG per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
 444.hu
 4online-gambling.com
+5-yal.com
 6april.org
 7iber.com
 8kun.top
@@ -15,6 +16,7 @@ abpr2.railfan.net
 absinth.com
 absolut.com
 aceproxy.com
+adab.com
 adalaheg.org
 addons.opera.com
 afalebanon.org
@@ -35,6 +37,7 @@ alahraam.com
 alahrambeverages.com
 alalam.ir
 alalamtv.net
+alapn.co
 alarab.co.uk
 alarab.qa
 alaraby.co.uk
@@ -94,6 +97,7 @@ aswatmag.com
 aswatmasriya.com
 atozproxy.com
 auduboninternational.org
+awttar.com
 bahai-egypt.org
 bahai.com
 baheyya.blogspot.com
@@ -225,6 +229,7 @@ freevpn.us
 freewebspace.com
 freshpair.com
 fri-gate.org
+fsb.ru
 ftchinese.com
 fteproxy.org
 fuckingfreemovies.com
@@ -368,7 +373,9 @@ libgen.is
 libgen.li
 libgen.rs
 libgen.st
+likud.org.il
 limetorrents.pro
+lingo.com
 linkmetube.com
 linphone.org
 linuxquestions.org
@@ -395,7 +402,6 @@ matsda2sh.com
 medanelakhbar.com
 medecinsdumonde.org
 medicinenet.com
-meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
@@ -554,6 +560,7 @@ sexandu.ca
 shadowsocks.org
 shahid4.com
 shamash.org
+shamela.ws
 sharkiaonline.com
 shbabmisr.com
 shia.org

@@ -1,4 +1,5 @@
-# Domains blocked in HU per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+1tv.ru
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -8,7 +9,6 @@ com.cy
 deepseek.ai
 doh-fi.blahdns.com
 econ.core.hu
-ectaco.com
 excite.com
 ezalenyeg.hu
 feedtheminds.org
@@ -39,6 +39,7 @@ pof.com
 pokerstars.eu
 premaritalsex.info
 presearch.org
+ren.tv
 romasajtokozpont.hu
 royalchat.hu
 rt.com

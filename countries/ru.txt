@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -20,6 +20,7 @@
 abc.go.com
 abc.net.au
 abcunderwear.com
+abortion.eu
 abortionno.org
 abortoinfosegura.com
 abpr2.railfan.net
@@ -69,7 +70,6 @@ aplaycasino.com
 apollo.lv
 aport.ru
 app.wire.com
-app.zcatt.net
 archive.is
 archiveofourown.org
 army.mil
@@ -122,6 +122,7 @@ bitfinex.com
 bitmask.net
 bitnet.ru
 bittorrent.com
+bl.ink
 blackberry.com
 blackjackinfo.com
 blackseanews.net
@@ -206,6 +207,7 @@ d2dj0qptshsals.cloudfront.net
 dailyhotnews.ru
 dailymail.co.uk
 dailymotion.com
+darknet.org.uk
 darpa.mil
 day.kyiv.ua
 daymohk.org
@@ -267,7 +269,6 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
-eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -383,7 +384,6 @@ golbis.com
 goldenpalace.com
 goldenrivieracasino.com
 goldfishka.ru
-goldtv.ca
 golive.shantdigitaltv.com
 golosamer.gitlab.io
 golosameriki.com
@@ -491,6 +491,7 @@ jackpotcitycasino1.com
 jahforum.org
 jainworld.com
 jami.net
+jhr.ca
 journlab.online
 jsf.mil
 judaism.com
@@ -604,6 +605,7 @@ mbk.news
 mcclgbt.com
 mdif.org
 mdz-rus.github.io
+med2000.ru
 meddaily.ru
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -656,7 +658,6 @@ navalny.com
 navi.gg
 navy.mil
 nazarene.org
-nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
@@ -705,6 +706,7 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
+oca.org
 occrp.org
 oceanconservancy.org
 ochevidcy.com
@@ -746,6 +748,7 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
+peta.org
 peta.xxx
 pflag.org
 pinknews.co.uk
@@ -783,7 +786,6 @@ privacytools.io
 privateinternetaccess.com
 privatevpn.com
 proekt.media
-professionali.ru
 projectbaseline.com
 projectveritas.com
 prolife.com
@@ -894,6 +896,7 @@ securevpn.im
 seed4.me
 seedoff.zannn.top
 semnasem.org
+sendthisfile.com
 severreal.org
 sex.com
 sexandu.ca
@@ -980,6 +983,7 @@ telegram.org
 telegraph.co.uk
 tf1info.fr
 the-village.ru
+theatlantic.com
 thebell.io
 theepochtimes.com
 theglobalobservatory.org
@@ -1117,7 +1121,6 @@ worldwildlife.org
 wpengine.com
 write.as
 wsjournal.ru
-wsws.org
 wupj.org
 wwf.panda.org
 x.com
@@ -1131,6 +1134,7 @@ xxlmag.com
 xxx.lanl.gov
 y2mate.com
 yandexwebcache.net
+yellowhammerfund.org
 yesilgazete.org
 yle.fi
 yola.com
@@ -1146,6 +1150,7 @@ zagony.ru
 zaprava.ru
 zaxid.net
 zeit.de
+zekovnet.ru
 zenvpn.net
 zhurnal.lib.ru
 zona.media

@@ -1,16 +1,17 @@
-# Domains blocked in PH per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+888casino.com
 absinth.com
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 bitcoin.sipa.be
 bogus.d2a8n1.rootcanary.net
+casino.com
+casino.us
 casinotropez.com
 cebuanas.com
 cp-union.com
 cultdeadcow.com
 dashjr.org
-date.com
 ddosecrets.com
 doh-fi.blahdns.com
 dweb.link
@@ -19,6 +20,7 @@ feedtheminds.org
 flirt.com
 forum.mhut.org
 freespeechdebate.com
+gambling.com
 goldenpalace.com
 goldenrivieracasino.com
 hacktivismo.com
@@ -26,6 +28,7 @@ im0-tub-com.yandex.net
 inetprivacy.com
 insecure.org
 islaminstitut.de
+jizzhut.com
 justicewomen.com
 kcna.kp
 knapsackforhope.org
@@ -36,7 +39,6 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-libgen.tw
 limetorrents.pro
 lingo.com
 megaproxy.com
@@ -62,7 +64,10 @@ spinpalace.com
 surfeasy.com
 tblop.com
 telegra.ph
+toponlinecasino.com.ph
+transwhiz.com
 use-application-dns.net
+vk.com
 we.riseup.net
 xxx.lanl.gov
 xxxbunker.com

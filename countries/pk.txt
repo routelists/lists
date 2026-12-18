@@ -1,10 +1,11 @@
-# Domains blocked in PK per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
 8kun.top
 9gag.com
 abcunderwear.com
+abpr2.railfan.net
 absinth.com
 account.proton.me
 acidviolence.org
@@ -39,7 +40,6 @@ beer.com
 beers.com
 betfair.com
 bglad.com
-bi.org
 bibleprobe.com
 bier.com
 biere.com
@@ -106,7 +106,6 @@ gayscape.com
 gaystarnews.com
 gaytoday.com
 getsession.org
-globalgayz.com
 globalvillagespace.com
 goaskalice.columbia.edu
 godhatesfags.com
@@ -212,7 +211,6 @@ republicworld.com
 safenewsrooms.org
 sahe.org.pk
 samaa.tv
-samesexmarriage.ca
 scarleteen.com
 search.com
 secfirst.org
@@ -222,7 +220,6 @@ sex.xxx
 sexandu.ca
 sexetc.org
 shia.org
-shoe.org
 siasat.pk
 socom.mil
 spinpalace.com
@@ -250,6 +247,7 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
+transwhiz.com
 trashy.com
 truecaller.com
 tumblr.com

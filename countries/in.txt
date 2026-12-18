@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -59,15 +59,14 @@ cpimlnd.org
 cricfree.be
 crickethighlights.cricket
 currentaffairspk.com
+cyberghostvpn.com
 cyberhunter.game
-dailymail.co.uk
 dailytimes.com.pk
 dalporn.com
 dawn.com
 ddosecrets.com
 deendar.org
 dfiles.com
-dfiles.eu
 doffitt.com
 doh-fi.blahdns.com
 download.cnet.com
@@ -107,10 +106,10 @@ indianrail.gov.in
 inetprivacy.com
 islaminstitut.de
 jackpotcitycasino.com
-jkpdp.in
 justicewomen.com
 kashmirawareness.org
 kashmircivitas.com
+kashmirtimes.com
 kat.am
 katcr.to
 khilafah.net
@@ -143,6 +142,7 @@ megaproxy.com
 meitu.com
 melbet.com.in
 mgtv.com
+micous.com
 mnr.gov.cn
 mobilelegends.com
 mod.gov.pk
@@ -186,7 +186,6 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 sadapind.org
-samaa.tv
 savefrom.net
 secfirst.org
 secure.avaaz.org
@@ -196,6 +195,7 @@ sexandu.ca
 shia.org
 sikhsarenotindian.org
 sikhsforjustice.org
+sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
@@ -204,6 +204,7 @@ speeddater.co.uk
 spinpalace.com
 sports.samaa.tv
 ssc.nic.in
+standwithkashmir.org
 streamplay.to
 streamsport365.com
 subscene.com

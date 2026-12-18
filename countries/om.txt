@@ -1,4 +1,5 @@
-# Domains blocked in OM per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+2600.com
 4chan.org
 4online-gambling.com
 888casino.com
@@ -25,6 +26,7 @@ app.element.io
 app.wire.com
 arabchat.com
 archiveofourown.org
+astalavista.box.sk
 badoo.com
 bcc.chat
 beeg.com
@@ -44,7 +46,9 @@ casinotropez.com
 cdns.grindr.com
 cloudflare-dns.com
 clubhouseapi.com
+cyber-pirates.org
 cyberghostvpn.com
+darknet.org.uk
 dns.google
 doh-fi.blahdns.com
 doh.opendns.com
@@ -54,6 +58,7 @@ element.io
 equal-eyes.org
 erowid.org
 excite.com
+exploit-db.com
 expressvpn.com
 faithfreedom.org
 familyequality.org
@@ -83,6 +88,7 @@ grindr.com
 grindr.mobi
 guardster.com
 hackerspaces.org
+hackforums.net
 hidemyass.com
 hightimes.com
 hizb-ut-tahrir.org
@@ -117,6 +123,7 @@ lesbiansubmission.com
 lgbt.foundation
 lgbtmap.org
 lgbtqnation.com
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -179,6 +186,7 @@ psiphon.ca
 purevpn.com
 queerty.com
 riverbelle.com
+roblox.com
 rollitup.org
 royalvegas.com
 rxmarijuana.com
@@ -190,6 +198,7 @@ securevpn.com
 securevpn.im
 sex.com
 shadowsocks.org
+sharmota.com
 shia.org
 shoe.org
 shroomery.org
@@ -227,6 +236,7 @@ unfe.org
 vector.im
 viber.com
 vk.com
+vpn-api.proton.me
 vpngate.net
 vyke.com
 weedmaps.com

@@ -1,6 +1,5 @@
-# Domains blocked in VE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 6topoder.com
-abpr2.railfan.net
 absinth.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -80,7 +79,6 @@ islaminstitut.de
 itopvpn.com
 ivpn.net
 jp.tiar.app
-lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
 libgen.lc
@@ -148,6 +146,7 @@ tiny.cc
 tor.calyxinstitute.org
 torguard.net
 torproject.org
+transwhiz.com
 tuneloso.com
 tunnelbear.com
 ultravpn.com

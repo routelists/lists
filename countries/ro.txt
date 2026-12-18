@@ -1,7 +1,6 @@
-# Domains blocked in RO per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RO per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 888casino.com
 adultfriendfinder.com
-alqassam.ps
 amp.cloudflare.com
 ask.com
 banthis.tv
@@ -30,6 +29,7 @@ lh3.googleusercontent.com
 libgen.is
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 luckynugget.com
 megaproxy.com
@@ -59,6 +59,7 @@ sputniknews.com
 surfeasy.com
 t.co
 teenhealthfx.com
+transwhiz.com
 tvc.ru
 use-application-dns.net
 xxx.lanl.gov

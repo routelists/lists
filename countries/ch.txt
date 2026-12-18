@@ -1,8 +1,7 @@
-# Domains blocked in CH per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bahigo.com
-banthis.tv
 bcc.chat
 bet-at-home.com
 bet365.com
@@ -24,6 +23,7 @@ doh-fi.blahdns.com
 doubleclick.net
 excite.com
 feedtheminds.org
+fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 fsb.ru
@@ -32,14 +32,12 @@ hola.org
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
-justicewomen.com
 khilafah.net
 knapsackforhope.org
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.lol
 lingo.com
 livejournal.com
 megaproxy.com

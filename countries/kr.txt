@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -8,7 +8,6 @@ abortion-korea.org
 abortion-pills.org
 abortion.kr
 adultfriendfinder.com
-ahsex.org
 amp.cloudflare.com
 annas-archive.gl
 arder.co.kr
@@ -17,7 +16,6 @@ asiabynight.com
 asiamedia.ucla.edu
 asiansmaster.com
 asianthumbs.org
-asiantribune.com
 bangkokstreetwhores.com
 baykoreans.net
 bcc.chat
@@ -101,7 +99,6 @@ naenara.com.kp
 nkzone.org
 noblogs.org
 ntc.party
-olleh-kt.kr
 onairkorean.tv
 ournation-school.com
 pikicast.com

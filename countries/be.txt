@@ -1,17 +1,14 @@
-# Domains blocked in BE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
 888casino.com
 abpr2.railfan.net
-adultfriendfinder.com
 amp.cloudflare.com
-ananzi.co.za
 banthis.tv
 bcc.chat
 betfair.com
 bogus.d2a8n1.rootcanary.net
-briarproject.org
 casino.com
 casinotropez.com
 ddosecrets.com
@@ -20,12 +17,10 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-gaytoday.com
 goldenpalace.com
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
-khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.fun
@@ -44,7 +39,6 @@ mp3.com
 noblogs.org
 ntc.party
 ntv.ru
-pingomatic.com
 premaritalsex.info
 presearch.org
 ren.tv
@@ -53,7 +47,6 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rt.com
 rtr-planeta.com
 russia.tv
-samesexmarriage.ca
 secfirst.org
 shia.org
 smotrim.ru
@@ -69,6 +62,7 @@ tvc.ru
 use-application-dns.net
 vesti.ru
 vgtrk.ru
+vpnunlimited.com
 x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net

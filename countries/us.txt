@@ -1,9 +1,8 @@
-# Domains blocked in US per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in US per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
 com.cy
-ddosecrets.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -40,6 +39,7 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
+transwhiz.com
 trendsmap.com
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in PE per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 accionpopular.org.pe
 amp.cloudflare.com
 banthis.tv
@@ -7,6 +7,7 @@ ddosecrets.com
 doh-fi.blahdns.com
 drugsense.org
 ipair.com
+khilafah.net
 lgbtnewsnow.org
 libgen.lc
 lingo.com

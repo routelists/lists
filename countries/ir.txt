@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -83,6 +83,7 @@ aop.gov.af
 apis.google.com
 app.element.io
 app.wire.com
+apple.com
 arablounge.com
 archive.is
 archive.org
@@ -120,7 +121,6 @@ bahaisofiran.org
 balatarin.com
 balochcampaign.us
 bamdadkhabar.com
-banthis.tv
 barmeister.com
 barnesandnoble.com
 bashariyat.org
@@ -365,7 +365,6 @@ gaystarnews.com
 gaytoday.com
 gearthblog.com
 geti2p.net
-getintra.org
 getlantern.org
 getoutline.org
 getsession.org
@@ -406,7 +405,6 @@ hanes.com
 happiex.com
 hardsextube.com
 hasatoday.com
-heineken.com
 hemid.com
 hengaw.net
 herdict.org
@@ -417,7 +415,6 @@ hightimes.com
 hinge.co
 hivpn.in
 hivsti.com
-hizb-ut-tahrir.org
 hola.org
 homa.org
 homayounshajarian.blogfa.com
@@ -503,7 +500,6 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
-iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -513,6 +509,7 @@ iranpresswatch.org
 iranrevival.com
 iranrights.org
 iranshahrnewsagency.com
+iransocialforum.org
 iranwire.com
 iranx.net
 irarz.com
@@ -543,6 +540,7 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
+judaismconversion.org
 juof7.com
 justice4iran.org
 justicewomen.com
@@ -703,6 +701,7 @@ nex1music.ir
 niacouncil.org
 nifty.org
 nmap.org
+nmrc.org
 noblogs.org
 nordvpn.com
 nourizadeh.com
@@ -725,6 +724,7 @@ ooni.torproject.org
 oovoo.com
 openasia.org
 openvpn.net
+openwrt.org
 orbot.app
 originalelf.com
 ostomaan.org
@@ -771,7 +771,6 @@ planetromeo.com
 plannedparenthood.org
 playboy.com
 plug-mirror.rcac.purdue.edu
-pmi.com
 pof.com
 poker.com
 pokerstars.com
@@ -786,7 +785,6 @@ presearch.org
 pri.org
 pridesource.com
 prism-break.org
-privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -795,7 +793,6 @@ protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
-proxytools.sourceforge.net
 psiphon.ca
 pubg.com
 purevpn.com
@@ -963,7 +960,6 @@ telegra.ph
 telegram.me
 telegram.org
 telegraph.co.uk
-termux.org
 test-ipv6.com
 textra.me
 tgp.babesnetwork.com
@@ -999,6 +995,7 @@ torproject.org
 toufan.org
 tourjan.com
 towleroad.com
+transfemscience.org
 transsexual.org
 transwhiz.com
 trashy.com
@@ -1014,6 +1011,7 @@ tvmnews.mt
 twitch.tv
 twitter.com
 tx.me
+ubuntu.com
 ucc.org
 uk.match.com
 ultimate-anonymity.com

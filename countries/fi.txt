@@ -1,5 +1,6 @@
-# Domains blocked in FI per OONI measurements 2026-11-17..2026-12-17 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
+af.mil
 amp.cloudflare.com
 archive.is
 archive.ph
@@ -50,9 +51,12 @@ rtr-planeta.com
 secfirst.org
 sex.com
 shia.org
+smotrim.ru
 socom.mil
 southcom.mil
 speeddater.co.uk
+sputnikglobe.com
+sputniknews.cn
 sputniknews.com
 stratcom.mil
 surfeasy.com
