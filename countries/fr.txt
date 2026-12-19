@@ -1,19 +1,18 @@
-# Domains blocked in FR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.st
 1red.com
 1red2.com
 1red24.com
 1tv.ru
+4shared.com
 actualidad.rt.com
 amp.cloudflare.com
 arabic.rt.com
-banthis.tv
 bcc.chat
 betflip.io
 cbet.gg
 copwatch.org
 cuscocasino.com
-ddosecrets.com
 de.rt.com
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
@@ -28,10 +27,10 @@ iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
 iz.ru
+jokabet.com
 justicewomen.com
 katcr.to
 katehon.com
-kcna.kp
 kickasstorrents.to
 knapsackforhope.org
 lat.rt.rs
@@ -93,8 +92,6 @@ vesti.ru
 vgtrk.ru
 watchpeopledie.tv
 win-ma-chance.casino
-x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
 ygg.re
-yonibet3.io

@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -110,6 +110,7 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rsml.med.by
 ru.belsat.eu
 safervpn.com
+sbobet.com
 slideshare.net
 spinpalace.com
 spring96.org
@@ -130,6 +131,7 @@ tsepkalo.com
 udf.name
 virtualbrest.by
 vitebskspring.org
+vot-tak.tv
 vpn-api.proton.me
 zbsb.info
 zerkalo.io

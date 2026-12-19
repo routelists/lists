@@ -1,4 +1,4 @@
-# Domains blocked in BR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 24horasnews.com.br
 888casino.com
 abortivo.org
@@ -10,6 +10,7 @@ bcc.chat
 beemp3s.org
 blogoosfero.cc
 blogs.diariodepernambuco.com.br
+blogs.estadao.com.br
 bogus.d2a8n1.rootcanary.net
 br.esportes.yahoo.com
 calle2.com
@@ -20,7 +21,6 @@ dating.com
 desculpeanossafalha.com.br
 doh-fi.blahdns.com
 dorisbicudo.com
-drugsense.org
 ecod.org.br
 envolverde.org.br
 excite.com
@@ -76,6 +76,7 @@ projetoandarilha.com
 psdb.org.br
 ptc36nacional.com.br
 qhnews.com
+remedios-naturais.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rumble.com

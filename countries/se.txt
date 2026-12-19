@@ -1,5 +1,5 @@
-# Domains blocked in SE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
-888casino.com
+# Domains blocked in SE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
@@ -7,15 +7,16 @@ bcc.chat
 blackhat.be
 bogus.d2a8n1.rootcanary.net
 casinotropez.com
+deepseek.ai
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
+hizb-ut-tahrir.org
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 lens.google.com
 lgbtvacationplanners.com
@@ -31,11 +32,9 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
-o0.ingest.sentry.io
 pingomatic.com
 premaritalsex.info
 presearch.org
-ren.tv
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
@@ -46,5 +45,6 @@ speeddater.co.uk
 spinpalace.com
 sportsinteraction.com
 surfeasy.com
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net

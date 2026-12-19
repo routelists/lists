@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -8,6 +8,7 @@
 5movierulz.lgbt
 888casino.com
 9gag.tv
+abpr2.railfan.net
 acefile.co
 adultfriendfinder.com
 adultwork.com
@@ -35,14 +36,12 @@ betindi.com
 betway.com
 bigo.tv
 bigwinner.in
-binance.com
 bitfinex.com
 bjp.org
 bogus.d2a8n1.rootcanary.net
 bollyextreme.com
 bolnews.com
 briarproject.org
-buydomains.com
 buzzheavier.com
 camcard.com
 camscanner.com
@@ -52,7 +51,6 @@ censusindia.gov.in
 citizensinchargefoundation.org
 clarionproject.org
 cmcm.com
-coinmarketcap.com
 collegehumor.com
 com.cy
 cpimlnd.org
@@ -93,9 +91,9 @@ go-text.me
 hdmaza.pk
 helo-app.com
 heroes.99.com
-himachalqueerfoundation.org
 hinduhumanrights.org
 hindutvawatch.org
+http-tunnel.com
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
@@ -106,6 +104,7 @@ indianrail.gov.in
 inetprivacy.com
 islaminstitut.de
 jackpotcitycasino.com
+jkpdp.in
 justicewomen.com
 kashmirawareness.org
 kashmircivitas.com
@@ -182,8 +181,6 @@ referendum2020.org
 replaymatches.net
 rj10.org
 rlpindia.org
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 sadapind.org
 savefrom.net
@@ -232,9 +229,9 @@ ucweb.com
 ultimate-anonymity.com
 ushareit.com
 vegamovies.yt
+vigovideo.net
 vimple.ru
 vivavideo.tv
-voicenet.in
 vyke.com
 watchcric.org
 web.wechat.com

@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -170,6 +170,7 @@ indonesiaheadlines.com
 indopos.co.id
 inetprivacy.com
 infopapua.org
+infopemilu.kpu.go.id
 ipwp.org
 islaminstitut.de
 jackpotcitycasino1.com
@@ -295,7 +296,6 @@ seword.com
 sex.com
 sexandu.ca
 sfsi.org
-shangbaoindonesia.com
 shia.org
 shoe.org
 siecus.org
@@ -326,6 +326,7 @@ thequran.com
 tifafoundation.org
 tradeeasy.com
 transsexual.org
+transwhiz.com
 trashy.com
 trulyislam.blogspot.com
 tse1.explicit.bing.net

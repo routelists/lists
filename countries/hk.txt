@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 8964museum.com
 alliancecanadahk.com
 amp.cloudflare.com
@@ -43,6 +43,7 @@ i.instagram.com
 ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
+instagram.fsaw1-13.fna.fbcdn.net
 jsf.mil
 kaleidoscopetrust.com
 khilafah.net
@@ -92,6 +93,7 @@ socom.mil
 southcom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
 sscem.org
 static.cdninstagram.com
 static.xx.fbcdn.net
@@ -103,6 +105,7 @@ surfychinaz.com
 telegram.me
 tgr.org.hk
 theglobalobservatory.org
+thesulisclub.com
 thisav.com
 torproject.org
 upload.twitter.com

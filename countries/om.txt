@@ -1,5 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
-2600.com
+# Domains blocked in OM per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 4chan.org
 4online-gambling.com
 888casino.com
@@ -26,7 +25,6 @@ app.element.io
 app.wire.com
 arabchat.com
 archiveofourown.org
-astalavista.box.sk
 badoo.com
 bcc.chat
 beeg.com
@@ -46,9 +44,7 @@ casinotropez.com
 cdns.grindr.com
 cloudflare-dns.com
 clubhouseapi.com
-cyber-pirates.org
 cyberghostvpn.com
-darknet.org.uk
 dns.google
 doh-fi.blahdns.com
 doh.opendns.com
@@ -58,7 +54,6 @@ element.io
 equal-eyes.org
 erowid.org
 excite.com
-exploit-db.com
 expressvpn.com
 faithfreedom.org
 familyequality.org
@@ -88,7 +83,6 @@ grindr.com
 grindr.mobi
 guardster.com
 hackerspaces.org
-hackforums.net
 hidemyass.com
 hightimes.com
 hizb-ut-tahrir.org
@@ -144,7 +138,6 @@ megaproxy.com
 mnr.gov.cn
 mod.gov.il
 monacogoldcasino.com
-mossad.gov.il
 mousematrix.com
 mozilla.cloudflare-dns.com
 mp3.com
@@ -198,7 +191,6 @@ securevpn.com
 securevpn.im
 sex.com
 shadowsocks.org
-sharmota.com
 shia.org
 shoe.org
 shroomery.org
@@ -217,7 +209,6 @@ talkyou.me
 tango.me
 the-good-way.com
 thegailygrind.com
-thekoran.com
 thetrevorproject.org
 threema.ch
 tinder.com
@@ -228,7 +219,6 @@ towleroad.com
 transequality.org
 transgendermap.com
 transsexual.org
-transwhiz.com
 truecaller.com
 tunnelbear.com
 ultrasurf.us

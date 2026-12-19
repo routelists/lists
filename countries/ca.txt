@@ -1,4 +1,4 @@
-# Domains blocked in CA per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
@@ -14,7 +14,6 @@ app.zcatt.net
 astalavista.box.sk
 bcc.chat
 bogus.d2a8n1.rootcanary.net
-casinotropez.com
 coinex.com
 com.cy
 destv.me
@@ -28,7 +27,6 @@ groups.msn.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
-justicewomen.com
 kcna.kp
 knapsackforhope.org
 lgbtvacationplanners.com
@@ -36,7 +34,6 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 live.aircel.me
 live.aircell.cc

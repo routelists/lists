@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 8kun.top
@@ -49,6 +49,7 @@ globalfundforwomen.org
 globalgiving.org
 glsen.org
 gotgayporn.com
+granma.cu
 grindr.com
 guildwars.com
 hola.org
@@ -100,7 +101,6 @@ noblogs.org
 ntc.party
 okcupid.com
 onescene.com
-onlyfans.com
 opensocietyfoundations.org
 osiea.org
 out.com
@@ -148,6 +148,7 @@ thegailygrind.com
 thetrevorproject.org
 thunder.free-signal.com
 tinder.com
+tinyurl.com
 totaljerkface.com
 transequality.org
 transgendermap.com
@@ -158,6 +159,7 @@ twitter.com
 tx.me
 upload.twitter.com
 video.twimg.com
+vk.com
 worldofwarcraft.com
 x.com
 xhamster.com

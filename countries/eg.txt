@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -79,20 +79,14 @@ api.protonvpn.ch
 apis.google.com
 ar.eohr.org
 arab48.com
-arabi21.com
 arabic.musawah.org
-arabiclgbt.blogspot.com
-arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
 archive.ph
 archive.ubuntu.com
 ardmasr.com
-arij.net
 ask.com
-asrararabiya.com
-assabeel.net
 aswatmag.com
 aswatmasriya.com
 atozproxy.com
@@ -182,6 +176,7 @@ egyptair.com
 egyptmusic.org
 egyptoil-gas.com
 egyptrev.net
+egypttoday.com
 egyptwindow.net
 egyrep.com
 egysdp.com
@@ -325,6 +320,7 @@ institute.aljazeera.net
 ipjetable.net
 ipvanish.com
 irna.ir
+isa.gov.il
 isiswomen.org
 islameyat.com
 islamicity.com
@@ -412,6 +408,7 @@ miniprox.com
 misrdigital.blogspirit.com
 misrlinks.com
 mizzima.com
+mod.gov.il
 moderndrunkardmagazine.com
 moheet.com
 mom-rsf.org
@@ -661,7 +658,6 @@ videounblocker.net
 vidproxy.com
 vload.net
 voanews.com
-voxer.com
 vpn-api.proton.me
 vpn.ht
 vpn4all.com
@@ -699,6 +695,7 @@ yandexwebcache.net
 ymca.int
 your-freedom.net
 zalmos.com
+zawgaty.com
 zawia3.com
 zeit.de
 zendproxy.com

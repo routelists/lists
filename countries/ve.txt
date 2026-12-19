@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 6topoder.com
 absinth.com
 aguacateverde.com
@@ -13,6 +13,7 @@ apusb.usb.ve
 armando.info
 baidu.com
 banthis.tv
+bcc.chat
 betfair.com
 betternet.co
 bonsaivenezuela.org
@@ -23,6 +24,7 @@ buscadorprimaria2023.com
 cambiodesiglo.net
 cantv.net
 capitoliotv.com
+capriles.tv
 caraotadigital.news
 cne.gob.ve
 coinbase.com
@@ -67,6 +69,7 @@ hotspotshield.com
 hugocarvajal.com
 icbf.gov.co
 ifedec.com
+im0-tub-com.yandex.net
 infob.ae
 infobae.com
 infodio.com
@@ -79,6 +82,7 @@ islaminstitut.de
 itopvpn.com
 ivpn.net
 jp.tiar.app
+lens.google.com
 lgbtnewsnow.org
 liberal-venezolano.blogspot.com
 libgen.lc
@@ -160,7 +164,6 @@ venezuelaaldia.com
 vpitv.com
 walmart.com
 web.wechat.com
-wechat.com
 windscribe.com
 ww1.6topoder.com
 xhamster.com

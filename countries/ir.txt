@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -79,11 +79,12 @@ anonymouse.org
 anonymsurfen.com
 ansaaar.com
 ansar.org
+antivigilancia.org
 aop.gov.af
+api.protonvpn.ch
 apis.google.com
 app.element.io
 app.wire.com
-apple.com
 arablounge.com
 archive.is
 archive.org
@@ -182,6 +183,7 @@ cafeneveshteh.com
 camsoda.com
 cannaweed.com
 cappuccinomag.com
+carafem.org
 casino.com
 casinotropez.com
 catbox.moe
@@ -222,6 +224,7 @@ coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
+currenttime.tv
 cyberfreehost.com
 cyberghostvpn.com
 cyberpolice.ir
@@ -240,7 +243,6 @@ datpiff.com
 dd-sunnah.net
 ddosecrets.com
 deathmetal.org
-deepseek.ai
 dehnamaki.blogfa.com
 delbara.com
 delfi.ee
@@ -444,7 +446,6 @@ i.instagram.com
 i.pinimg.com
 i.ytimg.com
 i2p2.de
-i2pd.website
 ici.radio-canada.ca
 icq.com
 iew.ir
@@ -521,7 +522,6 @@ islamage.com
 islameyat.com
 islamhouse.com
 islamicweb.com
-islaminstitut.de
 islamport.com
 istripper.com
 ivpn.net
@@ -674,7 +674,6 @@ msmagazine.com
 mubi.com
 muhammadanism.com
 mullvad.net
-multiproxy.org
 music.youtube.com
 musicema.com
 musixmatch.com
@@ -782,8 +781,8 @@ postmaster.co.uk
 pps.whatsapp.net
 premaritalsex.info
 presearch.org
+preview.redd.it
 pri.org
-pridesource.com
 prism-break.org
 private.canadianshield.cira.ca
 privateinternetaccess.com
@@ -797,6 +796,7 @@ psiphon.ca
 pubg.com
 purevpn.com
 pyknet.net
+qhnews.com
 qombol.com
 qph.fs.quoracdn.net
 queerty.com
@@ -846,6 +846,7 @@ sabq.org
 safelove.ir
 safervpn.com
 sahamnews.net
+sakhr.com
 salam.ir
 samaa.org
 samesexmarriage.ca
@@ -902,6 +903,7 @@ sibestaan.malakut.org
 sibzamini-dagh.blogspot.com
 siecus.org
 signal.org
+simplex.chat
 sina.com.cn
 sites.google.com
 slate.com

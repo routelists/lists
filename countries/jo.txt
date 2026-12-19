@@ -1,4 +1,4 @@
-# Domains blocked in JO per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 aflamsexhd.com
 akhbarek.com
 al-akhbar.com
@@ -34,7 +34,6 @@ freespeechdebate.com
 getspiritz.com
 gotgayporn.com
 hizb-ut-tahrir.org
-hola.org
 hotspotshield.com
 ikhwanonline.com
 ilanews.net
@@ -45,7 +44,6 @@ joinclubhouse.com
 jordan-voice.com
 jordanopensource.org
 jordanword.com
-justicewomen.com
 khilafah.net
 knapsackforhope.org
 lf16-tiktok-common.ibytedtos.com
@@ -75,6 +73,7 @@ noonpost.com
 nordvpn.com
 nsaem.net
 ntc.party
+opera.com
 p16-sign-sg.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
 p19-sign.tiktokcdn-us.com
@@ -92,14 +91,12 @@ raseef22.net
 rassd.com
 s20.tiktokcdn.com
 secfirst.org
-securevpn.com
 series4watch.online
 sf16-scmcdn-va.ibytedtos.com
 sf16-secsdk.ttwstatic.com
 sf16-short-va.bytedapm.com
 sf77-ies-music-sg.tiktokcdn.com
 shaabnews.net
-shehabnews.com
 shia.org
 shoofenews.com
 socom.mil
@@ -115,6 +112,7 @@ templeinstitute.org
 terrorism-info.org.il
 tiktok.com
 tinyurl.com
+transwhiz.com
 tunnelbear.com
 tx.me
 v16-webapp.tiktok.com

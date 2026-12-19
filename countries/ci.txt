@@ -1,5 +1,6 @@
-# Domains blocked in CI per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CI per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+bcc.chat
 doh-fi.blahdns.com
 excite.com
 freespeechdebate.com
@@ -17,4 +18,6 @@ premaritalsex.info
 presearch.org
 secfirst.org
 surfeasy.com
+transwhiz.com
+xxx.lanl.gov
 yandexwebcache.net

@@ -1,28 +1,24 @@
-# Domains blocked in PH per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
-888casino.com
+# Domains blocked in PH per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 bcc.chat
+binance.com
 bitcoin.sipa.be
 bogus.d2a8n1.rootcanary.net
-casino.com
-casino.us
-casinotropez.com
 cebuanas.com
 cp-union.com
 cultdeadcow.com
 dashjr.org
 ddosecrets.com
 doh-fi.blahdns.com
+doubleclick.net
 dweb.link
 excite.com
 feedtheminds.org
-flirt.com
 forum.mhut.org
+freehomepage.com
 freespeechdebate.com
-gambling.com
 goldenpalace.com
-goldenrivieracasino.com
 hacktivismo.com
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -48,6 +44,7 @@ nmrc.org
 noblogs.org
 ntc.party
 online.worldcasinodirectory.com
+partypoker.com
 pof.com
 premaritalsex.info
 presearch.org
@@ -57,6 +54,7 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safe2choose.org
 secfirst.org
+securevpn.com
 shia.org
 socom.mil
 speeddater.co.uk
@@ -64,7 +62,6 @@ spinpalace.com
 surfeasy.com
 tblop.com
 telegra.ph
-toponlinecasino.com.ph
 transwhiz.com
 use-application-dns.net
 vk.com

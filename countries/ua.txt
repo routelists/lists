@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1prime.ru
@@ -57,6 +57,7 @@ dnr24.com
 doh-fi.blahdns.com
 domkino-premium.tv
 domkino.tv
+download.ru
 drweb.ru
 duma.gov.ru
 dzen.ru
@@ -93,6 +94,7 @@ inetprivacy.com
 inosmi.ru
 interfax.ru
 islam.ru
+jabber.ru
 jokercasino.com.ua
 justicewomen.com
 karusel-tv.ru
@@ -242,6 +244,7 @@ tigerweb.ru
 tnt-online.ru
 translate.ru
 translate.yandex.ru
+transwhiz.com
 trkmillet.ru
 tv.rbc.ru
 tvc.ru
@@ -249,7 +252,6 @@ tvzvezda.ru
 ucoz.ru
 ukraina.ru
 vesti.ru
-vgtrk.ru
 video-preview.s3.yandex.net
 vk.com
 vremya.tv

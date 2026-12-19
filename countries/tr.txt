@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -41,6 +41,7 @@ bluedomepress.com
 bogus.d2a8n1.rootcanary.net
 boykotyap.com
 bravoporn.com
+buddhanet.net
 budweiser.com
 casino.com
 casinotropez.com
@@ -55,7 +56,6 @@ coronavirus.app
 cyberghostvpn.com
 ddosecrets.com
 dialogueplatform.eu
-direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
@@ -76,6 +76,7 @@ firatnews.com
 forum.mhut.org
 fountainmagazine.com
 freespeechdebate.com
+friendfinder.com
 fuckingfreemovies.com
 gabile.com
 gambling.com
@@ -119,14 +120,12 @@ istanbullgbti.org
 jackdaniels.com
 jackpotcitycasino1.com
 justusboys.com
-kamusaati.com
 kaosgl.org
 kaosgldernegi.org
 kasaum.ankara.edu.tr
 kitapokuyorum.org
 knapsackforhope.org
 kurdishdailynews.org
-kurdishherald.com
 kurdishrights.org
 lambdaistanbul.org
 lehighdialogue.org
@@ -158,6 +157,7 @@ mezopotamyaajansi35.com
 mnr.gov.cn
 mp3.com
 mta-sts.proton.me
+mustafaakyol.org
 nazarene.org
 nerinaazad.org
 niagarafoundation.org
@@ -191,7 +191,9 @@ privateinternetaccess.com
 protonvpn.com
 psiphon.ca
 purevpn.com
+qhnews.com
 riverbelle.com
+rki.de
 roblox.com
 romhaber.com
 royalhoneysepeti.com

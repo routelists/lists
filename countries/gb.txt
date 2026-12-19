@@ -1,6 +1,5 @@
-# Domains blocked in GB per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GB per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.st
-1337x.to
 abpr2.railfan.net
 afp.com
 amp.cloudflare.com
@@ -41,6 +40,7 @@ secfirst.org
 shia.org
 socom.mil
 speeddater.co.uk
+sputniknews.com
 surfeasy.com
 transwhiz.com
 xxx.lanl.gov

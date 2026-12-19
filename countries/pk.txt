@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -94,7 +94,6 @@ fnpk.org
 foreignpolicy.com
 forum.mhut.org
 freeservers.com
-freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
 friendfinder.com
@@ -247,7 +246,6 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
-transwhiz.com
 trashy.com
 truecaller.com
 tumblr.com
@@ -270,6 +268,7 @@ westernunion.com
 wikimapia.org
 worldsingles.com
 xhamster.com
+xinjiang.gov.cn
 xnxx.com
 xvideos.com
 xxlmag.com

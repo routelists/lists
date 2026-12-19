@@ -1,8 +1,9 @@
-# Domains blocked in IQ per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
 8kun.top
+abcunderwear.com
 about.riot.im
 abpr2.railfan.net
 absinth.com
@@ -31,7 +32,6 @@ astalavista.box.sk
 badoo.com
 bcc.chat
 beeg.com
-beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bit.ly
@@ -65,7 +65,6 @@ forum.mhut.org
 freespeechdebate.com
 friendfinder.com
 fuckingfreemovies.com
-fustany.com
 gayegypt.com
 gayscape.com
 gaystarnews.com
@@ -156,11 +155,9 @@ rargb.to
 rights-iq.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rtr-planeta.com
 rutube.ru
 saidshuhada.com
 sasapost.com
-satp.org
 scribd.com
 scruff.com
 secfirst.org

@@ -1,6 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
-0dt.net
-0eb.net
+# Domains blocked in IT per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 123movies.is
 123movies.to
 123savemp3.net
@@ -45,6 +43,7 @@ cineblog01.top
 cineblog01hd.net
 cinemano.info
 cinemasubito.com
+cis.minsk.by
 conexaomp3.com
 cricfree.sc
 cricfree.sx
@@ -149,10 +148,8 @@ livetv107.net
 livetv110.net
 livetv111.net
 livetvcdn.net
-lshunter.net
 luckynugget.com
 marapcana.com
-marapcana.org
 mask-h2.icloud.com
 mask.icloud.com
 masmp3s.com
@@ -257,6 +254,7 @@ stardelcinema.org
 streamblog.tv
 streamingdb.co
 streamingfilm.it
+suenamp3.com
 surfeasy.com
 taimp3.net
 tantifilm.com
@@ -294,5 +292,4 @@ yandexwebcache.net
 yify-torrent.org
 yourbittorrent.com
 yts.lt
-yts.mx
 zamuziku.ucoz.com

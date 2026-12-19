@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -189,6 +189,7 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
+copticchurch.net
 coquette.com
 covidtracking.com
 cpj.org
@@ -207,7 +208,6 @@ d2dj0qptshsals.cloudfront.net
 dailyhotnews.ru
 dailymail.co.uk
 dailymotion.com
-darknet.org.uk
 darpa.mil
 day.kyiv.ua
 daymohk.org
@@ -400,6 +400,7 @@ grindr.mobi
 gsc-game.com
 guardster.com
 gubernia.media
+guildwars.com
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -440,6 +441,7 @@ iarf.net
 iaru.org
 ichkeria.info
 ici.radio-canada.ca
+icij.org
 icj.org
 idea.int
 idelreal.org
@@ -527,6 +529,7 @@ knack.be
 knapsackforhope.org
 knews.kg
 kosa.media
+kraken.com
 krishna.com
 krymsos.com
 kuzpress.ru
@@ -586,6 +589,7 @@ lsm.lv
 luckynugget.com
 lurkmore.media
 m.youtube.com
+macfound.org
 magicjack.com
 maidan.org.ua
 mail.proton.me
@@ -706,7 +710,6 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
-oca.org
 occrp.org
 oceanconservancy.org
 ochevidcy.com
@@ -758,6 +761,7 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
+pmi.com
 pn14.info
 podrobnosti.ua
 pof.com
@@ -891,6 +895,7 @@ search.aol.com
 search.com
 searchindia.com
 secfirst.org
+seclists.org
 secure.avaaz.org
 securevpn.im
 seed4.me
@@ -1065,7 +1070,6 @@ uscg.mil
 ushmm.org
 usrf.us
 utro02.tv
-vanguardnewsnetwork.com
 vector.im
 verstka.media
 vesma.today
@@ -1121,6 +1125,7 @@ worldwildlife.org
 wpengine.com
 write.as
 wsjournal.ru
+wsws.org
 wupj.org
 wwf.panda.org
 x.com
@@ -1150,7 +1155,6 @@ zagony.ru
 zaprava.ru
 zaxid.net
 zeit.de
-zekovnet.ru
 zenvpn.net
 zhurnal.lib.ru
 zona.media

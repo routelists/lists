@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -278,7 +278,6 @@ saadahpress.net
 sabanews.net
 sahafah24.net
 samesexmarriage.ca
-sasapost.com
 saudiaffairs.net
 saudiahosting.com
 saudicasinos.com
@@ -335,7 +334,6 @@ topdrawers.com
 tor.eff.org
 torproject.org
 transsexual.org
-transwhiz.com
 trashy.com
 trtarabi.com
 truecaller.com

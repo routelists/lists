@@ -1,5 +1,6 @@
-# Domains blocked in MM per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1221cd.org
+1337x.st
 1800respect.org.au
 3wishes.com
 7day.news
@@ -9,6 +10,7 @@ abs.twimg.com
 absinth.com
 account.proton.me
 addons.opera.com
+adventist.org
 airvpn.org
 alarmmyanmar.org
 amnesty.org
@@ -20,6 +22,7 @@ anglicancommunion.org
 api.directory.signal.org
 api.protonvpn.ch
 apwld.org
+ar.m.wikipedia.org
 arabxnxx.org
 arakanarmy.net
 archive.ph
@@ -34,6 +37,7 @@ ayinepan.com
 bacardi.com
 banthis.tv
 barnesandnoble.com
+bawa101.com
 bcc.chat
 bestfreetube.xxx
 bhrn.org.uk
@@ -77,6 +81,8 @@ clintonfoundation.org
 cloudflare-dns.com
 cmsmdy.blogspot.com
 cnfhq.org
+collegehumor.com
+commons.wikimedia.org
 coquette.com
 coronavirus.app
 creativecommons.org
@@ -124,6 +130,7 @@ external.xx.fbcdn.net
 facebook.com
 fbcdn.net
 federaluniversity.org
+feedtheminds.org
 feminist.com
 feminist.org
 fhi360.org
@@ -146,12 +153,16 @@ gandawunshwebagan.com
 gaylifeformyanmar.blogspot.com
 genderit.org
 generation96.blogspot.com
+getacookrecipe.wordpress.com
 getlantern.org
 getoutline.org
 giganews.com
 girlsnotbrides.org
+globalconservation.org
 globalr2p.org
 glsen.org
+godalone.org
+gofundme.com
 gov.nugmyanmar.org
 guerrillagirls.com
 health.com
@@ -161,11 +172,13 @@ hiburma.net
 hide.me
 hidemyass.com
 hinge.co
+hitb.org
 hivinfomyanmar.org
 hola.org
 hootsuite.com
 hotporntubes.com
 hotspotshield.com
+howtouseabortionpill.org
 humanrightsactioncenter.com
 hustler.com
 i.instagram.com
@@ -191,6 +204,7 @@ internetjournal.media
 ipvanish.com
 irrawaddy.com
 isupportmyanmar.com
+iucn.org
 ivpn.net
 janesdueprocess.org
 jmarshall.com
@@ -212,6 +226,7 @@ karen.kicnews.org
 karennationalunion.net
 karennews.org
 karenwomen.org
+khitzay.com
 khonumthung.org
 khrg.org
 kick.com
@@ -222,23 +237,25 @@ knuhq.org
 knwo.wordpress.com
 ko-htike.blogspot.com
 koshwehtoo.wordpress.com
+kyaukphrunet.wordpress.com
 kyipaypar.xyz
 lalgbtcenter.org
 lantern.io
 lasenza.com
 lbry.com
 lbry.org
-letpandailynews.com
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
 limetorrents.lol
 lingo.com
+livejournal.com
 login.tailscale.com
 lookaside.facebook.com
 lostfootsteps.org
 lrcmyanmar.org
+macfound.org
 madre.org
 magwaygov.org
 mahana.org.mm
@@ -268,7 +285,6 @@ mmcdm.org
 mmg.whatsapp.net
 mmonline365.com
 mmrednews.com
-mmtimes.com
 mnr.gov.cn
 moali.gov.mm
 mobileeducationpartnerships.org
@@ -295,6 +311,7 @@ msh.org
 msichoices.org
 mtmblog.blogspot.com
 mullvad.net
+myanmar-housing.com
 myanmar-image.com
 myanmar-now.org
 myanmar.anglican.org
@@ -321,7 +338,6 @@ nenow.in
 networkmyanmar.org
 newalbumreleases.net
 newsvsinformation.com
-newsweek.com
 nmap.org
 noblogs.org
 nordvpn.com
@@ -335,9 +351,9 @@ o0.ingest.sentry.io
 oceanconservancy.org
 omct.org
 onekyat.com
+onepay.com.mm
 ooni.org
 ooni.torproject.org
-openai.com
 opendevelopmentmekong.net
 opendevelopmentmyanmar.net
 opentech.fund
@@ -348,6 +364,7 @@ palaungland.org
 paowomensunion.wordpress.com
 partypoker.com
 patreon.com
+paypal.com
 pbs.twimg.com
 peacefire.org
 persecution.org
@@ -390,10 +407,12 @@ radiofreel.gitlab.io
 radiofreetexas.com
 ran.org
 refugeesinternational.org
+remaxonlineshop.com
 reproductiverights.org
 reprolegalhelpline.org
 resurj.org
 rfa.org
+rgo47.com
 riftgame.com
 rohingya.org
 rohingyakhobor.com
@@ -408,6 +427,7 @@ santhitsa.net
 savefrom.net
 savemyanmar.org
 savethechildren.net
+sawbwacoffee.com
 sbs.com.au
 scarleteen.com
 scontent-ams4-1.cdninstagram.com
@@ -418,6 +438,7 @@ secfirst.org
 seclists.org
 securevpn.com
 securevpn.im
+securityinabox.org
 seemygf.com
 seinkhalote.blogspot.com
 sexandu.ca
@@ -475,16 +496,18 @@ trustvpn.me
 tunnelbear.com
 twitter.com
 u4.no
+uber.com
 ultimate-anonymity.com
+ultimatebirthcontrol.com
 ultravpn.com
 unfe.org
 upload.twitter.com
 uscampaignforburma.org
-usdp.org.mm
 venus.com
 veracrypt.fr
 video.cdninstagram.com
 video.twimg.com
+visit-bagan.com
 vpn-api.proton.me
 vpngate.net
 vpnunlimited.com
@@ -495,6 +518,7 @@ weedmaps.com
 wfrtds.org
 whatsapp.com
 whynotbi.com
+wix.com
 x.com
 xhamster.com
 xinhuanet.com
@@ -504,6 +528,7 @@ xxx.lanl.gov
 xxx4hindi.com
 yandex.com
 yandexwebcache.net
+yangononlinestore.com
 yau.edu.mm
 ycdc.gov.mm
 yellowhammerfund.org

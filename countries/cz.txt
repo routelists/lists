@@ -1,12 +1,9 @@
-# Domains blocked in CZ per OONI measurements 2026-11-18..2026-12-18 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
 1tv.ru
 1x-02.com
 1x-bet.com
-1xbet105.com
-1xbet107.com
 1xbet108.com
-1xbet109.com
 1xbet12.com
 1xbet13.com
 1xbet14.com
@@ -44,12 +41,10 @@
 1xbet82.com
 1xbet87.com
 1xbet9.com
-1xbet94.com
 1xbet95.com
 1xhov.xyz
 abpr2.railfan.net
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 betworld3.com
 betworld7.com
@@ -81,6 +76,7 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+pingomatic.com
 premaritalsex.info
 presearch.org
 qhnews.com
@@ -99,6 +95,7 @@ sputniknews.com
 surfeasy.com
 teenhealthfx.com
 transwhiz.com
+tvc.ru
 webmoneycasino.com
 xbet-1.com
 xxx.lanl.gov
