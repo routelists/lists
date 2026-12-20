@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 6topoder.com
 absinth.com
 aguacateverde.com
@@ -84,6 +84,7 @@ ivpn.net
 jp.tiar.app
 lens.google.com
 lgbtnewsnow.org
+lgbtvacationplanners.com
 liberal-venezolano.blogspot.com
 libgen.lc
 lingo.com
@@ -92,9 +93,11 @@ macedoniadelnorte.com
 maduradas.com
 magistv.app
 magistv.info
+magistv.page
 magistv.pro
 magistvmexico.net
 mailinator.com
+megaproxy.com
 miconvive.com
 monitordolarvenezuela.com
 moondash.co.in
@@ -114,10 +117,10 @@ ooni.torproject.org
 pandavpnpro.com
 panties.com
 pbs.org
+pinkcupid.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com
-presearch.org
 presidenciave.com
 primerinforme.com
 privateinternetaccess.com
@@ -126,6 +129,7 @@ protonvpn.com
 psiphon.ca
 purevpn.com
 pvenezuela.com
+qhnews.com
 quelacreo.com
 regionales.macedoniadelnorte.com
 resultadosconvzla.com
@@ -164,6 +168,7 @@ venezuelaaldia.com
 vpitv.com
 walmart.com
 web.wechat.com
+wechat.com
 windscribe.com
 ww1.6topoder.com
 xhamster.com

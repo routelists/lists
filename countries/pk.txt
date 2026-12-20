@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -44,7 +44,6 @@ bibleprobe.com
 bier.com
 biere.com
 blueskyswimwear.com
-bogus.d2a8n1.rootcanary.net
 bravoporn.com
 briarproject.org
 brobible.com
@@ -58,7 +57,6 @@ cerveja.com
 cervezas.com
 chantelle.com
 chasevaluecentre.com
-citizenlab.ca
 cloudflare-ech.com
 collegehumor.com
 com.cy
@@ -94,6 +92,7 @@ fnpk.org
 foreignpolicy.com
 forum.mhut.org
 freeservers.com
+freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
 friendfinder.com
@@ -191,7 +190,6 @@ pof.com
 pokerstars.com
 pornhub.com
 premaritalsex.info
-presearch.org
 pridesource.com
 privatevpn.com
 proton.me
@@ -246,6 +244,7 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
+transwhiz.com
 trashy.com
 truecaller.com
 tumblr.com

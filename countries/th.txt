@@ -1,10 +1,9 @@
-# Domains blocked in TH per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
 4online-gambling.com
 888casino.com
-8kun.top
 amp.cloudflare.com
 asiantribune.com
 av-th.net
@@ -22,10 +21,10 @@ bogus.d2a8n1.rootcanary.net
 bravoporn.com
 casino.com
 casinotropez.com
+chumchonthai.or.th
 coinex.com
 coquette.com
 covid19.moph.go.th
-dailymail.co.uk
 danbooru.donmai.us
 dateinasia.com
 dekdek.com
@@ -41,6 +40,7 @@ excite.com
 fb.watch
 feedtheminds.org
 fnst.org
+folio.procreate.com
 forum.mhut.org
 freedomforthai.carrd.co
 freespeechdebate.com
@@ -73,6 +73,7 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
+linktr.ee
 livestream.com
 lottovip.com
 lovepattaya.com
@@ -107,8 +108,8 @@ pokerstars.com
 pornhub.com
 prachatalk.com
 premaritalsex.info
-presearch.org
 progressivemovement.in.th
+radicalparty.org
 realbeer.com
 redsiam.wordpress.com
 riverbelle.com
@@ -124,7 +125,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
-sports.gamebookers.com
 sportsinteraction.com
 surfeasy.com
 taknai.com
@@ -134,7 +134,6 @@ thaicounsel.com
 thaicuties.com
 thaienews.blogspot.com
 thaigirls100.net
-thepiratebay.org
 tot.co.th
 transwhiz.com
 truemoveh.truecorp.co.th

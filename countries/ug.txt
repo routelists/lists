@@ -1,13 +1,11 @@
-# Domains blocked in UG per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 cfi.co.ug
 doh-fi.blahdns.com
-excite.com
 facebook.com
 forum.mhut.org
 freespeechdebate.com
 fsdinternational.org
-im0-tub-com.yandex.net
 justicewomen.com
 lgbtvacationplanners.com
 libgen.is
@@ -18,8 +16,8 @@ megaproxy.com
 mp3.com
 noblogs.org
 ntc.party
-presearch.org
 proggie.ug
+redstateaccess.com
 secfirst.org
 shia.org
 socom.mil

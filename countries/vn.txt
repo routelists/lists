@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 888casino.com
@@ -6,6 +6,7 @@ amnesty.org
 amp.cloudflare.com
 anhbasam.wordpress.com
 anhemdanchu.org
+anonymouse.org
 bacaytruc.blogspot.com
 baocalitoday.com
 baotiengdan.com
@@ -59,6 +60,7 @@ khoi8406vn.blogspot.com
 kites.vn
 knapsackforhope.org
 lequocquan.blogspot.com
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -91,7 +93,6 @@ phvn.org
 pokerstars.com
 pornhub.com
 premaritalsex.info
-presearch.org
 pubg.com
 pubgm.zing.vn
 queenvn.com
@@ -100,7 +101,6 @@ radiothongluan.free.fr
 rfa.org
 rfi.fr
 roblox.com
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rutube.ru
 sacduc.com
 saigonbao.com

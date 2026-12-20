@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -115,7 +115,6 @@ islamic-relief.com
 islamic-relief.org
 ivpn.net
 joinclubhouse.com
-justicewomen.com
 khabaragency.net
 khilafah.net
 lantern.io
@@ -136,6 +135,7 @@ mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
+nifty.org
 noblogs.org
 noonpost.net
 nordvpn.com
@@ -151,7 +151,6 @@ planetromeo.com
 playboy.com
 pokerstars.com
 pornhub.com
-presearch.org
 presstv.com
 privateinternetaccess.com
 privatevpn.com

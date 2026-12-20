@@ -1,2 +1,0 @@
-# Domains blocked in AL per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
-ntc.party

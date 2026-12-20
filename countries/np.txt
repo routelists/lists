@@ -1,4 +1,4 @@
-# Domains blocked in NP per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NP per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 bcc.chat
 budweiser.com
 chantelle.com
@@ -13,20 +13,14 @@ freshpair.com
 fuckingfreemovies.com
 gotgayporn.com
 im0-tub-com.yandex.net
-implantinfo.com
-justicewomen.com
 knapsackforhope.org
 lasenza.com
-lgbtvacationplanners.com
-presearch.org
 rki.de
 scarleteen.com
-secfirst.org
 sex.com
 siecus.org
 slotland.com
 sportsinteraction.com
-surfeasy.com
 teenhealthfx.com
 xvideos.com
 xxlmag.com

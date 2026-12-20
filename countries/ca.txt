@@ -1,9 +1,8 @@
-# Domains blocked in CA per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
 6.aircell.cc
-888casino.com
 905iptv.com
 amp.cloudflare.com
 app.atntv.cc
@@ -14,10 +13,10 @@ app.zcatt.net
 astalavista.box.sk
 bcc.chat
 bogus.d2a8n1.rootcanary.net
-coinex.com
 com.cy
 destv.me
 doh-fi.blahdns.com
+doh.centraleu.pi-dns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
@@ -49,7 +48,6 @@ noblogs.org
 ntc.party
 panties.com
 premaritalsex.info
-presearch.org
 qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
@@ -58,6 +56,7 @@ shia.org
 socom.mil
 speeddater.co.uk
 surfeasy.com
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net
 z.zcatt.cc

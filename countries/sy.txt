@@ -1,12 +1,10 @@
-# Domains blocked in SY per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
 alasr.ws
 alkawakibi-sy.org
-amin.org
 amp.cloudflare.com
-ansarweb.net
 arabicpost.com
 aramaic-dem.org
 as-ansar.com
@@ -47,7 +45,6 @@ panoramasouria.net
 pinkcupid.com
 pnf.org.sy
 premaritalsex.info
-presearch.org
 rok-online.com
 secfirst.org
 shia.org

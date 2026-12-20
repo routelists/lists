@@ -1,4 +1,4 @@
-# Domains blocked in NZ per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NZ per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -10,7 +10,6 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-granma.cu
 i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -30,7 +29,6 @@ mp3.com
 noblogs.org
 ntc.party
 premaritalsex.info
-presearch.org
 secfirst.org
 shia.org
 socom.mil

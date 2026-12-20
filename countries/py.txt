@@ -1,4 +1,4 @@
-# Domains blocked in PY per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PY per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bahai.org.py
@@ -22,7 +22,7 @@ martinalmada.org
 megaproxy.com
 mp3.com
 noblogs.org
-presearch.org
+qhnews.com
 sanlonewspy.com
 secfirst.org
 shia.org

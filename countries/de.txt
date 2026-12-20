@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 abpr2.railfan.net
 actualidad.rt.com
@@ -74,10 +74,9 @@ omvesti.ru
 panties.com
 politros.com
 premaritalsex.info
-presearch.org
 qhnews.com
-ren.tv
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtde.site
 samidoun.net
@@ -93,6 +92,7 @@ stikeout.im
 streamcloud.plus
 surfeasy.com
 tennis.stream
+transwhiz.com
 vipleague.io
 vipleague.ws
 washingtonpost.com

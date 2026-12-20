@@ -1,4 +1,4 @@
-# Domains blocked in LU per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LU per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 bcc.chat
@@ -25,7 +25,6 @@ noblogs.org
 ntc.party
 ntv.ru
 premaritalsex.info
-presearch.org
 ren.tv
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
@@ -41,6 +40,5 @@ sputniknews.com
 surfeasy.com
 tvc.ru
 vesti.ru
-wluml.org
 xxx.lanl.gov
 yandexwebcache.net

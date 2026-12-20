@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -183,7 +183,6 @@ cafeneveshteh.com
 camsoda.com
 cannaweed.com
 cappuccinomag.com
-carafem.org
 casino.com
 casinotropez.com
 catbox.moe
@@ -212,6 +211,7 @@ cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
+code.jquery.com
 codeberg.org
 coinbase.com
 coinex.com
@@ -277,6 +277,7 @@ donyayebahai.org
 douyin.com
 dr-azizi.ir
 dw.com
+dweb.link
 dzen.ru
 eafworld.com
 ebaumsworld.com
@@ -284,7 +285,6 @@ edaalat.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
-efe.com
 eharmony.com
 ehda.sbmu.ac.ir
 element.io
@@ -372,13 +372,10 @@ getoutline.org
 getsession.org
 ghasemjafari.ir
 ghoghnoos.org
-ghost.org
 giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
-globalpressjournal.com
-glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -543,7 +540,6 @@ jsf.mil
 judaismconversion.org
 juof7.com
 justice4iran.org
-justicewomen.com
 jw.org
 kadivar.maktuob.net
 kala724.net
@@ -555,6 +551,7 @@ kayhan.london
 kelisayejame.org
 keriomaker.com
 khanehamn.org
+kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -584,7 +581,6 @@ learningpartnership.org
 leaseweb.com
 lemonde.fr
 lesbiansubmission.com
-letsencrypt.org
 lgbt.foundation
 lgbtqia.space
 lgbtvacationplanners.com
@@ -780,10 +776,9 @@ positive.org
 postmaster.co.uk
 pps.whatsapp.net
 premaritalsex.info
-presearch.org
-preview.redd.it
 pri.org
 prism-break.org
+privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -828,6 +823,7 @@ rezapahlavi.org
 rferl.org
 rfi.fr
 riverbelle.com
+rki.de
 rockstargames.com
 rollingstone.com
 rollitup.org
@@ -862,7 +858,6 @@ scontent.cdninstagram.com
 scontent.xx.fbcdn.net
 scribd.com
 scruff.com
-sea-watch.org
 secfirst.org
 seclists.org
 secondlife.com
@@ -880,10 +875,8 @@ sexbebin.com
 sexetc.org
 sexiranian.party
 seyedmojtaba-vahedi.blogspot.com
-seznamzpravy.cz
 sfsi.org
 shabnamefekr.blogspot.com
-shadowsocks.org
 shahrvand-yar.com
 shahrvand.com
 shahvani.com
@@ -903,10 +896,9 @@ sibestaan.malakut.org
 sibzamini-dagh.blogspot.com
 siecus.org
 signal.org
-simplex.chat
 sina.com.cn
 sites.google.com
-slate.com
+siti1.com
 slideshare.net
 slotland.com
 snapchat.com
@@ -924,7 +916,6 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
-ssd.eff.org
 st1.zoom.us
 startmail.com
 startpage.com
@@ -962,6 +953,7 @@ telegra.ph
 telegram.me
 telegram.org
 telegraph.co.uk
+termux.org
 test-ipv6.com
 textra.me
 tgp.babesnetwork.com
@@ -997,7 +989,6 @@ torproject.org
 toufan.org
 tourjan.com
 towleroad.com
-transfemscience.org
 transsexual.org
 transwhiz.com
 trashy.com

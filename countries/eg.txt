@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -59,6 +59,7 @@ alquds.co.uk
 alscene.com
 alshaab.com
 altagamoa.org
+althawrah.ye
 altibbi.com
 alwasatparty.com
 amlalommah.net
@@ -79,14 +80,20 @@ api.protonvpn.ch
 apis.google.com
 ar.eohr.org
 arab48.com
+arabi21.com
 arabic.musawah.org
+arabiclgbt.blogspot.com
+arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
 archive.ph
 archive.ubuntu.com
 ardmasr.com
+arij.net
 ask.com
+asrararabiya.com
+assabeel.net
 aswatmag.com
 aswatmasriya.com
 atozproxy.com
@@ -190,6 +197,7 @@ elghad.com
 elmogaz.com
 elsharq.org
 elsharq.web.tv
+eltahalof.com
 elwehda.com
 emhrf.org
 emotionvideo-tv.com
@@ -304,6 +312,7 @@ ifj.org
 ihr.org
 iico.org
 ikhwan.net
+ikhwanonline.com
 ikhwanpress.com
 ikhwantube.com
 ikhwanwiki.com
@@ -398,6 +407,7 @@ matsda2sh.com
 medanelakhbar.com
 medecinsdumonde.org
 medicinenet.com
+meemmagazine.net
 megaproxy.com
 merip.org
 metacrawler.com
@@ -482,7 +492,6 @@ pokerstars.com
 pravda.ru
 premaritalsex.info
 premiumproxy.net
-presearch.org
 primercato.com
 privateinternetaccess.com
 privaterra.org

@@ -1,5 +1,6 @@
-# Domains blocked in AT per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AT per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1tv.ru
+abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -16,7 +17,6 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 kinox.to
 knapsackforhope.org
 lgbtvacationplanners.com
@@ -34,9 +34,9 @@ ntc.party
 ntv.ru
 pingomatic.com
 premaritalsex.info
-presearch.org
 ren.tv
 ria.ru
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rt.com
 rtarabic.com
 rtde.site

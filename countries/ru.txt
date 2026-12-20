@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -208,6 +208,7 @@ d2dj0qptshsals.cloudfront.net
 dailyhotnews.ru
 dailymail.co.uk
 dailymotion.com
+darknet.org.uk
 darpa.mil
 day.kyiv.ua
 daymohk.org
@@ -272,6 +273,7 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
+electrum.org
 elhosting.ru
 elmundo.es
 elpais.com
@@ -358,6 +360,7 @@ gaycity.love
 gazeta.ua
 genderdysphoria.fyi
 genderit.org
+genymotion.com
 geo.orthodoxy.ru
 germanywestcentral.cloudapp.azure.com
 getdrupe.com
@@ -400,7 +403,6 @@ grindr.mobi
 gsc-game.com
 guardster.com
 gubernia.media
-guildwars.com
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -447,6 +449,7 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
+ifc.org
 ifj.org
 ihr.org
 ikhwanonline.com
@@ -484,7 +487,6 @@ islam.plus
 islameyat.com
 istories.media
 itarmy.com.ua
-itblogs.ru
 itch.io
 itgetsbetter.org
 itopvpn.com
@@ -644,7 +646,6 @@ motor1.com
 moz.gov.ua
 mp3.com
 msf.org
-msn.com
 mstdn.io
 mstdn.jp
 mullvad.net
@@ -662,6 +663,7 @@ navalny.com
 navi.gg
 navy.mil
 nazarene.org
+nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
@@ -722,7 +724,6 @@ onlinegambling.com
 ooni.torproject.org
 oovoo.com
 open.substack.com
-openglobalrights.org
 openmedia.io
 openrussia.org
 opensanctions.org
@@ -783,13 +784,13 @@ pps.whatsapp.net
 pravda-tv.ru
 pravda.com.ua
 premaritalsex.info
-presearch.org
 pressorg24.com
 pridesource.com
 privacytools.io
 privateinternetaccess.com
 privatevpn.com
 proekt.media
+professionali.ru
 projectbaseline.com
 projectveritas.com
 prolife.com
@@ -851,7 +852,6 @@ riverbelle.com
 rollitup.org
 romb.tv
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rosdep.org
 roskomsvoboda.org
 royalvegas.com
@@ -943,6 +943,7 @@ spring96.org
 sprotyv.info
 sputnikipogrom.com
 spys.one
+srgssr.ch
 ssd.eff.org
 stalker2.com
 startmail.com

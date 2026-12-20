@@ -1,4 +1,4 @@
-# Domains blocked in BE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -41,7 +41,6 @@ ntc.party
 ntv.ru
 pingomatic.com
 premaritalsex.info
-presearch.org
 ren.tv
 ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net

@@ -1,2 +1,2 @@
-# Domains blocked in SL per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SL per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 awoko.org

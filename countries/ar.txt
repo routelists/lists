@@ -1,4 +1,4 @@
-# Domains blocked in AR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 888casino.com
 agendadelasmujeres.com.ar
 amp.cloudflare.com
@@ -33,7 +33,6 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
-luckynugget.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
@@ -42,7 +41,7 @@ ntc.party
 onu.org.ar
 pokerstars.com
 premaritalsex.info
-presearch.org
+royalvegas.com
 secfirst.org
 serpaj.org
 shia.org
@@ -51,6 +50,5 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 tribunadigital.com.ar
-xvideos.com
 xxx.lanl.gov
 yandexwebcache.net

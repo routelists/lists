@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -8,7 +8,6 @@
 5movierulz.lgbt
 888casino.com
 9gag.tv
-abpr2.railfan.net
 acefile.co
 adultfriendfinder.com
 adultwork.com
@@ -57,12 +56,11 @@ cpimlnd.org
 cricfree.be
 crickethighlights.cricket
 currentaffairspk.com
-cyberghostvpn.com
 cyberhunter.game
+dailymail.co.uk
 dailytimes.com.pk
 dalporn.com
 dawn.com
-ddosecrets.com
 deendar.org
 dfiles.com
 doffitt.com
@@ -100,12 +98,9 @@ im0-tub-com.yandex.net
 imgbox.com
 imqq.com
 indiahatelab.com
-indianrail.gov.in
 inetprivacy.com
 islaminstitut.de
 jackpotcitycasino.com
-jkpdp.in
-justicewomen.com
 kashmirawareness.org
 kashmircivitas.com
 kashmirtimes.com
@@ -161,6 +156,7 @@ parallel-app.com
 pb13.org
 pb4u.org
 pbteam.org
+peacefire.org
 photo-wonder.com
 pinkcupid.com
 piratebay.live
@@ -170,8 +166,8 @@ polymarket.com
 popularfrontindia.org
 pornhub.com
 premaritalsex.info
-presearch.org
 pun2k.org
+purevpn.com
 qhnews.com
 qqplayer.net
 rajabets1.com
@@ -229,7 +225,6 @@ ucweb.com
 ultimate-anonymity.com
 ushareit.com
 vegamovies.yt
-vigovideo.net
 vimple.ru
 vivavideo.tv
 vyke.com

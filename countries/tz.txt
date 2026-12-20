@@ -1,5 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
-3wishes.com
+# Domains blocked in TZ per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 4chan.org
 8kun.top
 abs.twimg.com
@@ -7,9 +6,7 @@ acwf.or.tz
 adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
-afrointroductions.com
 afterellen.com
-agentprovocateur.com
 aljazeera.com
 amp.cloudflare.com
 archive.ph
@@ -21,7 +18,6 @@ bogus.d2a8n1.rootcanary.net
 bravoporn.com
 briarproject.org
 bridges.torproject.org
-casino.com
 change.org
 clubhouse.com
 clubhouse.pubnub.com
@@ -49,7 +45,6 @@ globalfundforwomen.org
 globalgiving.org
 glsen.org
 gotgayporn.com
-granma.cu
 grindr.com
 guildwars.com
 hola.org
@@ -87,7 +82,6 @@ lushstories.com
 m-bet.co.tz
 mamacash.org
 mambaonline.com
-match.com
 megaproxy.com
 mkito.com
 mnr.gov.cn
@@ -116,7 +110,6 @@ playboy.com
 porn.com
 pornhub.com
 premaritalsex.info
-presearch.org
 pridemedia.com
 privateinternetaccess.com
 protonvpn.com
@@ -165,7 +158,6 @@ x.com
 xhamster.com
 xnxx.com
 xvideos.com
-xxlmag.com
 xxx.lanl.gov
 yandexwebcache.net
 youporn.com

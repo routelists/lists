@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 4chan.org
 4online-gambling.com
 888casino.com
@@ -149,7 +149,6 @@ nifty.org
 noblogs.org
 nordvpn.com
 norml.org
-ntc.party
 omania.net
 omanya.net
 onlinegambling.com
@@ -169,7 +168,6 @@ poker.com
 pokerstars.com
 pornhub.com
 premaritalsex.info
-presearch.org
 privateinternetaccess.com
 privatevpn.com
 protonvpn.com
@@ -179,7 +177,6 @@ psiphon.ca
 purevpn.com
 queerty.com
 riverbelle.com
-roblox.com
 rollitup.org
 royalvegas.com
 rxmarijuana.com

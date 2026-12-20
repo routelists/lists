@@ -1,10 +1,9 @@
-# Domains blocked in FR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.st
 1red.com
 1red2.com
 1red24.com
 1tv.ru
-4shared.com
 actualidad.rt.com
 amp.cloudflare.com
 arabic.rt.com
@@ -26,6 +25,7 @@ freespeechdebate.com
 iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
+is0lamanation.blogspot.fr
 iz.ru
 jokabet.com
 justicewomen.com
@@ -45,7 +45,6 @@ libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
-luckyblock.top
 megaproxy.com
 mnr.gov.cn
 mp3.com
@@ -55,7 +54,6 @@ ntc.party
 ntv.ru
 polymarket.com
 premaritalsex.info
-presearch.org
 qbet.com
 qhnews.com
 rapidgator.net
@@ -83,6 +81,7 @@ sputniknews.com
 stake.com
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 tsargrad.tv
 turbobit.net
 tvc.ru
@@ -92,6 +91,7 @@ vesti.ru
 vgtrk.ru
 watchpeopledie.tv
 win-ma-chance.casino
+x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
 ygg.re

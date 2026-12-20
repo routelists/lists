@@ -1,4 +1,4 @@
-# Domains blocked in NG per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NG per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 ablhingo.org
 adultfriendfinder.com
 alt.com
@@ -27,7 +27,6 @@ genderindex.org
 im0-tub-com.yandex.net
 inetprivacy.com
 ipob.org
-justicewomen.com
 knapsackforhope.org
 kraken.com
 kucoin.com
@@ -42,15 +41,13 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 nrm.org.ng
-ntc.party
 omojuwa.com
 onlinenigeria.com
 pof.com
 premaritalsex.info
-presearch.org
+radicalparty.org
 radiobiafra.co
 rki.de
-saharareporters.com
 secfirst.org
 shia.org
 skilledafricans.com
@@ -62,7 +59,6 @@ teenhealthfx.com
 thebiafraherald.co
 thebiafrapost.com
 today.ng
-transwhiz.com
 whatnextafterendsars.com
 writersincharge.com
 xxx.lanl.gov

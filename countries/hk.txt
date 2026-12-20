@@ -1,9 +1,10 @@
-# Domains blocked in HK per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 8964museum.com
 alliancecanadahk.com
 amp.cloudflare.com
 anonymizer.ru
 anonymsurfen.com
+army.mil
 article19.org
 banthis.tv
 bcc.chat
@@ -28,10 +29,8 @@ fbcdn.net
 fbl.itb.gov.hk
 feedtheminds.org
 fidh.org
-flowhongkong.net
 forum.mhut.org
 freespeechdebate.com
-fronterafundrgv.org
 gaymenshealth.org
 hk.asiatatler.com
 hkbayouthcenter.org.hk
@@ -39,11 +38,9 @@ hkccla.org.hk
 hkimperium.com
 hola.org
 hongkonglit.com
-i.instagram.com
 ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
-instagram.fsaw1-13.fna.fbcdn.net
 jsf.mil
 kaleidoscopetrust.com
 khilafah.net
@@ -59,9 +56,7 @@ lingo.com
 lookaside.facebook.com
 megaproxy.com
 mensluxe.hk01.com
-metrodaily.hk
 mp3.com
-navy.mil
 nazarene.org
 ncforum.org.hk
 noblogs.org
@@ -70,9 +65,7 @@ ooni.torproject.org
 pacom.mil
 plug-mirror.rcac.purdue.edu
 premaritalsex.info
-presearch.org
 pridesource.com
-qhnews.com
 quantico.marines.mil
 retaas.hkpc.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -80,9 +73,6 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 satp.org
 scontent-ams4-1.cdninstagram.com
 scontent-frt3-2.cdninstagram.com
-scontent-vie1-1.cdninstagram.com
-scontent.cdninstagram.com
-scontent.xx.fbcdn.net
 secfirst.org
 securevpn.im
 sexandu.ca
@@ -95,7 +85,6 @@ speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sscem.org
-static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
 stratcom.mil
@@ -108,12 +97,9 @@ theglobalobservatory.org
 thesulisclub.com
 thisav.com
 torproject.org
-upload.twitter.com
 usafa.af.mil
 uscg.mil
-video.cdninstagram.com
 wars.vote4.hk
-web.facebook.com
 web.ttm.org.hk
 xuite.net
 xxx.lanl.gov

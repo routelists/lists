@@ -1,12 +1,10 @@
-# Domains blocked in IE per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 casinotropez.com
 cdns.grindr.com
 ddosecrets.com
-deepseek.ai
-dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -16,6 +14,7 @@ im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
 lens.google.com
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 limetorrents.pro
@@ -26,7 +25,6 @@ mp3.com
 noblogs.org
 ntc.party
 planetromeo.com
-presearch.org
 qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rt.com

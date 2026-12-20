@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -19,6 +19,7 @@ clopostars.com
 cobalt.tools
 cursin.net
 davidhurtado.ai
+ddosecrets.com
 diegomartinezmachin.com
 doh-fi.blahdns.com
 dolartoday.com
@@ -84,7 +85,6 @@ pirlotvonline.net
 pokerstars.com
 polymarket.com
 premaritalsex.info
-presearch.org
 qr.io
 r2.cloudflarestorage.com
 rargb.to

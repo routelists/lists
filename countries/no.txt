@@ -1,4 +1,4 @@
-# Domains blocked in NO per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 4chan.org
 adultfriendfinder.com
 allthefallen.moe
@@ -8,7 +8,6 @@ bogus.d2a8n1.rootcanary.net
 btggaming.com
 casinotropez.com
 dating.com
-ddosecrets.com
 deepseek.ai
 dit.whatsapp.net
 dnsleaktest.com
@@ -48,8 +47,6 @@ pingomatic.com
 poker.com
 pokerstars.com
 premaritalsex.info
-presearch.org
-qhnews.com
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
@@ -62,6 +59,7 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 use-application-dns.net
 xxx.lanl.gov
 yandexwebcache.net

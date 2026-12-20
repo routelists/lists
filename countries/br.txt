@@ -1,4 +1,4 @@
-# Domains blocked in BR per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 24horasnews.com.br
 888casino.com
 abortivo.org
@@ -17,8 +17,6 @@ calle2.com
 cartamaior.com.br
 clipwatching.com
 cpopular.com.br
-dating.com
-desculpeanossafalha.com.br
 doh-fi.blahdns.com
 dorisbicudo.com
 ecod.org.br
@@ -41,14 +39,12 @@ jornalistaslivres.org
 jornalprimeirapagina.com.br
 justicewomen.com
 justificando.com
-kat.am
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 livejournal.com
 mask-h2.icloud.com
@@ -69,7 +65,6 @@ ormnews.com.br
 outrosares.net
 photl.com
 premaritalsex.info
-presearch.org
 primeirapagina-to.com.br
 progresso.com.br
 projetoandarilha.com

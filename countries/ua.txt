@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1prime.ru
@@ -45,7 +45,6 @@ crimea.ria.ru
 cripo.com.ua
 dan-news.ru
 dating.ru
-ddosecrets.com
 debt.wmtransfer.com
 diary.ru
 digitalrussia.tv
@@ -57,7 +56,6 @@ dnr24.com
 doh-fi.blahdns.com
 domkino-premium.tv
 domkino.tv
-download.ru
 drweb.ru
 duma.gov.ru
 dzen.ru
@@ -91,6 +89,7 @@ icq.com
 id.bigmir.net
 im0-tub-com.yandex.net
 inetprivacy.com
+informator.news
 inosmi.ru
 interfax.ru
 islam.ru
@@ -183,11 +182,11 @@ pochta.ru
 poehali.tv
 pof.com
 pokerstars.com
+politcentr.ru
 politnavigator.net
 pornoborshch.com
 pravda.ru
 premaritalsex.info
-presearch.org
 qhnews.com
 radiovera.ru
 rambler.ru

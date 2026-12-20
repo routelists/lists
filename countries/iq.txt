@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -32,6 +32,7 @@ astalavista.box.sk
 badoo.com
 bcc.chat
 beeg.com
+beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bit.ly
@@ -48,6 +49,8 @@ cannaweed.com
 carrefouriraq.com
 cdns.grindr.com
 censorship.no
+coptic.net
+dailysabah.com
 dakakenna.com
 dardarkom.tv
 ddosecrets.com
@@ -69,10 +72,10 @@ gayegypt.com
 gayscape.com
 gaystarnews.com
 gaytoday.com
+gc4hr.org
 glaad.org
 glgamesh.com
 gotgayporn.com
-granma.cu
 grindr.com
 grindr.mobi
 herdict.org
@@ -93,6 +96,7 @@ iraqueer.org
 islamicity.com
 justicewomen.com
 katcr.to
+kcna.kp
 kerkukvakfi.com
 kickasstorrents.to
 knapsackforhope.org
@@ -105,7 +109,6 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.lol
 lingo.com
 literotica.com
 lushstories.com
@@ -117,6 +120,7 @@ mediall1.com
 mega.io
 megaproxy.com
 mfa.gov.il
+middleeasteye.net
 mnr.gov.cn
 mobile.element.io
 mombian.com
@@ -148,7 +152,6 @@ poker.com
 pop-iraq.org
 pornhub.com
 premaritalsex.info
-presearch.org
 qhnews.com
 rapidgator.net
 rargb.to
@@ -191,6 +194,7 @@ tinder.com
 tinyurl.com
 torproject.org
 towleroad.com
+transwhiz.com
 tse1.explicit.bing.net
 tubev.sex
 turbobit.net
@@ -201,7 +205,6 @@ uruknews.net
 video-preview.s3.yandex.net
 w.cima4u.tv
 xhamster.com
-xn--mgbaad5cxb7deyuu.com
 xnxx.com
 xnxxx.cc
 xvideos.com

@@ -1,4 +1,4 @@
-# Domains blocked in MD per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MD per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 actiunea2012.ro
@@ -30,6 +30,7 @@ khilafah.net
 kp.md
 kp.ru
 lens.google.com
+lenta.ru
 libgen.is
 libgen.lc
 libgen.rs
@@ -51,18 +52,14 @@ olvia.idknet.com
 orthodox-christianity.org
 ournet.md
 pan.md
-pmrdom.com
 pravda.ru
-presearch.org
 radiomayak.ru
 ren.tv
 rg.ru
 ria.ru
 rtr-planeta.com
-rutube.ru
 searchindia.com
 secfirst.org
-shia.org
 smotrim.ru
 socom.mil
 spinpalace.com

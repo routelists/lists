@@ -1,4 +1,6 @@
-# Domains blocked in IT per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+0dt.net
+0eb.net
 123movies.is
 123movies.to
 123savemp3.net
@@ -60,6 +62,7 @@ demonoid.pw
 demp3.com
 descargarmp3.info
 doh-fi.blahdns.com
+doh.centraleu.pi-dns.com
 e-mp3.ws
 embedezcast.com
 emp3world.ch
@@ -214,8 +217,8 @@ poker.com
 pokerstars.com
 portalehd.net
 portalzuca.com
+portalzuca.net
 premaritalsex.info
-presearch.org
 psychocydd.co.uk
 puntostreaming.com
 putlocker.is

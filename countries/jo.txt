@@ -1,9 +1,8 @@
-# Domains blocked in JO per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
 aflamsexhd.com
 akhbarek.com
 al-akhbar.com
 alhudood.net
-alkhanadeq.com
 almadenahnews.com
 almejharnews.com
 alshoub.tv
@@ -62,6 +61,7 @@ maghtas.com
 mcs-va.tiktok.com
 meemmagazine.net
 megaproxy.com
+middleeasteye.net
 mnr.gov.cn
 mod.gov.il
 mon-va.byteoversea.com
@@ -72,7 +72,6 @@ noblogs.org
 noonpost.com
 nordvpn.com
 nsaem.net
-ntc.party
 opera.com
 p16-sign-sg.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
@@ -81,9 +80,7 @@ p77-sign-sg-lite.tiktokcdn.com
 p77-sign-va.tiktokcdn.com
 p77-va.tiktokcdn.com
 premaritalsex.info
-presearch.org
 protonvpn.com
-purevpn.com
 qanouniyat.org
 qbank.info
 raseef22.com
