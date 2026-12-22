@@ -1,4 +1,4 @@
-# Domains blocked in TG per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TG per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
@@ -22,6 +22,7 @@ mp3.com
 noblogs.org
 pa-lunion.com
 premaritalsex.info
+presearch.org
 rfi.fr
 secfirst.org
 shia.org

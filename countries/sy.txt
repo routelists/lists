@@ -1,9 +1,10 @@
-# Domains blocked in SY per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
 alasr.ws
 alkawakibi-sy.org
+amin.org
 amp.cloudflare.com
 arabicpost.com
 aramaic-dem.org
@@ -14,14 +15,11 @@ consumeraffairs.org.uk
 dawlaty.org
 doh-fi.blahdns.com
 excite.com
-forum.mhut.org
 fraternity-sy.org
 freespeechdebate.com
 giyus.org
-godhatesfags.com
 guardianproject.info
-haririfoundationusa.org
-heart2heart.com
+handjobhub.com
 ikhwanonline.org
 ikhwanpress.com
 im0-tub-com.yandex.net
@@ -29,23 +27,20 @@ imqq.com
 inetprivacy.com
 knapsackforhope.org
 lgbtvacationplanners.com
-libgen.is
-libgen.rs
-libgen.st
-limetorrents.pro
 lingo.com
 mailinator.com
 megaproxy.com
 metacrawler.com
-mnr.gov.cn
-mp3.com
 noblogs.org
 ntc.party
 panoramasouria.net
 pinkcupid.com
 pnf.org.sy
 premaritalsex.info
+presearch.org
+radicalparty.org
 rok-online.com
+sasapost.com
 secfirst.org
 shia.org
 slideshare.net

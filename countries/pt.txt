@@ -1,4 +1,4 @@
-# Domains blocked in PT per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PT per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 amp.cloudflare.com
@@ -6,7 +6,6 @@ bcc.chat
 doh-fi.blahdns.com
 excite.com
 eztv.ag
-eztv.re
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -14,6 +13,7 @@ inetprivacy.com
 katcr.to
 kickasstorrents.to
 knapsackforhope.org
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -26,6 +26,7 @@ mp3.com
 newalbumreleases.net
 noblogs.org
 premaritalsex.info
+presearch.org
 ren.tv
 rtr-planeta.com
 russia.tv

@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -16,6 +16,7 @@ asiabynight.com
 asiamedia.ucla.edu
 asiansmaster.com
 asianthumbs.org
+asiantribune.com
 bangkokstreetwhores.com
 baykoreans.net
 bcc.chat
@@ -35,6 +36,7 @@ cnnasiapacific.com
 confuarme.cafe24.com
 coreaone-news.com
 creamasia.com
+cryptome.org
 dns.lavate.ch
 doh-fi.blahdns.com
 dongyoungsang.com
@@ -53,6 +55,7 @@ friend.com.kp
 fuckingfreemovies.com
 gamespot.co.kr
 gayapatal.com
+gaytoday.com
 gnu.rep.kp
 gotgayporn.com
 hackinthebox.org
@@ -100,12 +103,12 @@ mrchewsasianbeaver.com
 naenara.com.kp
 nkzone.org
 noblogs.org
-ntc.party
 onairkorean.tv
 ournation-school.com
 pikicast.com
 pornhub.com
 premaritalsex.info
+presearch.org
 rodong.rep.kp
 royalvegas-casino-kr.com
 ryongnamsan.edu.kp

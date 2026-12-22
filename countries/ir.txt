@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -30,6 +30,7 @@ absinth.com
 absolut.com
 academix.iranacademia.com
 adambarfii.com
+addons.mozilla.org
 adultfriendfinder.com
 advocate.com
 aeenebahai.org
@@ -87,7 +88,6 @@ app.element.io
 app.wire.com
 arablounge.com
 archive.is
-archive.org
 archive.ph
 ariannelingerie.com
 art-ghadimiha.blogspot.com
@@ -193,10 +193,10 @@ cdn.fbsbx.com
 cdns.grindr.com
 cdt.org
 centcom.mil
+certbot.eff.org
 cerveja.com
 cervezas.com
 ceskatelevize.cz
-cesr.org
 ch1.cc
 chantelle.com
 chekhabar.com
@@ -220,11 +220,10 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
-coreos.com
 cpimlm.org
 cpj.org
+credibilitycoalition.org
 cultdeadcow.com
-currenttime.tv
 cyberfreehost.com
 cyberghostvpn.com
 cyberpolice.ir
@@ -250,6 +249,7 @@ delicates.co.uk
 destructoid.com
 dhamma.org
 dharmanet.org
+dia.mil
 dialogt.de
 digitrain.ir
 discord.com
@@ -277,11 +277,11 @@ donyayebahai.org
 douyin.com
 dr-azizi.ir
 dw.com
-dweb.link
 dzen.ru
 eafworld.com
 ebaumsworld.com
 edaalat.org
+edf.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
@@ -396,7 +396,6 @@ haalvsh.org
 haaretz.com
 hafezoon.net
 hailnews.net
-hakikatadalethafiza.org
 hambastegi.org
 hambastegimeli.com
 hamkhone.ir
@@ -404,6 +403,8 @@ hanes.com
 happiex.com
 hardsextube.com
 hasatoday.com
+heineken.com
+helvetas.ch
 hemid.com
 hengaw.net
 herdict.org
@@ -413,7 +414,6 @@ hidemyass.com
 hightimes.com
 hinge.co
 hivpn.in
-hivsti.com
 hola.org
 homa.org
 homayounshajarian.blogfa.com
@@ -422,6 +422,7 @@ hornet.com
 hosseinsanapour.blogfa.com
 hotbot.com
 hotgaylist.com
+hoticle.com
 hotkerio.com
 hotspotshield.com
 howtogrowmarijuana.com
@@ -449,6 +450,7 @@ iew.ir
 ifacetimeapp.com
 ifge.org
 igap.net
+ign.com
 ikwro.org.uk
 ilga-europe.org
 ilga.org
@@ -519,6 +521,7 @@ islamage.com
 islameyat.com
 islamhouse.com
 islamicweb.com
+islaminstitut.de
 islamport.com
 istripper.com
 ivpn.net
@@ -546,12 +549,12 @@ kala724.net
 kaleme.com
 kampain.info
 kaosgl.org
+kasr-alsanam.com
 katcr.to
 kayhan.london
 kelisayejame.org
 keriomaker.com
 khanehamn.org
-kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -581,6 +584,7 @@ learningpartnership.org
 leaseweb.com
 lemonde.fr
 lesbiansubmission.com
+letsencrypt.org
 lgbt.foundation
 lgbtqia.space
 lgbtvacationplanners.com
@@ -670,6 +674,7 @@ msmagazine.com
 mubi.com
 muhammadanism.com
 mullvad.net
+multiproxy.org
 music.youtube.com
 musicema.com
 musixmatch.com
@@ -678,7 +683,6 @@ myabortionstory.tumblr.com
 myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
-nature.com
 nazarene.org
 nazarnews.com
 nbc.com
@@ -700,7 +704,6 @@ nmrc.org
 noblogs.org
 nordvpn.com
 nourizadeh.com
-novayapolsha.pl
 nsdapao.info
 nshrs.com
 ntc.party
@@ -754,6 +757,7 @@ persian.kamangir.net
 persianbahaimedia.org
 persianblog.ir
 persianbooks2.blogspot.com
+persiangig.com
 peta.xxx
 pexels.com
 peykeiran.com
@@ -776,17 +780,18 @@ positive.org
 postmaster.co.uk
 pps.whatsapp.net
 premaritalsex.info
+presearch.org
 pri.org
+pridesource.com
 prism-break.org
-privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
-projectveritas.com
 protonvpn.com
 protothema.gr
 proxify.com
 proxy.org
+proxytools.sourceforge.net
 psiphon.ca
 pubg.com
 purevpn.com
@@ -796,6 +801,7 @@ qombol.com
 qph.fs.quoracdn.net
 queerty.com
 quora.com
+radicalparty.org
 radio-neda.blogspot.com
 radiofa.gitlab.io
 radiofarda.com
@@ -823,7 +829,6 @@ rezapahlavi.org
 rferl.org
 rfi.fr
 riverbelle.com
-rki.de
 rockstargames.com
 rollingstone.com
 rollitup.org
@@ -831,6 +836,7 @@ roohsavar.com
 roozonline.com
 rowzane.com
 royalvegas.com
+rozblog.com
 rsf.org
 rtarabic.com
 rte.ie
@@ -858,6 +864,7 @@ scontent.cdninstagram.com
 scontent.xx.fbcdn.net
 scribd.com
 scruff.com
+sea-watch.org
 secfirst.org
 seclists.org
 secondlife.com
@@ -867,7 +874,6 @@ securevpn.com
 securevpn.im
 securityinabox.org
 senario.net
-sendspace.com
 sex.com
 sex0098.com
 sexandu.ca
@@ -877,6 +883,7 @@ sexiranian.party
 seyedmojtaba-vahedi.blogspot.com
 sfsi.org
 shabnamefekr.blogspot.com
+shadowsocks.org
 shahrvand-yar.com
 shahrvand.com
 shahvani.com
@@ -916,6 +923,7 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
+ssd.eff.org
 st1.zoom.us
 startmail.com
 startpage.com
@@ -1060,6 +1068,7 @@ weibo.com
 well.com
 wevpn.pw
 whatsapp.com
+wikihow.com
 wikileaks.org
 wikimapia.org
 winespectator.com
@@ -1082,6 +1091,7 @@ wylsh.com
 x.com
 x1337x.eu
 xanga.com
+xda-developers.com
 xhamster.com
 xnxx.com
 xvideos.com

@@ -1,4 +1,8 @@
-# Domains blocked in QA per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in QA per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+aletejahtv.com
+arabanticorruption.org
+bahai-writings.org
 mykalimag.com
+nifty.org
 purevpn.com
 qatarsucks.com

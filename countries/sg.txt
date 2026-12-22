@@ -1,10 +1,8 @@
-# Domains blocked in SG per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
-123tvnow.com
+# Domains blocked in SG per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1xsinga.com
 22bets.me
 77betsg.com
 888casino.com
-abpr2.railfan.net
 amp.cloudflare.com
 ashleymadison.com
 asiasentinel.com
@@ -34,10 +32,13 @@ goldenpalace.com
 herdict.org
 ifj.org
 im0-tub-com.yandex.net
+indignationsg.com
+inetprivacy.com
 ipair.com
 islaminstitut.de
 josesho.com
-justicewomen.com
+kcna.kp
+knapsackforhope.org
 ladbrokes.com
 lawyersforliberty.org
 lgbtvacationplanners.com
@@ -52,7 +53,6 @@ mnr.gov.cn
 mp3.com
 muslimmatrimonial.com
 noblogs.org
-ntc.party
 paddypower.com
 partypoker.com
 penthouse.com
@@ -62,6 +62,9 @@ pof.com
 pokerstars.com
 pornhub.com
 premaritalsex.info
+presearch.org
+qhnews.com
+radicalparty.org
 relxsg.com
 rki.de
 rollitup.org
@@ -75,13 +78,13 @@ shia.org
 shroomery.org
 slotland.com
 socom.mil
-solarmovie.ph
 spinpalace.com
 sportingbet.com
 sportsbet.com.au
 sportsinteraction.com
 surfeasy.com
 the-cloak.com
+thecoverage.my
 transitioning.org
 transwhiz.com
 unibet.com
@@ -93,7 +96,6 @@ xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 yes8sg.com
-ymca.int
 youporn.com
 yts.mx
 zanzu.nl

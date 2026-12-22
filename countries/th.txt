@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -15,7 +15,6 @@ betbrain.com
 betdaq.com
 betfair.com
 bglad.com
-blackhat.be
 blackjackinfo.com
 bogus.d2a8n1.rootcanary.net
 bravoporn.com
@@ -25,6 +24,7 @@ chumchonthai.or.th
 coinex.com
 coquette.com
 covid19.moph.go.th
+dailymail.co.uk
 danbooru.donmai.us
 dateinasia.com
 dekdek.com
@@ -37,7 +37,6 @@ elect.in.th
 en.wikipedia.org
 enlightened-jurists.com
 excite.com
-fb.watch
 feedtheminds.org
 fnst.org
 folio.procreate.com
@@ -51,7 +50,6 @@ gboysiam.com
 goldenrivieracasino.com
 gotgayporn.com
 gthai.net
-hackforums.net
 hitb.org
 hotgaylist.com
 hotspotshield.com
@@ -91,7 +89,6 @@ mp3.com
 mrcmekong.org
 neonjoint.com
 nhentai.net
-nmrc.org
 no112.org
 noblogs.org
 ntc.party
@@ -99,7 +96,6 @@ nypost.com
 onejav.com
 partypoker.com
 peta.xxx
-phrack.org
 pinnacle.com
 pof.com
 poker.com
@@ -108,10 +104,13 @@ pokerstars.com
 pornhub.com
 prachatalk.com
 premaritalsex.info
+presearch.org
 progressivemovement.in.th
+qhnews.com
 radicalparty.org
 realbeer.com
 redsiam.wordpress.com
+researchgate.net
 riverbelle.com
 rollitup.org
 royalvegas.com
@@ -131,7 +130,6 @@ taknai.com
 th.wikipedia.org
 thaichix.com
 thaicounsel.com
-thaicuties.com
 thaienews.blogspot.com
 thaigirls100.net
 tot.co.th

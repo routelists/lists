@@ -1,16 +1,17 @@
-# Domains blocked in GR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
+casinotropez.com
 dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
-feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
+goldenrivieracasino.com
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org
@@ -26,6 +27,7 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 premaritalsex.info
+presearch.org
 ren.tv
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -34,13 +36,15 @@ royalvegas.com
 rt.com
 secfirst.org
 shia.org
+slotland.com
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
+sportsinteraction.com
 sputniknews.com
 surfeasy.com
 thepiratebay.org
-transwhiz.com
 tvc.ru
 x1337x.eu
 xxx.lanl.gov

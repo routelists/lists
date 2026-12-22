@@ -1,4 +1,4 @@
-# Domains blocked in MK per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MK per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bglad.com
@@ -15,6 +15,8 @@ lingo.com
 megaproxy.com
 noblogs.org
 ntc.party
+premaritalsex.info
+presearch.org
 secfirst.org
 spinpalace.com
 surfeasy.com

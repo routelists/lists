@@ -1,4 +1,5 @@
-# Domains blocked in PR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 amp.cloudflare.com
 bogus.d2a8n1.rootcanary.net
 doh-fi.blahdns.com
@@ -20,6 +21,7 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 premaritalsex.info
+presearch.org
 secfirst.org
 shia.org
 socom.mil

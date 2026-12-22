@@ -1,12 +1,14 @@
-# Domains blocked in FR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.st
 1red.com
 1red2.com
 1red24.com
 1tv.ru
+4shared.com
 actualidad.rt.com
 amp.cloudflare.com
 arabic.rt.com
+banthis.tv
 bcc.chat
 betflip.io
 cbet.gg
@@ -16,7 +18,6 @@ de.rt.com
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
 excite.com
-fcstream.cc
 feedtheminds.org
 fifostream.tv
 forum.mhut.org
@@ -25,10 +26,8 @@ freespeechdebate.com
 iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
-is0lamanation.blogspot.fr
 iz.ru
 jokabet.com
-justicewomen.com
 katcr.to
 katehon.com
 kickasstorrents.to
@@ -45,6 +44,9 @@ libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
+livejournal.com
+livetv.sx
+luckyblock.top
 megaproxy.com
 mnr.gov.cn
 mp3.com
@@ -54,6 +56,7 @@ ntc.party
 ntv.ru
 polymarket.com
 premaritalsex.info
+presearch.org
 qbet.com
 qhnews.com
 rapidgator.net
@@ -66,7 +69,8 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
 rtr-planeta.com
 russia.tv
-sci-hub.st
+sci-hub.ee
+sci-hub.shop
 sci-hub.wf
 secfirst.org
 shia.org
@@ -95,3 +99,4 @@ x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
 ygg.re
+yonibet3.io

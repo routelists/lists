@@ -1,4 +1,3 @@
-# Domains blocked in MU per OONI measurements 2026-11-19..2026-12-19 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MU per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 ntc.party
-shoe.org
 surfeasy.com

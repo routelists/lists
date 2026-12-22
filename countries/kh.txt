@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 amnezia.org
 ananzi.co.za
@@ -8,11 +8,12 @@ cambodiadaily.com
 cambodiareview2021.wordpress.com
 camnews.org
 carafem.org
-comfrel.org
+ccimcambodia.org
+change.org
+creativecommons.org
 ddosecrets.com
 deepseek.ai
 discord.com
-doh-fi.blahdns.com
 dtn7.com
 edge-mqtt.facebook.com
 english.cambodiadaily.com
@@ -21,7 +22,6 @@ external.xx.fbcdn.net
 fbcdn.net
 feminist.org
 foursquare.com
-freemuse.org
 freespeechdebate.com
 fteproxy.org
 fundtexaschoice.org
@@ -36,16 +36,13 @@ instinctmagazine.com
 janesdueprocess.org
 justassociates.org
 kamnotra.io
+kcna.kp
 khmernote.com
 lalgbtcenter.org
 lantern.io
 lgbtvacationplanners.com
 lookaside.facebook.com
-mailinator.com
 makeamazonpay.com
-media-arn2-1.cdn.whatsapp.net
-media.fevn1-1.fna.whatsapp.net
-messenger.com
 mizzima.com
 mormon.org
 mothernaturecambodia.org
@@ -57,11 +54,11 @@ omct.org
 ooni.org
 ooni.torproject.org
 openvpn.net
-opera.com
 orbot.app
 pbs.twimg.com
 pflag.org
 postkhmer.com
+presearch.org
 prism-break.org
 privatevpn.com
 proton.me
@@ -86,7 +83,6 @@ static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
 surfeasy.com
-techlore.tech
 theregister.co.uk
 ticambodia.org
 torproject.org
@@ -98,7 +94,6 @@ vodenglish.news
 vodhotnews.com
 vodkhmer.news
 vpngate.net
-watphnom-news.com
 web.facebook.com
 x.com
 xxx.lanl.gov

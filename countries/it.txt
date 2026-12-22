@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 0dt.net
 0eb.net
 123movies.is
@@ -62,7 +62,6 @@ demonoid.pw
 demp3.com
 descargarmp3.info
 doh-fi.blahdns.com
-doh.centraleu.pi-dns.com
 e-mp3.ws
 embedezcast.com
 emp3world.ch
@@ -102,7 +101,6 @@ guardarefilm.co
 guardarefilm.com
 guardarefilm.me
 guardarefilm.tv
-gutenberg.org
 hdgratis.net
 holigantv.com
 igg-games.com
@@ -121,7 +119,6 @@ ivave.com
 iwannawatch.net
 iwannawatch.to
 jackpotcitycasino1.com
-justicewomen.com
 kat.am
 katcr.to
 kickasstorrents.to
@@ -151,8 +148,10 @@ livetv107.net
 livetv110.net
 livetv111.net
 livetvcdn.net
+lshunter.net
 luckynugget.com
 marapcana.com
+marapcana.org
 mask-h2.icloud.com
 mask.icloud.com
 masmp3s.com
@@ -219,6 +218,7 @@ portalehd.net
 portalzuca.com
 portalzuca.net
 premaritalsex.info
+presearch.org
 psychocydd.co.uk
 puntostreaming.com
 putlocker.is

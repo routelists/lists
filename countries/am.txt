@@ -1,15 +1,19 @@
-# Domains blocked in AM per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AM per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 doh-fi.blahdns.com
-excite.com
 feedtheminds.org
+forum.mhut.org
 freespeechdebate.com
-knapsackforhope.org
+libgen.is
+libgen.rs
+libgen.st
 mnr.gov.cn
+mp3.com
 noblogs.org
 ntc.party
 pokerstars.com
 premaritalsex.info
+presearch.org
 secfirst.org
 shia.org
 socom.mil

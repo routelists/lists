@@ -1,4 +1,4 @@
-# Domains blocked in LT per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LT per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 betway.com
@@ -8,20 +8,19 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-ipfs.io
-justicewomen.com
 knapsackforhope.org
 libgen.is
 libgen.rs
 libgen.st
-lingo.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
 premaritalsex.info
+presearch.org
 qhnews.com
+rt.com
 secfirst.org
 shia.org
 socom.mil
@@ -30,7 +29,6 @@ spinpalace.com
 sputniknews.lt
 surfeasy.com
 tvc.ru
-unibet.com
 vk.com
 weibo.com
 xxx.lanl.gov

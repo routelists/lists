@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -39,6 +39,7 @@ afpforum.com
 agenceurope.eu
 agents.media
 agentura.ru
+agitclub.ru
 aglob.ru
 agora.legal
 airvpn.org
@@ -131,7 +132,6 @@ blackseatv.com
 blancvpn.com
 blogs.voanews.com
 bluehost.com
-bme.com
 boingboing.net
 bok-o-bok.com
 bok-o-bok.ru
@@ -189,7 +189,6 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
-copticchurch.net
 coquette.com
 covidtracking.com
 cpj.org
@@ -240,6 +239,7 @@ dn42.dev
 dns.adguard.com
 dnsleaktest.com
 doh-fi.blahdns.com
+doh.centraleu.pi-dns.com
 doh.dns.sb
 donbass.ua
 donpress.com
@@ -403,6 +403,7 @@ grindr.mobi
 gsc-game.com
 guardster.com
 gubernia.media
+guildwars.com
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -449,8 +450,6 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
-ifc.org
-ifj.org
 ihr.org
 ikhwanonline.com
 ilga-europe.org
@@ -482,11 +481,11 @@ ipvanish.com
 ipvnews.org
 irishtimes.com
 is.fi
-isa.org.jm
 islam.plus
 islameyat.com
 istories.media
 itarmy.com.ua
+itblogs.ru
 itch.io
 itgetsbetter.org
 itopvpn.com
@@ -500,7 +499,6 @@ journlab.online
 jsf.mil
 judaism.com
 justassociates.org
-justicewomen.com
 jw.org
 kabobfest.com
 kafanews.com
@@ -516,7 +514,6 @@ kavkazcenter.com
 kavkazr.com
 kavkazweb.net
 kazak-chita.ru
-khakasia.info
 khilafah.net
 khodorkovsky.ru
 kickasstorrents.to
@@ -524,14 +521,12 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
-kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
 knapsackforhope.org
 knews.kg
 kosa.media
-kraken.com
 krishna.com
 krymsos.com
 kuzpress.ru
@@ -585,6 +580,7 @@ lookaside.facebook.com
 looo.ch
 lostfilm.tv
 lotoru.com
+lp-russia.org
 lrt.lt
 lrytas.lt
 lsm.lv
@@ -646,6 +642,7 @@ motor1.com
 moz.gov.ua
 mp3.com
 msf.org
+msn.com
 mstdn.io
 mstdn.jp
 mullvad.net
@@ -672,6 +669,7 @@ networksolutions.com
 nevnov.ru
 nevzorov.tv
 new-rutor.org
+newinform.com
 newnownext.com
 news.google.com
 news.liga.net
@@ -753,7 +751,6 @@ pcnews.ru
 peaceplea.org
 perevedem.ru
 peta.org
-peta.xxx
 pflag.org
 pinknews.co.uk
 piratpartiet.se
@@ -762,7 +759,6 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
-pmi.com
 pn14.info
 podrobnosti.ua
 pof.com
@@ -783,7 +779,9 @@ postimage.io
 pps.whatsapp.net
 pravda-tv.ru
 pravda.com.ua
+pravda.info
 premaritalsex.info
+presearch.org
 pressorg24.com
 pridesource.com
 privacytools.io
@@ -837,6 +835,7 @@ redapes.org
 redkollegia.org
 redshieldvpn.com
 reforum.io
+refugeesinternational.org
 reporter-ua.com
 repubblica.com
 repubblica.it
@@ -851,7 +850,6 @@ risk-inform.com
 riverbelle.com
 rollitup.org
 romb.tv
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rosdep.org
 roskomsvoboda.org
 royalvegas.com
@@ -880,6 +878,7 @@ rutor.org
 rutracker.org
 safe2choose.org
 sakharov.world
+salvationarmy.org
 samesexmarriage.ca
 samizdatonline.org
 satp.org
@@ -922,6 +921,7 @@ slovodel.com
 sme.sk
 snanews.de
 snapchat.com
+sobytiya.info
 socom.mil
 sota.vision
 sotaproject.com
@@ -1061,6 +1061,7 @@ unian.net
 unicef.org
 uniongang.net
 unn.com.ua
+unredacted.org
 unseen.online
 upload.twitter.com
 upogau.org
@@ -1109,6 +1110,7 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
+wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org
@@ -1127,7 +1129,6 @@ wpengine.com
 write.as
 wsjournal.ru
 wsws.org
-wupj.org
 wwf.panda.org
 x.com
 xanga.com
@@ -1136,7 +1137,6 @@ xgay.ru
 xhamster.com
 xnxx.com
 xvideos.com
-xxlmag.com
 xxx.lanl.gov
 y2mate.com
 yandexwebcache.net
@@ -1145,7 +1145,6 @@ yesilgazete.org
 yle.fi
 yola.com
 youporn.com
-yourls.org
 youtu.be
 youtube.com
 yt3.ggpht.com

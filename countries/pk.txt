@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -12,6 +12,8 @@ acidviolence.org
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
+ahmadiyya-islam.org
+ahmadiyya.ca
 ahmadiyya.org.au
 alifailaan.pk
 alislam.org
@@ -19,8 +21,8 @@ aljazeera.com
 allthefallen.moe
 alt.com
 amp.cloudflare.com
+anonymizer.nntime.com
 anonymouse.org
-anonymouse.ws
 api.protonvpn.ch
 archive.is
 archive.ph
@@ -32,7 +34,6 @@ balochunitedfront.org
 balochvoice.com
 balochwarna.com
 balochwarna.org
-baluch.com
 baluchsarmachar.wordpress.com
 bcc.chat
 beeg.com
@@ -57,6 +58,7 @@ cerveja.com
 cervezas.com
 chantelle.com
 chasevaluecentre.com
+citizenlab.ca
 cloudflare-ech.com
 collegehumor.com
 com.cy
@@ -92,7 +94,6 @@ fnpk.org
 foreignpolicy.com
 forum.mhut.org
 freeservers.com
-freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
 friendfinder.com
@@ -104,6 +105,7 @@ gayscape.com
 gaystarnews.com
 gaytoday.com
 getsession.org
+globalgayz.com
 globalvillagespace.com
 goaskalice.columbia.edu
 godhatesfags.com
@@ -142,7 +144,6 @@ irib.ir
 islam-watch.org
 jalsasalana.org
 jamatdawa.org
-justicewomen.com
 khabrain.com
 khyber.org
 knapsackforhope.org
@@ -190,6 +191,7 @@ pof.com
 pokerstars.com
 pornhub.com
 premaritalsex.info
+presearch.org
 pridesource.com
 privatevpn.com
 proton.me
@@ -201,6 +203,7 @@ purevpn.com
 pyo.org.pk
 qadiani.org
 queerty.com
+rabwah.net
 raftar.com
 rangonoor.com
 recircle.life
@@ -208,6 +211,7 @@ republicworld.com
 safenewsrooms.org
 sahe.org.pk
 samaa.tv
+samesexmarriage.ca
 scarleteen.com
 search.com
 secfirst.org
@@ -217,9 +221,11 @@ sex.xxx
 sexandu.ca
 sexetc.org
 shia.org
+shoe.org
 siasat.pk
 socom.mil
 spinpalace.com
+spysurfing.com
 startmail.com
 stop-block.com
 strongvpn.com
@@ -244,7 +250,6 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
-transwhiz.com
 trashy.com
 truecaller.com
 tumblr.com

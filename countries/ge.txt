@@ -1,4 +1,5 @@
-# Domains blocked in GE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GE per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 amp.cloudflare.com
 com.cy
 ddosecrets.com
@@ -14,8 +15,8 @@ marneulifm.ge
 mtredi.com
 newnownext.com
 noblogs.org
-ntc.party
 palitratv.ge
+presearch.org
 rosguard.gov.ru
 spinpalace.com
 surfeasy.com

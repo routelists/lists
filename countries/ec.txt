@@ -1,9 +1,7 @@
-# Domains blocked in EC per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
-abpr2.railfan.net
+# Domains blocked in EC per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amoryfortaleza.org
 amp.cloudflare.com
 banthis.tv
-bcc.chat
 catabela.com
 ddosecrets.com
 democraciasi.ec
@@ -11,13 +9,11 @@ dialoguemos.ec
 doh-fi.blahdns.com
 ecuadorenvivo.com
 elecciones2023.cne.gob.ec
-im0-tub-com.yandex.net
-inetprivacy.com
+justicewomen.com
 knapsackforhope.org
 lgbtnewsnow.org
-megaproxy.com
 noblogs.org
+presearch.org
 secfirst.org
 showmb.ec
 surfeasy.com
-xxx.lanl.gov

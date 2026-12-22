@@ -1,6 +1,5 @@
-# Domains blocked in VE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 6topoder.com
-absinth.com
 aguacateverde.com
 aguacateverde1.blogspot.com
 airtm.com
@@ -9,7 +8,6 @@ airvpn.org
 alekboyd.blogspot.co.uk
 amp.cloudflare.com
 api.tunnelbear.com
-apusb.usb.ve
 armando.info
 baidu.com
 banthis.tv
@@ -44,13 +42,13 @@ dolartoday.com
 dolartoday.info
 dolartoday.org
 dollar.nu
-drugsense.org
 elecciones2024venezuela.com
 elinformador.com.ve
 elnorte.com.ve
 elregionaldelzulia.com
 es.statista.com
 evtv.online
+excite.com
 expressvpn.com
 fardin.net
 feedtheminds.org
@@ -63,7 +61,6 @@ fundacionlasalle.org.ve
 ganovzla.com
 gaytoday.com
 hide.me
-hinge.co
 hola.org
 hotspotshield.com
 hugocarvajal.com
@@ -88,7 +85,6 @@ lgbtvacationplanners.com
 liberal-venezolano.blogspot.com
 libgen.lc
 lingo.com
-livejournal.com
 macedoniadelnorte.com
 maduradas.com
 magistv.app
@@ -121,6 +117,7 @@ pinkcupid.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com
+presearch.org
 presidenciave.com
 primerinforme.com
 privateinternetaccess.com
@@ -148,9 +145,7 @@ sunoticiero.com
 surfeasy.com
 surfshark.com
 teenhealthfx.com
-thereisnoearthb.org
 thunder.free-signal.com
-tiny.cc
 tor.calyxinstitute.org
 torguard.net
 torproject.org
@@ -175,6 +170,7 @@ xhamster.com
 xvideos.com
 xxx.lanl.gov
 yadio.io
+yandexwebcache.net
 zello.com
 zenvpn.net
 zoogvpn.com

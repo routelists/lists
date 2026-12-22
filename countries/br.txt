@@ -1,4 +1,4 @@
-# Domains blocked in BR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 24horasnews.com.br
 888casino.com
 abortivo.org
@@ -10,7 +10,6 @@ bcc.chat
 beemp3s.org
 blogoosfero.cc
 blogs.diariodepernambuco.com.br
-blogs.estadao.com.br
 bogus.d2a8n1.rootcanary.net
 br.esportes.yahoo.com
 calle2.com
@@ -37,7 +36,6 @@ inetprivacy.com
 islaminstitut.de
 jornalistaslivres.org
 jornalprimeirapagina.com.br
-justicewomen.com
 justificando.com
 knapsackforhope.org
 lgbtvacationplanners.com
@@ -45,6 +43,7 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 livejournal.com
 mask-h2.icloud.com
@@ -65,13 +64,14 @@ ormnews.com.br
 outrosares.net
 photl.com
 premaritalsex.info
+presearch.org
 primeirapagina-to.com.br
 progresso.com.br
 projetoandarilha.com
 psdb.org.br
 ptc36nacional.com.br
-qhnews.com
 remedios-naturais.com
+rki.de
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rumble.com
@@ -92,4 +92,3 @@ verystream.net
 xxx.lanl.gov
 yahoo.com
 yandexwebcache.net
-yts.lt

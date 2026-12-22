@@ -1,9 +1,8 @@
-# Domains blocked in TR per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
 4chan.org
-4online-gambling.com
 4shared.com
 888casino.com
 90min.com
@@ -33,7 +32,6 @@ beeg.com
 bet-at-home.com
 betfair.com
 betfair.com.au
-bglad.com
 bit.ly
 bitly.com
 blackjackinfo.com
@@ -42,7 +40,6 @@ bogus.d2a8n1.rootcanary.net
 boykotyap.com
 bravoporn.com
 buddhanet.net
-budweiser.com
 casino.com
 casinotropez.com
 catachamber.org
@@ -56,7 +53,6 @@ coronavirus.app
 cyberghostvpn.com
 ddosecrets.com
 dialogueplatform.eu
-direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
@@ -77,10 +73,10 @@ firatnews.com
 forum.mhut.org
 fountainmagazine.com
 freespeechdebate.com
-friendfinder.com
 fuckingfreemovies.com
 gabile.com
 gambling.com
+gayegypt.com
 gayscape.com
 gaytoday.com
 gazetepatika11.com
@@ -111,6 +107,7 @@ howtogrowmarijuana.com
 howtouseabortionpill.org
 http-tunnel.com
 hustler.com
+ifge.org
 im0-tub-com.yandex.net
 inetprivacy.com
 infinitetube.com
@@ -121,12 +118,14 @@ istanbullgbti.org
 jackdaniels.com
 jackpotcitycasino1.com
 justusboys.com
+kamusaati.com
 kaosgl.org
 kaosgldernegi.org
 kasaum.ankara.edu.tr
 kitapokuyorum.org
 knapsackforhope.org
 kurdishdailynews.org
+kurdishherald.com
 kurdishrights.org
 lambdaistanbul.org
 lehighdialogue.org
@@ -141,7 +140,6 @@ libgen.me
 libgen.rs
 libgen.st
 libgen.xyz
-limetorrents.pro
 lingo.com
 literotica.com
 liveuamap.com
@@ -156,10 +154,8 @@ memleketpartisi.org.tr
 mezopotamyaajansi.com
 mezopotamyaajansi35.com
 mnr.gov.cn
-monacogoldcasino.com
 mp3.com
 mta-sts.proton.me
-mustafaakyol.org
 nazarene.org
 nerinaazad.org
 niagarafoundation.org
@@ -188,10 +184,12 @@ poker.com
 pokerstars.com
 pornhub.com
 premaritalsex.info
+presearch.org
 privateinternetaccess.com
 protonvpn.com
 psiphon.ca
 purevpn.com
+qhnews.com
 riverbelle.com
 rki.de
 roblox.com
@@ -200,6 +198,7 @@ royalhoneysepeti.com
 royalvegas.com
 rumiforum.org
 rutube.ru
+samesexmarriage.ca
 sansursuzinternet.org.tr
 sapphicerotica.com
 sarmasdolas.net

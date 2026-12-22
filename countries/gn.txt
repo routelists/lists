@@ -1,8 +1,7 @@
-# Domains blocked in GN per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GN per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 binance.com
-bogus.d2a8n1.rootcanary.net
 coinbase.com
 doh-fi.blahdns.com
 etherscan.io
@@ -16,10 +15,10 @@ freespeechdebate.com
 godaddy.com
 im0-tub-com.yandex.net
 inetprivacy.com
-islaminstitut.de
 knapsackforhope.org
 kraken.com
 kucoin.com
+lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
@@ -30,12 +29,15 @@ mp3.com
 noblogs.org
 ntc.party
 premaritalsex.info
+presearch.org
 secfirst.org
 shia.org
 shoe.org
 socom.mil
+spark.com
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
+tobacco.org
 xxx.lanl.gov
 yandexwebcache.net

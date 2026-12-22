@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -44,14 +44,13 @@ briarproject.org
 buzzheavier.com
 camcard.com
 camscanner.com
-ccrtindia.gov.in
 censorship.no
 censusindia.gov.in
 citizensinchargefoundation.org
 clarionproject.org
+cloud.mail.ru
 cmcm.com
 collegehumor.com
-com.cy
 cpimlnd.org
 cricfree.be
 crickethighlights.cricket
@@ -65,6 +64,7 @@ deendar.org
 dfiles.com
 doffitt.com
 doh-fi.blahdns.com
+doh.centraleu.pi-dns.com
 download.cnet.com
 dowrycalculator.com
 du-recorder.com
@@ -82,16 +82,13 @@ flirthookup.com
 forum.mhut.org
 freespeechdebate.com
 funscrape.com
-gayscape.com
 geo.tv
 gnnhd.tv
 go-text.me
 hdmaza.pk
 helo-app.com
 heroes.99.com
-hinduhumanrights.org
 hindutvawatch.org
-http-tunnel.com
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
@@ -156,7 +153,6 @@ parallel-app.com
 pb13.org
 pb4u.org
 pbteam.org
-peacefire.org
 photo-wonder.com
 pinkcupid.com
 piratebay.live
@@ -166,6 +162,7 @@ polymarket.com
 popularfrontindia.org
 pornhub.com
 premaritalsex.info
+presearch.org
 pun2k.org
 purevpn.com
 qhnews.com
@@ -179,6 +176,7 @@ rj10.org
 rlpindia.org
 royalvegas.com
 sadapind.org
+samaa.tv
 savefrom.net
 secfirst.org
 secure.avaaz.org
@@ -192,6 +190,7 @@ sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
+spankbang.com
 speed-new.com
 speeddater.co.uk
 spinpalace.com
@@ -213,7 +212,6 @@ thekashmirwalla.com
 themoviedb.org
 thepiratebay.asia
 thepiratebay.org
-thepiratescove.us
 thunder.free-signal.com
 tiktok.com
 totalsportek.com
@@ -222,7 +220,6 @@ transwhiz.com
 tribune.com.pk
 turbobit.net
 ucweb.com
-ultimate-anonymity.com
 ushareit.com
 vegamovies.yt
 vimple.ru

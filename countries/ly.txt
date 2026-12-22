@@ -1,4 +1,4 @@
-# Domains blocked in LY per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 amin.org
 amp.cloudflare.com
 bcc.chat
@@ -10,11 +10,9 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gayscape.com
-godhatesfags.com
 ikhwan.net
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 knesset.gov.il
 ladybwear.com
@@ -31,6 +29,8 @@ ntc.party
 onearabworld.blog.com
 poker.com
 premaritalsex.info
+presearch.org
+radicalparty.org
 secfirst.org
 shia.org
 socom.mil

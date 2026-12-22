@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -158,6 +158,7 @@ grindr.com
 grindr.mobi
 guardster.com
 guerrillagirls.com
+hack-int.com
 hdpornvideo.xxx
 helem.net
 heroin.org
@@ -202,6 +203,7 @@ khamenei.ir
 khilafah.net
 knapsackforhope.org
 krishna.com
+kwirmedia.com
 lahjnews.net
 lavaplace.com
 lesbiansubmission.com
@@ -265,6 +267,7 @@ porn300.com
 pornhub.com
 positive.org
 premaritalsex.info
+presearch.org
 privateinternetaccess.com
 privatevpn.com
 proxify.com
@@ -302,6 +305,7 @@ sexjk.com
 sexsaoy.com
 sfsi.org
 shadowsocks.org
+shehabnews.com
 sheikhcasinos.com
 shia.org
 shiavoice.com

@@ -1,16 +1,18 @@
-# Domains blocked in CH per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bahigo.com
 bcc.chat
 bet365.com
 betworld1.com
+betworld11.com
 betworld13.com
 betworld2.com
 betworld3.com
 betworld4.com
 betworld7.com
 betworld8.com
+betworld9.com
 bitcoin.sipa.be
 bogus.d2a8n1.rootcanary.net
 cis.minsk.by
@@ -44,6 +46,7 @@ mp3.com
 noblogs.org
 ntc.party
 premaritalsex.info
+presearch.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org

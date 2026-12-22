@@ -1,4 +1,4 @@
-# Domains blocked in AZ per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
@@ -64,6 +64,7 @@ nordvpn.com
 ntc.party
 oc-media.org
 premaritalsex.info
+presearch.org
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com

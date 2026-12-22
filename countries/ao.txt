@@ -1,0 +1,2 @@
+# Domains blocked in AO per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+freespeechdebate.com

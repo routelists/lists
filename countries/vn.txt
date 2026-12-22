@@ -1,12 +1,10 @@
-# Domains blocked in VN per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
-888casino.com
 amnesty.org
 amp.cloudflare.com
 anhbasam.wordpress.com
 anhemdanchu.org
-anonymouse.org
 bacaytruc.blogspot.com
 baocalitoday.com
 baotiengdan.com
@@ -29,13 +27,11 @@ danlambaovn.blogspot.com
 danluan.org
 danoanviet.blogspot.com
 danquyen.com
-datviet.com
 datviet.free.fr
 degarfoundation.org
 diaoconline.vn
 diendan.org
 diendanctm.blogspot.com
-dlive.tv
 doh-fi.blahdns.com
 doithoaionline.wordpress.com
 ducme.tv
@@ -46,16 +42,10 @@ eztv.re
 forum.mhut.org
 freespeechdebate.com
 haaretz.com
-haingoaiphiemdam.com
-hanhtinhtitanic.org
 huynhngocchenh.blogspot.com
 im0-tub-com.yandex.net
-imp.free.fr
 inetprivacy.com
-islaminstitut.de
-justicewomen.com
 kenhgamez.com
-khmerkrom.org
 khoi8406vn.blogspot.com
 kites.vn
 knapsackforhope.org
@@ -78,8 +68,6 @@ mstdn.jp
 newosin.wordpress.com
 nghiathuc.com
 nguoi-viet.com
-nguoibuongio1972.blogspot.com
-nguoidan.net
 nhatnguyet2014.wordpress.com
 noblogs.org
 nsdapao.info
@@ -93,13 +81,13 @@ phvn.org
 pokerstars.com
 pornhub.com
 premaritalsex.info
+presearch.org
 pubg.com
 pubgm.zing.vn
 queenvn.com
 radiodlsn.com
 radiothongluan.free.fr
 rfa.org
-rfi.fr
 roblox.com
 rutube.ru
 sacduc.com
@@ -130,7 +118,6 @@ thongluan.blog
 tiengnoidanchu.wordpress.com
 topbet1.com
 tqlcvn.org
-transwhiz.com
 truongduynhat.org
 tumblr.com
 tuthequanhe.net
@@ -141,10 +128,8 @@ vietfederation.ca
 vietinfo.eu
 vietnamdaily.com
 vietnamhumanrights.net
-vietnamrightnow.com
 vietnamthoibao.org
 vietnamvoice.org
-vietquoc.com
 viettan.org
 vietvet.org
 vn.minghui.org
@@ -155,15 +140,12 @@ vnanchoi.ca
 vnctcmd.blogspot.com
 vnhrnet.org
 vnwhr.net
-vnyouth.com
-voatiengviet.com
 webtretho.com
 xaluan.com
 xda-developers.com
 xhamster.com
 xinloiong.jonathanlondon.net
 xnxx.com
-xuandienhannom.blogspot.com
 xvideos.com
 xxx.lanl.gov
 yandexwebcache.net

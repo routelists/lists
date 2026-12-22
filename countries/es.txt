@@ -1,10 +1,8 @@
-# Domains blocked in ES per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
-aisstream.io
 alcazardesanjuan.com
-aldeabellavista.com
 alldebrid.es
 allgamersin.com
 amp.cloudflare.com
@@ -12,7 +10,6 @@ api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
 bcc.chat
-bogus.d2a8n1.rootcanary.net
 cantabriaradio.com
 clinicamedea.com
 clopostars.com
@@ -20,9 +17,9 @@ cobalt.tools
 cursin.net
 davidhurtado.ai
 ddosecrets.com
-diegomartinezmachin.com
 doh-fi.blahdns.com
-dolartoday.com
+doh.centraleu.pi-dns.com
+donetick.com
 elitegol.tv
 elitegoltv.me
 elitegoltv.org
@@ -39,7 +36,6 @@ goalsport.info
 gulagcleaner.com
 heltec.org
 homeassistant.verlax.es
-iecubo.eu
 ifdb.org
 im0-tub-com.yandex.net
 images.wikidexcdn.net
@@ -72,12 +68,14 @@ motoresearch-uva.es
 mp3.com
 newalbumreleases.net
 noblogs.org
+nodeserver.cloud3squared.com
 nsw2u.com
 ntc.party
+open-meteo.com
 openlibro.com
 osnews.com
-ourensecf.es
 panties.com
+pirateproxy-bay.com
 pirlotv.es
 pirlotvhd.net
 pirlotvhd.online
@@ -85,6 +83,8 @@ pirlotvonline.net
 pokerstars.com
 polymarket.com
 premaritalsex.info
+presearch.org
+programiz.com
 qr.io
 r2.cloudflarestorage.com
 rargb.to
@@ -97,11 +97,11 @@ revistacloud.com
 ria.ru
 rifty.lol
 rojadirectaenvivo.es
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-rss.2lopez.es
 rt.com
 sansat.net
 savefrom.net
+scenesource.me
+scenetime.com
 search-net.eu
 secfirst.org
 selvatik.es
@@ -112,19 +112,22 @@ spinpalace.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com
+systeminformer.io
 tabmega.com
 tamago2000.com
 threedots.tech
 tinygs.com
 todocvcd.co
 todocvcd.com
-trasteando.org
+transwhiz.com
 tsunamidemocratic.cat
 tsunamidemocratic.github.io
 ubports.com
 ubuntuhandbook.org
 video-edge-234aaa.mad02.abs.hls.ttvnw.net
+webextension.org
 wimeo.com
+wincatalog.com
 wow-cms.com
 x1337x.eu
 xxx.lanl.gov

@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -96,6 +96,7 @@ dewabioskop21.org
 disdukcapil.kutaikartanegarakab.go.id
 doh-fi.blahdns.com
 dongengbudaya.wordpress.com
+doubleclick.net
 dramaserial.xyz
 duckduckgo.com
 duniamalam88.com
@@ -219,7 +220,6 @@ militanindonesia.org
 mnr.gov.cn
 monacogoldcasino.com
 mp3.com
-muhammadanism.com
 mupeng.com
 nalarpolitik.com
 naughty.com
@@ -261,6 +261,7 @@ pornhub.com
 positive.org
 premaritalsex.info
 premierexxi.com
+presearch.org
 pridesource.com
 pridetube.com
 profilselebryti.blogspot.com

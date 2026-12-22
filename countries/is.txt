@@ -1,0 +1,4 @@
+# Domains blocked in IS per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+ntc.party
+presearch.org
+surfeasy.com

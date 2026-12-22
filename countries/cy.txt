@@ -1,4 +1,4 @@
-# Domains blocked in CY per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CY per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 888casino.com
 amp.cloudflare.com
 archive.is
@@ -20,6 +20,7 @@ jackpotcitycasino1.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -29,12 +30,12 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
-ntc.party
 partypoker.com
 partypoker.net
 poker.com
 pokerstars.com
 premaritalsex.info
+presearch.org
 ria.ru
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net

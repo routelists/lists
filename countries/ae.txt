@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -88,6 +88,7 @@ geti2p.net
 getlantern.org
 gohod.net
 goldenpalace.com
+greenbo.co.il
 grindr.com
 grindr.mobi
 helem.net
@@ -131,6 +132,7 @@ mepanorama.net
 motabaat.com
 mousematrix.com
 movizland.online
+muhammadanism.com
 mullvad.net
 multiproxy.org
 mykalimag.com
@@ -151,6 +153,7 @@ planetromeo.com
 playboy.com
 pokerstars.com
 pornhub.com
+presearch.org
 presstv.com
 privateinternetaccess.com
 privatevpn.com
@@ -159,6 +162,7 @@ proxify.com
 proxy.org
 psiphon.ca
 purevpn.com
+qhnews.com
 queerty.com
 rapidgator.net
 rassd.com
@@ -170,7 +174,6 @@ samesexmarriage.ca
 scruff.com
 secure.hi5.com
 series4watch.online
-sevenuae.blogspot.com
 sexetc.org
 slotland.com
 spinpalace.com

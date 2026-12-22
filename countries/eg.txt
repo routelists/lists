@@ -1,10 +1,9 @@
-# Domains blocked in EG per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
 444.hu
 4online-gambling.com
-5-yal.com
 6april.org
 7iber.com
 8kun.top
@@ -16,7 +15,6 @@ abpr2.railfan.net
 absinth.com
 absolut.com
 aceproxy.com
-adab.com
 adalaheg.org
 addons.opera.com
 afalebanon.org
@@ -37,7 +35,6 @@ alahraam.com
 alahrambeverages.com
 alalam.ir
 alalamtv.net
-alapn.co
 alarab.co.uk
 alarab.qa
 alaraby.co.uk
@@ -70,7 +67,6 @@ anhri.net
 anonic.org
 anonymizer.secuser.com
 anonymous-proxy-servers.net
-anonymouse.org
 anonymsurfen.com
 ansarweb.net
 aoc.fm
@@ -100,7 +96,6 @@ atozproxy.com
 auduboninternational.org
 awttar.com
 bahai-egypt.org
-bahai.com
 baheyya.blogspot.com
 balkans.aljazeera.net
 barnesandnoble.com
@@ -114,7 +109,6 @@ bglad.com
 bicommunitynews.co.uk
 bitcomet.com
 biz.ly
-blackhat.be
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
@@ -124,6 +118,7 @@ buddhanet.net
 budweiser.com
 cairoportal.com
 cairoscene.com
+canna.to
 casinotropez.com
 cdn.ampproject.org
 cencos.org
@@ -132,7 +127,6 @@ cesr.org
 cexx.org
 chantelle.com
 cima4up.co
-cimaclub.com
 cirp.org
 clients3.google.com
 cluw.org
@@ -183,7 +177,6 @@ egyptair.com
 egyptmusic.org
 egyptoil-gas.com
 egyptrev.net
-egypttoday.com
 egyptwindow.net
 egyrep.com
 egysdp.com
@@ -232,7 +225,6 @@ freevpn.us
 freewebspace.com
 freshpair.com
 fri-gate.org
-fsb.ru
 ftchinese.com
 fteproxy.org
 fuckingfreemovies.com
@@ -359,7 +351,6 @@ kremlin.ru
 kwirmedia.com
 laborrightsnow.org
 lambdalegal.org
-lasenza.com
 latimes.com
 lbry.com
 lchr-eg.org
@@ -378,7 +369,6 @@ libgen.is
 libgen.li
 libgen.rs
 libgen.st
-likud.org.il
 limetorrents.pro
 lingo.com
 linkmetube.com
@@ -430,7 +420,6 @@ mp3.com
 msftconnecttest.com
 mubasher.aljazeera.net
 muhammadanism.com
-multkasoft.com
 mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
@@ -472,7 +461,6 @@ orthodoxconvert.info
 osce.org
 pacom.mil
 paltalk.com
-pandashield.com
 pandora.com
 panet.co.il
 partypoker.com
@@ -492,6 +480,7 @@ pokerstars.com
 pravda.ru
 premaritalsex.info
 premiumproxy.net
+presearch.org
 primercato.com
 privateinternetaccess.com
 privaterra.org
@@ -566,7 +555,6 @@ sexandu.ca
 shadowsocks.org
 shahid4.com
 shamash.org
-shamela.ws
 sharkiaonline.com
 shbabmisr.com
 shia.org
@@ -608,12 +596,10 @@ tanzil.net
 tasbeha.org
 teenhealthfx.com
 teensource.org
-templeinstitute.org
 thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
 thegooddrugsguide.com
-thekoran.com
 themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
@@ -658,7 +644,6 @@ uproxy.org
 usafa.af.mil
 uscg.mil
 uswebproxy.com
-vanguardnewsnetwork.com
 vatican.va
 venus.com
 vesti.ru
@@ -673,7 +658,6 @@ vpn4all.com
 vpnbrowse.com
 vpnfacile.net
 vpntool.com
-waraa-elahdath.com
 washingtontimes.com
 washwasha.org
 wataninet.com

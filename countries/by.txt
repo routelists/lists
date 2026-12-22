@@ -1,9 +1,10 @@
-# Domains blocked in BY per OONI measurements 2026-11-20..2026-12-20 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
 amp.cloudflare.com
 api.protonvpn.ch
+article19.org
 avtovopros.by
 babariko.vision
 baj.media
@@ -49,13 +50,12 @@ gazetaby.com
 globalbelarus.info
 gomelspring.org
 gov.pl
-granma.cu
 hramada.org
 hromadske.ua
 iapbelarus.org
 ineedhelpby.org
+ipair.com
 isans.org
-justicewomen.com
 katolik.life
 lawtrend.org
 legin.info
@@ -90,16 +90,20 @@ parniplus.com
 patreon.com
 penbelarus.org
 phpmyadmin.net
+podcasty.polskieradio.pl
 pof.com
 politnavigator.net
 pornhub.com
 posteo.de
 pr-belarus.org
+pravda.com
+presearch.org
 protivpytok.org
 protonvpn.com
 proxy.i2phides.me
 pyramidseeds.com
 qhnews.com
+racyja.com
 rada.fm
 rada.vision
 radabnr.org
@@ -119,6 +123,7 @@ startmail.com
 statkevich.org
 stayrebel.fun
 surfeasy.com
+surfshark.com
 svaboda.org
 technorati.com
 teenhealthfx.com
@@ -128,14 +133,19 @@ torproject.org
 torrentbus.com
 torturesbelarus2020.org
 tsepkalo.com
+tvrain.ru
 udf.name
+vasminoh.school
 virtualbrest.by
 vitebskspring.org
 vot-tak.tv
 vpn-api.proton.me
+wix.com
 zbsb.info
+zenmate.com
 zerkalo.io
 zharov-lox.telegramproxy.me
+zona.media
 zubr.cc
 zubr.in
 zubr.media
