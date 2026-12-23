@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -65,7 +65,6 @@ ar.vpnmentor.com
 ara.privateinternetaccess.com
 arabcasinohex.com
 arabi21.com
-arabian-live-casino.com
 arabian-roulette.com
 arabianbetting.com
 arabianchicks.com
@@ -92,6 +91,7 @@ biere.com
 bitchute.com
 blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
+bramjzone.com
 bravoporn.com
 bridges.torproject.org
 btggaming.com
@@ -255,6 +255,7 @@ onlinegambling.com
 onlybingo.com
 onlyfans.com
 ooni.torproject.org
+ortas.gov.sy
 partypoker.com
 partypoker.net
 peta.xxx
@@ -308,6 +309,7 @@ shadowsocks.org
 shehabnews.com
 sheikhcasinos.com
 shia.org
+shiaonlinelibrary.com
 shiavoice.com
 shoe.org
 shroomery.org
@@ -343,7 +345,6 @@ topdrawers.com
 tor.eff.org
 torproject.org
 transsexual.org
-transwhiz.com
 trashy.com
 trtarabi.com
 truecaller.com

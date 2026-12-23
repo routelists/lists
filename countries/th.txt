@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -20,7 +20,6 @@ bogus.d2a8n1.rootcanary.net
 bravoporn.com
 casino.com
 casinotropez.com
-chumchonthai.or.th
 coinex.com
 coquette.com
 covid19.moph.go.th

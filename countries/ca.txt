@@ -1,4 +1,4 @@
-# Domains blocked in CA per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
@@ -58,6 +58,7 @@ shia.org
 socom.mil
 speeddater.co.uk
 surfeasy.com
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net
 z.zcatt.cc

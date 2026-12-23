@@ -1,4 +1,4 @@
-# Domains blocked in AR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 888casino.com
 agendadelasmujeres.com.ar
 amp.cloudflare.com
@@ -26,7 +26,6 @@ im0-tub-com.yandex.net
 inbox.com
 inetprivacy.com
 infojusnoticias.gov.ar
-kcna.kp
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -38,7 +37,6 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
-onu.org.ar
 pokerstars.com
 premaritalsex.info
 presearch.org

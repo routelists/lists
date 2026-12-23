@@ -1,4 +1,5 @@
-# Domains blocked in JO per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+aflamsexhd.com
 akhbarek.com
 al-akhbar.com
 alhudood.net
@@ -71,7 +72,6 @@ mykalimag.com
 noblogs.org
 noonpost.com
 nordvpn.com
-nsaem.net
 opera.com
 p16-sign-sg.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
@@ -79,6 +79,7 @@ p19-sign.tiktokcdn-us.com
 p77-sign-sg-lite.tiktokcdn.com
 p77-sign-va.tiktokcdn.com
 p77-va.tiktokcdn.com
+pornhub.com
 premaritalsex.info
 presearch.org
 protonvpn.com
@@ -91,7 +92,7 @@ rassd.com
 s20.tiktokcdn.com
 secfirst.org
 securevpn.com
-series4watch.online
+sexjk.com
 sf16-scmcdn-va.ibytedtos.com
 sf16-secsdk.ttwstatic.com
 sf16-short-va.bytedapm.com
@@ -113,7 +114,6 @@ templeinstitute.org
 terrorism-info.org.il
 tiktok.com
 tinyurl.com
-transwhiz.com
 tunnelbear.com
 tx.me
 v16-webapp.tiktok.com

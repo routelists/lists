@@ -1,15 +1,18 @@
-# Domains blocked in TZ per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 4chan.org
 8kun.top
 abs.twimg.com
 acwf.or.tz
+adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
 afterellen.com
 aljazeera.com
 amp.cloudflare.com
+api.protonvpn.ch
 archive.ph
 bcc.chat
+beeg.com
 betternet.co
 blog.counter-strike.net
 bogus.d2a8n1.rootcanary.net
@@ -68,10 +71,10 @@ lgbtvoicetz.org
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 literotica.com
 lushstories.com
+m-bet.co.tz
 mamacash.org
 mambaonline.com
 megaproxy.com
@@ -112,6 +115,7 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 runescape.com
 scruff.com
 secfirst.org
+secondlife.com
 sex.com
 shia.org
 shoe.org
@@ -142,6 +146,7 @@ twitter.com
 tx.me
 upload.twitter.com
 video.twimg.com
+vk.com
 worldofwarcraft.com
 x.com
 xhamster.com

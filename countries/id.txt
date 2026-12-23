@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -96,7 +96,6 @@ dewabioskop21.org
 disdukcapil.kutaikartanegarakab.go.id
 doh-fi.blahdns.com
 dongengbudaya.wordpress.com
-doubleclick.net
 dramaserial.xyz
 duckduckgo.com
 duniamalam88.com
@@ -171,6 +170,7 @@ indonesiaheadlines.com
 indopos.co.id
 inetprivacy.com
 infopapua.org
+infopemilu.kpu.go.id
 ipwp.org
 islaminstitut.de
 jackpotcitycasino1.com
@@ -228,7 +228,6 @@ neocities.org
 nifty.org
 noblogs.org
 nostraightnews.com
-ntc.party
 nurumassage.net
 ofhumanrights.org
 online-dating.org
@@ -269,7 +268,6 @@ pubinfo.id
 purenudism.net
 purextc.com
 queerty.com
-rarbgtor.org
 rargb.to
 raymondibrahim.com
 realdoll.com

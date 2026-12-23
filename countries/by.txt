@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -54,7 +54,6 @@ hramada.org
 hromadske.ua
 iapbelarus.org
 ineedhelpby.org
-ipair.com
 isans.org
 katolik.life
 lawtrend.org
@@ -67,6 +66,7 @@ livejournal.com
 mail.yandex.ru
 malanka.media
 media-polesye.com
+mediazonaby.com
 meduza.io
 minsk.prostitutki-red.in
 mirror.cyberbits.eu
@@ -128,11 +128,13 @@ svaboda.org
 technorati.com
 teenhealthfx.com
 telegra.ph
+theothersby.org
 tiny.cc
 torproject.org
 torrentbus.com
 torturesbelarus2020.org
 tsepkalo.com
+tuzinfm.by
 tvrain.ru
 udf.name
 vasminoh.school

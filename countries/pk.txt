@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -12,7 +12,6 @@ acidviolence.org
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
-ahmadiyya-islam.org
 ahmadiyya.ca
 ahmadiyya.org.au
 alifailaan.pk
@@ -48,7 +47,6 @@ blueskyswimwear.com
 bravoporn.com
 briarproject.org
 brobible.com
-bso-na.org
 btguard.com
 budweiser.com
 cannaweed.com
@@ -67,7 +65,6 @@ coquette.com
 cryptome.org
 cultdeadcow.com
 cyberghostvpn.com
-dailytimeskp.com
 date.com
 debate.org.uk
 delicates.co.uk
@@ -158,7 +155,6 @@ lingo.com
 literotica.com
 liveleak.com
 lushstories.com
-mail.proton.me
 mail.ru
 megaproxy.com
 michellemalkin.com
@@ -203,11 +199,11 @@ purevpn.com
 pyo.org.pk
 qadiani.org
 queerty.com
-rabwah.net
 raftar.com
 rangonoor.com
 recircle.life
 republicworld.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
 samaa.tv

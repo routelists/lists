@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1xsinga.com
 22bets.me
 77betsg.com
@@ -18,7 +18,6 @@ cis.minsk.by
 dit.whatsapp.net
 doh-fi.blahdns.com
 drugs-forum.com
-ectaco.com
 environmentaldefense.org
 erowid.org
 eubetsg.com
@@ -71,6 +70,7 @@ rollitup.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
+searchindia.com
 secfirst.org
 sexandu.ca
 sgvape9.com
@@ -84,7 +84,6 @@ sportsbet.com.au
 sportsinteraction.com
 surfeasy.com
 the-cloak.com
-thecoverage.my
 transitioning.org
 transwhiz.com
 unibet.com

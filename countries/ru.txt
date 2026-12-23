@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -69,7 +69,6 @@ antivigilancia.org
 antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
-aport.ru
 app.wire.com
 archive.is
 archiveofourown.org
@@ -106,7 +105,6 @@ bcc.chat
 beeg.com
 beer.com
 beers.com
-beintheknow.org
 bellingcat.com
 belsat.eu
 belsat.pl
@@ -132,6 +130,7 @@ blackseatv.com
 blancvpn.com
 blogs.voanews.com
 bluehost.com
+bme.com
 boingboing.net
 bok-o-bok.com
 bok-o-bok.ru
@@ -273,7 +272,6 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
-electrum.org
 elhosting.ru
 elmundo.es
 elpais.com
@@ -289,7 +287,6 @@ ert.gr
 ertnews.gr
 espreso.tv
 eu-central-1.compute.amazonaws.com
-eu-objective.online
 euobserver.com
 eurasia.amnesty.org
 eurasianet.org
@@ -404,6 +401,7 @@ gsc-game.com
 guardster.com
 gubernia.media
 guildwars.com
+hackmd.io
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -468,6 +466,7 @@ inforeactor.ru
 information.dk
 informator.ua
 inopressa.ru
+insecure.org
 instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
@@ -481,6 +480,7 @@ ipvanish.com
 ipvnews.org
 irishtimes.com
 is.fi
+isa.org.jm
 islam.plus
 islameyat.com
 istories.media
@@ -580,7 +580,6 @@ lookaside.facebook.com
 looo.ch
 lostfilm.tv
 lotoru.com
-lp-russia.org
 lrt.lt
 lrytas.lt
 lsm.lv
@@ -751,6 +750,7 @@ pcnews.ru
 peaceplea.org
 perevedem.ru
 peta.org
+peta.xxx
 pflag.org
 pinknews.co.uk
 piratpartiet.se
@@ -766,7 +766,6 @@ poker.com
 pokerstars.com
 poligon.media
 poligonmedia.io
-polit.info
 polit.ru
 politexpert.net
 politico.com
@@ -779,7 +778,6 @@ postimage.io
 pps.whatsapp.net
 pravda-tv.ru
 pravda.com.ua
-pravda.info
 premaritalsex.info
 presearch.org
 pressorg24.com
@@ -912,6 +910,7 @@ shram.kiev.ua
 shroomery.org
 shtab.navalny.com
 sibreal.org
+sida.se
 skai.gr
 skat.media
 skiff.com
@@ -1011,7 +1010,6 @@ tjournal.ru
 tmz.com
 tobacco.org
 tochka.net
-topdrawers.com
 tor.eff.org
 torontovka.com
 torproject.org
@@ -1063,6 +1061,7 @@ uniongang.net
 unn.com.ua
 unredacted.org
 unseen.online
+uphold.com
 upload.twitter.com
 upogau.org
 urduvoa.com
@@ -1110,7 +1109,6 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
-wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org
@@ -1129,14 +1127,17 @@ wpengine.com
 write.as
 wsjournal.ru
 wsws.org
+wupj.org
 wwf.panda.org
 x.com
 xanga.com
 xda-developers.com
+xe.com
 xgay.ru
 xhamster.com
 xnxx.com
 xvideos.com
+xxlmag.com
 xxx.lanl.gov
 y2mate.com
 yandexwebcache.net

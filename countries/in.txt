@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -26,7 +26,6 @@ ashams.com
 azaadmic.com
 baidu.com
 bannedthought.net
-banthis.tv
 bcc.chat
 beautyplus.com
 beeg.com
@@ -48,7 +47,6 @@ censorship.no
 censusindia.gov.in
 citizensinchargefoundation.org
 clarionproject.org
-cloud.mail.ru
 cmcm.com
 collegehumor.com
 cpimlnd.org
@@ -64,12 +62,10 @@ deendar.org
 dfiles.com
 doffitt.com
 doh-fi.blahdns.com
-doh.centraleu.pi-dns.com
 download.cnet.com
 dowrycalculator.com
 du-recorder.com
 dubai2020.us
-dunyanews.tv
 environicsindia.in
 envis.nic.in
 estrongs.com
@@ -96,6 +92,7 @@ imgbox.com
 imqq.com
 indiahatelab.com
 inetprivacy.com
+isiswomen.org
 islaminstitut.de
 jackpotcitycasino.com
 kashmirawareness.org
@@ -147,7 +144,6 @@ njal.la
 noblogs.org
 ntc.party
 ok.ru
-online-dating.org
 originalelf.com
 parallel-app.com
 pb13.org
@@ -167,6 +163,7 @@ pun2k.org
 purevpn.com
 qhnews.com
 qqplayer.net
+radicalparty.org
 rajabets1.com
 rapidgator.net
 rargb.to
@@ -176,7 +173,6 @@ rj10.org
 rlpindia.org
 royalvegas.com
 sadapind.org
-samaa.tv
 savefrom.net
 secfirst.org
 secure.avaaz.org
@@ -220,6 +216,7 @@ transwhiz.com
 tribune.com.pk
 turbobit.net
 ucweb.com
+ultimate-anonymity.com
 ushareit.com
 vegamovies.yt
 vimple.ru

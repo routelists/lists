@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 abortoinfosegura.com
 abpr2.railfan.net
 acp.org.hk
@@ -15,7 +15,6 @@ banthis.tv
 bcc.chat
 beyondexgay.com
 biglovealliance.org
-blogsome.com
 bogus.d2a8n1.rootcanary.net
 bridges.torproject.org
 buddhismmiufa.org.hk
@@ -27,8 +26,8 @@ civicparty.hk
 csid-online.org
 cuhk.edu.hk
 darpa.mil
+democracycaucus.net
 demosisto.hk
-dia.mil
 diaoyuislands.org
 doh-fi.blahdns.com
 earth.org.hk
@@ -91,12 +90,15 @@ noblogs.org
 nostraightnews.com
 ntc.party
 nwsc.org.hk
+oneworld.net
 ooni.torproject.org
 pacom.mil
+piratenpartei.ch
 plug-mirror.rcac.purdue.edu
 premaritalsex.info
 presearch.org
 pridesource.com
+qhnews.com
 quantico.marines.mil
 rawa.org
 retaas.hkpc.org
@@ -106,7 +108,6 @@ samesexmarriage.ca
 satp.org
 scontent-ams4-1.cdninstagram.com
 scontent-frt3-2.cdninstagram.com
-searchindia.com
 secfirst.org
 securevpn.im
 sexandu.ca
@@ -131,11 +132,12 @@ thesulisclub.com
 thisav.com
 timway.com
 torproject.org
-transwhiz.com
 usafa.af.mil
 uscg.mil
+warchild.net
 wars.vote4.hk
 web.ttm.org.hk
+wilpf.org
 xuite.net
 xxx.lanl.gov
 y2mate.com

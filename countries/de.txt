@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 abpr2.railfan.net
 actualidad.rt.com
@@ -12,7 +12,6 @@ com.cy
 ddosecrets.com
 de.rt.com
 doh-fi.blahdns.com
-doh.centraleu.pi-dns.com
 excite.com
 feedtheminds.org
 forum.mhut.org
@@ -24,10 +23,10 @@ hesgoalguide.com
 im0-tub-com.yandex.net
 inetprivacy.com
 isrbx.com
-isrbx.net
 jokerlivestream.net
 jokerlivestream.org
 justicewomen.com
+khilafah.net
 kinoger.co
 knapsackforhope.org
 lgbtvacationplanners.com
@@ -76,6 +75,7 @@ qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
+rtde.site
 samidoun.net
 sci-hub.st
 secfirst.org

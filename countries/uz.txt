@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -50,11 +50,11 @@ freespeechdebate.com
 fri-gate.org
 fromuz.com
 frontlinedefenders.org
+geo.orthodoxy.ru
 getlantern.org
 getsession.org
 go-text.me
 goldenpalace.com
-goldfishka.ru
 guardster.com
 harakat.net
 hide.me
@@ -63,17 +63,14 @@ hizb-ut-tahrir.org
 hizb-uzbekiston.info
 hola.org
 hotgaylist.com
-hunafa.com
 hushmail.com
 ikhwanonline.com
 im0-tub-com.yandex.net
 ipvanish.com
 iskcon.org
-jahforum.org
 jahonnoma.com
 jesussaves.cc
 jmarshall.com
-kavkaz.tv
 kavkazcenter.com
 khilafah.net
 kraken.com
@@ -84,6 +81,8 @@ lantern.io
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
+libgen.rs
+libgen.st
 lingo.com
 liveleak.com
 livemy.info
@@ -97,6 +96,7 @@ megaproxy.com
 memo.ru
 mp3.com
 netmap.su
+nextmail.ru
 noblockme.ru
 noblogs.org
 nordvpn.com
@@ -139,6 +139,7 @@ shaman.aha.ru
 shia.org
 shram.kiev.ua
 slotland.com
+socom.mil
 soundcloud.com
 spinpalace.com
 strongvpn.com

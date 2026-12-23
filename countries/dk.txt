@@ -1,4 +1,4 @@
-# Domains blocked in DK per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DK per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -38,6 +38,7 @@ ntv.ru
 premaritalsex.info
 presearch.org
 qhnews.com
+radicalparty.org
 rapidgator.net
 rargb.to
 ren.tv
@@ -59,6 +60,7 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 tvc.ru
 vesti.ru
 vgtrk.ru

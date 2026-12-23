@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -30,7 +30,6 @@ absinth.com
 absolut.com
 academix.iranacademia.com
 adambarfii.com
-addons.mozilla.org
 adultfriendfinder.com
 advocate.com
 aeenebahai.org
@@ -79,7 +78,6 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
-ansar.org
 antivigilancia.org
 aop.gov.af
 api.protonvpn.ch
@@ -123,7 +121,6 @@ balatarin.com
 balochcampaign.us
 bamdadkhabar.com
 barmeister.com
-barnesandnoble.com
 bashariyat.org
 bbc.co.uk
 bbc.com
@@ -197,7 +194,9 @@ certbot.eff.org
 cerveja.com
 cervezas.com
 ceskatelevize.cz
+cesr.org
 ch1.cc
+change.org
 chantelle.com
 chekhabar.com
 chinatimes.com
@@ -211,7 +210,6 @@ cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
-code.jquery.com
 codeberg.org
 coinbase.com
 coinex.com
@@ -222,7 +220,6 @@ copticchurch.net
 coquette.com
 cpimlm.org
 cpj.org
-credibilitycoalition.org
 cultdeadcow.com
 cyberfreehost.com
 cyberghostvpn.com
@@ -290,7 +287,6 @@ ehda.sbmu.ac.ir
 element.io
 emruznews.com
 episcopalchurch.org
-etsy.com
 euronews.com
 euthanasia.cc
 excite.com
@@ -330,7 +326,6 @@ filtershekanha.com
 finasterideblog.com
 fitnets.net
 flickr.com
-fnoor.com
 footballitarin.com
 fordfoundation.org
 foroughs.blogspot.com
@@ -380,6 +375,7 @@ glwiz.com
 gmhc.org
 go-text.me
 goarch.org
+godalone.org
 godhatesfags.com
 gog.com
 goldenpalace.com
@@ -450,7 +446,6 @@ iew.ir
 ifacetimeapp.com
 ifge.org
 igap.net
-ign.com
 ikwro.org.uk
 ilga-europe.org
 ilga.org
@@ -584,7 +579,6 @@ learningpartnership.org
 leaseweb.com
 lemonde.fr
 lesbiansubmission.com
-letsencrypt.org
 lgbt.foundation
 lgbtqia.space
 lgbtvacationplanners.com
@@ -602,6 +596,7 @@ lingo.com
 linktr.ee
 literotica.com
 livejasmin.com
+livejournal.com
 liveleak.com
 livestream.com
 liveuamap.com
@@ -614,7 +609,6 @@ lushstories.com
 madar365.com
 madyariran.net
 mafnews.de
-mahmoudsadeghi.com
 mailinator.com
 majidzohari.com
 makeamazonpay.com
@@ -683,6 +677,8 @@ myabortionstory.tumblr.com
 myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
+nato.int
+nature.com
 nazarene.org
 nazarnews.com
 nbc.com
@@ -722,7 +718,6 @@ ooni.torproject.org
 oovoo.com
 openasia.org
 openvpn.net
-openwrt.org
 orbot.app
 originalelf.com
 ostomaan.org
@@ -784,6 +779,7 @@ presearch.org
 pri.org
 pridesource.com
 prism-break.org
+privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -836,7 +832,6 @@ roohsavar.com
 roozonline.com
 rowzane.com
 royalvegas.com
-rozblog.com
 rsf.org
 rtarabic.com
 rte.ie
@@ -848,7 +843,6 @@ sabq.org
 safelove.ir
 safervpn.com
 sahamnews.net
-sakhr.com
 salam.ir
 samaa.org
 samesexmarriage.ca
@@ -864,12 +858,12 @@ scontent.cdninstagram.com
 scontent.xx.fbcdn.net
 scribd.com
 scruff.com
-sea-watch.org
 secfirst.org
 seclists.org
 secondlife.com
 secure.avaaz.org
 secure.hi5.com
+securenym.net
 securevpn.com
 securevpn.im
 securityinabox.org
@@ -924,7 +918,6 @@ sportingbet.com
 sportsinteraction.com
 spys.one
 ssd.eff.org
-st1.zoom.us
 startmail.com
 startpage.com
 static.cdninstagram.com
@@ -932,6 +925,7 @@ static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
 stirileprotv.ro
+stratcom.mil
 strongvpn.com
 stupidcensorship.com
 sunni-news.net
@@ -993,6 +987,7 @@ tooba24.ir
 toosheh.org
 topdrawers.com
 tor.eff.org
+torkbrand.ir
 torproject.org
 toufan.org
 tourjan.com
@@ -1012,7 +1007,6 @@ tvmnews.mt
 twitch.tv
 twitter.com
 tx.me
-ubuntu.com
 ucc.org
 uk.match.com
 ultimate-anonymity.com
@@ -1066,6 +1060,7 @@ weebly.com
 weedmaps.com
 weibo.com
 well.com
+westernunion.com
 wevpn.pw
 whatsapp.com
 wikihow.com
@@ -1091,7 +1086,6 @@ wylsh.com
 x.com
 x1337x.eu
 xanga.com
-xda-developers.com
 xhamster.com
 xnxx.com
 xvideos.com

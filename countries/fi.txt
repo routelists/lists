@@ -1,12 +1,12 @@
-# Domains blocked in FI per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
-af.mil
 amp.cloudflare.com
 archive.is
 archive.ph
 banthis.tv
 bcc.chat
 browsec.com
+centcom.mil
 cis.minsk.by
 darpa.mil
 ddosecrets.com
@@ -17,16 +17,19 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
+friendfinder.com
 im0-tub-com.yandex.net
+inetprivacy.com
 ipair.com
 jsf.mil
 justicewomen.com
 khilafah.net
-lambdalegal.org
+knapsackforhope.org
 lens.google.com
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
+libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
@@ -36,7 +39,6 @@ mp3.com
 navy.mil
 noblogs.org
 ntc.party
-pacom.mil
 partypoker.com
 premaritalsex.info
 presearch.org
@@ -58,12 +60,10 @@ speeddater.co.uk
 sputnikglobe.com
 sputniknews.cn
 sputniknews.com
-stratcom.mil
 surfeasy.com
 transwhiz.com
 tvc.ru
 usafa.af.mil
-uscg.mil
 vesti.ru
 vgtrk.ru
 xxx.lanl.gov

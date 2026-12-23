@@ -1,13 +1,11 @@
-# Domains blocked in BD per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
-absinth.com
+# Domains blocked in BD per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-archive.org
 banglamail71.info
 banthis.tv
 bcc.chat
+bdmilitary.com
+bdpolitico.com
 bogus.d2a8n1.rootcanary.net
-bravoporn.com
-brazzers.com
 businessnews24bd.com
 ceskatelevize.cz
 com.cy
@@ -20,19 +18,14 @@ hizb-ut-tahrir.org
 hotgaylist.com
 im0-tub-com.yandex.net
 inetprivacy.com
-islaminstitut.de
 jaijaidin.com
-justicewomen.com
 khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
-libgen.st
 lingo.com
 megaproxy.com
-monacogoldcasino.com
-mp3.com
 mstdn.jp
 newturn24.com
 nnn.media
@@ -46,12 +39,8 @@ rki.de
 rtvnews.tv
 secfirst.org
 shia.org
-socom.mil
-speeddater.co.uk
-spinpalace.com
 surfeasy.com
 tvmnews.mt
 vk.com
-xvideos.com
 xxx.lanl.gov
 yandexwebcache.net

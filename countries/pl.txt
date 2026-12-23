@@ -1,4 +1,4 @@
-# Domains blocked in PL per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PL per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 188bet.com
 1xbet.com
 888casino.com
@@ -68,13 +68,13 @@ pokerstars.com
 pokerstars.eu
 premaritalsex.info
 presearch.org
+qhnews.com
 ria.ru
 rivalo.com
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
-rt.com
 sbobet.com
 secfirst.org
 shia.org

@@ -1,10 +1,7 @@
-# Domains blocked in NL per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
-1337x.st
+# Domains blocked in NL per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.to
 888casino.com
 abpr2.railfan.net
-ad.nl
-afp.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -59,11 +56,11 @@ rueconomics.ru
 sakharov.world
 secfirst.org
 seed4.me
+seznamzpravy.cz
 shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
-strana.ru
 surfeasy.com
 thepiratebay.org
 transwhiz.com

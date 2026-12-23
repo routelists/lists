@@ -1,18 +1,19 @@
-# Domains blocked in HR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
+bcc.chat
 doh-fi.blahdns.com
+excite.com
 freespeechdebate.com
+im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 lgbtvacationplanners.com
-lingo.com
 megaproxy.com
-noblogs.org
 ntc.party
 ntv.ru
 presearch.org
+radicalparty.org
 ren.tv
 rt.com
 rtr-planeta.com
@@ -24,3 +25,4 @@ surfeasy.com
 tvc.ru
 vesti.ru
 vgtrk.ru
+xxx.lanl.gov

@@ -1,4 +1,4 @@
-# Domains blocked in CL per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CL per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1wins.cl
 1xbet.com
 absinth.com
@@ -28,6 +28,7 @@ excite.com
 forum.mhut.org
 freespeechdebate.com
 gaytoday.com
+hrusa.org
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
@@ -52,7 +53,6 @@ pin-up.world
 playglobal5.com
 premaritalsex.info
 presearch.org
-qhnews.com
 rab0na-2417.com
 rabona.com
 rojabet.cl

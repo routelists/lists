@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -11,7 +11,6 @@ aa.com.tr
 aadr.network
 abc.go.com
 abcunderwear.com
-abpr2.railfan.net
 absinth.com
 absolut.com
 aceproxy.com
@@ -57,7 +56,6 @@ alscene.com
 alshaab.com
 altagamoa.org
 althawrah.ye
-altibbi.com
 alwasatparty.com
 amlalommah.net
 amp.cloudflare.com
@@ -358,7 +356,6 @@ learning.aljazeera.net
 learningpartnership.org
 legal-agenda.com
 lemonde.fr
-lesbiansubmission.com
 letsencrypt.org
 lgbtarabic.com
 lgbtmuslimretreat.com
@@ -409,7 +406,6 @@ misrdigital.blogspirit.com
 misrlinks.com
 mizzima.com
 mod.gov.il
-moderndrunkardmagazine.com
 moheet.com
 mom-rsf.org
 monacogoldcasino.com
@@ -446,7 +442,6 @@ oicc.org
 oikoumene.org
 omamh.com
 oneworld.net
-online-dating.org
 online-translator.com
 onlybingo.com
 oovoo.com
@@ -633,7 +628,6 @@ ultrasawt.com
 ultrasurf.us
 umc.org
 unblock123.com
-unblockaccess.com
 unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
@@ -661,7 +655,6 @@ vpntool.com
 washingtontimes.com
 washwasha.org
 wataninet.com
-watanserb.com
 wcicc.org
 web.cedare.org
 webbox.com
@@ -682,7 +675,6 @@ xitenow.com
 xitesite.com
 xxlmag.com
 xxx.lanl.gov
-yahosein.com
 yanairgate.net
 yandexwebcache.net
 ymca.int
@@ -692,7 +684,6 @@ zawgaty.com
 zawia3.com
 zeit.de
 zendproxy.com
-zenmate.com
 zenvpn.net
 zeronet.io
 zone-h.org

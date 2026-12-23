@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -52,7 +52,6 @@ limetorrents.pro
 lingo.com
 mailinator.com
 maxmam.net
-mediall1.com
 megaproxy.com
 mnr.gov.cn
 mofa.gov.ye
@@ -73,7 +72,6 @@ sa.sahafahn.net
 sadaaden.com
 sasapost.com
 secfirst.org
-series4watch.online
 sfp.gov.ye
 shaabaljazeera.net
 shia.org

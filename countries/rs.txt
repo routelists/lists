@@ -1,10 +1,8 @@
-# Domains blocked in RS per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RS per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-casinotropez.com
 doh-fi.blahdns.com
 excite.com
-feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -17,11 +15,11 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
-ntc.party
 premaritalsex.info
 presearch.org
 secfirst.org
 shia.org
+socom.mil
 spinpalace.com
 surfeasy.com
 xxx.lanl.gov

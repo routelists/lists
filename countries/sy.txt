@@ -1,4 +1,4 @@
-# Domains blocked in SY per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
@@ -18,8 +18,10 @@ excite.com
 fraternity-sy.org
 freespeechdebate.com
 giyus.org
+godhatesfags.com
 guardianproject.info
 handjobhub.com
+heart2heart.com
 ikhwanonline.org
 ikhwanpress.com
 im0-tub-com.yandex.net
@@ -46,11 +48,10 @@ shia.org
 slideshare.net
 speeddater.co.uk
 spinpalace.com
+strongvpn.com
 surfeasy.com
 textra.me
 topfreepornvideos.com
-xnxx.com
-xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 ypsyria.com

@@ -1,9 +1,8 @@
-# Domains blocked in PA per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PA per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 doh-fi.blahdns.com
 gaytoday.com
 im0-tub-com.yandex.net
 lgbtvacationplanners.com
 lingo.com
 presearch.org
-secfirst.org
 surfeasy.com

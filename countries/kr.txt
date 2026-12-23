@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -62,6 +62,7 @@ hackinthebox.org
 hitomi.la
 honamhistory.org
 hotgaylist.com
+i-um.com
 ifj-asia.org
 iias.nl
 im0-tub-com.yandex.net
@@ -105,10 +106,14 @@ nkzone.org
 noblogs.org
 onairkorean.tv
 ournation-school.com
+out.com
 pikicast.com
 pornhub.com
+pravda.ru
 premaritalsex.info
 presearch.org
+queerty.com
+radicalparty.org
 rodong.rep.kp
 royalvegas-casino-kr.com
 ryongnamsan.edu.kp

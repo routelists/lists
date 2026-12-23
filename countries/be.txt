@@ -1,4 +1,4 @@
-# Domains blocked in BE per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -16,11 +16,10 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-gaytoday.com
 goldenpalace.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
+khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.fun
@@ -40,7 +39,6 @@ noblogs.org
 ntv.ru
 premaritalsex.info
 presearch.org
-qhnews.com
 ren.tv
 ria.ru
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -48,10 +46,8 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtarabic.com
 rtr-planeta.com
-russia.tv
 secfirst.org
 shia.org
-smotrim.ru
 socom.mil
 speeddater.co.uk
 spinpalace.com
@@ -60,11 +56,11 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 tvc.ru
 use-application-dns.net
 vesti.ru
 vgtrk.ru
-vpnunlimited.com
 x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net

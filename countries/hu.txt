@@ -1,11 +1,10 @@
-# Domains blocked in HU per OONI measurements 2026-11-22..2026-12-22 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 blackhat.be
 com.cy
-deepseek.ai
 doh-fi.blahdns.com
 econ.core.hu
 excite.com
@@ -40,6 +39,7 @@ presearch.org
 romasajtokozpont.hu
 royalchat.hu
 rt.com
+rtarabic.com
 russia.tv
 secfirst.org
 shia.org
