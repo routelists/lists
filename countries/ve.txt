@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -45,7 +45,6 @@ dolartoday.info
 dolartoday.org
 dollar.nu
 elecciones2024venezuela.com
-elinformador.com.ve
 elnorte.com.ve
 elregionaldelzulia.com
 es.statista.com
@@ -106,7 +105,6 @@ noticias.com
 noticiasvenezuela.org
 noticiaypunto.com
 notitarde.com
-ntc.party
 ntn24.com
 ntn24america.com
 observatorio-arendt.org
@@ -115,6 +113,7 @@ ooni.torproject.org
 pandavpnpro.com
 panties.com
 pbs.org
+pinkcupid.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com
@@ -128,6 +127,7 @@ psiphon.ca
 purevpn.com
 pvenezuela.com
 quelacreo.com
+radicalparty.org
 regionales.macedoniadelnorte.com
 resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com

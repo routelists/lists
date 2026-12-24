@@ -1,5 +1,7 @@
-# Domains blocked in TZ per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+3wishes.com
 4chan.org
+888casino.com
 8kun.top
 abs.twimg.com
 acwf.or.tz
@@ -7,7 +9,9 @@ adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
 afterellen.com
+agentprovocateur.com
 aljazeera.com
+alt.com
 amp.cloudflare.com
 api.protonvpn.ch
 archive.ph
@@ -17,7 +21,10 @@ betternet.co
 blog.counter-strike.net
 bogus.d2a8n1.rootcanary.net
 bravoporn.com
+briarproject.org
 bridges.torproject.org
+cannaweed.com
+casino.com
 change.org
 clubhouse.com
 clubhouse.pubnub.com
@@ -30,14 +37,17 @@ doh-fi.blahdns.com
 dweb.link
 easypdfcombine.com
 ebaumsworld.com
+eharmony.com
 excite.com
 f-list.net
 familyequality.org
 fark.com
 feedtheminds.org
+feeld.co
 fordfoundation.org
 forum.mhut.org
 freespeechdebate.com
+friendfinder.com
 galsporttz.com
 glaad.org
 globalfundforwomen.org
@@ -45,10 +55,14 @@ glsen.org
 gotgayporn.com
 grindr.com
 guildwars.com
+hinge.co
+hola.org
 hornet.com
+hotgaylist.com
 hotspotshield.com
 hrc.org
 humandignitytrust.org
+hustler.com
 idsoftware.com
 ilga-europe.org
 ilga.org
@@ -71,12 +85,14 @@ lgbtvoicetz.org
 libgen.is
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 literotica.com
 lushstories.com
 m-bet.co.tz
 mamacash.org
 mambaonline.com
+match.com
 megaproxy.com
 mkito.com
 mnr.gov.cn
@@ -90,6 +106,7 @@ noblogs.org
 ntc.party
 okcupid.com
 onescene.com
+onlyfans.com
 opensocietyfoundations.org
 osiea.org
 out.com
@@ -152,6 +169,7 @@ x.com
 xhamster.com
 xnxx.com
 xvideos.com
+xxlmag.com
 xxx.lanl.gov
 yandexwebcache.net
 youporn.com

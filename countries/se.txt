@@ -1,8 +1,9 @@
-# Domains blocked in SE per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SE per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 adultfriendfinder.com
 alt.com
 amp.cloudflare.com
+anonymouse.org
 banthis.tv
 bcc.chat
 blackhat.be
@@ -10,6 +11,7 @@ bogus.d2a8n1.rootcanary.net
 casinotropez.com
 doh-fi.blahdns.com
 excite.com
+eztv.re
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com

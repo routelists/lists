@@ -1,8 +1,8 @@
-# Domains blocked in NL per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.to
-888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
+archive.is
 banthis.tv
 bcc.chat
 ddosecrets.com
@@ -13,12 +13,10 @@ excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
-globalvoices.org
 im0-tub-com.yandex.net
 imrussia.org
 inetprivacy.com
 inopressa.ru
-katcr.to
 khilafah.net
 kickasstorrents.to
 knapsackforhope.org
@@ -49,6 +47,7 @@ redkollegia.org
 reporter-ua.com
 riafan.ru
 romb.tv
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rosdep.org
 rtp.pt
 ru.rfi.fr

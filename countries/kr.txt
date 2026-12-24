@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -143,7 +143,6 @@ tvpot.daum.net
 uriminzokkiri.com
 video.fc2.com
 vok.rep.kp
-walmart.com
 women-on-web.kr
 womenhelp.org
 womenonweb.kr

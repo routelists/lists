@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -65,6 +65,7 @@ ar.vpnmentor.com
 ara.privateinternetaccess.com
 arabcasinohex.com
 arabi21.com
+arabian-live-casino.com
 arabian-roulette.com
 arabianbetting.com
 arabianchicks.com
@@ -379,3 +380,4 @@ youporn.com
 zawgaty.com
 zbporn.com
 zenvpn.net
+zohradating.com

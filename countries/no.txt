@@ -1,4 +1,4 @@
-# Domains blocked in NO per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -20,7 +20,6 @@ im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
 knapsackforhope.org
-lbry.com
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
@@ -30,7 +29,6 @@ limetorrents.lol
 limetorrents.pro
 lingo.com
 luckynugget.com
-mail.ru
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -38,7 +36,6 @@ mnr.gov.cn
 mp3.com
 njal.la
 noblogs.org
-norbits.net
 nsdapao.info
 ntc.party
 onlinegambling.com
@@ -48,7 +45,6 @@ pingomatic.com
 pof.com
 poker.com
 pokerstars.com
-postimage.io
 premaritalsex.info
 presearch.org
 riverbelle.com

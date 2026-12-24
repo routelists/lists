@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -36,6 +36,7 @@ elect.in.th
 en.wikipedia.org
 enlightened-jurists.com
 excite.com
+fb.watch
 feedtheminds.org
 fnst.org
 folio.procreate.com
@@ -96,6 +97,7 @@ onejav.com
 partypoker.com
 peta.xxx
 pinnacle.com
+planetromeo.com
 pof.com
 poker.com
 pokerinvader.com
@@ -106,10 +108,8 @@ premaritalsex.info
 presearch.org
 progressivemovement.in.th
 qhnews.com
-radicalparty.org
 realbeer.com
 redsiam.wordpress.com
-researchgate.net
 riverbelle.com
 rollitup.org
 royalvegas.com
@@ -132,7 +132,6 @@ thaicounsel.com
 thaienews.blogspot.com
 thaigirls100.net
 tot.co.th
-transwhiz.com
 truemoveh.truecorp.co.th
 tt-torrent.com
 ubisoft.com
@@ -142,7 +141,6 @@ vk.com
 walmart.com
 wartani.com
 weareallhuman2.info
-williamhill.com
 wishbeer.com
 xhamster.com
 xn--24-3qi4duc3a1a7o.net

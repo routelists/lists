@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -272,6 +272,7 @@ efe.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
+electrum.org
 elhosting.ru
 elmundo.es
 elpais.com
@@ -401,7 +402,6 @@ gsc-game.com
 guardster.com
 gubernia.media
 guildwars.com
-hackmd.io
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -448,6 +448,7 @@ idea.int
 idelreal.org
 iditelesom.org
 ifacetimeapp.com
+ifc.org
 ihr.org
 ikhwanonline.com
 ilga-europe.org
@@ -492,7 +493,6 @@ itopvpn.com
 itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
-jainworld.com
 jami.net
 jhr.ca
 journlab.online
@@ -521,12 +521,14 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
+kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
 knapsackforhope.org
 knews.kg
 kosa.media
+kraken.com
 krishna.com
 krymsos.com
 kuzpress.ru
@@ -574,6 +576,7 @@ linkedin.com
 linktr.ee
 livemy.info
 liveuamap.com
+localmonero.co
 locals.com
 lokinet.org
 lookaside.facebook.com
@@ -599,6 +602,7 @@ marxist.news
 mask-h2.icloud.com
 mask.icloud.com
 mastodon.xyz
+matcha.xyz
 matrix-client.matrix.org
 matrix.to
 mbk-news.appspot.com
@@ -606,7 +610,6 @@ mbk.news
 mcclgbt.com
 mdif.org
 mdz-rus.github.io
-med2000.ru
 meddaily.ru
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -650,6 +653,7 @@ musixmatch.com
 mv.ecuo.org
 myc.news
 mydarling.ru
+mymemory.translated.net
 namba.kz
 nash-sever.info
 nashaniva.com
@@ -663,6 +667,7 @@ nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
+nemtudo.me
 netaddress.com
 networksolutions.com
 nevnov.ru
@@ -690,7 +695,6 @@ nos.nl
 notvpn.io
 nova24.si
 nova24tv.si
-novascotia.ca
 novaya.no
 novayagazeta.ee
 novayagazeta.eu
@@ -766,6 +770,7 @@ poker.com
 pokerstars.com
 poligon.media
 poligonmedia.io
+polit.info
 polit.ru
 politexpert.net
 politico.com
@@ -778,6 +783,7 @@ postimage.io
 pps.whatsapp.net
 pravda-tv.ru
 pravda.com.ua
+pravda.info
 premaritalsex.info
 presearch.org
 pressorg24.com
@@ -862,6 +868,7 @@ ru.krymr.com
 ru.rfi.fr
 rueconomics.ru
 rumble.com
+runescape.com
 rupor.info
 rureporter.com
 rus.azattyq.org
@@ -893,6 +900,7 @@ search.com
 searchindia.com
 secfirst.org
 seclists.org
+secondlife.com
 secure.avaaz.org
 securevpn.im
 seed4.me
@@ -918,7 +926,6 @@ slideshare.net
 slotland.com
 slovodel.com
 sme.sk
-snanews.de
 snapchat.com
 sobytiya.info
 socom.mil
@@ -1095,6 +1102,7 @@ vpnredcat.com
 war.hvylya.net
 wasabiwallet.io
 washingtonpost.com
+wcicc.org
 we.riseup.net
 wearerepost.com
 weareukraine.info
@@ -1127,7 +1135,6 @@ wpengine.com
 write.as
 wsjournal.ru
 wsws.org
-wupj.org
 wwf.panda.org
 x.com
 xanga.com

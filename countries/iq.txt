@@ -1,9 +1,8 @@
-# Domains blocked in IQ per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
 8kun.top
-a.slack-edge.com
 about.riot.im
 abpr2.railfan.net
 absinth.com
@@ -30,7 +29,6 @@ archive.ph
 assabeel.net
 astalavista.box.sk
 badoo.com
-baidu.com
 bcc.chat
 beeg.com
 beyondexgay.com
@@ -53,7 +51,6 @@ cdns.grindr.com
 censorship.no
 dakakenna.com
 dardarkom.tv
-ddosecrets.com
 disqus.com
 doh-fi.blahdns.com
 doh.dns.sb
@@ -83,7 +80,6 @@ hereslife.com
 hidemyass.com
 hornet.com
 hotgaylist.com
-hushmail.com
 hustler.com
 ikhwantube.com
 ikhwanwiki.com
@@ -97,7 +93,6 @@ iraq-businessnews.com
 iraqbet.com
 iraqueer.org
 islamicity.com
-justicewomen.com
 katcr.to
 kerkukvakfi.com
 kickasstorrents.to
@@ -113,6 +108,7 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.lol
 lingo.com
 literotica.com
 lushstories.com
@@ -142,7 +138,6 @@ nuijiraq.org
 okcupid.com
 onlyfans.com
 ooni.torproject.org
-openstreetmap.org
 out.com
 ow.ly
 owfi.info

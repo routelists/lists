@@ -1,29 +1,25 @@
-# Domains blocked in KH per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
-amnezia.org
 ananzi.co.za
-api.protonvpn.ch
 banthis.tv
 cambodiadaily.com
 camnews.org
-carafem.org
 ccimcambodia.org
+cdn.fbsbx.com
 change.org
 chinatimes.com
 ddosecrets.com
 deepseek.ai
 discord.com
 dtn7.com
+edge-chat.instagram.com
 edge-mqtt.facebook.com
 english.cambodiadaily.com
-equal-eyes.org
 external.xx.fbcdn.net
 fbcdn.net
 feminist.org
 foursquare.com
 freespeechdebate.com
-fteproxy.org
-fundtexaschoice.org
 getlantern.org
 getoutline.org
 hide.me
@@ -46,7 +42,6 @@ mizzima.com
 msichoices.org
 nordvpn.com
 omct.org
-ooni.org
 ooni.torproject.org
 openvpn.net
 orbot.app
@@ -68,6 +63,7 @@ radiofreel.gitlab.io
 reproductiverights.org
 resurj.org
 rfa.org
+scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
 scontent.cdninstagram.com
 scontent.xx.fbcdn.net
@@ -83,10 +79,12 @@ torproject.org
 ultimate-anonymity.com
 upload.twitter.com
 video.cdninstagram.com
+video.twimg.com
 vodenglish.news
 vodhotnews.com
 vodkhmer.news
 vpngate.net
 web.facebook.com
+whatsapp.com
 xxx.lanl.gov
 zenvpn.net

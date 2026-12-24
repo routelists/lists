@@ -1,4 +1,4 @@
-# Domains blocked in JO per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 aflamsexhd.com
 akhbarek.com
 al-akhbar.com
@@ -92,7 +92,9 @@ rassd.com
 s20.tiktokcdn.com
 secfirst.org
 securevpn.com
+sexalarab.com
 sexjk.com
+sexsaoy.com
 sf16-scmcdn-va.ibytedtos.com
 sf16-secsdk.ttwstatic.com
 sf16-short-va.bytedapm.com

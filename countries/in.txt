@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -26,6 +26,7 @@ ashams.com
 azaadmic.com
 baidu.com
 bannedthought.net
+banthis.tv
 bcc.chat
 beautyplus.com
 beeg.com
@@ -34,6 +35,7 @@ betindi.com
 betway.com
 bigo.tv
 bigwinner.in
+binance.com
 bitfinex.com
 bjp.org
 bogus.d2a8n1.rootcanary.net
@@ -58,6 +60,7 @@ dailymail.co.uk
 dailytimes.com.pk
 dalporn.com
 dawn.com
+ddosecrets.com
 deendar.org
 dfiles.com
 doffitt.com
@@ -84,6 +87,7 @@ go-text.me
 hdmaza.pk
 helo-app.com
 heroes.99.com
+hinduhumanrights.org
 hindutvawatch.org
 ihago.net
 ihs.gov
@@ -95,6 +99,7 @@ inetprivacy.com
 isiswomen.org
 islaminstitut.de
 jackpotcitycasino.com
+jkpdp.in
 kashmirawareness.org
 kashmircivitas.com
 kashmirtimes.com
@@ -160,7 +165,6 @@ pornhub.com
 premaritalsex.info
 presearch.org
 pun2k.org
-purevpn.com
 qhnews.com
 qqplayer.net
 radicalparty.org
@@ -171,8 +175,11 @@ referendum2020.org
 replaymatches.net
 rj10.org
 rlpindia.org
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 sadapind.org
+samaa.tv
 savefrom.net
 secfirst.org
 secure.avaaz.org
@@ -186,7 +193,6 @@ sikhsiyasat.in
 sina.com.cn
 singoldating.com
 socom.mil
-spankbang.com
 speed-new.com
 speeddater.co.uk
 spinpalace.com
@@ -208,6 +214,7 @@ thekashmirwalla.com
 themoviedb.org
 thepiratebay.asia
 thepiratebay.org
+thepiratescove.us
 thunder.free-signal.com
 tiktok.com
 totalsportek.com

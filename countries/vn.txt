@@ -1,4 +1,4 @@
-# Domains blocked in VN per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VN per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.to
 360game.vn
 amnesty.org
@@ -14,9 +14,11 @@ bbc.com
 bcc.chat
 beeg.com
 blackjackinfo.com
+bogus.d2a8n1.rootcanary.net
 bongcuoi.com
 bpsos.org
 cepew.org.vn
+change.org
 chanlyviet.org
 coithienthai.com
 conggiao.info
@@ -68,7 +70,6 @@ nghiathuc.com
 nguoi-viet.com
 nhatnguyet2014.wordpress.com
 noblogs.org
-nsdapao.info
 ntuongthuy.blogspot.com
 openstreetmap.org
 pastebin.com
@@ -95,7 +96,6 @@ savefrom.net
 sbtn.tv
 secfirst.org
 sex-hay.pro
-sexandu.ca
 sharktankvietnam.com
 shia.org
 shoptraitim.com
@@ -120,7 +120,6 @@ truongduynhat.org
 tumblr.com
 tuthequanhe.net
 vi.falundafa.org
-vi.rfi.fr
 vietbao.com
 vietfederation.ca
 vietinfo.eu

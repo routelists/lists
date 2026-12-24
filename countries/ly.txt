@@ -1,29 +1,20 @@
-# Domains blocked in LY per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 amin.org
 amp.cloudflare.com
 bcc.chat
-bglad.com
 doh-fi.blahdns.com
-dolcefood.com
 excite.com
 feedtheminds.org
-forum.mhut.org
 freespeechdebate.com
 gayscape.com
 ikhwan.net
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org
-knesset.gov.il
-ladybwear.com
 lgbtvacationplanners.com
-libgen.is
-libgen.rs
-libgen.st
 libyamazigh.org
 mailinator.com
 megaproxy.com
-mp3.com
 noblogs.org
 ntc.party
 onearabworld.blog.com
@@ -32,10 +23,8 @@ presearch.org
 radicalparty.org
 secfirst.org
 shia.org
-socom.mil
 spinpalace.com
 surfeasy.com
 tawalt.com
-winebid.com
 xxx.lanl.gov
 yandexwebcache.net

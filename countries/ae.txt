@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -73,6 +73,7 @@ dawnmena.org
 detainedindubai.org
 diwan.gov.qa
 doh-fi.blahdns.com
+dubaiatrandom.blogspot.com
 elbadil.info
 emiratesleaks.com
 emirati-affairs.com
@@ -121,6 +122,7 @@ ivpn.net
 joinclubhouse.com
 khabaragency.net
 khilafah.net
+kwirmedia.com
 lantern.io
 lgbt.foundation
 lgbtmap.org

@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -17,8 +17,10 @@ cobalt.tools
 cursin.net
 davidhurtado.ai
 ddosecrets.com
+dit.whatsapp.net
 doh-fi.blahdns.com
 donetick.com
+doubleclick.net
 elitegol.tv
 elitegoltv.me
 elitegoltv.org
@@ -68,11 +70,11 @@ newalbumreleases.net
 noblogs.org
 nodeserver.cloud3squared.com
 nsw2u.com
-ntc.party
 open-meteo.com
 openlibro.com
 osnews.com
 panties.com
+pingomatic.com
 pirateproxy-bay.com
 pirlotv.es
 pirlotvhd.net

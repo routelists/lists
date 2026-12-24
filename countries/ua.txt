@@ -1,6 +1,7 @@
-# Domains blocked in UA per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
+1c.ru
 1prime.ru
 1tv.com
 1tv.ru
@@ -13,6 +14,7 @@ aeroflot.ru
 afisha.yandex.ru
 aif.ru
 akm.ru
+alco-korobbka.com.ua
 allcrimea.net
 amp.cloudflare.com
 anna-news.info
@@ -21,6 +23,7 @@ antimaydan.info
 artv-news.ru
 auto.ru
 avatars.mds.yandex.net
+banthis.tv
 bcc.chat
 betfair.com
 bogus.d2a8n1.rootcanary.net
@@ -60,6 +63,7 @@ duma.gov.ru
 dzen.ru
 e-news.su
 ecom-info.spb.ru
+elitalco.net
 eng.yabloko.ru
 europaplus.ru
 events.wmtransfer.com
@@ -178,6 +182,7 @@ plainnews.ru
 pochta.ru
 poehali.tv
 pof.com
+politcentr.ru
 politnavigator.net
 pornoborshch.com
 pravda.ru
@@ -197,8 +202,10 @@ ria.ru
 rian.ru
 riarating.ru
 riverbelle.com
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
+rozetka.com
 rsport.ria.ru
 rt.com
 rtarabic.com
@@ -226,6 +233,7 @@ socom.mil
 spbu.ru
 speeddater.co.uk
 spinpalace.com
+sputnikglobe.com
 sputniknews.com
 spzh.eu
 surfeasy.com
@@ -243,7 +251,6 @@ trkmillet.ru
 tv.rbc.ru
 tvc.ru
 tvzvezda.ru
-ucoz.ru
 ukraina.ru
 use-application-dns.net
 vesti.ru

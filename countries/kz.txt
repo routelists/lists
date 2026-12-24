@@ -1,4 +1,4 @@
-# Domains blocked in KZ per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KZ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 12vpx.com
 1337x.to
 15minut.org
@@ -162,6 +162,7 @@ mrpvpn.com
 msn.com
 mullvad.net
 mybrowservpn.com
+mydarling.ru
 myvpn.run
 namba.kz
 netflixvpn.com
@@ -171,7 +172,6 @@ newsland.com
 nextmail.ru
 noblogs.org
 nordvpn.com
-novorosinform.org
 ntc.party
 okayfreedom.com
 onlinegambling.com
@@ -243,7 +243,6 @@ tmz.com
 torguard.net
 torproject.org
 touchvpn.net
-transwhiz.com
 truecaller.com
 trust.zone
 tunnelbear.com

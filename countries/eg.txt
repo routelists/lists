@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -106,16 +106,12 @@ beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bitcomet.com
-biz.ly
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
-blogsome.com
 bo7a.blogsome.com
-buddhanet.net
 budweiser.com
 cairoportal.com
-cairoscene.com
 canna.to
 casinotropez.com
 cdn.ampproject.org
@@ -125,7 +121,6 @@ cesr.org
 cexx.org
 chantelle.com
 cima4up.co
-cirp.org
 clients3.google.com
 cluw.org
 collegehumor.com
@@ -149,12 +144,10 @@ dailymail.co.uk
 dailysabah.com
 date.com
 debate.org.uk
-delicates.co.uk
 detectportal.firefox.com
 dit-inc.us
 diwan.gov.qa
 doc.aljazeera.net
-dogpile.com
 doh-fi.blahdns.com
 dolopo.net
 dongtaiwang.com
@@ -179,7 +172,6 @@ egyptwindow.net
 egyrep.com
 egysdp.com
 eigportal.com
-el-zamalek.com
 eladl.org
 elbadil.com
 elbadil.net
@@ -197,8 +189,6 @@ englandproxy.co.uk
 ercegypt.org
 eslahnahda.com
 etilaf.org
-euthanasia.cc
-excite.com
 expressvpn.com
 f-secure.com
 fark.com
@@ -208,9 +198,7 @@ fj-p.com
 fjponline.com
 formercatholic.com
 forum.mhut.org
-fotolog.com
 free-proxyserver.com
-freearabsexx.com
 freedominfo.org
 freeexpression.org
 freehomepage.com
@@ -234,7 +222,6 @@ gawker.com
 gayegypt.com
 gayscape.com
 gaytoday.com
-getdrupe.com
 gharbiaonline.com
 ghost.org
 gimmeproxy.com
@@ -245,9 +232,7 @@ globalfire.tv
 globalr2p.org
 gmhc.org
 godalone.org
-goldenfrog.com
 goldenrivieracasino.com
-gotgayporn.com
 granma.cu
 greennet.org.uk
 gsrc-mena.org
@@ -257,7 +242,6 @@ gwady.net
 hackforums.net
 hackhull.com
 hacktivismo.com
-hanes.com
 harmees.com
 hayaparty.org
 hebdo.ahram.org.eg
@@ -291,7 +275,6 @@ iaf.org.il
 iaffe.org
 iavi.org
 ibvpn.com
-iconnecthere.com
 icrw.org
 ida2at.com
 idea.int
@@ -309,8 +292,6 @@ ikhwanwiki.com
 im0-tub-com.yandex.net
 imdb.com
 imo.im
-implantinfo.com
-inbox.com
 indiatimes.com
 inetprivacy.com
 inminds.co.uk
@@ -322,11 +303,8 @@ irna.ir
 isa.gov.il
 isiswomen.org
 islameyat.com
-islamicity.com
 islamist-movements.com
 ispunblock.com
-isscr.org
-jackdaniels.com
 jadaliyya.com
 jeem.me
 jesussaves.cc
@@ -336,7 +314,6 @@ judaismconversion.org
 justicewomen.com
 kabobfest.com
 kcna.kp
-keptprivate.com
 khaberni.com
 khatab38.blogspot.com
 khilafah.net
@@ -369,21 +346,14 @@ libgen.st
 limetorrents.pro
 lingo.com
 linkmetube.com
-linphone.org
 linuxquestions.org
 listproxysites.com
-livejournal.com
 luckynugget.com
-lycos.com
 mada21.appspot.com
 madamasr.com
 madamirror18.appspot.com
-magicjack.com
-mail2web.com
-mailinator.com
 mainichi.co.jp
 majal.org
-mariestopes.org.uk
 marsadpress.net
 masr11.com
 masralarabia.com
@@ -392,18 +362,12 @@ masreiat.com
 masrmix.com
 matsda2sh.com
 medanelakhbar.com
-medecinsdumonde.org
-medicinenet.com
 meemmagazine.net
 megaproxy.com
-merip.org
-metacrawler.com
 metal-archives.com
-microsofttranslator.com
 middleeasteye.net
 miniprox.com
 misrdigital.blogspirit.com
-misrlinks.com
 mizzima.com
 mod.gov.il
 moheet.com
@@ -411,7 +375,6 @@ mom-rsf.org
 monacogoldcasino.com
 motamemservice.com
 mousematrix.com
-movizland.online
 mp3.com
 msftconnecttest.com
 mubasher.aljazeera.net
@@ -434,7 +397,6 @@ noblogs.org
 noonpost.org
 nordvpn.com
 novayapolsha.pl
-ntc.party
 nvpn.net
 nwrcegypt.org
 ohmynews.com
@@ -554,7 +516,6 @@ sharkiaonline.com
 shbabmisr.com
 shia.org
 shinto.org
-siecus.org
 silence.im
 sina.com.cn
 site2unblock.com
@@ -655,6 +616,7 @@ vpntool.com
 washingtontimes.com
 washwasha.org
 wataninet.com
+watanserb.com
 wcicc.org
 web.cedare.org
 webbox.com
@@ -675,6 +637,7 @@ xitenow.com
 xitesite.com
 xxlmag.com
 xxx.lanl.gov
+yahosein.com
 yanairgate.net
 yandexwebcache.net
 ymca.int
@@ -684,6 +647,7 @@ zawgaty.com
 zawia3.com
 zeit.de
 zendproxy.com
+zenmate.com
 zenvpn.net
 zeronet.io
 zone-h.org

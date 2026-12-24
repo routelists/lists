@@ -1,6 +1,13 @@
-# Domains blocked in ET per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ET per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+absinth.com
+amp.cloudflare.com
+banthis.tv
+doh-fi.blahdns.com
+epsa.gov.et
+libgen.lc
 lingo.com
 mailinator.com
+noblogs.org
 oromummaa.com
 presearch.org
 surfeasy.com

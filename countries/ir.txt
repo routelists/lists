@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -84,6 +84,7 @@ api.protonvpn.ch
 apis.google.com
 app.element.io
 app.wire.com
+apple.com
 arablounge.com
 archive.is
 archive.ph
@@ -101,6 +102,7 @@ astalavista.box.sk
 aterinna.com
 atheistalliance.org
 atheists.org
+atlasofsurveillance.org
 avairan.com
 avatars.mds.yandex.net
 avishanx.com
@@ -210,6 +212,7 @@ cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
+code.jquery.com
 codeberg.org
 coinbase.com
 coinex.com
@@ -218,6 +221,7 @@ com.cy
 complex-life.blog.ir
 copticchurch.net
 coquette.com
+coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
@@ -237,7 +241,6 @@ date.com
 dating.com
 datpiff.com
 dd-sunnah.net
-ddosecrets.com
 deathmetal.org
 dehnamaki.blogfa.com
 delbara.com
@@ -382,6 +385,7 @@ goldenpalace.com
 goldenrivieracasino.com
 googleweblight.com
 gotgayporn.com
+granma.cu
 greennet.org.uk
 grindr.com
 grindr.mobi
@@ -495,6 +499,7 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
+iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -550,6 +555,7 @@ kayhan.london
 kelisayejame.org
 keriomaker.com
 khanehamn.org
+kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -668,7 +674,6 @@ msmagazine.com
 mubi.com
 muhammadanism.com
 mullvad.net
-multiproxy.org
 music.youtube.com
 musicema.com
 musixmatch.com
@@ -677,7 +682,6 @@ myabortionstory.tumblr.com
 myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
-nato.int
 nature.com
 nazarene.org
 nazarnews.com
@@ -730,6 +734,7 @@ overdrive.com
 ow.ly
 oxfam.org
 pa.azadiradio.com
+pacom.mil
 paltalk.com
 pandora.com
 parsi.euronews.com
@@ -765,6 +770,7 @@ planetromeo.com
 plannedparenthood.org
 playboy.com
 plug-mirror.rcac.purdue.edu
+pmi.com
 pof.com
 poker.com
 pokerstars.com
@@ -779,7 +785,6 @@ presearch.org
 pri.org
 pridesource.com
 prism-break.org
-privacidade.digital
 private.canadianshield.cira.ca
 privateinternetaccess.com
 privatevpn.com
@@ -863,11 +868,11 @@ seclists.org
 secondlife.com
 secure.avaaz.org
 secure.hi5.com
-securenym.net
 securevpn.com
 securevpn.im
 securityinabox.org
 senario.net
+sendspace.com
 sex.com
 sex0098.com
 sexandu.ca
@@ -925,7 +930,6 @@ static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
 stirileprotv.ro
-stratcom.mil
 strongvpn.com
 stupidcensorship.com
 sunni-news.net
@@ -947,7 +951,6 @@ tapesh.com
 tasna.ir
 tavaana.org
 tech.tavaana.org
-technorati.com
 ted.com
 teenhealthfx.com
 teensource.org
@@ -965,7 +968,6 @@ theguardian.com
 theonion.com
 thepiratebay.org
 thepolygon.ca
-thereisnoearthb.org
 thetehrantimes.com
 thetrevorproject.org
 theworld.org
@@ -1060,7 +1062,6 @@ weebly.com
 weedmaps.com
 weibo.com
 well.com
-westernunion.com
 wevpn.pw
 whatsapp.com
 wikihow.com
@@ -1077,6 +1078,7 @@ wordpress.com
 world.taobao.com
 worldcoalition.org
 worldjewishcongress.org
+worldofwarcraft.com
 worldpulse.com
 wpiran.org
 wrldrels.org

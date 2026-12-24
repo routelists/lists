@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.st
 1red.com
 1red2.com
@@ -16,7 +16,6 @@ copwatch.org
 cuscocasino.com
 doh-fi.blahdns.com
 excite.com
-fcstream.cc
 feedtheminds.org
 fifostream.tv
 forum.mhut.org
@@ -99,4 +98,6 @@ x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
 ygg.re
+yonibet.com
 yonibet3.io
+yts.lt

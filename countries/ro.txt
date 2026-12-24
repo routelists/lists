@@ -1,4 +1,4 @@
-# Domains blocked in RO per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RO per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 888casino.com
 adultfriendfinder.com
 amp.cloudflare.com
@@ -43,8 +43,6 @@ presearch.org
 ria.ru
 riverbelle.com
 royalvegas.com
-rt.com
-rtr-planeta.com
 secfirst.org
 shia.org
 skiff.com
@@ -57,8 +55,6 @@ sputniknews.com
 surfeasy.com
 t.co
 teenhealthfx.com
-transwhiz.com
-tvc.ru
 use-application-dns.net
 xxx.lanl.gov
 yandexwebcache.net

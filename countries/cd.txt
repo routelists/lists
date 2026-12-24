@@ -1,9 +1,9 @@
-# Domains blocked in CD per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CD per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+aljazeera.com
 bcc.chat
 com.cy
 excite.com
 freespeechdebate.com
-gayscape.com
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org

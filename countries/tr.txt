@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -27,7 +27,6 @@ atfa.us
 avestakurd.net
 ayyildizpartisi.org.tr
 bacardi.com
-banthis.tv
 bcc.chat
 beeg.com
 bet-at-home.com
@@ -53,12 +52,12 @@ coronavirus.app
 cyberghostvpn.com
 ddosecrets.com
 dialogueplatform.eu
+direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
 dnsleaktest.com
 doh-fi.blahdns.com
-doh.opendns.com
 dunya.tv
 eksisozluk1923.com
 embracerelief.org
@@ -77,7 +76,6 @@ fuckingfreemovies.com
 gabile.com
 gambling.com
 gayscape.com
-gaytoday.com
 gazetepatika11.com
 genclgbti.org
 geziyisavunuyoruz.org
@@ -188,6 +186,7 @@ privateinternetaccess.com
 protonvpn.com
 psiphon.ca
 purevpn.com
+radicalparty.org
 riverbelle.com
 rki.de
 roblox.com
@@ -232,6 +231,7 @@ umutgazetesi42.org
 use-application-dns.net
 vpn-api.proton.me
 vpngate.net
+vpnunlimited.com
 weedmaps.com
 wikileaks.org
 womenonwaves.org

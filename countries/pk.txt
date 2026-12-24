@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -20,8 +20,8 @@ aljazeera.com
 allthefallen.moe
 alt.com
 amp.cloudflare.com
-anonymizer.nntime.com
 anonymouse.org
+anonymouse.ws
 api.protonvpn.ch
 archive.is
 archive.ph
@@ -40,6 +40,7 @@ beer.com
 beers.com
 betfair.com
 bglad.com
+bi.org
 bibleprobe.com
 bier.com
 biere.com
@@ -56,9 +57,7 @@ cerveja.com
 cervezas.com
 chantelle.com
 chasevaluecentre.com
-citizenlab.ca
 cloudflare-ech.com
-collegehumor.com
 com.cy
 commons.wikimedia.org
 coquette.com
@@ -75,7 +74,6 @@ dwelle.eu
 dwturkce.com
 dzen.ru
 ebaumsworld.com
-egoods.pk
 embassies.mofa.gov.sa
 equal-eyes.org
 excite.com
@@ -190,7 +188,6 @@ premaritalsex.info
 presearch.org
 pridesource.com
 privatevpn.com
-proton.me
 protonvpn.com
 proxify.de
 pticandidates.com
@@ -246,6 +243,7 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
+transwhiz.com
 trashy.com
 truecaller.com
 tumblr.com
@@ -257,7 +255,6 @@ uksresearch.com
 ultrasurf.us
 unesco.org.pk
 urdu.tebyan.net
-utorrent.com
 vk.com
 voadeewanews.com
 vpn-api.proton.me

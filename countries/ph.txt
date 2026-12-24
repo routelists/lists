@@ -1,4 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-23..2026-12-23 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
@@ -26,6 +26,7 @@ hacktivismo.com
 im0-tub-com.yandex.net
 inetprivacy.com
 insecure.org
+ipfs.io
 islaminstitut.de
 kcna.kp
 knapsackforhope.org
@@ -57,6 +58,7 @@ riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
+securevpn.com
 shia.org
 socom.mil
 speeddater.co.uk
@@ -66,7 +68,6 @@ tblop.com
 telegra.ph
 transwhiz.com
 use-application-dns.net
-vk.com
 xxx.lanl.gov
 xxxbunker.com
 yandexwebcache.net
