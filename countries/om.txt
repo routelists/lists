@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 4chan.org
 4online-gambling.com
 888casino.com
@@ -137,6 +137,7 @@ megaproxy.com
 mnr.gov.cn
 mod.gov.il
 monacogoldcasino.com
+mossad.gov.il
 mousematrix.com
 mozilla.cloudflare-dns.com
 mp3.com
@@ -223,7 +224,6 @@ unfe.org
 vector.im
 viber.com
 vk.com
-vpn-api.proton.me
 vpngate.net
 vyke.com
 weedmaps.com

@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -8,6 +8,7 @@ acwf.or.tz
 adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
+afrointroductions.com
 afterellen.com
 agentprovocateur.com
 aljazeera.com
@@ -51,6 +52,7 @@ friendfinder.com
 galsporttz.com
 glaad.org
 globalfundforwomen.org
+globalgiving.org
 glsen.org
 gotgayporn.com
 grindr.com
@@ -103,6 +105,7 @@ nclrights.org
 newnownext.com
 nifty.org
 noblogs.org
+nordvpn.com
 ntc.party
 okcupid.com
 onescene.com
@@ -127,6 +130,7 @@ pridemedia.com
 privateinternetaccess.com
 qhnews.com
 queerty.com
+rki.de
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 runescape.com

@@ -1,4 +1,4 @@
-# Domains blocked in HU per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 bcc.chat
@@ -27,11 +27,11 @@ lingo.com
 magyarzenehaza.com
 megaproxy.com
 melegsegesmegismeres.hu
-metacrawler.com
 mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+ntv.ru
 partypoker.com
 pof.com
 pokerstars.eu

@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -33,6 +33,7 @@ balochunitedfront.org
 balochvoice.com
 balochwarna.com
 balochwarna.org
+baluch.com
 baluchsarmachar.wordpress.com
 bcc.chat
 beeg.com
@@ -40,7 +41,6 @@ beer.com
 beers.com
 betfair.com
 bglad.com
-bi.org
 bibleprobe.com
 bier.com
 biere.com
@@ -162,6 +162,7 @@ moeedpirzada.pk
 mofa.gov.pk
 mp3.com
 mullvad.net
+muslim.org
 myspace.com
 mywebtunnel.com
 nazarene.org
@@ -179,6 +180,7 @@ panties.com
 pastebin.com
 perlproxy.com
 peta.xxx
+pinkcupid.com
 planetromeo.com
 playboy.com
 pof.com
@@ -188,6 +190,7 @@ premaritalsex.info
 presearch.org
 pridesource.com
 privatevpn.com
+proton.me
 protonvpn.com
 proxify.de
 pticandidates.com
@@ -196,6 +199,7 @@ purevpn.com
 pyo.org.pk
 qadiani.org
 queerty.com
+radicalparty.org
 raftar.com
 rangonoor.com
 recircle.life
@@ -263,6 +267,7 @@ vtunnel.com
 vyprvpn.com
 westernunion.com
 wikimapia.org
+worldsindhicongress.org
 worldsingles.com
 xhamster.com
 xinjiang.gov.cn

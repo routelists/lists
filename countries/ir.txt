@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -88,6 +88,7 @@ apple.com
 arablounge.com
 archive.is
 archive.ph
+archive.ubuntu.com
 ariannelingerie.com
 art-ghadimiha.blogspot.com
 arte.tv
@@ -122,6 +123,7 @@ bahaisofiran.org
 balatarin.com
 balochcampaign.us
 bamdadkhabar.com
+banthis.tv
 barmeister.com
 bashariyat.org
 bbc.co.uk
@@ -212,7 +214,6 @@ cloudflare-ech.com
 clubhouse.com
 clubhouseapi.com
 cocaine.org
-code.jquery.com
 codeberg.org
 coinbase.com
 coinex.com
@@ -225,6 +226,7 @@ coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
+currenttime.tv
 cyberfreehost.com
 cyberghostvpn.com
 cyberpolice.ir
@@ -281,7 +283,6 @@ dzen.ru
 eafworld.com
 ebaumsworld.com
 edaalat.org
-edf.org
 edge-chat.instagram.com
 edge-mqtt.facebook.com
 edition.cnn.com
@@ -374,6 +375,7 @@ giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
+glsen.org
 glwiz.com
 gmhc.org
 go-text.me
@@ -386,6 +388,7 @@ goldenrivieracasino.com
 googleweblight.com
 gotgayporn.com
 granma.cu
+graphicriver.net
 greennet.org.uk
 grindr.com
 grindr.mobi
@@ -403,8 +406,6 @@ hanes.com
 happiex.com
 hardsextube.com
 hasatoday.com
-heineken.com
-helvetas.ch
 hemid.com
 hengaw.net
 herdict.org
@@ -540,6 +541,7 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
+jstor.org
 judaismconversion.org
 juof7.com
 justice4iran.org
@@ -554,6 +556,7 @@ katcr.to
 kayhan.london
 kelisayejame.org
 keriomaker.com
+khanacademy.org
 khanehamn.org
 kharjhome.com
 khers69.wordpress.com
@@ -674,6 +677,7 @@ msmagazine.com
 mubi.com
 muhammadanism.com
 mullvad.net
+multiproxy.org
 music.youtube.com
 musicema.com
 musixmatch.com
@@ -682,7 +686,6 @@ myabortionstory.tumblr.com
 myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
-nature.com
 nazarene.org
 nazarnews.com
 nbc.com
@@ -770,7 +773,6 @@ planetromeo.com
 plannedparenthood.org
 playboy.com
 plug-mirror.rcac.purdue.edu
-pmi.com
 pof.com
 poker.com
 pokerstars.com
@@ -830,6 +832,7 @@ rezapahlavi.org
 rferl.org
 rfi.fr
 riverbelle.com
+rki.de
 rockstargames.com
 rollingstone.com
 rollitup.org
@@ -845,11 +848,11 @@ rumble.com
 russia.tv
 rutube.ru
 sabq.org
+safe2choose.org
 safelove.ir
 safervpn.com
 sahamnews.net
 salam.ir
-samaa.org
 samesexmarriage.ca
 sazegara.net
 sbc.net
@@ -892,7 +895,6 @@ shazam.com
 sheida.com
 shetabdehi.com
 shia.org
-shoe.org
 shroomery.org
 shura.gov.sa
 shutterstock.com
@@ -922,7 +924,6 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
-ssd.eff.org
 startmail.com
 startpage.com
 static.cdninstagram.com
@@ -951,6 +952,7 @@ tapesh.com
 tasna.ir
 tavaana.org
 tech.tavaana.org
+technorati.com
 ted.com
 teenhealthfx.com
 teensource.org
@@ -968,8 +970,8 @@ theguardian.com
 theonion.com
 thepiratebay.org
 thepolygon.ca
+thereisnoearthb.org
 thetehrantimes.com
-thetrevorproject.org
 theworld.org
 threema.ch
 thunder.free-signal.com
@@ -979,6 +981,7 @@ tiknetvpn.net
 tiktok.com
 timeout.com
 timesofindia.indiatimes.com
+tinder.com
 tiny.cc
 tinymov127.xyz
 tinymov167.xyz
@@ -989,11 +992,9 @@ tooba24.ir
 toosheh.org
 topdrawers.com
 tor.eff.org
-torkbrand.ir
 torproject.org
 toufan.org
 tourjan.com
-towleroad.com
 transsexual.org
 transwhiz.com
 trashy.com
@@ -1011,7 +1012,6 @@ twitter.com
 tx.me
 ucc.org
 uk.match.com
-ultimate-anonymity.com
 ultrasec.org
 ultrasurf.us
 ultravpn.com
@@ -1088,6 +1088,7 @@ wylsh.com
 x.com
 x1337x.eu
 xanga.com
+xbox.com
 xhamster.com
 xnxx.com
 xvideos.com

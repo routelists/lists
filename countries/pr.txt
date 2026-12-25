@@ -1,4 +1,4 @@
-# Domains blocked in PR per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PR per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 doh-fi.blahdns.com
 excite.com
@@ -7,6 +7,7 @@ freespeechdebate.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -20,7 +21,6 @@ premaritalsex.info
 presearch.org
 secfirst.org
 shia.org
-socom.mil
 spinpalace.com
 surfeasy.com
 use-application-dns.net

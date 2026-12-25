@@ -1,0 +1,2 @@
+# Domains blocked in LB per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+ginosblog.com

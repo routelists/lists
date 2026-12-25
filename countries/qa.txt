@@ -1,8 +1,10 @@
-# Domains blocked in QA per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in QA per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+4chan.org
 freespeechdebate.com
 ikhwantube.com
 kwirmedia.com
 lgbtvacationplanners.com
 mykalimag.com
+nifty.org
 purevpn.com
 qatarsucks.com

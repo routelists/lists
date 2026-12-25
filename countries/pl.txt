@@ -1,4 +1,4 @@
-# Domains blocked in PL per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PL per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 188bet.com
 1xbet.com
 888casino.com
@@ -34,7 +34,6 @@ hejtstop.pl
 im0-tub-com.yandex.net
 inetprivacy.com
 jackpotcitycasino1.com
-justicewomen.com
 kc.gov.by
 knapsackforhope.org
 lenta.ru
@@ -62,6 +61,7 @@ ntc.party
 obywatele.news
 parimatch.com
 partypoker.com
+pingomatic.com
 pinnacle.com
 pokerstars.com
 pokerstars.eu
@@ -75,6 +75,7 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rt.com
+rtr-planeta.com
 sbobet.com
 secfirst.org
 shia.org
@@ -84,7 +85,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sports.bwin.com
-sputnikglobe.com
 surfeasy.com
 szpila.blackblogs.org
 tonybet.com

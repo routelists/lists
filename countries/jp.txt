@@ -1,4 +1,5 @@
-# Domains blocked in JP per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JP per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+adultfriendfinder.com
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
@@ -10,7 +11,6 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -27,7 +27,6 @@ noblogs.org
 premaritalsex.info
 presearch.org
 qhnews.com
-rki.de
 rta.mi.th
 search.data.go.th
 secfirst.org

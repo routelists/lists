@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -69,6 +69,7 @@ antivigilancia.org
 antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
+app.developer.here.com
 app.wire.com
 archive.is
 archiveofourown.org
@@ -174,7 +175,6 @@ chezasite.com
 chika.aangat.lahat.computer
 christianity.com
 christianitytoday.com
-christians4peace.com
 chronicles.media
 church.ua
 cia.gov
@@ -227,7 +227,6 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
-digital.globalclimatestrike.net
 digitalocean.com
 diken.com.tr
 disabilityrightsfund.org
@@ -402,6 +401,7 @@ gsc-game.com
 guardster.com
 gubernia.media
 guildwars.com
+hackmd.io
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -493,6 +493,7 @@ itopvpn.com
 itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
+jainworld.com
 jami.net
 jhr.ca
 journlab.online
@@ -542,6 +543,7 @@ latimes.com
 lb.ua
 lbry.com
 lbry.org
+learningpartnership.org
 lemonde.fr
 lentachel.ru
 leonidvolkov.ru
@@ -653,7 +655,6 @@ musixmatch.com
 mv.ecuo.org
 myc.news
 mydarling.ru
-mymemory.translated.net
 namba.kz
 nash-sever.info
 nashaniva.com
@@ -713,6 +714,7 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
+oca.org
 occrp.org
 oceanconservancy.org
 ochevidcy.com
@@ -753,7 +755,6 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
-peta.org
 peta.xxx
 pflag.org
 pinknews.co.uk
@@ -948,6 +949,7 @@ sportsinteraction.com
 spring96.org
 sprotyv.info
 sputnikipogrom.com
+sputniknews.cn
 spys.one
 srgssr.ch
 ssd.eff.org
@@ -1020,7 +1022,6 @@ tochka.net
 tor.eff.org
 torontovka.com
 torproject.org
-towleroad.com
 tr.boell.org
 trafficmanager.net
 transequality.org
@@ -1117,6 +1118,7 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
+wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org
@@ -1153,6 +1155,7 @@ yesilgazete.org
 yle.fi
 yola.com
 youporn.com
+yourls.org
 youtu.be
 youtube.com
 yt3.ggpht.com
@@ -1163,7 +1166,7 @@ zagony.ru
 zaprava.ru
 zaxid.net
 zeit.de
+zekovnet.ru
 zenvpn.net
-zhurnal.lib.ru
 zona.media
 zoomshare.com

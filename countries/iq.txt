@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -14,7 +14,6 @@ ahlualhaq.com
 al-daawa.org
 al-shia.blog.ir
 albasrah.net
-alburhan.com
 alt.com
 altaakhipress.com
 americannaziparty.com
@@ -64,6 +63,7 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
+fsb.ru
 fuckingfreemovies.com
 gayegypt.com
 gayscape.com
@@ -76,7 +76,6 @@ greennet.org.uk
 grindr.com
 grindr.mobi
 herdict.org
-hereslife.com
 hidemyass.com
 hornet.com
 hotgaylist.com
@@ -108,7 +107,6 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.lol
 lingo.com
 literotica.com
 lushstories.com
@@ -179,7 +177,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 srhrforall.org
-startmail.com
 stratcom.mil
 surfeasy.com
 t.me
@@ -198,11 +195,11 @@ tinder.com
 tinyurl.com
 torproject.org
 towleroad.com
+transwhiz.com
 tse1.explicit.bing.net
 tubev.sex
 turbobit.net
 turkmeneli.org.tr
-u4.no
 ultimatebirthcontrol.com
 uruknews.net
 uscg.mil

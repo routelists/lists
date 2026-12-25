@@ -1,4 +1,5 @@
-# Domains blocked in JO per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+absinth.com
 aflamsexhd.com
 akhbarek.com
 al-akhbar.com
@@ -12,7 +13,9 @@ amp.cloudflare.com
 api.protonvpn.ch
 arab-army.com
 arabi21.com
+arabian-live-casino.com
 bcc.chat
+bramjzone.com
 bravoporn.com
 censorship.no
 cima4u.tv
@@ -24,6 +27,7 @@ dinarak.com
 doh-fi.blahdns.com
 douyin.com
 elections.rasedjo.org
+eqtisadnews.com
 excite.com
 expressvpn.com
 f-secure.com
@@ -72,6 +76,7 @@ mykalimag.com
 noblogs.org
 noonpost.com
 nordvpn.com
+nsaem.net
 opera.com
 p16-sign-sg.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
@@ -92,6 +97,7 @@ rassd.com
 s20.tiktokcdn.com
 secfirst.org
 securevpn.com
+sex.com
 sexalarab.com
 sexjk.com
 sexsaoy.com
@@ -102,6 +108,7 @@ sf77-ies-music-sg.tiktokcdn.com
 shaabnews.net
 shehabnews.com
 shia.org
+shiaonlinelibrary.com
 shoofenews.com
 socom.mil
 speeddater.co.uk
@@ -122,6 +129,7 @@ v16-webapp.tiktok.com
 vmweb-va.byteoversea.com
 webcast.tiktok.com
 xhamster.com
+xn--mgbaad5cxb7deyuu.com
 xnxx.com
 xvideos.com
 xxx.lanl.gov

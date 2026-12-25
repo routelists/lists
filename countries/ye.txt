@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -32,7 +32,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gayscape.com
-hack-int.com
 hoodonline.org
 ikhwanpress.com
 ikhwantube.com

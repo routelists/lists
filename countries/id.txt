@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -9,7 +9,6 @@
 88bola.com
 8kun.top
 9nagatangkas.com
-abpr2.railfan.net
 adugames.com
 adultfriendfinder.com
 agenbola.com
@@ -166,13 +165,11 @@ indoagen.com
 indolucky7.com
 indonbodoh.blogspot.com
 indonesia.faithfreedom.org
-indonesiaheadlines.com
 indopos.co.id
 inetprivacy.com
 infopapua.org
 infopemilu.kpu.go.id
 ipwp.org
-islaminstitut.de
 jackpotcitycasino1.com
 jd.id
 juraganfilm.live
@@ -220,7 +217,6 @@ militanindonesia.org
 mnr.gov.cn
 monacogoldcasino.com
 mp3.com
-muhammadanism.com
 mupeng.com
 nalarpolitik.com
 naughty.com
@@ -268,10 +264,12 @@ pubinfo.id
 purenudism.net
 purextc.com
 queerty.com
+radicalparty.org
 rargb.to
 raymondibrahim.com
 realdoll.com
 riverbelle.com
+rki.de
 rmco.id
 rockettube.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net

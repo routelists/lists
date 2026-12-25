@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -9,6 +9,7 @@ amp.cloudflare.com
 api-docs.ubports.com
 app-sorteos.com
 audiolibros.verlax.es
+banthis.tv
 bcc.chat
 cantabriaradio.com
 clinicamedea.com

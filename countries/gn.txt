@@ -1,8 +1,7 @@
-# Domains blocked in GN per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GN per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-binance.com
-coinbase.com
+bitcoin.org
 doh-fi.blahdns.com
 etherscan.io
 excite.com
@@ -16,8 +15,6 @@ godaddy.com
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org
-kraken.com
-kucoin.com
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
@@ -39,5 +36,6 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 tobacco.org
+transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net

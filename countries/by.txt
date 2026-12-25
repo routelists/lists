@@ -1,10 +1,11 @@
-# Domains blocked in BY per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
 amp.cloudflare.com
 api.protonvpn.ch
 article19.org
+august2020.info
 babariko.vision
 baj.media
 banthis.tv
@@ -111,7 +112,6 @@ regnum.ru
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rsml.med.by
 ru.belsat.eu
 safervpn.com
 sbobet.com

@@ -1,8 +1,9 @@
-# Domains blocked in LV per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LV per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 888casino.com
-account.proton.me
+abpr2.railfan.net
+allthefallen.moe
 amp.cloudflare.com
 archive.is
 banthis.tv
@@ -21,7 +22,6 @@ hotgaylist.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
-justicewomen.com
 kcna.kp
 khilafah.net
 knapsackforhope.org
@@ -43,10 +43,10 @@ mp3.com
 noblogs.org
 ntc.party
 ntv.ru
+pflag.org
 pravda.ru
 premaritalsex.info
 presearch.org
-proton.me
 qhnews.com
 rambler.ru
 ren.tv
@@ -68,6 +68,7 @@ sputniknews.cn
 stonewall.org.uk
 surfeasy.com
 thepiratebay.org
+transwhiz.com
 tvc.ru
 vesti.ru
 vgtrk.ru
@@ -76,4 +77,4 @@ xxx.lanl.gov
 ya.ru
 yandex.com
 yandexwebcache.net
-yt3.ggpht.com
+youporn.com

@@ -1,11 +1,8 @@
-# Domains blocked in LK per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LK per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 censorship.no
-doh-fi.blahdns.com
 freespeechdebate.com
 justicewomen.com
-noblogs.org
 presearch.org
-shia.org
 spinpalace.com
 surfeasy.com

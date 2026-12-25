@@ -1,4 +1,4 @@
-# Domains blocked in NG per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NG per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 absinth.com
 adultfriendfinder.com
 alt.com
@@ -23,7 +23,6 @@ forum.mhut.org
 freennamdikanu.com
 freespeechdebate.com
 friendfinder.com
-gazettengr.com
 genderindex.org
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -60,7 +59,6 @@ surfeasy.com
 thebiafraherald.co
 thebiafrapost.com
 today.ng
-whatnextafterendsars.com
 writersincharge.com
 xxx.lanl.gov
 yandexwebcache.net

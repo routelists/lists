@@ -1,4 +1,4 @@
-# Domains blocked in AZ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AZ per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 350.org
 absinth.com
 abzas.net
@@ -40,11 +40,11 @@ gununsesi.org
 hefteaz.info
 hide.me
 hidemyass.com
-humanrightsclub.net
 im0-tub-com.yandex.net
 imo.im
 inetprivacy.com
 ipfs.io
+ipvanish.com
 kanal13.tv
 knapsackforhope.org
 lgbtvacationplanners.com
@@ -61,7 +61,6 @@ mtv.re
 mullvad.net
 noblogs.org
 nordvpn.com
-ntc.party
 oc-media.org
 pokerstars.com
 premaritalsex.info

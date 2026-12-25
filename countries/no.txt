@@ -1,4 +1,4 @@
-# Domains blocked in NO per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -6,7 +6,6 @@ bogus.d2a8n1.rootcanary.net
 btggaming.com
 ddosecrets.com
 deepseek.ai
-dit.whatsapp.net
 dnsleaktest.com
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
@@ -15,7 +14,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
-goldenpalace.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
@@ -28,7 +26,6 @@ libgen.st
 limetorrents.lol
 limetorrents.pro
 lingo.com
-luckynugget.com
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -66,6 +63,5 @@ transwhiz.com
 use-application-dns.net
 venus.com
 victoriassecret.com
-xvideos.com
 xxx.lanl.gov
 yandexwebcache.net

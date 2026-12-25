@@ -1,4 +1,4 @@
-# Domains blocked in KE per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KE per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 absinth.com
 africareview.com
 amp.cloudflare.com
@@ -43,7 +43,6 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
-nudekenya.com
 oneworld.net
 owaahh.com
 pikachakula.com
@@ -64,9 +63,12 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 teenhealthfx.com
+textra.me
 time.com
 vibeweekly.com
 whive.com
+wilpf.org
+womenpeacemakersprogram.org
 xxx.lanl.gov
 yandexwebcache.net
 ymca.int

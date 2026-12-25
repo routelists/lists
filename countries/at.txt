@@ -1,4 +1,4 @@
-# Domains blocked in AT per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AT per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -33,7 +33,6 @@ newalbumreleases.net
 noblogs.org
 ntc.party
 ntv.ru
-pingomatic.com
 premaritalsex.info
 presearch.org
 radicalparty.org

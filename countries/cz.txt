@@ -1,8 +1,9 @@
-# Domains blocked in CZ per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CZ per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1-x-bet.com
 1tv.ru
 1x-02.com
 1x-bet.com
+1xbet1.com
 1xbet101.com
 1xbet103.com
 1xbet105.com
@@ -68,6 +69,7 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
+khilafah.net
 knapsackforhope.org
 lens.google.com
 leteckaposta.cz
@@ -105,6 +107,7 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 teenhealthfx.com
+transwhiz.com
 tvc.ru
 webmoneycasino.com
 xbet-1.com

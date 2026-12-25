@@ -1,5 +1,4 @@
-# Domains blocked in GB per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
-1337x.st
+# Domains blocked in GB per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 afp.com
 amp.cloudflare.com
@@ -14,7 +13,6 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is

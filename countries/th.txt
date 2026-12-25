@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -91,7 +91,6 @@ neonjoint.com
 nhentai.net
 no112.org
 noblogs.org
-ntc.party
 nypost.com
 onejav.com
 partypoker.com
@@ -107,7 +106,7 @@ prachatalk.com
 premaritalsex.info
 presearch.org
 progressivemovement.in.th
-qhnews.com
+radicalparty.org
 realbeer.com
 redsiam.wordpress.com
 riverbelle.com
@@ -141,6 +140,7 @@ vk.com
 walmart.com
 wartani.com
 weareallhuman2.info
+williamhill.com
 wishbeer.com
 xhamster.com
 xn--24-3qi4duc3a1a7o.net

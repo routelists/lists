@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 abortoinfosegura.com
 abpr2.railfan.net
 acp.org.hk
@@ -15,16 +15,15 @@ banthis.tv
 bcc.chat
 beyondexgay.com
 biglovealliance.org
-blogsome.com
 bogus.d2a8n1.rootcanary.net
 bridges.torproject.org
-buddhismmiufa.org.hk
 buddhistmantra.hk
 canna.to
 catholicsforchoice.org
 centcom.mil
 chosenpower.org
 civicparty.hk
+createhk.gov.hk
 csid-online.org
 cuhk.edu.hk
 darpa.mil
@@ -48,11 +47,10 @@ hinduassociationhk.com
 hk.asiatatler.com
 hkasert.org.hk
 hkbayouthcenter.org.hk
-hkcccu.org.hk
+hkbcf.org
 hkccla.org.hk
 hkcmforum.com
 hkimperium.com
-hongkonglit.com
 hrea.org
 i818.com
 ifeminists.com
@@ -77,6 +75,7 @@ left21.hk
 lgbt.foundation
 lgbtvacationplanners.com
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -85,7 +84,7 @@ megaproxy.com
 mensluxe.hk01.com
 metrodaily.hk
 mp3.com
-navy.mil
+myavsuper.com
 nazarene.org
 ncforum.org.hk
 noblogs.org
@@ -104,6 +103,7 @@ qhnews.com
 quantico.marines.mil
 rawa.org
 retaas.hkpc.org
+rki.de
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 samesexmarriage.ca
@@ -113,9 +113,7 @@ scontent-frt3-2.cdninstagram.com
 scontent.cdninstagram.com
 secfirst.org
 securevpn.im
-sexandu.ca
 shia.org
-shop.three.com.hk
 snappy.collaction.hk
 socom.mil
 southcom.mil
@@ -130,6 +128,7 @@ surfychinaz.com
 telegram.me
 tgr.org.hk
 theglobalobservatory.org
+thepiratebay.org
 thesulisclub.com
 thisav.com
 timway.com
@@ -145,4 +144,3 @@ xuite.net
 xxx.lanl.gov
 y2mate.com
 yandexwebcache.net
-zanzu.nl

@@ -1,5 +1,6 @@
-# Domains blocked in CH per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
+alqassam.ps
 amp.cloudflare.com
 bahigo.com
 bcc.chat
@@ -28,16 +29,20 @@ fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 fsb.ru
+hola.org
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
 khilafah.net
 knapsackforhope.org
+lgbtnewsnow.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.lol
+limetorrents.pro
 lingo.com
 livejournal.com
 megaproxy.com
@@ -45,6 +50,7 @@ metasploit.com
 mnr.gov.cn
 mp3.com
 noblogs.org
+nsdapao.info
 ntc.party
 premaritalsex.info
 presearch.org

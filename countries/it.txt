@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 0dt.net
 0eb.net
 123movies.is
@@ -208,7 +208,6 @@ noblogs.org
 nowdownload.ec
 nowdownload.to
 nsw2u.com
-ntc.party
 onlinegambling.com
 onlinemacizle.org
 ororo.tv
@@ -254,7 +253,6 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 sputniknews.cn
-sputniknews.com
 stardelcinema.org
 streamblog.tv
 streamingdb.co
@@ -276,6 +274,7 @@ torrentroom.com
 torrentsbees.com
 torrentvia.com
 torrentzap.com
+transwhiz.com
 tubeplus.me
 ulub.pl
 usagoals.com

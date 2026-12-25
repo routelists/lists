@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-24..2026-12-24 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -8,6 +8,7 @@
 5movierulz.lgbt
 888casino.com
 9gag.tv
+abpr2.railfan.net
 acefile.co
 adultfriendfinder.com
 adultwork.com
@@ -19,6 +20,7 @@ americansforkashmir.org
 amp.cloudflare.com
 animeflix.live
 anonymouse.org
+anybunny.org
 appairbrush.com
 apusapps.com
 arynews.tv
@@ -26,7 +28,6 @@ ashams.com
 azaadmic.com
 baidu.com
 bannedthought.net
-banthis.tv
 bcc.chat
 beautyplus.com
 beeg.com
@@ -81,12 +82,12 @@ flirthookup.com
 forum.mhut.org
 freespeechdebate.com
 funscrape.com
+gaytoday.com
 geo.tv
 gnnhd.tv
 go-text.me
 hdmaza.pk
 helo-app.com
-heroes.99.com
 hinduhumanrights.org
 hindutvawatch.org
 ihago.net
@@ -96,7 +97,6 @@ imgbox.com
 imqq.com
 indiahatelab.com
 inetprivacy.com
-isiswomen.org
 islaminstitut.de
 jackpotcitycasino.com
 jkpdp.in
@@ -148,13 +148,13 @@ newgrounds.com
 njal.la
 noblogs.org
 ntc.party
+nutaku.net
 ok.ru
 originalelf.com
 parallel-app.com
 pb13.org
 pb4u.org
 pbteam.org
-photo-wonder.com
 pinkcupid.com
 piratebay.live
 playboy.com
@@ -198,6 +198,7 @@ speeddater.co.uk
 spinpalace.com
 sports.samaa.tv
 ssc.nic.in
+standupamericanow.org
 standwithkashmir.org
 streamplay.to
 streamsport365.com
