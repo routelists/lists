@@ -1,9 +1,10 @@
-# Domains blocked in MX per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MX per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net
 censorship.no
+com.cy
 conapred.org.mx
 data.inmujeres.cdmx.gob.mx
 diagonalperiodico.net
@@ -20,6 +21,7 @@ knapsackforhope.org
 laopinionpuebla.com
 lgbtvacationplanners.com
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -38,6 +40,7 @@ socom.mil
 speeddater.co.uk
 surfeasy.com
 transwhiz.com
+tvmnews.mt
 vozdemichoacan.com.mx
 xxx.lanl.gov
 yandexwebcache.net

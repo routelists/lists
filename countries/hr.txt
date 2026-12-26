@@ -1,16 +1,25 @@
-# Domains blocked in HR per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HR per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1tv.ru
+888casino.com
 amp.cloudflare.com
 bcc.chat
+casino.com
 doh-fi.blahdns.com
 excite.com
+feedtheminds.org
+forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org
 lgbtvacationplanners.com
+libgen.is
+libgen.rs
+libgen.st
 lingo.com
+luckynugget.com
 megaproxy.com
+mnr.gov.cn
 noblogs.org
 ntc.party
 ntv.ru
@@ -18,12 +27,16 @@ premaritalsex.info
 presearch.org
 radicalparty.org
 ren.tv
+riverbelle.com
+royalvegas.com
 rt.com
 rtr-planeta.com
 russia.tv
 secfirst.org
 shia.org
 smotrim.ru
+speeddater.co.uk
+spinpalace.com
 sputniknews.com
 surfeasy.com
 teenhealthfx.com

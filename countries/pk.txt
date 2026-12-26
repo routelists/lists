@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -20,8 +20,8 @@ aljazeera.com
 allthefallen.moe
 alt.com
 amp.cloudflare.com
+anonymizer.nntime.com
 anonymouse.org
-anonymouse.ws
 api.protonvpn.ch
 archive.is
 archive.ph
@@ -33,7 +33,6 @@ balochunitedfront.org
 balochvoice.com
 balochwarna.com
 balochwarna.org
-baluch.com
 baluchsarmachar.wordpress.com
 bcc.chat
 beeg.com
@@ -45,6 +44,7 @@ bibleprobe.com
 bier.com
 biere.com
 blueskyswimwear.com
+bogus.d2a8n1.rootcanary.net
 bravoporn.com
 briarproject.org
 brobible.com
@@ -125,7 +125,6 @@ hotspotshield.com
 hujiko.com
 hustler.com
 icq.com
-ifge.org
 im0-tub-com.yandex.net
 imo.im
 implantinfo.com
@@ -153,6 +152,7 @@ lingo.com
 literotica.com
 liveleak.com
 lushstories.com
+mail.proton.me
 mail.ru
 megaproxy.com
 michellemalkin.com
@@ -171,7 +171,6 @@ newindianexpress.com
 nifty.org
 noblogs.org
 nordvpn.com
-ntc.party
 onlyfans.com
 pakistanchristianpost.com
 pakistanmediawatch.com
@@ -180,7 +179,6 @@ panties.com
 pastebin.com
 perlproxy.com
 peta.xxx
-pinkcupid.com
 planetromeo.com
 playboy.com
 pof.com
@@ -197,7 +195,6 @@ pticandidates.com
 publictv.in
 purevpn.com
 pyo.org.pk
-qadiani.org
 queerty.com
 radicalparty.org
 raftar.com
@@ -205,6 +202,7 @@ rangonoor.com
 recircle.life
 republicworld.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
 samaa.tv
@@ -257,7 +255,6 @@ tvmnews.mt
 tx.me
 uksresearch.com
 ultrasurf.us
-unesco.org.pk
 urdu.tebyan.net
 vk.com
 voadeewanews.com
@@ -281,3 +278,4 @@ youngsindhiadults.org
 youporn.com
 zeenews.india.com
 ziaurrehman.media
+zombietime.com

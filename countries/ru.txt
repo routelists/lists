@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -10,7 +10,6 @@
 20khvylyn.com
 24chasa.bg
 24tv.ua
-2shared.com
 444.hu
 4genderjustice.org
 5.ua
@@ -227,6 +226,7 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
+digital.globalclimatestrike.net
 digitalocean.com
 diken.com.tr
 disabilityrightsfund.org
@@ -481,7 +481,6 @@ ipvanish.com
 ipvnews.org
 irishtimes.com
 is.fi
-isa.org.jm
 islam.plus
 islameyat.com
 istories.media
@@ -496,6 +495,7 @@ jahforum.org
 jainworld.com
 jami.net
 jhr.ca
+jihadwatch.org
 journlab.online
 jsf.mil
 judaism.com
@@ -522,7 +522,6 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
-kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -580,6 +579,7 @@ livemy.info
 liveuamap.com
 localmonero.co
 locals.com
+login.infomaniak.com
 lokinet.org
 lookaside.facebook.com
 looo.ch
@@ -668,7 +668,6 @@ nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
-nemtudo.me
 netaddress.com
 networksolutions.com
 nevnov.ru
@@ -705,7 +704,6 @@ novayapolsha.eu
 novayapolsha.pl
 nr2.com.ua
 nrc.nl
-nsw2u.com
 ntc.party
 nthlink.com
 nuntiare.org
@@ -714,7 +712,6 @@ nwci.ie
 nylon.com
 obozrevatel.com
 observador.pt
-oca.org
 occrp.org
 oceanconservancy.org
 ochevidcy.com
@@ -723,6 +720,7 @@ oe24.at
 omct.org
 omsk.com
 omvesti.ru
+ongehoordnederland.tv
 onlinegambling.com
 ooni.torproject.org
 oovoo.com
@@ -755,6 +753,7 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
+peta.org
 peta.xxx
 pflag.org
 pinknews.co.uk
@@ -764,6 +763,7 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
+pmi.com
 pn14.info
 podrobnosti.ua
 pof.com
@@ -771,7 +771,6 @@ poker.com
 pokerstars.com
 poligon.media
 poligonmedia.io
-polit.info
 polit.ru
 politexpert.net
 politico.com
@@ -1064,7 +1063,6 @@ ultravpn.com
 unfe.org
 unian.info
 unian.net
-unicef.org
 uniongang.net
 unn.com.ua
 unredacted.org
@@ -1118,7 +1116,6 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
-wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org

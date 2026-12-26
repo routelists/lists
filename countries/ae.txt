@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -11,6 +11,7 @@ ahwaa.org
 airvpn.org
 al-qaradawi.net
 alalam.ir
+alalamtv.net
 alarabiya.net
 aletejahtv.com
 alhudhudonline.com
@@ -27,7 +28,6 @@ althawrah.ye
 alukah.net
 amp.cloudflare.com
 anti-cair-net.org
-api.protonvpn.ch
 ara.privateinternetaccess.com
 arabanticorruption.org
 arabatheistbroadcasting.com
@@ -188,6 +188,7 @@ strongvpn.com
 submission.org
 surfeasy.com
 surfshark.com
+syria.press
 talkyou.me
 tango.me
 teenhealthfx.com
@@ -207,6 +208,7 @@ truecaller.com
 tunnelbear.com
 turkeyalaan.net
 uae71.com
+uaebusiness.com
 uaedetainees.org
 uaemot.blogspot.com
 uaeprison.com

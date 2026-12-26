@@ -1,4 +1,4 @@
-# Domains blocked in NL per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.to
 abpr2.railfan.net
 amp.cloudflare.com
@@ -22,6 +22,7 @@ khilafah.net
 kickasstorrents.to
 knapsackforhope.org
 lens.google.com
+lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
@@ -59,6 +60,8 @@ spinpalace.com
 surfeasy.com
 thepiratebay.org
 transwhiz.com
+visaginas.lt
 washingtonpost.com
+wikianime.club
 xxx.lanl.gov
 yandexwebcache.net

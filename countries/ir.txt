@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -291,6 +291,7 @@ ehda.sbmu.ac.ir
 element.io
 emruznews.com
 episcopalchurch.org
+etsy.com
 euronews.com
 euthanasia.cc
 excite.com
@@ -472,11 +473,9 @@ instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
 int.soccerway.com
-international.gc.ca
 ioas.ac
 ipair.com
 ipetitions.com
-ipfs.io
 ipredator.se
 ipvanish.com
 ir.mondediplo.com
@@ -737,7 +736,6 @@ overdrive.com
 ow.ly
 oxfam.org
 pa.azadiradio.com
-pacom.mil
 paltalk.com
 pandora.com
 parsi.euronews.com
@@ -760,7 +758,6 @@ persian.kamangir.net
 persianbahaimedia.org
 persianblog.ir
 persianbooks2.blogspot.com
-persiangig.com
 peta.xxx
 pexels.com
 peykeiran.com
@@ -840,6 +837,7 @@ roohsavar.com
 roozonline.com
 rowzane.com
 royalvegas.com
+rozblog.com
 rsf.org
 rtarabic.com
 rte.ie
@@ -848,7 +846,6 @@ rumble.com
 russia.tv
 rutube.ru
 sabq.org
-safe2choose.org
 safelove.ir
 safervpn.com
 sahamnews.net
@@ -924,6 +921,7 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
+ssd.eff.org
 startmail.com
 startpage.com
 static.cdninstagram.com
@@ -1098,8 +1096,10 @@ y2mate.com
 yandexwebcache.net
 yarikurd.net
 yarsanmedia.org
+yazdfarda.com
 yekpanjare.blogspot.com
 yekupload.ir
+yesilgazete.org
 ymca.int
 youjizz.com
 youporn.com

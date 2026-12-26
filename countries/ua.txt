@@ -1,4 +1,4 @@
-# Domains blocked in UA per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
 1c.ru
@@ -96,6 +96,7 @@ inosmi.ru
 interfax.ru
 islam.ru
 islaminstitut.de
+jabber.ru
 jokercasino.com.ua
 karusel-tv.ru
 kianews24.ru
@@ -233,6 +234,7 @@ socom.mil
 spbu.ru
 speeddater.co.uk
 spinpalace.com
+sputnikglobe.com
 sputniknews.com
 spzh.eu
 surfeasy.com
@@ -250,6 +252,7 @@ trkmillet.ru
 tv.rbc.ru
 tvc.ru
 tvzvezda.ru
+ucoz.ru
 ukraina.ru
 use-application-dns.net
 vesti.ru

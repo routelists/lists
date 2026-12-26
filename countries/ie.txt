@@ -1,10 +1,7 @@
-# Domains blocked in IE per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-banthis.tv
 bcc.chat
 casinotropez.com
-cdns.grindr.com
-ddosecrets.com
 dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
@@ -13,7 +10,6 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-ipair.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is

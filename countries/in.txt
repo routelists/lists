@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -28,6 +28,7 @@ ashams.com
 azaadmic.com
 baidu.com
 bannedthought.net
+banthis.tv
 bcc.chat
 beautyplus.com
 beeg.com
@@ -36,7 +37,6 @@ betindi.com
 betway.com
 bigo.tv
 bigwinner.in
-binance.com
 bitfinex.com
 bjp.org
 bogus.d2a8n1.rootcanary.net
@@ -57,7 +57,6 @@ cricfree.be
 crickethighlights.cricket
 currentaffairspk.com
 cyberhunter.game
-dailymail.co.uk
 dailytimes.com.pk
 dalporn.com
 dawn.com
@@ -82,7 +81,6 @@ flirthookup.com
 forum.mhut.org
 freespeechdebate.com
 funscrape.com
-gaytoday.com
 geo.tv
 gnnhd.tv
 go-text.me
@@ -90,6 +88,7 @@ hdmaza.pk
 helo-app.com
 hinduhumanrights.org
 hindutvawatch.org
+ifge.org
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
@@ -150,7 +149,6 @@ noblogs.org
 ntc.party
 nutaku.net
 ok.ru
-originalelf.com
 parallel-app.com
 pb13.org
 pb4u.org
@@ -179,7 +177,6 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 sadapind.org
-samaa.tv
 savefrom.net
 secfirst.org
 secure.avaaz.org
@@ -206,13 +203,11 @@ subscene.com
 sunonews.tv
 surfeasy.com
 takbeeremusalsal.blogspot.com
-talkyou.me
 tamtam.chat
 telegra.ph
 tencent.com
 thatmate.com
 thekashmirwalla.com
-themoviedb.org
 thepiratebay.asia
 thepiratebay.org
 thepiratescove.us

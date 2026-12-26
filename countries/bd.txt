@@ -1,9 +1,11 @@
-# Domains blocked in BD per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BD per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banglamail71.info
 bcc.chat
+bdmilitary.com
 bdpolitico.com
 businessnews24bd.com
+deathmetal.org
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -21,13 +23,15 @@ latestbdnews.com
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
+libgen.st
 megaproxy.com
+mnr.gov.cn
+mp3.com
 mstdn.jp
-newturn24.com
+nifty.org
 nnn.media
 noblogs.org
 ntc.party
-pof.com
 premaritalsex.info
 presearch.org
 radicalparty.org
@@ -35,8 +39,8 @@ rki.de
 rtvnews.tv
 secfirst.org
 shia.org
+socom.mil
 surfeasy.com
-transwhiz.com
 vk.com
 xxx.lanl.gov
 yandexwebcache.net

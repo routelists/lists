@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1red.com
@@ -14,6 +14,7 @@ betflip.io
 cbet.gg
 copwatch.org
 cuscocasino.com
+de.rt.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -37,13 +38,13 @@ lgbtvacationplanners.com
 libgen.fun
 libgen.is
 libgen.lc
-libgen.li
 libgen.rs
 libgen.st
 libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
+livetv.sx
 luckyblock.top
 makrea.com
 megaproxy.com

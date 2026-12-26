@@ -1,9 +1,10 @@
-# Domains blocked in TH per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
 4online-gambling.com
 888casino.com
+8kun.top
 amp.cloudflare.com
 asiantribune.com
 av-th.net
@@ -91,12 +92,12 @@ neonjoint.com
 nhentai.net
 no112.org
 noblogs.org
+ntc.party
 nypost.com
 onejav.com
 partypoker.com
 peta.xxx
 pinnacle.com
-planetromeo.com
 pof.com
 poker.com
 pokerinvader.com
@@ -148,4 +149,6 @@ xnxx.com
 xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
+you-health.net
 youporn.com
+youtu.be

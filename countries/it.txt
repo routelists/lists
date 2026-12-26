@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 0dt.net
 0eb.net
 123movies.is
@@ -71,7 +71,6 @@ estrenosli.org
 excite.com
 eztv.ag
 eztv.re
-fardin.net
 feedtheminds.org
 fiesta-music.com
 film-italia.net
@@ -214,7 +213,6 @@ ororo.tv
 papystreaming.tv
 pdfmag.org
 poker.com
-pokerstars.com
 portalehd.net
 portalzuca.com
 portalzuca.net
@@ -236,7 +234,6 @@ rojadirecta.xyz
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
-rt.com
 savefrom.net
 secfirst.org
 seekasong.com

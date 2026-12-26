@@ -1,13 +1,18 @@
-# Domains blocked in SV per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SV per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
 feedtheminds.org
+forum.mhut.org
 freespeechdebate.com
 gaytoday.com
 im0-tub-com.yandex.net
+libgen.is
+libgen.rs
+libgen.st
 lingo.com
 megaproxy.com
+mp3.com
 noblogs.org
 presearch.org
 secfirst.org

@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -10,6 +10,7 @@
 aa.com.tr
 aadr.network
 abc.go.com
+abcunderwear.com
 absinth.com
 absolut.com
 aceproxy.com
@@ -38,6 +39,7 @@ alarab.qa
 alaraby.co.uk
 alaraby.tv
 albedaiah.com
+alborsaanews.com
 alborsanews.com
 aljazeera.com
 aljazeera.net
@@ -70,6 +72,7 @@ aoc.fm
 ape-egypt.com
 ape.org.eg
 api.protonvpn.ch
+apis.google.com
 ar.eohr.org
 arab48.com
 arabi21.com
@@ -79,6 +82,7 @@ arabicpost.net
 arabnet5.com
 arabsolaa.com
 arabyexpressnews.com
+archive.ubuntu.com
 ardmasr.com
 arij.net
 ask.com
@@ -97,7 +101,6 @@ beer.com
 bel-ahmar.net
 benaaparty.com
 betfair.com
-beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bitcomet.com
@@ -108,14 +111,17 @@ blogmarks.net
 blogsome.com
 bo7a.blogsome.com
 buddhanet.net
+budweiser.com
 cairoportal.com
 cairoscene.com
 canna.to
+casinotropez.com
 cdn.ampproject.org
 cencos.org
 centcom.mil
 cesr.org
 cexx.org
+chantelle.com
 cima4up.co
 cirp.org
 cluw.org
@@ -126,6 +132,7 @@ coptic-history.org
 coptic.net
 copticedu.org
 copts-united.com
+coquette.com
 coverme.ws
 culturewheel.com
 cwgl.rutgers.edu
@@ -133,6 +140,7 @@ cyberdust.com
 cyberghostvpn.com
 dailymail.co.uk
 dailysabah.com
+date.com
 debate.org.uk
 dit-inc.us
 diwan.gov.qa
@@ -145,7 +153,7 @@ dontfilter.us
 dotmsr.com
 droidvpn.com
 drudgereport.com
-e3lam.org
+drugsense.org
 ebaumsworld.com
 ec-rf.org
 ecequality.org
@@ -160,6 +168,7 @@ egyptwindow.net
 egyrep.com
 egysdp.com
 eigportal.com
+el-zamalek.com
 eladl.org
 elbadil.com
 elbadil.net
@@ -168,7 +177,6 @@ elghad.com
 elmogaz.com
 elsharq.org
 elsharq.web.tv
-eltahalof.com
 elwehda.com
 emhrf.org
 emotionvideo-tv.com
@@ -189,6 +197,7 @@ formercatholic.com
 forum.mhut.org
 fotolog.com
 free-proxyserver.com
+freearabsexx.com
 freedominfo.org
 freeexpression.org
 freehomepage.com
@@ -199,9 +208,12 @@ freeservers.com
 freespeechdebate.com
 freevpn.us
 freewebspace.com
+freshpair.com
 fri-gate.org
+fsb.ru
 ftchinese.com
 fteproxy.org
+fuckingfreemovies.com
 gabhasalafia.com
 gamalheshmat.com
 gamaltaha.wordpress.com
@@ -221,12 +233,14 @@ globalr2p.org
 gmhc.org
 godalone.org
 goldenfrog.com
+goldenrivieracasino.com
 granma.cu
 greennet.org.uk
 gsrc-mena.org
 guardster.com
 gulf-times.com
 gwady.net
+halacima.net
 harmees.com
 hayaparty.org
 hebdo.ahram.org.eg
@@ -275,6 +289,7 @@ ikhwanpress.com
 ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
+imdb.com
 imo.im
 implantinfo.com
 inbox.com
@@ -289,6 +304,7 @@ irna.ir
 isa.gov.il
 isiswomen.org
 islameyat.com
+islamicity.com
 islamist-movements.com
 ispunblock.com
 isscr.org
@@ -370,6 +386,7 @@ mizzima.com
 mod.gov.il
 moheet.com
 mom-rsf.org
+monacogoldcasino.com
 motamemservice.com
 mousematrix.com
 movizland.online
@@ -383,6 +400,7 @@ nato.int
 nature.org
 navy.mil
 nclrights.org
+neonjoint.com
 newipnow.com
 newnownext.com
 nilesports.com
@@ -391,6 +409,7 @@ noblogs.org
 noonpost.org
 nordvpn.com
 novayapolsha.pl
+ntc.party
 nvpn.net
 nwrcegypt.org
 ohmynews.com
@@ -406,12 +425,14 @@ openarab.net
 openpgp.org
 openvpn.net
 opera.com
+originalelf.com
 orthodoxconvert.info
 osce.org
 pacom.mil
 paltalk.com
 pandora.com
 panet.co.il
+partypoker.com
 pcusa.org
 peacefire.org
 people.com.cn
@@ -458,6 +479,7 @@ rassd.com
 rawa.org
 raya.com
 rdpegypt.org
+realbeer.com
 relakks.com
 ren.tv
 reporter-ohne-grenzen.de
@@ -468,24 +490,28 @@ ria.ru
 righttodie.ca
 riverbelle.com
 rocketvpnapp.com
+rollitup.org
 royalvegas.com
 rsf.org
 russia.tv
+rxmarijuana.com
 saadahpress.net
 sabanews.net
 sakhr.com
 samesexmarriage.ca
 sandmonkey.org
 sasapost.com
+satp.org
 scarleteen.com
 schwarzreport.org
 scientology.org
 sealswcc.com
+searchindia.com
 secfirst.org
 secure.avaaz.org
 securenym.net
 securevpn.com
-sexandu.ca
+sex.com
 shadowsocks.org
 shahid4.com
 shamash.org
@@ -493,17 +519,22 @@ sharkiaonline.com
 shbabmisr.com
 shia.org
 shinto.org
+siecus.org
 silence.im
 site2unblock.com
 siyassa.org.eg
 slideshare.net
+slotland.com
 slsknet.org
 smotrim.ru
 socom.mil
 soutalmasreyeen.org
 southcom.mil
+speeddater.co.uk
 speedify.com
 spinpalace.com
+sportingbet.com
+sportsinteraction.com
 sputniknews.cn
 spysurfing.com
 stopstreetharassment.org
@@ -516,7 +547,6 @@ surfbouncer.com
 surfeasy.com
 surfshark.com
 survive.org.uk
-talkyou.me
 tango.me
 tasbeha.org
 teenhealthfx.com
@@ -524,14 +554,17 @@ teensource.org
 thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
+thegooddrugsguide.com
 themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
 thepiratebay.org
 theregister.co.uk
+tialsoft.com
 tigervpn.com
 tmz.com
 toktokmag.com
+topdrawers.com
 torah.org
 torproject.org
 tournews.ar.nf
@@ -588,6 +621,7 @@ webproxy.to
 well.com
 wftucentral.org
 whitepages.com
+winespectator.com
 wix.com
 wluml.org
 wnd.com

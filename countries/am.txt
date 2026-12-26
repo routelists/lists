@@ -1,4 +1,4 @@
-# Domains blocked in AM per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AM per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 betfair.com
 doh-fi.blahdns.com
@@ -13,8 +13,6 @@ presearch.org
 radicalparty.org
 secfirst.org
 socom.mil
-speeddater.co.uk
 spinpalace.com
 surfeasy.com
 xxx.lanl.gov
-yandexwebcache.net

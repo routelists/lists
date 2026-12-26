@@ -1,6 +1,11 @@
-# Domains blocked in AO per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AO per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+bcc.chat
 freespeechdebate.com
+im0-tub-com.yandex.net
+inetprivacy.com
+knapsackforhope.org
 lgbtvacationplanners.com
+megaproxy.com
 radicalparty.org
 secfirst.org
 surfeasy.com

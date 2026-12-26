@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 absinth.com
@@ -66,6 +66,7 @@ hotgaylist.com
 hushmail.com
 ikhwanonline.com
 im0-tub-com.yandex.net
+inetprivacy.com
 ipvanish.com
 iskcon.org
 jahonnews.uz
@@ -119,6 +120,7 @@ privatevpn.com
 protonvpn.com
 proxify.com
 psyplants.info
+publika.uz
 purevpn.com
 qhnews.com
 quran.com

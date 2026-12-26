@@ -1,4 +1,4 @@
-# Domains blocked in FI per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FI per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 archive.is
@@ -6,6 +6,7 @@ archive.ph
 army.mil
 banthis.tv
 bcc.chat
+bogus.d2a8n1.rootcanary.net
 browsec.com
 centcom.mil
 cis.minsk.by
@@ -42,12 +43,12 @@ noblogs.org
 ntc.party
 pacom.mil
 partypoker.com
-pingomatic.com
 premaritalsex.info
 presearch.org
 qhnews.com
 quantico.marines.mil
 ria.ru
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
 rtr-planeta.com
@@ -57,7 +58,6 @@ smotrim.ru
 socom.mil
 southcom.mil
 speeddater.co.uk
-sputnikglobe.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com

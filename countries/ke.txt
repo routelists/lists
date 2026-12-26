@@ -1,4 +1,5 @@
-# Domains blocked in KE per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KE per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+abcunderwear.com
 absinth.com
 africareview.com
 amp.cloudflare.com
@@ -16,12 +17,13 @@ eastafricantube.com
 euthanasia.cc
 excite.com
 feedtheminds.org
+fidh.org
 forum.mhut.org
 freespeechdebate.com
 glbtqarchive.com
 goldenrivieracasino.com
 gotgayporn.com
-hekaheka.com
+hrea.org
 ibe.unesco.org
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -67,8 +69,8 @@ textra.me
 time.com
 vibeweekly.com
 whive.com
-wilpf.org
-womenpeacemakersprogram.org
+worldjewishcongress.org
+xhamster.com
 xxx.lanl.gov
 yandexwebcache.net
 ymca.int

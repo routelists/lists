@@ -1,4 +1,4 @@
-# Domains blocked in MM per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 0jys7zg6.com
 0vtbpi4k.com
 1221cd.org
@@ -6,8 +6,11 @@
 1800respect.org.au
 18ji2ldv.com
 1xz67rwyna.xyz
+333mm-3.com
 333mm.games
 333mm.media
+333mm11.com
+333mm22.com
 333mmapp.net
 333mmpro.com
 3wishes.com
@@ -39,15 +42,19 @@ ar.m.wikipedia.org
 arabxnxx.org
 arakanarmy.net
 archive.ph
+arrka-smaile.blogspot.com
 asianews.it
 asiantribune.com
 athanmyanmar.org
 aungsanu.com
 aungttant.com
 ayinepan.com
+b0y79m3y.com
 bacardi.com
 bawa101.com
 bcc.chat
+bestfreetube.xxx
+beyondexgay.com
 bhismasaero.com
 bhrn.org.uk
 birmanie.ch
@@ -57,7 +64,6 @@ boommyanmar.com
 boycottmyanmar.org
 brcgrohingya.org
 bridges.torproject.org
-bsmyanmar.org
 btselem.org
 burma-center.org
 burma-projects.org
@@ -86,6 +92,7 @@ clintonfoundation.org
 cloudflare-dns.com
 commons.wikimedia.org
 coronavirus.app
+cqk26jqf.com
 creativecommons.org
 crisisgroup.org
 crphmyanmar.org
@@ -98,9 +105,7 @@ digg.com
 disabilityrightsfund.org
 dit.whatsapp.net
 dl.acm.org
-dm999.io
 dm999app.org
-dm999com.org
 dmediag.com
 dmgburmese.com
 dns.adguard.com
@@ -110,7 +115,6 @@ dra.gov.mm
 dreamhost.com
 drkokogyi.wordpress.com
 drkokogyi9.wordpress.com
-drlunswe.blogspot.com
 earthaction.org
 ebidgk68.com
 ecequality.org
@@ -138,13 +142,14 @@ forbes.com
 forum.mhut.org
 foursquare.com
 foxnews.com
-freeburmacoalition.blogspot.com
 freeburmarangers.org
 freeexpression.org
 freemyanmarvcd.us
+freerohingyacampaign.blogspot.com
 freespeechdebate.com
 friendsoftheearth.uk
 frontiermyanmar.net
+fteproxy.org
 fundtexaschoice.org
 gaggaalliance.org
 gandawunshwebagan.com
@@ -152,6 +157,7 @@ gaylifeformyanmar.blogspot.com
 genderit.org
 generation96.blogspot.com
 getacookrecipe.wordpress.com
+geti2p.net
 getlantern.org
 getoutline.org
 girlsnotbrides.org
@@ -160,8 +166,13 @@ globalr2p.org
 glsen.org
 godalone.org
 gov.nugmyanmar.org
+granma.cu
 guerrillagirls.com
 gwa81g7m.com
+h-08.co
+h08-ai.com
+h08.ceo
+h08e.com
 h9rt2kmp.com
 haaretz.com
 health.com
@@ -203,7 +214,6 @@ jobsinyangon.com
 journals.thithtoolwin.com
 justassociates.org
 justiceformyanmar.org
-justicewomen.com
 justthepill.com
 jynek2dapy.xyz
 k2mz8q3f7c.com
@@ -226,6 +236,7 @@ knwo.wordpress.com
 ko-htike.blogspot.com
 komoethee.blogspot.com
 koshwehtoo.wordpress.com
+kthwe.blogspot.com
 kyaukphrunet.wordpress.com
 kyipaypar.xyz
 l44-svip.com
@@ -242,7 +253,6 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
-lingo.com
 ll1gnqq9.com
 login.tailscale.com
 lookaside.facebook.com
@@ -250,6 +260,7 @@ lostfootsteps.org
 lrcmyanmar.org
 lslfsy.com
 madre.org
+maf1qejce.com
 mahana.org.mm
 mail.proton.me
 mailinator.com
@@ -318,6 +329,7 @@ nenow.in
 networkmyanmar.org
 newsvsinformation.com
 newsweek.com
+nktwboev.com
 noblogs.org
 nordvpn.com
 ntc.party
@@ -340,6 +352,7 @@ patreon.com
 pbs.twimg.com
 pc12329.com
 pe12329.com
+perplexity.ai
 persecution.org
 pflag.org
 phothutaw.com
@@ -351,26 +364,33 @@ pps.whatsapp.net
 premaritalsex.info
 presearch.com
 presearch.org
+pridemedia.com
 prism-break.org
 privacyinternational.org
 privacytools.io
 privateinternetaccess.com
 privatevpn.com
 progressivevoicemyanmar.org
+projectveritas.com
 prolife.com
 proton.me
 protonapps.com
 protonvpn.com
 proxytools.sourceforge.net
 psiphon.ca
+pslftnla.org
+publiuspundit.com
 purevpn.com
+pwcvr90gv4.com
 pz9dy2s92r.com
 qhd34qzd.com
 qhnews.com
 qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
+questfesta.com
 quora.com
 qyyzsd.com
+radicalparty.org
 radiofreel.gitlab.io
 ran.org
 refugeesinternational.org
@@ -380,7 +400,9 @@ resurj.org
 rfa.org
 riftgame.com
 rkb0ooqb3c.com
+rohingya.org
 rohingyakhobor.com
+rohingyanewsbank.com
 rsf.org
 safe2choose.org
 safervpn.com
@@ -399,8 +421,8 @@ securevpn.com
 securevpn.im
 seemygf.com
 seinkhalote.blogspot.com
+sendspace.com
 sexandu.ca
-shadowsocks.org
 shia.org
 shwe.org
 signal.org
@@ -418,9 +440,11 @@ strongvpn.com
 surfeasy.com
 surfshark.com
 svg9fv20.com
+sycbcongress.blogspot.com
 t.co
 taangwomen.org
 tacticaltech.org
+teafund.org
 techlore.tech
 textsecure-service.whispersystems.org
 thanlwintimes.com
@@ -433,6 +457,7 @@ thibi.co
 thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
+tipsmyanmarnews.com
 tni.org
 torproject.org
 transequality.org
@@ -449,7 +474,6 @@ ultravpn.com
 unfe.org
 upload.twitter.com
 uscampaignforburma.org
-v3kb3gw2.com
 veracrypt.fr
 video.cdninstagram.com
 video.twimg.com
@@ -458,7 +482,6 @@ vmmkwdnp7b.xyz
 vpn-api.proton.me
 vpngate.net
 vpnunlimited.com
-watchmyexgf.net
 waywaynay-f20f6.web.app
 wcicc.org
 web.facebook.com

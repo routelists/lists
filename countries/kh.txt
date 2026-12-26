@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 airvpn.org
 amnezia.org
@@ -12,7 +12,6 @@ cdn.fbsbx.com
 change.org
 chinatimes.com
 ddosecrets.com
-deepseek.ai
 discord.com
 doh-fi.blahdns.com
 dtn7.com
@@ -27,7 +26,10 @@ foursquare.com
 freespeechdebate.com
 fteproxy.org
 fundtexaschoice.org
+getlantern.org
+getoutline.org
 hide.me
+hola.org
 i.instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
@@ -36,22 +38,32 @@ justassociates.org
 kamnotra.io
 kcna.kp
 khmernote.com
+lalgbtcenter.org
+lantern.io
 lgbtvacationplanners.com
 lookaside.facebook.com
+makeamazonpay.com
 mizzima.com
 msichoices.org
 noblogs.org
+nordvpn.com
 omct.org
+ooni.torproject.org
+openvpn.net
+orbot.app
 pbs.twimg.com
+pflag.org
 postkhmer.com
-presearch.org
+prism-break.org
 privatevpn.com
+proton.me
+protonapps.com
+protonvpn.com
+proxytools.sourceforge.net
 qhnews.com
 qph.fs.quoracdn.net
 qsbr.fs.quoracdn.net
 quora.com
-radiofreel.gitlab.io
-resurj.org
 rfa.org
 scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com

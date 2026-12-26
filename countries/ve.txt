@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -11,7 +11,6 @@ api.tunnelbear.com
 apusb.usb.ve
 armando.info
 baidu.com
-banthis.tv
 bcc.chat
 betfair.com
 betternet.co
@@ -36,6 +35,7 @@ d3l0kqj5h9z9zs.cloudfront.net
 ddosecrets.com
 demacedoniaconamor.com
 diariometropolitano.com.ve
+dns.rubyfish.cn
 dnsleaktest.com
 doh-fi.blahdns.com
 doh-jp.blahdns.com
@@ -80,7 +80,7 @@ islaminstitut.de
 itopvpn.com
 ivpn.net
 jp.tiar.app
-lens.google.com
+laprensademonagas.info
 lgbtnewsnow.org
 lgbtvacationplanners.com
 liberal-venezolano.blogspot.com
@@ -94,6 +94,7 @@ magistv.page
 magistv.pro
 magistvmexico.net
 mailinator.com
+mariacorinamundo.com
 megaproxy.com
 miconvive.com
 monitordolarvenezuela.com
@@ -105,6 +106,7 @@ noticias.com
 noticiasvenezuela.org
 noticiaypunto.com
 notitarde.com
+notiviasve.com
 ntn24.com
 ntn24america.com
 observatorio-arendt.org
@@ -127,11 +129,12 @@ purevpn.com
 pvenezuela.com
 quelacreo.com
 radicalparty.org
+rdns.faelix.net
 regionales.macedoniadelnorte.com
 resultadosconvzla.com
 resultadospresidencialesvenezuela2024.com
+rpatino.com
 secfirst.org
-shia.org
 speedify.com
 spinpalace.com
 sportsinteraction.com
@@ -164,6 +167,7 @@ web.wechat.com
 wechat.com
 windscribe.com
 ww1.6topoder.com
+ww12.quelacreo.com
 xhamster.com
 xvideos.com
 xxx.lanl.gov

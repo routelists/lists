@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 abortoinfosegura.com
 abpr2.railfan.net
 acp.org.hk
@@ -15,8 +15,10 @@ banthis.tv
 bcc.chat
 beyondexgay.com
 biglovealliance.org
+blogsome.com
 bogus.d2a8n1.rootcanary.net
 bridges.torproject.org
+buddhismmiufa.org.hk
 buddhistmantra.hk
 canna.to
 catholicsforchoice.org
@@ -48,6 +50,7 @@ hk.asiatatler.com
 hkasert.org.hk
 hkbayouthcenter.org.hk
 hkbcf.org
+hkcccu.org.hk
 hkccla.org.hk
 hkcmforum.com
 hkimperium.com

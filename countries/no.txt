@@ -1,4 +1,4 @@
-# Domains blocked in NO per OONI measurements 2026-11-25..2026-12-25 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -6,11 +6,13 @@ bogus.d2a8n1.rootcanary.net
 btggaming.com
 ddosecrets.com
 deepseek.ai
+dit.whatsapp.net
 dnsleaktest.com
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
 excite.com
 feedtheminds.org
+fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
@@ -26,6 +28,8 @@ libgen.st
 limetorrents.lol
 limetorrents.pro
 lingo.com
+livejournal.com
+mail.ru
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -33,10 +37,8 @@ mnr.gov.cn
 mp3.com
 njal.la
 noblogs.org
-nsdapao.info
 ntc.party
 onlinegambling.com
-originalelf.com
 partypoker.com
 pingomatic.com
 pof.com
@@ -49,7 +51,6 @@ root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 secfirst.org
-sex.com
 shia.org
 slotland.com
 socom.mil
@@ -58,10 +59,7 @@ spinpalace.com
 sportingbet.com
 surfeasy.com
 thepiratebay.org
-topdrawers.com
 transwhiz.com
 use-application-dns.net
-venus.com
-victoriassecret.com
 xxx.lanl.gov
 yandexwebcache.net
