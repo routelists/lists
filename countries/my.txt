@@ -1,11 +1,10 @@
-# Domains blocked in MY per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
 4chan.org
 888casino.com
 abpr2.railfan.net
-absinth.com
 admiralmarkets.com
 adultfriendfinder.com
 agendadaily.com
@@ -69,7 +68,6 @@ libgen.lc
 libgen.rs
 libgen.st
 limetorrents.lol
-limetorrents.pro
 lingo.com
 linguamatix.com
 literotica.com
@@ -133,7 +131,6 @@ undp.org.my
 usj.com.my
 utopia-asia.com
 x1337x.eu
-xanga.com
 xhamster.com
 xmalay.com
 xnxx.com

@@ -1,4 +1,4 @@
-# Domains blocked in LY per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LY per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 amin.org
 amp.cloudflare.com
 bcc.chat
@@ -15,7 +15,6 @@ libyamazigh.org
 mailinator.com
 megaproxy.com
 noblogs.org
-ntc.party
 onearabworld.blog.com
 presearch.org
 radicalparty.org

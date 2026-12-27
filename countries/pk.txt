@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -26,6 +26,7 @@ api.protonvpn.ch
 archive.is
 archive.ph
 art-rooms.org
+artnowpakistan.com
 awaztoday.pk
 badoo.com
 balochistanaffairs.com
@@ -44,7 +45,6 @@ bibleprobe.com
 bier.com
 biere.com
 blueskyswimwear.com
-bogus.d2a8n1.rootcanary.net
 bravoporn.com
 briarproject.org
 brobible.com
@@ -97,7 +97,6 @@ fuckingfreemovies.com
 gayegypt.com
 gayguide.net
 gayscape.com
-gaystarnews.com
 gaytoday.com
 getsession.org
 globalgayz.com
@@ -109,9 +108,7 @@ gotgayporn.com
 grindr.com
 grindr.mobi
 guerrillagirls.com
-hazara.net
 hide.me
-hidemyass.com
 hightimes.com
 hindustantimes.com
 hizb-pakistan.com
@@ -152,7 +149,6 @@ lingo.com
 literotica.com
 liveleak.com
 lushstories.com
-mail.proton.me
 mail.ru
 megaproxy.com
 michellemalkin.com
@@ -168,6 +164,7 @@ mywebtunnel.com
 nazarene.org
 ndtv.com
 newindianexpress.com
+newnownext.com
 nifty.org
 noblogs.org
 nordvpn.com
@@ -179,6 +176,7 @@ panties.com
 pastebin.com
 perlproxy.com
 peta.xxx
+pinkcupid.com
 planetromeo.com
 playboy.com
 pof.com
@@ -195,6 +193,7 @@ pticandidates.com
 publictv.in
 purevpn.com
 pyo.org.pk
+qadiani.org
 queerty.com
 radicalparty.org
 raftar.com
@@ -216,7 +215,6 @@ sex.xxx
 sexandu.ca
 sexetc.org
 shia.org
-shoe.org
 siasat.pk
 socom.mil
 spinpalace.com
@@ -245,7 +243,6 @@ timesofindia.indiatimes.com
 tinder.com
 tmz.com
 transsexual.org
-transwhiz.com
 trashy.com
 truecaller.com
 tumblr.com
@@ -255,6 +252,7 @@ tvmnews.mt
 tx.me
 uksresearch.com
 ultrasurf.us
+unesco.org.pk
 urdu.tebyan.net
 vk.com
 voadeewanews.com

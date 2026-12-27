@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -28,6 +28,7 @@ althawrah.ye
 alukah.net
 amp.cloudflare.com
 anti-cair-net.org
+api.protonvpn.ch
 ara.privateinternetaccess.com
 arabanticorruption.org
 arabatheistbroadcasting.com
@@ -64,6 +65,7 @@ casinocairo.com
 casinotropez.com
 cawtar.org
 cdns.grindr.com
+champress.net
 change.org
 churchofeuthanasia.org
 cima4u.tv
@@ -76,6 +78,7 @@ diwan.gov.qa
 doh-fi.blahdns.com
 dubaiatrandom.blogspot.com
 elbadil.info
+emasc-uae.com
 emiratesleaks.com
 emirati-affairs.com
 emiratiaffairs.com
@@ -109,6 +112,8 @@ ihrc.org.uk
 ikhwan.site
 ikhwanpress.com
 ikhwansyria.com
+ikhwantube.com
+ikhwanwiki.com
 ilga.org
 imo.im
 inetprivacy.com
@@ -132,8 +137,10 @@ luckynugget.com
 lushstories.com
 mahdi-alumma.com
 masralarabia.com
+meemmagazine.net
 meetme.com
 mepanorama.net
+middleeasteye.net
 motabaat.com
 mousematrix.com
 movizland.online
@@ -142,11 +149,9 @@ mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
-nifty.org
 noblogs.org
 noonpost.net
 nordvpn.com
-nsaem.net
 odysee.com
 okcupid.com
 onlinegambling.com
@@ -170,6 +175,7 @@ proxy.org
 psiphon.ca
 purevpn.com
 queerty.com
+radicalparty.org
 rapidgator.net
 rassd.com
 reefclubcasino.com

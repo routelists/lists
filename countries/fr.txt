@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1red.com
@@ -26,7 +26,6 @@ iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
 iz.ru
-jokabet.com
 katcr.to
 katehon.com
 kickasstorrents.to
@@ -44,7 +43,6 @@ libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
-livetv.sx
 luckyblock.top
 makrea.com
 megaproxy.com

@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -20,6 +20,7 @@ anfturkce.com
 anonymouse.org
 antakyasokak.e-monsite.com
 antstores.com
+api.protonvpn.ch
 appzplanet.com
 archive.ph
 aseansec.org
@@ -32,12 +33,14 @@ beeg.com
 bet-at-home.com
 betfair.com
 betfair.com.au
+bglad.com
 bit.ly
 bitly.com
 blackjackinfo.com
 bluedomepress.com
 boykotyap.com
 bravoporn.com
+budweiser.com
 casino.com
 casinotropez.com
 catachamber.org
@@ -177,6 +180,7 @@ periscope.tv
 pkkonline.com
 planetromeo.com
 playboy.com
+pof.com
 pogo.com
 poker.com
 pokerstars.com
@@ -187,6 +191,7 @@ privateinternetaccess.com
 protonvpn.com
 psiphon.ca
 purevpn.com
+qhnews.com
 radicalparty.org
 riverbelle.com
 rki.de

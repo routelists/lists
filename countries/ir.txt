@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -78,6 +78,7 @@ anonymizer.secuser.com
 anonymouse.org
 anonymsurfen.com
 ansaaar.com
+ansar.org
 antivigilancia.org
 aop.gov.af
 api.protonvpn.ch
@@ -194,7 +195,6 @@ cdn.fbsbx.com
 cdns.grindr.com
 cdt.org
 centcom.mil
-certbot.eff.org
 cerveja.com
 cervezas.com
 ceskatelevize.cz
@@ -407,6 +407,7 @@ hanes.com
 happiex.com
 hardsextube.com
 hasatoday.com
+heineken.com
 hemid.com
 hengaw.net
 herdict.org
@@ -557,7 +558,6 @@ kelisayejame.org
 keriomaker.com
 khanacademy.org
 khanehamn.org
-kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -685,6 +685,7 @@ myabortionstory.tumblr.com
 myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
+nature.com
 nazarene.org
 nazarnews.com
 nbc.com
@@ -837,7 +838,6 @@ roohsavar.com
 roozonline.com
 rowzane.com
 royalvegas.com
-rozblog.com
 rsf.org
 rtarabic.com
 rte.ie
@@ -872,7 +872,6 @@ securevpn.com
 securevpn.im
 securityinabox.org
 senario.net
-sendspace.com
 sex.com
 sex0098.com
 sexandu.ca
@@ -892,6 +891,7 @@ shazam.com
 sheida.com
 shetabdehi.com
 shia.org
+shoe.org
 shroomery.org
 shura.gov.sa
 shutterstock.com
@@ -950,7 +950,6 @@ tapesh.com
 tasna.ir
 tavaana.org
 tech.tavaana.org
-technorati.com
 ted.com
 teenhealthfx.com
 teensource.org
@@ -958,7 +957,6 @@ telegra.ph
 telegram.me
 telegram.org
 telegraph.co.uk
-termux.org
 test-ipv6.com
 textra.me
 tgp.babesnetwork.com
@@ -968,7 +966,6 @@ theguardian.com
 theonion.com
 thepiratebay.org
 thepolygon.ca
-thereisnoearthb.org
 thetehrantimes.com
 theworld.org
 threema.ch
@@ -1076,7 +1073,6 @@ wordpress.com
 world.taobao.com
 worldcoalition.org
 worldjewishcongress.org
-worldofwarcraft.com
 worldpulse.com
 wpiran.org
 wrldrels.org
@@ -1086,7 +1082,6 @@ wylsh.com
 x.com
 x1337x.eu
 xanga.com
-xbox.com
 xhamster.com
 xnxx.com
 xvideos.com

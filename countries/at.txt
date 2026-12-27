@@ -1,4 +1,4 @@
-# Domains blocked in AT per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AT per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 banthis.tv
@@ -6,7 +6,9 @@ bcc.chat
 blackhat.be
 bogus.d2a8n1.rootcanary.net
 com.cy
+ddosecrets.com
 de.rt.com
+dit.whatsapp.net
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -33,8 +35,6 @@ presearch.org
 radicalparty.org
 ren.tv
 ria.ru
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
 rtarabic.com
 rtde.site

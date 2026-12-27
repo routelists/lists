@@ -1,5 +1,4 @@
-# Domains blocked in JP per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
-adultfriendfinder.com
+# Domains blocked in JP per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bogus.d2a8n1.rootcanary.net

@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -21,6 +21,7 @@ belhumanrights.house
 bellit.info
 belprauda.org
 beroc.org
+bgmedia.site
 blancvpn.com
 bridges.torproject.org
 budzma.org
@@ -29,6 +30,7 @@ by.tribuna.com
 byculture.org
 bymedsol.org
 bypol.org
+casinotropez.com
 charter97.org
 citydog.by
 cpj.org
@@ -43,25 +45,29 @@ ecohome.ngo
 elections2020.spring96.org
 en.ehu.lt
 eu4belarus.info
+euronews.com
 feedtheminds.org
 flagshtok.info
 fleegle.mixmin.net
 freebelarus.center
 gazetaby.com
+girlintim.com
 globalbelarus.info
+goldenpalace.com
 gomelspring.org
 gov.pl
+honestby.org
 hramada.org
 hromadske.ua
 iapbelarus.org
 ineedhelpby.org
 isans.org
+kalinouski.org
 katolik.life
 khilafah.net
 lawtrend.org
 legin.info
 lens.google.com
-lib.rus.ec
 libgen.lc
 lingo.com
 livejournal.com
@@ -71,6 +77,7 @@ malanka.media
 media-polesye.com
 mediazonaby.com
 meduza.io
+militant.zone
 minsk.prostitutki-red.in
 mirror.cyberbits.eu
 mogilev.media
@@ -90,6 +97,7 @@ opentenders.tech
 orsha.eu
 palitviazni.info
 parniplus.com
+partypoker.com
 patreon.com
 penbelarus.org
 phpmyadmin.net
@@ -115,6 +123,7 @@ regnum.ru
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+rsf.org
 ru.belsat.eu
 safervpn.com
 sbobet.com
@@ -146,6 +155,8 @@ vitebskspring.org
 vot-tak.tv
 vpn-api.proton.me
 wix.com
+xhamster.com
+xnxx.com
 zbsb.info
 zenmate.com
 zerkalo.io

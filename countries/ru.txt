@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -140,7 +140,6 @@ bridges.torproject.org
 brookings.edu
 browsec.com
 bsky.app
-btggaming.com
 bumble.com
 cactusvpn.com
 cameleo.xyz
@@ -226,7 +225,6 @@ dialog.ua
 diena.lv
 digg.com
 digi24.ro
-digital.globalclimatestrike.net
 digitalocean.com
 diken.com.tr
 disabilityrightsfund.org
@@ -268,6 +266,7 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
+eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -447,6 +446,7 @@ icj.org
 idea.int
 idelreal.org
 iditelesom.org
+idsoftware.com
 ifacetimeapp.com
 ifc.org
 ihr.org
@@ -492,10 +492,8 @@ itopvpn.com
 itsmycity.ru
 jackpotcitycasino1.com
 jahforum.org
-jainworld.com
 jami.net
 jhr.ca
-jihadwatch.org
 journlab.online
 jsf.mil
 judaism.com
@@ -577,7 +575,6 @@ linkedin.com
 linktr.ee
 livemy.info
 liveuamap.com
-localmonero.co
 locals.com
 login.infomaniak.com
 lokinet.org
@@ -763,7 +760,6 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
-pmi.com
 pn14.info
 podrobnosti.ua
 pof.com
@@ -968,6 +964,7 @@ strana.ru
 stratcom.mil
 strongvpn.com
 substack.com
+suomi24.fi
 support.delta.chat
 surfeasy.com
 surfshark.com
@@ -1077,6 +1074,7 @@ uscg.mil
 ushmm.org
 usrf.us
 utro02.tv
+vauva.fi
 vector.im
 verstka.media
 vesma.today
@@ -1116,6 +1114,7 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
+wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org
@@ -1152,7 +1151,6 @@ yesilgazete.org
 yle.fi
 yola.com
 youporn.com
-yourls.org
 youtu.be
 youtube.com
 yt3.ggpht.com

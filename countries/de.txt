@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 abpr2.railfan.net
 afpforum.com
@@ -22,11 +22,8 @@ hdfilme.blog
 hesgoalguide.com
 im0-tub-com.yandex.net
 inetprivacy.com
-isrbx.com
 jokerlivestream.net
 jokerlivestream.org
-khilafah.net
-kinoger.co
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -52,22 +49,15 @@ megakino1.tv
 megakino1.vip
 megakino1.watch
 megakino1.ws
-megakino2.biz
 megakino2.net
-megakino2.org
-megakino2.to
 megakino2.tv
-megakino3.com
 megakino3.org
-megakino3.to
-megakino3.tv
 megaproxy.com
 mnr.gov.cn
 mp3.com
 newerastreams.com
 noblogs.org
 ntc.party
-panties.com
 premaritalsex.info
 presearch.org
 qhnews.com
@@ -88,7 +78,6 @@ stikeout.im
 streamcloud.plus
 surfeasy.com
 tennis.stream
-transwhiz.com
 vipleague.io
 vipleague.ws
 xxx.lanl.gov

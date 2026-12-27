@@ -1,4 +1,4 @@
-# Domains blocked in CL per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CL per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1wins.cl
 1xbet.com
 allsport365.com
@@ -54,6 +54,7 @@ presearch.org
 rab0na-2417.com
 rabona.com
 radicalparty.org
+rki.de
 rojabet.cl
 rojabet.com
 secfirst.org

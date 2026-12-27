@@ -1,9 +1,13 @@
-# Domains blocked in NO per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+adultfriendfinder.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
+betfair.com
+blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
 btggaming.com
+censorship.no
 ddosecrets.com
 deepseek.ai
 dit.whatsapp.net
@@ -16,6 +20,7 @@ fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
+goldenrivieracasino.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
@@ -28,8 +33,6 @@ libgen.st
 limetorrents.lol
 limetorrents.pro
 lingo.com
-livejournal.com
-mail.ru
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -41,6 +44,7 @@ ntc.party
 onlinegambling.com
 partypoker.com
 pingomatic.com
+playboy.com
 pof.com
 poker.com
 pokerstars.com

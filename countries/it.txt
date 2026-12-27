@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 0dt.net
 0eb.net
 123movies.is
@@ -37,7 +37,6 @@ busca.co
 casino.com
 casinotropez.com
 cb01.co
-cb01.in
 cb01.tv
 cineblog01.gratis
 cineblog01.name
@@ -234,6 +233,7 @@ rojadirecta.xyz
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
+rt.com
 savefrom.net
 secfirst.org
 seekasong.com

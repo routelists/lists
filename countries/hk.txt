@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 abortoinfosegura.com
 abpr2.railfan.net
 acp.org.hk
@@ -88,6 +88,7 @@ mensluxe.hk01.com
 metrodaily.hk
 mp3.com
 myavsuper.com
+navy.mil
 nazarene.org
 ncforum.org.hk
 noblogs.org
@@ -104,6 +105,7 @@ presearch.org
 pridesource.com
 qhnews.com
 quantico.marines.mil
+radicalparty.org
 rawa.org
 retaas.hkpc.org
 rki.de
@@ -136,7 +138,6 @@ thesulisclub.com
 thisav.com
 timway.com
 torproject.org
-transwhiz.com
 usafa.af.mil
 uscg.mil
 warchild.net

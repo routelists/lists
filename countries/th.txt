@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
@@ -37,7 +37,6 @@ elect.in.th
 en.wikipedia.org
 enlightened-jurists.com
 excite.com
-fb.watch
 feedtheminds.org
 fnst.org
 folio.procreate.com
@@ -46,7 +45,6 @@ freedomforthai.carrd.co
 freespeechdebate.com
 fuckingfreemovies.com
 gayscape.com
-gaytoday.com
 gboysiam.com
 goldenrivieracasino.com
 gotgayporn.com
@@ -59,6 +57,7 @@ hustler.com
 ibcbet.com
 im0-tub-com.yandex.net
 imp.free.fr
+indyconsumers.org
 inetprivacy.com
 int.soccerway.com
 isranews.org
@@ -92,12 +91,10 @@ neonjoint.com
 nhentai.net
 no112.org
 noblogs.org
-ntc.party
-nypost.com
 onejav.com
 partypoker.com
-peta.xxx
 pinnacle.com
+planetromeo.com
 pof.com
 poker.com
 pokerinvader.com
@@ -148,6 +145,7 @@ xn--24-3qi4duc3a1a7o.net
 xnxx.com
 xvideos.com
 xxx.lanl.gov
+yandex.com
 yandexwebcache.net
 you-health.net
 youporn.com

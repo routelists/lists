@@ -1,4 +1,4 @@
-# Domains blocked in BG per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 76crimes.com
 abpr2.railfan.net
 amp.cloudflare.com
@@ -6,6 +6,7 @@ bcc.chat
 bel.sputnik.by
 bogus.d2a8n1.rootcanary.net
 deepseek.ai
+detectportal.firefox.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
@@ -19,17 +20,13 @@ i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
 justicewomen.com
-kcna.kp
-khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
-luckynugget.com
 megaproxy.com
 metacrawler.com
 mnr.gov.cn
@@ -37,12 +34,16 @@ mondnr.ru
 mp3.com
 noblogs.org
 ntc.party
+pokerstars.com
 premaritalsex.info
 presearch.org
 qhnews.com
+radicalparty.org
 ria.ru
+riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
+royalvegas.com
 rt.com
 rtr-planeta.com
 secfirst.org
@@ -50,6 +51,8 @@ shia.org
 socom.mil
 speeddater.co.uk
 spinpalace.com
+sportingbet.com
+sportsinteraction.com
 sputniknews.cn
 sputniknews.com
 surfeasy.com

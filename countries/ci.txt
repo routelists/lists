@@ -1,8 +1,9 @@
-# Domains blocked in CI per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CI per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
 excite.com
+forum.mhut.org
 freespeechdebate.com
 gayscape.com
 im0-tub-com.yandex.net
@@ -11,9 +12,11 @@ ivoirebusiness.net
 ivoireco.com
 knapsackforhope.org
 lgbtvacationplanners.com
+libgen.is
+libgen.rs
+libgen.st
 livestream.com
 megaproxy.com
-noblogs.org
 premaritalsex.info
 presearch.org
 secfirst.org

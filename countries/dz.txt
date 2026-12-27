@@ -1,6 +1,3 @@
-# Domains blocked in DZ per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
-algerie7.com
+# Domains blocked in DZ per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 almagharibia.tv
-ar.hibapress.com
 ikhwanpress.com
-ntc.party

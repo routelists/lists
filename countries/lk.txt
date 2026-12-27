@@ -1,5 +1,3 @@
-# Domains blocked in LK per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
-justicewomen.com
+# Domains blocked in LK per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 presearch.org
-spinpalace.com
 surfeasy.com

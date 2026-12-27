@@ -1,8 +1,14 @@
-# Domains blocked in NP per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NP per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+bcc.chat
 com.cy
+excite.com
 freespeechdebate.com
+im0-tub-com.yandex.net
+knapsackforhope.org
 lgbtvacationplanners.com
+presearch.org
 secfirst.org
 sportsinteraction.com
+surfeasy.com
 telegram.org
 xxx.lanl.gov

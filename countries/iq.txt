@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -27,6 +27,7 @@ archive.is
 archive.ph
 assabeel.net
 astalavista.box.sk
+aswatmag.com
 badoo.com
 bcc.chat
 beeg.com
@@ -45,17 +46,15 @@ bumble.com
 buzzfeed.com
 cannaweed.com
 carrefouriraq.com
-casinoarabian.com
 cdns.grindr.com
 censorship.no
 dakakenna.com
 dardarkom.tv
+dia.mil
 disqus.com
 doh-fi.blahdns.com
-doh.dns.sb
 ebaumsworld.com
 element.io
-eurobicon.org
 excite.com
 eye-n.com
 f-list.net
@@ -73,10 +72,8 @@ gaytoday.com
 glaad.org
 glgamesh.com
 gotgayporn.com
-greennet.org.uk
 grindr.com
 grindr.mobi
-herdict.org
 hidemyass.com
 hornet.com
 hotgaylist.com
@@ -97,7 +94,6 @@ katcr.to
 kerkukvakfi.com
 kickasstorrents.to
 knapsackforhope.org
-leaseweb.com
 lens.google.com
 lesbiansubmission.com
 lgbt-iq.blogspot.com
@@ -123,9 +119,11 @@ mnr.gov.cn
 mobile.element.io
 mombian.com
 mp3.com
+muslima.com
 mykalimag.com
 nahrain.com
 najaf.org
+nayomi.com
 nazarene.org
 nifty.org
 njal.la
@@ -150,19 +148,16 @@ pop-iraq.org
 pornhub.com
 premaritalsex.info
 presearch.org
-privex.io
 qhnews.com
 rapidgator.net
 rargb.to
-rebrandly.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rutube.ru
 saidshuhada.com
 sasapost.com
 satp.org
 scribd.com
 scruff.com
+search.aol.com
 secfirst.org
 sex.com
 sexalarab.com
@@ -177,7 +172,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 srhrforall.org
-stratcom.mil
 surfeasy.com
 t.me
 talaki.com
@@ -205,6 +199,7 @@ uscg.mil
 video-preview.s3.yandex.net
 w.cima4u.tv
 xhamster.com
+xn--mgbaad5cxb7deyuu.com
 xnxx.com
 xnxxx.cc
 xvideos.com

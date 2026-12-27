@@ -1,4 +1,4 @@
-# Domains blocked in TW per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TW per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
@@ -9,6 +9,7 @@ ctv.com.tw
 culroc.org.tw
 doh-fi.blahdns.com
 ecoast.com.tw
+excite.com
 feedtheminds.org
 freespeechdebate.com
 friend.top1069.com
@@ -22,7 +23,6 @@ international.gc.ca
 internationalnewsstation.tw
 ipair.com
 islaminstitut.de
-iwomenweb.org.tw
 kairos.news
 kcna.kp
 knapsackforhope.org
@@ -47,7 +47,6 @@ spinpalace.com
 surfeasy.com
 tagv.mohw.gov.tw
 taipeisoir.net
-transwhiz.com
 tssdnews.com.tw
 weedmaps.com
 wutong.org.tw

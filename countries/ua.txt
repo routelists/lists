@@ -1,7 +1,6 @@
-# Domains blocked in UA per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
-1c.ru
 1prime.ru
 1tv.com
 1tv.ru
@@ -20,6 +19,7 @@ amp.cloudflare.com
 anna-news.info
 antifashist.com
 antimaydan.info
+apn.ru
 artv-news.ru
 auto.ru
 avatars.mds.yandex.net
@@ -70,7 +70,6 @@ events.wmtransfer.com
 exchanger.money
 excite.com
 fairhost.ru
-fast-torrent.ru
 feedtheminds.org
 files.wmtransfer.com
 fondfbr.ru
@@ -80,6 +79,7 @@ freespeechdebate.com
 fsb.ru
 gazeta.ru
 gazetacrimea.ru
+gazprombank.ru
 genocid.net
 glazev.ru
 government.ru
@@ -95,10 +95,10 @@ informator.news
 inosmi.ru
 interfax.ru
 islam.ru
-islaminstitut.de
 jabber.ru
 jokercasino.com.ua
 karusel-tv.ru
+kcna.kp
 kianews24.ru
 kinopoisk.ru
 knapsackforhope.org
@@ -183,6 +183,7 @@ plainnews.ru
 pochta.ru
 poehali.tv
 pof.com
+pokerstars.com
 politcentr.ru
 politnavigator.net
 pornoborshch.com

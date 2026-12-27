@@ -1,5 +1,8 @@
-# Domains blocked in BD per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BD per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+allthefallen.moe
 amp.cloudflare.com
+archive.org
+atv24bd.com
 banglamail71.info
 bcc.chat
 bdmilitary.com
@@ -8,7 +11,6 @@ businessnews24bd.com
 deathmetal.org
 doh-fi.blahdns.com
 excite.com
-feedtheminds.org
 forum.mhut.org
 freeexpression.org
 freehomepage.com
@@ -31,7 +33,7 @@ mstdn.jp
 nifty.org
 nnn.media
 noblogs.org
-ntc.party
+pof.com
 premaritalsex.info
 presearch.org
 radicalparty.org

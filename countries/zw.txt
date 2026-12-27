@@ -1,4 +1,4 @@
-# Domains blocked in ZW per OONI measurements 2026-11-26..2026-12-26 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZW per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
 10ngah.com
 amp.cloudflare.com
 bcc.chat
@@ -10,14 +10,17 @@ excite.com
 forum.mhut.org
 freespeechdebate.com
 harare24.com
+hifa.co.zw
 hrt.org.zw
 im0-tub-com.yandex.net
 inetprivacy.com
 knapsackforhope.org
 lgbtvacationplanners.com
+libgen.rs
 limetorrents.pro
 lingo.com
 megaproxy.com
+mnr.gov.cn
 mp3.com
 natartszim.org.zw
 newsofthesouth.com
@@ -27,11 +30,15 @@ prism-break.org
 radicalparty.org
 secfirst.org
 shia.org
+socom.mil
 surfeasy.com
 transcom.gov.zw
 vantunews.com
 weekendpost.co.zw
 xxx.lanl.gov
 yandexwebcache.net
+zapp.co.zw
 zdhr.uz.ac.zw
+zimbabwelatestnews.net
 zimsentinel.com
+zol.co.zw
