@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -85,7 +85,6 @@ api.protonvpn.ch
 apis.google.com
 app.element.io
 app.wire.com
-apple.com
 arablounge.com
 archive.is
 archive.ph
@@ -104,7 +103,6 @@ astalavista.box.sk
 aterinna.com
 atheistalliance.org
 atheists.org
-atlasofsurveillance.org
 avairan.com
 avatars.mds.yandex.net
 avishanx.com
@@ -331,6 +329,7 @@ filtershekanha.com
 finasterideblog.com
 fitnets.net
 flickr.com
+fnoor.com
 footballitarin.com
 fordfoundation.org
 foroughs.blogspot.com
@@ -341,7 +340,6 @@ fotolog.com
 foursquare.com
 foxnews.com
 fozoolemahaleh.com
-francemediasmonde.com
 freedomhouse.org
 freeexpression.org
 freemuse.org
@@ -381,7 +379,6 @@ glwiz.com
 gmhc.org
 go-text.me
 goarch.org
-godalone.org
 godhatesfags.com
 gog.com
 goldenpalace.com
@@ -542,7 +539,6 @@ joinclubhouse.com
 jonbesh.org
 jsf.mil
 jstor.org
-judaismconversion.org
 juof7.com
 justice4iran.org
 jw.org
@@ -686,6 +682,7 @@ myspace.com
 mystealthyfreedom.org
 nargesstavassolian.blogspot.com
 nature.com
+nature.org
 nazarene.org
 nazarnews.com
 nbc.com
@@ -709,7 +706,6 @@ nordvpn.com
 nourizadeh.com
 nsdapao.info
 nshrs.com
-ntc.party
 nurizad.info
 o0.ingest.sentry.io
 observers.rfi.fr
@@ -976,7 +972,6 @@ tiknetvpn.net
 tiktok.com
 timeout.com
 timesofindia.indiatimes.com
-tinder.com
 tiny.cc
 tinymov127.xyz
 tinymov167.xyz
@@ -1011,6 +1006,7 @@ ultrasec.org
 ultrasurf.us
 ultravpn.com
 umc.org
+undp.org
 unicef.com
 unico-org.com
 united4iran.org
@@ -1021,6 +1017,7 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
+usaid.gov
 ushareit.com
 ushmm.org
 vaislamah.com
@@ -1073,6 +1070,7 @@ wordpress.com
 world.taobao.com
 worldcoalition.org
 worldjewishcongress.org
+worldofwarcraft.com
 worldpulse.com
 wpiran.org
 wrldrels.org

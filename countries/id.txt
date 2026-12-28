@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -128,6 +128,7 @@ gayindonesiaforum.com
 gayonthenet.net
 gayscape.com
 gensyiah.com
+genymotion.com
 glbtq.com
 godhatesfags.com
 goldenpalace.com

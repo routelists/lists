@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -6,6 +6,7 @@ al-naba.net
 aletejahtv.com
 algomhoriah.net
 almeshkat.net
+altnmiapress.com
 amp.cloudflare.com
 ansarweb.net
 arabanticorruption.org

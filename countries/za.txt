@@ -1,4 +1,4 @@
-# Domains blocked in ZA per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ZA per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 absinth.com
 amp.cloudflare.com
 bcc.chat
@@ -20,10 +20,10 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
-ntc.party
 premaritalsex.info
 presearch.org
 qhnews.com
+radicalparty.org
 rki.de
 secfirst.org
 shia.org

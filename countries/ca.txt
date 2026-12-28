@@ -1,4 +1,4 @@
-# Domains blocked in CA per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CA per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 4k.new4k.cc
 4k.new4k.net
 6.aircel.me
@@ -13,7 +13,6 @@ astalavista.box.sk
 banthis.tv
 bcc.chat
 bogus.d2a8n1.rootcanary.net
-coinex.com
 com.cy
 ddosecrets.com
 destv.me

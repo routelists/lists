@@ -1,6 +1,5 @@
-# Domains blocked in UZ per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 888casino.com
-abpr2.railfan.net
 absinth.com
 adultfriendfinder.com
 adventist.org
@@ -67,7 +66,6 @@ hotgaylist.com
 hushmail.com
 ikhwanonline.com
 im0-tub-com.yandex.net
-inetprivacy.com
 ipvanish.com
 iskcon.org
 jahonnews.uz
@@ -85,7 +83,6 @@ laborrights.org
 lantern.io
 lgbtvacationplanners.com
 libgen.is
-libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -105,7 +102,6 @@ nextmail.ru
 noblockme.ru
 noblogs.org
 nordvpn.com
-ntc.party
 ooni.torproject.org
 openrussia.org
 opensocietyfoundations.org
@@ -171,3 +167,4 @@ xvideos.com
 xxx.lanl.gov
 yandexwebcache.net
 youporn.com
+zagony.ru

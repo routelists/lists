@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -66,6 +66,7 @@ anhri.net
 anonic.org
 anonymizer.secuser.com
 anonymous-proxy-servers.net
+anonymouse.org
 anonymsurfen.com
 ansarweb.net
 aoc.fm
@@ -281,7 +282,6 @@ iavi.org
 ibvpn.com
 icrw.org
 ida2at.com
-idea.int
 idsoftware.com
 iea.org
 ifge.org
@@ -393,6 +393,7 @@ nature.org
 navy.mil
 nclrights.org
 neonjoint.com
+networkcheck.kde.org
 newipnow.com
 newnownext.com
 nilesports.com
@@ -468,7 +469,6 @@ qatarradio.qa
 qhnews.com
 qtv.qa
 quantico.marines.mil
-quickprox.com
 radicalparty.org
 raseef22.com
 rassd.com

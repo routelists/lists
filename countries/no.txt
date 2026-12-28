@@ -1,12 +1,9 @@
-# Domains blocked in NO per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
-adultfriendfinder.com
+# Domains blocked in NO per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 banthis.tv
 bcc.chat
-betfair.com
 blueskyswimwear.com
 bogus.d2a8n1.rootcanary.net
-btggaming.com
 censorship.no
 ddosecrets.com
 deepseek.ai
@@ -20,10 +17,8 @@ fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
-goldenrivieracasino.com
 im0-tub-com.yandex.net
 inetprivacy.com
-ipair.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -33,6 +28,7 @@ libgen.st
 limetorrents.lol
 limetorrents.pro
 lingo.com
+livejournal.com
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
@@ -40,21 +36,20 @@ mnr.gov.cn
 mp3.com
 njal.la
 noblogs.org
-ntc.party
 onlinegambling.com
 partypoker.com
 pingomatic.com
-playboy.com
-pof.com
 poker.com
 pokerstars.com
 premaritalsex.info
 presearch.org
+qhnews.com
 riverbelle.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 secfirst.org
+sex.com
 shia.org
 slotland.com
 socom.mil
@@ -63,7 +58,10 @@ spinpalace.com
 sportingbet.com
 surfeasy.com
 thepiratebay.org
+topdrawers.com
 transwhiz.com
 use-application-dns.net
+venus.com
+victoriassecret.com
 xxx.lanl.gov
 yandexwebcache.net

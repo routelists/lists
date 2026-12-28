@@ -1,13 +1,13 @@
-# Domains blocked in DE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 abpr2.railfan.net
-afpforum.com
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 blackblogs.org
 boerse.to
 bogus.d2a8n1.rootcanary.net
+casinotropez.com
 com.cy
 ddosecrets.com
 de.rt.com
@@ -18,7 +18,6 @@ forum.mhut.org
 freespeechdebate.com
 gen.lib.rus.ec
 harleyquinnwidget.net
-hdfilme.blog
 hesgoalguide.com
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -37,7 +36,6 @@ mask.icloud.com
 megakino.biz
 megakino.fans
 megakino.live
-megakino.lol
 megakino1.bz
 megakino1.club
 megakino1.com
@@ -80,5 +78,7 @@ surfeasy.com
 tennis.stream
 vipleague.io
 vipleague.ws
+wbsg8v.xyz
 xxx.lanl.gov
 yandexwebcache.net
+yqrii5.org

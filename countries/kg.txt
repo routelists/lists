@@ -1,4 +1,4 @@
-# Domains blocked in KG per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KG per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 doh-fi.blahdns.com
 freespeechdebate.com
@@ -6,9 +6,6 @@ im0-tub-com.yandex.net
 kyrgyzmedia.com
 lgbtvacationplanners.com
 lingo.com
-megaproxy.com
 presearch.org
-radicalparty.org
-secfirst.org
 surfeasy.com
 xxx.lanl.gov

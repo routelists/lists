@@ -1,17 +1,15 @@
-# Domains blocked in HK per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 abortoinfosegura.com
 abpr2.railfan.net
 acp.org.hk
 af.mil
 alliancecanadahk.com
 amp.cloudflare.com
-anonymizer.ru
 anonymouse.org
 anonymsurfen.com
 antitb.org.hk
 archive.is
 army.mil
-banthis.tv
 bcc.chat
 beyondexgay.com
 biglovealliance.org
@@ -29,15 +27,14 @@ createhk.gov.hk
 csid-online.org
 cuhk.edu.hk
 darpa.mil
+ddosecrets.com
 democracycaucus.net
 demosisto.hk
 diaoyuislands.org
 doh-fi.blahdns.com
 earth.org.hk
-edge-chat.instagram.com
 emailaddresses.com
 excite.com
-fbcdn.net
 fbl.itb.gov.hk
 feedtheminds.org
 forum.mhut.org
@@ -60,7 +57,6 @@ ifeminists.com
 ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
-instagram.fsaw1-13.fna.fbcdn.net
 ipvanish.com
 islameyat.com
 islamictrusthk.org
@@ -82,7 +78,6 @@ libgen.lc
 libgen.rs
 libgen.st
 lingo.com
-lookaside.facebook.com
 megaproxy.com
 mensluxe.hk01.com
 metrodaily.hk
@@ -93,7 +88,6 @@ nazarene.org
 ncforum.org.hk
 noblogs.org
 nostraightnews.com
-ntc.party
 nwsc.org.hk
 oneworld.net
 ooni.torproject.org
@@ -112,10 +106,9 @@ rki.de
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 samesexmarriage.ca
+samuelbickett.substack.com
 satp.org
-scontent-ams4-1.cdninstagram.com
 scontent-frt3-2.cdninstagram.com
-scontent.cdninstagram.com
 secfirst.org
 securevpn.im
 shia.org
@@ -125,12 +118,10 @@ southcom.mil
 speeddater.co.uk
 spinpalace.com
 sscem.org
-static.xx.fbcdn.net
 stratcom.mil
 strongvpn.com
 surfeasy.com
 surfychinaz.com
-telegram.me
 tgr.org.hk
 theglobalobservatory.org
 thepiratebay.org

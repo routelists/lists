@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 34mag.net
 abbabusiness.org
 abfby.org
@@ -6,6 +6,7 @@ amp.cloudflare.com
 api.protonvpn.ch
 article19.org
 august2020.info
+avtovopros.by
 babariko.vision
 baj.media
 banthis.tv
@@ -31,12 +32,14 @@ byculture.org
 bymedsol.org
 bypol.org
 casinotropez.com
+censor.net
 charter97.org
 citydog.by
 cpj.org
 darpa.mil
 ddosecrets.com
 defendersbelarus.org
+devby.io
 digitalskills.by
 dissidentby.com
 doh-fi.blahdns.com
@@ -50,12 +53,14 @@ feedtheminds.org
 flagshtok.info
 fleegle.mixmin.net
 freebelarus.center
+freedomhouse.org
 gazetaby.com
 girlintim.com
 globalbelarus.info
 goldenpalace.com
 gomelspring.org
 gov.pl
+granma.cu
 honestby.org
 hramada.org
 hromadske.ua
@@ -64,6 +69,7 @@ ineedhelpby.org
 isans.org
 kalinouski.org
 katolik.life
+kcna.kp
 khilafah.net
 lawtrend.org
 legin.info
@@ -112,6 +118,7 @@ presearch.org
 protivpytok.org
 protonvpn.com
 proxy.i2phides.me
+psiphon.ca
 pyramidseeds.com
 qhnews.com
 racyja.com
@@ -120,9 +127,9 @@ rada.vision
 radabnr.org
 rbc.ua
 regnum.ru
+rferl.org
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rsf.org
 ru.belsat.eu
 safervpn.com

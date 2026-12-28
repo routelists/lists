@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -140,6 +140,7 @@ bridges.torproject.org
 brookings.edu
 browsec.com
 bsky.app
+btggaming.com
 bumble.com
 cactusvpn.com
 cameleo.xyz
@@ -233,7 +234,6 @@ dissernet.org
 dit.whatsapp.net
 dn42.dev
 dns.adguard.com
-dnsleaktest.com
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
 doh.dns.sb
@@ -252,7 +252,6 @@ dreamhost.com
 dron.media
 drudgereport.com
 drugs-forum.com
-drugsdata.org
 dsau.dp.ua
 dw.com
 dwelle.eu
@@ -266,7 +265,6 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
-eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -337,6 +335,7 @@ frc.org
 freecity.lv
 freedomhouse.org
 freemedia.io
+freesocks.org
 freespeech.org
 freespeechcoalition.com
 freespeechdebate.com
@@ -362,6 +361,7 @@ germanywestcentral.cloudapp.azure.com
 getdrupe.com
 getlantern.org
 getoutline.org
+getpocket.com
 getsession.org
 gijn.org
 girlsnotbrides.org
@@ -396,6 +396,7 @@ graniru.org
 greenpeace.org
 grindr.com
 grindr.mobi
+groenlinks.nl
 gsc-game.com
 guardster.com
 gubernia.media
@@ -527,7 +528,6 @@ knapsackforhope.org
 knews.kg
 kosa.media
 kraken.com
-krishna.com
 krymsos.com
 kuzpress.ru
 la-croix.com
@@ -750,7 +750,6 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
-peta.org
 peta.xxx
 pflag.org
 pinknews.co.uk
@@ -820,6 +819,7 @@ qsbr.fs.quoracdn.net
 quantico.marines.mil
 queerty.com
 quora.com
+radicalparty.org
 radiofrance.fr
 radiofreetexas.com
 radiomarsho.com
@@ -835,7 +835,6 @@ redapes.org
 redkollegia.org
 redshieldvpn.com
 reforum.io
-refugeesinternational.org
 reporter-ua.com
 repubblica.com
 repubblica.it
@@ -848,8 +847,10 @@ rightscon.summit.tc
 riseup.net
 risk-inform.com
 riverbelle.com
+rki.de
 rollitup.org
 romb.tv
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rosdep.org
 roskomsvoboda.org
 royalvegas.com

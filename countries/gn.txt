@@ -1,8 +1,6 @@
-# Domains blocked in GN per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
-absinth.com
+# Domains blocked in GN per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
-beyondexgay.com
 bitcoin.org
 doh-fi.blahdns.com
 etherscan.io
@@ -11,11 +9,12 @@ feedtheminds.org
 fidh.org
 forum.mhut.org
 france24.com
-freedns.afraid.org
 freespeechdebate.com
 godaddy.com
 im0-tub-com.yandex.net
 inetprivacy.com
+islameyat.com
+judaismconversion.org
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -36,6 +35,5 @@ spark.com
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
-tobacco.org
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -12,6 +12,7 @@ acidviolence.org
 adultfriendfinder.com
 afghanwarrior.com
 afterellen.com
+ahmadiyya-islam.org
 ahmadiyya.ca
 ahmadiyya.org.au
 alifailaan.pk
@@ -22,6 +23,7 @@ alt.com
 amp.cloudflare.com
 anonymizer.nntime.com
 anonymouse.org
+anonymouse.ws
 api.protonvpn.ch
 archive.is
 archive.ph
@@ -41,6 +43,7 @@ beer.com
 beers.com
 betfair.com
 bglad.com
+bi.org
 bibleprobe.com
 bier.com
 biere.com
@@ -57,6 +60,7 @@ cerveja.com
 cervezas.com
 chantelle.com
 chasevaluecentre.com
+citizenlab.ca
 cloudflare-ech.com
 com.cy
 commons.wikimedia.org
@@ -149,6 +153,7 @@ lingo.com
 literotica.com
 liveleak.com
 lushstories.com
+mail.proton.me
 mail.ru
 megaproxy.com
 michellemalkin.com
@@ -193,14 +198,12 @@ pticandidates.com
 publictv.in
 purevpn.com
 pyo.org.pk
-qadiani.org
-queerty.com
 radicalparty.org
 raftar.com
 rangonoor.com
 recircle.life
 republicworld.com
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+rki.de
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
 sahe.org.pk
@@ -223,6 +226,7 @@ startmail.com
 stop-block.com
 strongvpn.com
 surfeasy.com
+symbios.pk
 t.me
 talkyou.me
 tango.me

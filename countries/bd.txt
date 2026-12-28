@@ -1,16 +1,21 @@
-# Domains blocked in BD per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BD per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+22bet.com
+absinth.com
 allthefallen.moe
 amp.cloudflare.com
 archive.org
 atv24bd.com
+babu88.gold
 banglamail71.info
 bcc.chat
 bdmilitary.com
 bdpolitico.com
+betwinner.com
 businessnews24bd.com
 deathmetal.org
 doh-fi.blahdns.com
 excite.com
+fidh.org
 forum.mhut.org
 freeexpression.org
 freehomepage.com
@@ -26,6 +31,7 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
+megapari.com
 megaproxy.com
 mnr.gov.cn
 mp3.com

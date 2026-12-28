@@ -1,4 +1,4 @@
-# Domains blocked in PH per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PH per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 2shared.com
 absinth.com
 amp.cloudflare.com
@@ -63,9 +63,7 @@ spinpalace.com
 surfeasy.com
 tblop.com
 telegra.ph
-transwhiz.com
 use-application-dns.net
-vk.com
 xxx.lanl.gov
 xxxbunker.com
 yandexwebcache.net

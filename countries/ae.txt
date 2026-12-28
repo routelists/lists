@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -117,6 +117,7 @@ ikhwanwiki.com
 ilga.org
 imo.im
 inetprivacy.com
+instaview.me
 instinctmagazine.com
 ipfs.io
 ipvanish.com
@@ -124,7 +125,6 @@ islameyat.com
 islamic-relief.com
 islamic-relief.org
 ivpn.net
-joinclubhouse.com
 khabaragency.net
 khilafah.net
 kwirmedia.com
@@ -214,10 +214,8 @@ truecaller.com
 tunnelbear.com
 turkeyalaan.net
 uae71.com
-uaebusiness.com
 uaedetainees.org
 uaemot.blogspot.com
-uaeprison.com
 uaetorture.com
 ultrasurf.us
 vpn-api.proton.me

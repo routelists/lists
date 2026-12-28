@@ -1,4 +1,4 @@
-# Domains blocked in SY per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 aafaq.org
 ahraralsham.net
 alaan.fm
@@ -9,6 +9,7 @@ arabicpost.com
 aramaic-dem.org
 as-ansar.com
 bcc.chat
+bulksms.com
 com.cy
 consumeraffairs.org.uk
 dawlaty.org
@@ -30,17 +31,12 @@ knapsackforhope.org
 lgbtvacationplanners.com
 lingo.com
 mailinator.com
-megaproxy.com
 metacrawler.com
 noblogs.org
-ntc.party
 panoramasouria.net
-pinkcupid.com
 pnf.org.sy
 presearch.org
 radicalparty.org
-rok-online.com
-secfirst.org
 shia.org
 slideshare.net
 speeddater.co.uk

@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1bet.com
 22bet.com
 abpr2.railfan.net
@@ -20,7 +20,6 @@ betworld8.com
 betworld9.com
 bogus.d2a8n1.rootcanary.net
 cis.minsk.by
-coronavirus.app
 cultdeadcow.com
 darknet.org.uk
 deepseek.ai
@@ -33,7 +32,9 @@ fondfbr.ru
 forum.mhut.org
 forzza.com
 freespeechdebate.com
+frontlineaids.org
 fsb.ru
+hide.me
 hola.org
 im0-tub-com.yandex.net
 inetprivacy.com
@@ -41,24 +42,22 @@ interwetten.com
 ipair.com
 khilafah.net
 knapsackforhope.org
-lgbtnewsnow.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 livejournal.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-njal.la
 noblogs.org
 ntc.party
-partypoker.com
 premaritalsex.info
 presearch.org
+privateinternetaccess.com
+qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
@@ -67,11 +66,10 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
-topsport.lt
-transwhiz.com
+torproject.org
 ultrasurf.us
-wir-wetten.com
 wirwetten.com
 xbet-5.com
 xxx.lanl.gov
 yandexwebcache.net
+zenvpn.net

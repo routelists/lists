@@ -1,8 +1,7 @@
-# Domains blocked in TH per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188bet.com
-4online-gambling.com
 888casino.com
 8kun.top
 amp.cloudflare.com
@@ -120,7 +119,6 @@ socom.mil
 speeddater.co.uk
 spinpalace.com
 sportingbet.com
-sportsinteraction.com
 surfeasy.com
 taknai.com
 th.wikipedia.org
@@ -133,7 +131,6 @@ truemoveh.truecorp.co.th
 tt-torrent.com
 ubisoft.com
 ultrasurf.us
-vanguardnewsnetwork.com
 vk.com
 walmart.com
 wartani.com

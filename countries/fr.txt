@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1red.com
@@ -26,6 +26,7 @@ iciporno.com
 im0-tub-com.yandex.net
 inetprivacy.com
 iz.ru
+jokabet.com
 katcr.to
 katehon.com
 kickasstorrents.to
@@ -34,12 +35,10 @@ lat.rt.rs
 leon.bet
 leoncasino.fr
 lgbtvacationplanners.com
-libgen.fun
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-libgen.tw
 limetorrents.lol
 limetorrents.pro
 lingo.com
@@ -50,7 +49,6 @@ mnr.gov.cn
 mp3.com
 ninbet.com
 noblogs.org
-ntc.party
 ntv.ru
 polymarket.com
 premaritalsex.info
@@ -67,10 +65,7 @@ root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtarabic.com
 rtr-planeta.com
 russia.tv
-sci-hub.ee
-sci-hub.shop
 sci-hub.st
-sci-hub.wf
 secfirst.org
 shia.org
 sloterman.co
@@ -93,10 +88,8 @@ vesti.ru
 vgtrk.ru
 watchpeopledie.tv
 win-ma-chance.casino
-x1337x.eu
 xxx.lanl.gov
 yandexwebcache.net
 ygg.re
 yonibet.com
 yonibet3.io
-yts.lt

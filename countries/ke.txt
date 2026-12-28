@@ -1,9 +1,8 @@
-# Domains blocked in KE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 abcunderwear.com
 absinth.com
 africareview.com
 amp.cloudflare.com
-astalavista.box.sk
 bcc.chat
 bogus.d2a8n1.rootcanary.net
 bravoporn.com
@@ -24,11 +23,9 @@ glbtqarchive.com
 goldenrivieracasino.com
 gotgayporn.com
 hrea.org
-ibe.unesco.org
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
-jsf.mil
 knapsackforhope.org
 lesbiansubmission.com
 lgbtvacationplanners.com
@@ -36,13 +33,12 @@ libgen.is
 libgen.rs
 libgen.st
 lingo.com
+liveleak.com
 mask-h2.icloud.com
 megaproxy.com
-michezoafrika.com
 mnr.gov.cn
 mp3.com
 noblogs.org
-ntc.party
 oneworld.net
 owaahh.com
 pikachakula.com
@@ -53,22 +49,18 @@ qhnews.com
 radicalparty.org
 rki.de
 samesexmarriage.ca
-sealswcc.com
 secfirst.org
 shia.org
-silvianjoki.com
 skilledafricans.com
 socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
 teenhealthfx.com
-textra.me
 time.com
+ultimatebirthcontrol.com
 vibeweekly.com
 whive.com
-wilpf.org
 worldjewishcongress.org
 xxx.lanl.gov
 yandexwebcache.net
-zanzu.nl

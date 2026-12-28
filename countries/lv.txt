@@ -1,9 +1,8 @@
-# Domains blocked in LV per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in LV per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 1337x.to
 1tv.ru
 888casino.com
 abpr2.railfan.net
-allthefallen.moe
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -22,7 +21,7 @@ hotgaylist.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
-kaleidoscopetrust.com
+kcna.kp
 khilafah.net
 knapsackforhope.org
 lgbtnewsnow.org
@@ -30,7 +29,6 @@ lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
-libgen.st
 limetorrents.pro
 lingo.com
 luckynugget.com
@@ -42,7 +40,6 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntv.ru
-pflag.org
 pravda.ru
 premaritalsex.info
 presearch.org
@@ -51,6 +48,7 @@ rambler.ru
 ren.tv
 ria.ru
 riverbelle.com
+rki.de
 royalvegas.com
 rt.com
 rtr-planeta.com
@@ -63,9 +61,7 @@ shia.org
 slotland.com
 smotrim.ru
 socom.mil
-speeddater.co.uk
 sputniknews.cn
-stonewall.org.uk
 surfeasy.com
 thepiratebay.org
 tvc.ru

@@ -1,10 +1,8 @@
-# Domains blocked in EE per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 archive.ph
 banthis.tv
 bcc.chat
-betfair.com
-casinotropez.com
 cis.minsk.by
 ddosecrets.com
 doh-fi.blahdns.com
@@ -15,6 +13,7 @@ goldenrivieracasino.com
 im0-tub-com.yandex.net
 jsf.mil
 justicewomen.com
+lgbtvacationplanners.com
 libgen.is
 limetorrents.pro
 megaproxy.com
@@ -25,6 +24,7 @@ ntc.party
 partypoker.com
 pof.com
 presearch.org
+radicalparty.org
 secfirst.org
 socom.mil
 spinpalace.com

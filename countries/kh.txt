@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 airvpn.org
 amnezia.org
@@ -44,7 +44,10 @@ lgbtvacationplanners.com
 lookaside.facebook.com
 makeamazonpay.com
 mizzima.com
+mothernaturecambodia.org
 msichoices.org
+nclrights.org
+ndi.org
 noblogs.org
 nordvpn.com
 omct.org

@@ -1,4 +1,5 @@
-# Domains blocked in JO per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JO per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+absinth.com
 aflamsexhd.com
 akhbarek.com
 al-akhbar.com
@@ -77,7 +78,6 @@ noblogs.org
 noonpost.com
 nordvpn.com
 nsaem.net
-opera.com
 p16-sign-sg.tiktokcdn.com
 p16-sign-va.tiktokcdn.com
 p19-sign.tiktokcdn-us.com

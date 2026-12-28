@@ -1,5 +1,0 @@
-# Domains blocked in GA per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
-freespeechdebate.com
-lgbtvacationplanners.com
-secfirst.org
-surfeasy.com

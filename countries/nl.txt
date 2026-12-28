@@ -1,8 +1,13 @@
-# Domains blocked in NL per OONI measurements 2026-11-27..2026-12-27 (https://ooni.org, CC BY 4.0)
-1337x.to
+# Domains blocked in NL per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
+ad.nl
+afp.com
+afpforum.com
+agentura.ru
+alice-vpn.com
+allrus.news
 amp.cloudflare.com
-archive.is
+arte.tv
 banthis.tv
 bcc.chat
 ddosecrets.com
