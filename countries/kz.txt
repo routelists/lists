@@ -1,4 +1,4 @@
-# Domains blocked in KZ per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KZ per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 12vpx.com
 1337x.to
 15minut.org
@@ -35,6 +35,7 @@ blackjackinfo.com
 blockchain.com
 blogger.com
 bluesystem.ru
+bogus.d2a8n1.rootcanary.net
 borderlessvpn.io
 bravoporn.com
 brokers.ru
@@ -130,6 +131,7 @@ knpk.kz
 kucoin.com
 kz.tsargrad.tv
 le-vpn.com
+lgbtnewsnow.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
@@ -193,6 +195,7 @@ purevpn.com
 qantar2022.org
 qazaqtimes.com
 qhnews.com
+radicalparty.org
 regnum.ru
 respublika-kz.com
 respublika.kz.media

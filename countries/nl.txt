@@ -1,12 +1,14 @@
-# Domains blocked in NL per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 ad.nl
 afp.com
 afpforum.com
+agenceurope.eu
 agentura.ru
 alice-vpn.com
 allrus.news
 amp.cloudflare.com
+antikor.com.ua
 arte.tv
 banthis.tv
 bcc.chat
@@ -20,7 +22,6 @@ fintolk.pro
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
-imrussia.org
 inetprivacy.com
 katcr.to
 khilafah.net
@@ -46,6 +47,7 @@ noblogs.org
 ntc.party
 premaritalsex.info
 presearch.org
+qha.com.ua
 qhnews.com
 radiofrance.fr
 rdo.rs

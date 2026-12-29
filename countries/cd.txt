@@ -1,12 +1,22 @@
-# Domains blocked in CD per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CD per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 aljazeera.com
 amp.cloudflare.com
+bcc.chat
 com.cy
 doh-fi.blahdns.com
 freespeechdebate.com
 gayscape.com
+im0-tub-com.yandex.net
 inetprivacy.com
+knapsackforhope.org
 kongoconnect.com
 lgbtvacationplanners.com
+megaproxy.com
+noblogs.org
+presearch.org
+radicalparty.org
+secfirst.org
+shia.org
+surfeasy.com
 xxx.lanl.gov
 yandexwebcache.net

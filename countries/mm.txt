@@ -1,10 +1,8 @@
-# Domains blocked in MM per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 0jys7zg6.com
 0vtbpi4k.com
 1221cd.org
-1800respect.org.au
 18ji2ldv.com
-1fs9f1sh.com
 333mm-3.com
 333mm.games
 333mm.media
@@ -31,7 +29,6 @@ alarmmyanmar.org
 amnesty.org
 amnezia.org
 amp.cloudflare.com
-ananzi.co.za
 andproud.net
 api.directory.signal.org
 api.protonvpn.ch
@@ -45,7 +42,6 @@ athanmyanmar.org
 aungsanu.com
 aungttant.com
 ayinepan.com
-b0y79m3y.com
 bacardi.com
 bahai.org
 bcc.chat
@@ -73,7 +69,6 @@ burmese.kachinnews.com
 burmese.narinjara.com
 business-humanrights.org
 carafem.org
-ccel.org
 cdmmyanmar.org
 cdn-client.medium.com
 cdn.fbsbx.com
@@ -82,12 +77,9 @@ change.org
 channelmyanmar.org
 chinatimes.com
 chinforum.org
-citizensclimatelobby.org
-cittasukha.blogspot.com
 clintonfoundation.org
 cloudflare-dns.com
 coronavirus.app
-cqk26jqf.com
 creativecommons.org
 crisisgroup.org
 crphmyanmar.org
@@ -130,11 +122,9 @@ feminist.org
 forbes.com
 foursquare.com
 foxnews.com
-freeburmacoalition.blogspot.com
 freeburmarangers.org
 freeexpression.org
 freemyanmarlyrics.com
-freerohingyacampaign.blogspot.com
 freespeechdebate.com
 friendsoftheearth.uk
 frontiermyanmar.net
@@ -146,7 +136,6 @@ gaylifeformyanmar.blogspot.com
 genderit.org
 generation96.blogspot.com
 getacookrecipe.wordpress.com
-geti2p.net
 getlantern.org
 getoutline.org
 girlsnotbrides.org
@@ -190,11 +179,10 @@ irrawaddy.com
 isupportmyanmar.com
 ivpn.net
 ixlbwv5m.com
+j8v2n5m9q4-x7r1z.com
 janesdueprocess.org
-jinghpawkasa.blogspot.com
 jmarshall.com
 jobsinmyanmar.com
-jobsinyangon.com
 journals.lww.com
 justassociates.org
 justiceformyanmar.org
@@ -209,8 +197,6 @@ kantarawaddytimes.org
 karen.kicnews.org
 karennews.org
 karenwomen.org
-kc0u98kwou.com
-kennethwongsf.blogspot.com
 kesan.asia
 khinminzaw.blogspot.com
 khonumthung.org
@@ -231,7 +217,6 @@ l44-svip.com
 l44.city
 l44.cz
 l44good.com
-l44u.com
 l44w.com
 lalgbtcenter.org
 lantern.io
@@ -239,7 +224,6 @@ lbry.com
 lbry.org
 lgbtvacationplanners.com
 lingo.com
-linletkyalsin.blogspot.com
 ll1gnqq9.com
 lookaside.facebook.com
 lrcmyanmar.org
@@ -252,6 +236,7 @@ mailinator.com
 manporn.xxx
 maranathamedia-myanmar.com
 mariestopes.org.uk
+martus.org
 mc.warnaing.website
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -270,6 +255,8 @@ mk5jj.com
 mmbookdownload.com
 mmcdm.org
 mmg.whatsapp.net
+mmmilitary.blogspot.com
+mmrednews.com
 mmtimes.com
 mobileeducationpartnerships.org
 mod.nugmyanmar.org
@@ -293,11 +280,10 @@ mtmblog.blogspot.com
 mullvad.net
 myanmar-image.com
 myanmar-now.org
+myanmar.anglican.org
 myanmar.savethechildren.net
 myanmarconstitutioncritic.blogspot.com
-myanmarinternet.info
 myanmarload.com
-myanmarmp3.net
 myanmarmpha.org
 myanmarnews.net
 myatthura.blogspot.com
@@ -308,7 +294,6 @@ mymetroworld.blogspot.com
 myporngay.com
 n4jrk6pu.com
 n6xi363z.com
-namecoin.org
 narinjara.com
 nationthailand.com
 nclrights.org
@@ -339,6 +324,7 @@ palaungland.org
 paowomensunion.wordpress.com
 patreon.com
 pbs.twimg.com
+pc12329.com
 pe12329.com
 perplexity.ai
 pflag.org
@@ -367,7 +353,6 @@ proxytools.sourceforge.net
 psiphon.ca
 publiuspundit.com
 purevpn.com
-pwcvr90gv4.com
 pz9dy2s92r.com
 qhnews.com
 qph.fs.quoracdn.net
@@ -387,6 +372,7 @@ riftgame.com
 rohingya.org
 rohingyakhobor.com
 rohingyanewsbank.com
+rohingyasnews.blogspot.com
 rsf.org
 safe2choose.org
 safervpn.com
@@ -399,22 +385,21 @@ scontent-ams4-1.cdninstagram.com
 scontent-vie1-1.cdninstagram.com
 scontent.cdninstagram.com
 scontent.xx.fbcdn.net
-search.com
 secfirst.org
 securevpn.com
 securevpn.im
 seemygf.com
 seinkhalote.blogspot.com
-sendspace.com
 sexandu.ca
+shadowsocks.org
 shia.org
 signal.org
+socom.mil
 solar-aid.org
 sourceforge.net
 speedify.com
 spys.one
 ssppssa.org
-stackoverflow.com
 static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
@@ -422,22 +407,21 @@ status.im
 strongvpn.com
 surfeasy.com
 surfshark.com
+surveydepartment.gov.mm
 sycbcongress.blogspot.com
 t.co
-taangwomen.org
 teafund.org
 techlore.tech
-test-ipv6.com
 textsecure-service.whispersystems.org
 thanlwintimes.com
 thatinhman.com
 theregister.co.uk
-thereisnoearthb.org
 thestateless.com
 thibi.co
 thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
+tipsmyanmarnews.com
 torproject.org
 transequality.org
 trend.lwinpyin.com
@@ -448,11 +432,9 @@ twitter.com
 tyxf1ph1.com
 u4.no
 ultimate-anonymity.com
-ultimatebirthcontrol.com
 ultravpn.com
 unfe.org
 upload.twitter.com
-v3kb3gw2.com
 veracrypt.fr
 video.cdninstagram.com
 video.twimg.com

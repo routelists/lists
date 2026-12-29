@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -107,11 +107,9 @@ beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
 bitcomet.com
-biz.ly
 blackjackinfo.com
 blogeasy.com
 blogmarks.net
-blogsome.com
 bo7a.blogsome.com
 buddhanet.net
 budweiser.com
@@ -147,7 +145,6 @@ cyberghostvpn.com
 dailymail.co.uk
 dailysabah.com
 date.com
-debate.org.uk
 detectportal.firefox.com
 dit-inc.us
 diwan.gov.qa
@@ -203,7 +200,6 @@ fjponline.com
 formercatholic.com
 forum.mhut.org
 free-proxyserver.com
-freedominfo.org
 freeexpression.org
 freehomepage.com
 freenom.link
@@ -353,6 +349,7 @@ lingo.com
 linkmetube.com
 linuxquestions.org
 listproxysites.com
+livejournal.com
 luckynugget.com
 mada21.appspot.com
 madamasr.com
@@ -472,7 +469,6 @@ quantico.marines.mil
 radicalparty.org
 raseef22.com
 rassd.com
-rawa.org
 raya.com
 rdpegypt.org
 realbeer.com
@@ -504,7 +500,6 @@ scarleteen.com
 schwarzreport.org
 scientology.org
 sealswcc.com
-searchindia.com
 secfirst.org
 secure.avaaz.org
 securenym.net

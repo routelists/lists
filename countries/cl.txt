@@ -1,4 +1,4 @@
-# Domains blocked in CL per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CL per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1wins.cl
 1xbet.com
 allsport365.com
@@ -16,7 +16,6 @@ chile.1xbet.com
 cl.novibet.com
 coolbet.com
 coolbetchile.com
-diariopyme.com
 doh-fi.blahdns.com
 doradobet.com
 elgraficochile.cl

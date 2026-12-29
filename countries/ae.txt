@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -27,6 +27,8 @@ altamkeen.net
 althawrah.ye
 alukah.net
 amp.cloudflare.com
+ansarweb.net
+answering-islam.org
 anti-cair-net.org
 api.protonvpn.ch
 ara.privateinternetaccess.com
@@ -74,7 +76,6 @@ collegehumor.com
 cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
-diwan.gov.qa
 doh-fi.blahdns.com
 dubaiatrandom.blogspot.com
 elbadil.info
@@ -85,9 +86,12 @@ emiratiaffairs.com
 excite.com
 expressvpn.com
 eztv.ag
+faithfreedom.org
+farfeshplus.com
 feedtheminds.org
 feeld.co
 freenetproject.org
+freespeechdebate.com
 gambling.com
 gaytoday.com
 gc4hr.org
@@ -187,6 +191,7 @@ scruff.com
 secure.hi5.com
 series4watch.online
 sexetc.org
+shia.org
 slotland.com
 spinpalace.com
 stonewall.org.uk

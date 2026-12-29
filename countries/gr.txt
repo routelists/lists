@@ -1,4 +1,4 @@
-# Domains blocked in GR per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in GR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1tv.ru
@@ -43,11 +43,9 @@ speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sportsinteraction.com
-sputniknews.cn
 sputniknews.com
 surfeasy.com
 thepiratebay.org
-transwhiz.com
 tvc.ru
 x1337x.eu
 xxx.lanl.gov

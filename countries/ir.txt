@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -33,7 +33,6 @@ adambarfii.com
 adultfriendfinder.com
 advocate.com
 aeenebahai.org
-aejournal.ir
 afghanismailis.com
 afterellen.com
 agentprovocateur.com
@@ -405,6 +404,7 @@ happiex.com
 hardsextube.com
 hasatoday.com
 heineken.com
+helvetas.ch
 hemid.com
 hengaw.net
 herdict.org
@@ -471,6 +471,7 @@ instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
 int.soccerway.com
+international.gc.ca
 ioas.ac
 ipair.com
 ipetitions.com
@@ -538,7 +539,6 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
-jstor.org
 juof7.com
 justice4iran.org
 jw.org
@@ -552,8 +552,8 @@ katcr.to
 kayhan.london
 kelisayejame.org
 keriomaker.com
-khanacademy.org
 khanehamn.org
+kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -834,6 +834,7 @@ roohsavar.com
 roozonline.com
 rowzane.com
 royalvegas.com
+rozblog.com
 rsf.org
 rtarabic.com
 rte.ie
@@ -925,8 +926,10 @@ static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
 stirileprotv.ro
+stratcom.mil
 strongvpn.com
 stupidcensorship.com
+subwaysurfersgame.io
 sunni-news.net
 sunnionline.us
 surfeasy.com
@@ -1056,7 +1059,6 @@ weibo.com
 well.com
 wevpn.pw
 whatsapp.com
-wikihow.com
 wikileaks.org
 wikimapia.org
 winespectator.com

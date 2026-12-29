@@ -1,16 +1,13 @@
-# Domains blocked in EC per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EC per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 amoryfortaleza.org
 amp.cloudflare.com
 banthis.tv
 ddosecrets.com
 democraciasi.ec
 dialoguemos.ec
-doh-fi.blahdns.com
 ecuadorenvivo.com
 elecciones2023.cne.gob.ec
-justicewomen.com
 lgbtnewsnow.org
-noblogs.org
 presearch.org
 showmb.ec
 vimeo.com

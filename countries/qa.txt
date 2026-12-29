@@ -1,6 +1,5 @@
-# Domains blocked in QA per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
-4chan.org
+# Domains blocked in QA per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 mykalimag.com
 nifty.org
 purevpn.com
-qatarsucks.com
+radicalparty.org

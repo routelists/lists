@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1xsinga.com
 22bets.me
 77betsg.com
@@ -35,11 +35,9 @@ inetprivacy.com
 ipair.com
 islaminstitut.de
 josesho.com
-kcna.kp
 knapsackforhope.org
 ladbrokes.com
 lausan.hk
-lawyersforliberty.org
 lgbtvacationplanners.com
 libgen.is
 libgen.lc

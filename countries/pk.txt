@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -28,7 +28,6 @@ api.protonvpn.ch
 archive.is
 archive.ph
 art-rooms.org
-artnowpakistan.com
 awaztoday.pk
 badoo.com
 balochistanaffairs.com
@@ -120,7 +119,6 @@ hizb-ut-tahrir.info
 hizb-ut-tahrir.org
 hola.org
 hornet.com
-hotbot.com
 hotgaylist.com
 hotspotshield.com
 hujiko.com
@@ -198,6 +196,7 @@ pticandidates.com
 publictv.in
 purevpn.com
 pyo.org.pk
+qadiani.org
 radicalparty.org
 raftar.com
 rangonoor.com
@@ -206,7 +205,6 @@ republicworld.com
 rki.de
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 safenewsrooms.org
-sahe.org.pk
 samaa.tv
 samesexmarriage.ca
 scarleteen.com
@@ -256,7 +254,6 @@ tvmnews.mt
 tx.me
 uksresearch.com
 ultrasurf.us
-unesco.org.pk
 urdu.tebyan.net
 vk.com
 voadeewanews.com
@@ -266,7 +263,6 @@ vtunnel.com
 vyprvpn.com
 westernunion.com
 wikimapia.org
-worldsindhicongress.org
 worldsingles.com
 xhamster.com
 xinjiang.gov.cn
@@ -280,4 +276,3 @@ youngsindhiadults.org
 youporn.com
 zeenews.india.com
 ziaurrehman.media
-zombietime.com

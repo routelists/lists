@@ -1,5 +1,6 @@
-# Domains blocked in BY per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 34mag.net
+888casino.com
 abbabusiness.org
 abfby.org
 amp.cloudflare.com
@@ -10,11 +11,13 @@ avtovopros.by
 babariko.vision
 baj.media
 banthis.tv
+bbc.com
 belarus-nau.org
 belarus2020.churchby.info
 belarus97.pro
 belarusgreen.vision
 belarusians.nl
+belarusinfocus.pro
 belaruskidom.eu
 belaruswomen.org
 belhelcom.org
@@ -25,6 +28,7 @@ beroc.org
 bgmedia.site
 blancvpn.com
 bridges.torproject.org
+bsky.app
 budzma.org
 by.cpartisans.org
 by.tribuna.com
@@ -63,7 +67,9 @@ gov.pl
 granma.cu
 honestby.org
 hramada.org
+hrodna.life
 hromadske.ua
+humanconstanta.org
 iapbelarus.org
 ineedhelpby.org
 isans.org
@@ -79,7 +85,6 @@ lingo.com
 livejournal.com
 mail.yandex.ru
 makeout.space
-malanka.media
 media-polesye.com
 mediazonaby.com
 meduza.io
@@ -112,6 +117,7 @@ pof.com
 politnavigator.net
 pornhub.com
 posteo.de
+pozirk.online
 pr-belarus.org
 pravda.com
 presearch.org
@@ -126,11 +132,13 @@ rada.fm
 rada.vision
 radabnr.org
 rbc.ua
+reform.news
 regnum.ru
 rferl.org
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rsf.org
+rsml.med.by
 ru.belsat.eu
 safervpn.com
 sbobet.com

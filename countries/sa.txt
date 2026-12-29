@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -274,6 +274,7 @@ privatevpn.com
 proxify.com
 purevpn.com
 qatar-tribune.com
+radicalparty.org
 raialyoum.com
 rargb.to
 rassd.com

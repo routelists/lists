@@ -1,11 +1,9 @@
-# Domains blocked in PT per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PT per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.to
-1tv.ru
 amp.cloudflare.com
 bcc.chat
 doh-fi.blahdns.com
 excite.com
-eztv.ag
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -30,7 +28,6 @@ rtr-planeta.com
 russia.tv
 secfirst.org
 shia.org
-smotrim.ru
 socom.mil
 speeddater.co.uk
 spinpalace.com

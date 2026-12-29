@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -68,6 +68,7 @@ antivigilancia.org
 antizapret.prostovpn.org
 aplaycasino.com
 apollo.lv
+aport.ru
 app.developer.here.com
 app.wire.com
 archive.is
@@ -172,6 +173,7 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
+chinatimes.com
 christianity.com
 christianitytoday.com
 chronicles.media
@@ -187,6 +189,7 @@ collegehumor.com
 colta.ru
 com.cy
 compromat.ru
+copticchurch.net
 coquette.com
 covidtracking.com
 cpj.org
@@ -252,6 +255,7 @@ dreamhost.com
 dron.media
 drudgereport.com
 drugs-forum.com
+drugsdata.org
 dsau.dp.ua
 dw.com
 dwelle.eu
@@ -265,6 +269,7 @@ edge-chat.instagram.com
 edge-mqtt.facebook.com
 editorials.voa.gov
 efe.com
+eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
@@ -487,7 +492,6 @@ islameyat.com
 istories.media
 itarmy.com.ua
 itblogs.ru
-itch.io
 itgetsbetter.org
 itopvpn.com
 itsmycity.ru
@@ -495,6 +499,7 @@ jackpotcitycasino1.com
 jahforum.org
 jami.net
 jhr.ca
+jihadwatch.org
 journlab.online
 jsf.mil
 judaism.com
@@ -521,6 +526,7 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
+kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -528,6 +534,7 @@ knapsackforhope.org
 knews.kg
 kosa.media
 kraken.com
+krishna.com
 krymsos.com
 kuzpress.ru
 la-croix.com
@@ -609,6 +616,7 @@ mbk.news
 mcclgbt.com
 mdif.org
 mdz-rus.github.io
+med2000.ru
 meddaily.ru
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -665,6 +673,7 @@ nbcnews.com
 nbcnewyork.com
 ndi.org
 ned.org
+nemtudo.me
 netaddress.com
 networksolutions.com
 nevnov.ru
@@ -717,7 +726,6 @@ oe24.at
 omct.org
 omsk.com
 omvesti.ru
-ongehoordnederland.tv
 onlinegambling.com
 ooni.torproject.org
 oovoo.com
@@ -750,6 +758,7 @@ pbs.twimg.com
 pcnews.ru
 peaceplea.org
 perevedem.ru
+peta.org
 peta.xxx
 pflag.org
 pinknews.co.uk
@@ -759,6 +768,7 @@ planeta.press
 planetromeo.com
 play.google.com
 plug-mirror.rcac.purdue.edu
+pmi.com
 pn14.info
 podrobnosti.ua
 pof.com
@@ -835,6 +845,7 @@ redapes.org
 redkollegia.org
 redshieldvpn.com
 reforum.io
+refugeesinternational.org
 reporter-ua.com
 repubblica.com
 repubblica.it
@@ -850,7 +861,6 @@ riverbelle.com
 rki.de
 rollitup.org
 romb.tv
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 rosdep.org
 roskomsvoboda.org
 royalvegas.com
@@ -947,7 +957,6 @@ sprotyv.info
 sputnikipogrom.com
 sputniknews.cn
 spys.one
-srgssr.ch
 ssd.eff.org
 stalker2.com
 startmail.com
@@ -1115,7 +1124,6 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
-wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org

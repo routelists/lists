@@ -1,4 +1,4 @@
-# Domains blocked in AR per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 888casino.com
 agendadelasmujeres.com.ar
 amp.cloudflare.com
@@ -17,7 +17,6 @@ ecosdiariosweb.com.ar
 eldiariocba.com.ar
 excite.com
 exdesaparecidos.org
-feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 gaytoday.com
@@ -31,7 +30,6 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 megaproxy.com
 mnr.gov.cn

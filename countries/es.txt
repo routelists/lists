@@ -1,10 +1,11 @@
-# Domains blocked in ES per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
 alcazardesanjuan.com
 alldebrid.es
 allgamersin.com
+amnestynews.de
 amp.cloudflare.com
 api-docs.ubports.com
 app-sorteos.com
@@ -130,4 +131,5 @@ wincatalog.com
 wow-cms.com
 x1337x.eu
 xxx.lanl.gov
+y2mate.com
 yandexwebcache.net

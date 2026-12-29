@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -11,6 +11,7 @@ api.tunnelbear.com
 apusb.usb.ve
 armando.info
 baidu.com
+banthis.tv
 bcc.chat
 betfair.com
 betternet.co
@@ -61,7 +62,6 @@ freespeechdebate.com
 fundacionlasalle.org.ve
 ganovzla.com
 gaytoday.com
-guardia.mil.ve
 hide.me
 hola.org
 hotspotshield.com
@@ -100,7 +100,6 @@ megaproxy.com
 miconvive.com
 monitordolarvenezuela.com
 moondash.co.in
-mp3.com
 mullvad.net
 noblogs.org
 nordvpn.com

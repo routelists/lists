@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -62,7 +62,6 @@ feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 friendfinder.com
-fsb.ru
 fuckingfreemovies.com
 gayegypt.com
 gayscape.com
@@ -206,5 +205,6 @@ xxlmag.com
 xxx.lanl.gov
 xxxnxx.me
 yandexwebcache.net
+yezidisinternational.org
 youporn.com
 zawgaty.com

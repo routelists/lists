@@ -1,16 +1,17 @@
-# Domains blocked in JP per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in JP per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
+blackhat.be
 bogus.d2a8n1.rootcanary.net
 covid19.moph.go.th
 doh-fi.blahdns.com
+doubleclick.net
 excite.com
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-kcna.kp
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is

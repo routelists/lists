@@ -1,4 +1,4 @@
-# Domains blocked in MA per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MA per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 adaminstitute.org.il
 amb-rasd.org
 amp.cloudflare.com
@@ -17,19 +17,16 @@ freespeechdebate.com
 inetprivacy.com
 interieur.gov.dz
 k-numbers.com
-khamenei.ir
 lgbtarabic.com
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
-libgen.st
 lingo.com
 livejournal.com
 mdn.dz
 megaproxy.com
 menara.ma
-middleeasteye.net
 mykalimag.com
 nazarene.org
 noblogs.org

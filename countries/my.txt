@@ -1,10 +1,11 @@
-# Domains blocked in MY per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
 4chan.org
 888casino.com
 abpr2.railfan.net
+absinth.com
 admiralmarkets.com
 adultfriendfinder.com
 agendadaily.com
@@ -72,7 +73,6 @@ lingo.com
 linguamatix.com
 literotica.com
 lucahmelayu.club
-luckynugget.com
 lushstories.com
 malayporn.space
 malaypornhub.com
@@ -92,7 +92,6 @@ onlyfans.com
 pakatanharapan.my
 pedang.fun
 planetromeo.com
-playboy.com
 pof.com
 pogo.com
 pokerstars.com
@@ -104,7 +103,6 @@ qhnews.com
 qiqi.world
 radicalparty.org
 rargb.to
-royalvegas.com
 saidila.com
 samudera.my
 seapa.org
@@ -113,7 +111,6 @@ sex.com
 sexandu.ca
 shia.org
 socom.mil
-speeddater.co.uk
 spinpalace.com
 steadyaku47.com
 study-islam.org

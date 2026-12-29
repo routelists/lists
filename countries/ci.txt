@@ -1,4 +1,4 @@
-# Domains blocked in CI per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CI per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 bglad.com
@@ -22,6 +22,7 @@ mp3.com
 premaritalsex.info
 presearch.org
 radicalparty.org
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 secfirst.org
 shia.org
 socom.mil

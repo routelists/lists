@@ -1,4 +1,4 @@
-# Domains blocked in BD per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BD per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 22bet.com
 absinth.com
 allthefallen.moe
@@ -8,13 +8,13 @@ atv24bd.com
 babu88.gold
 banglamail71.info
 bcc.chat
-bdmilitary.com
 bdpolitico.com
 betwinner.com
 businessnews24bd.com
 deathmetal.org
 doh-fi.blahdns.com
 excite.com
+feedtheminds.org
 fidh.org
 forum.mhut.org
 freeexpression.org
@@ -24,6 +24,7 @@ hotgaylist.com
 im0-tub-com.yandex.net
 inetprivacy.com
 jaijaidin.com
+kcna.kp
 khilafah.net
 knapsackforhope.org
 latestbdnews.com
@@ -36,6 +37,7 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 mstdn.jp
+newturn24.com
 nifty.org
 nnn.media
 noblogs.org

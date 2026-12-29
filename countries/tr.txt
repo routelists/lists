@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-28..2026-12-28 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -20,7 +20,6 @@ anfturkce.com
 anonymouse.org
 antakyasokak.e-monsite.com
 antstores.com
-api.protonvpn.ch
 appzplanet.com
 archive.ph
 aseansec.org
@@ -178,7 +177,6 @@ periscope.tv
 pkkonline.com
 planetromeo.com
 playboy.com
-pof.com
 pogo.com
 poker.com
 pokerstars.com
@@ -233,7 +231,6 @@ turkishdirect.com
 umutgazetesi42.org
 use-application-dns.net
 vpn-api.proton.me
-vpngate.net
 vpnunlimited.com
 weedmaps.com
 wikileaks.org
