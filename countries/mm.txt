@@ -1,13 +1,10 @@
-# Domains blocked in MM per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 0jys7zg6.com
 0vtbpi4k.com
 1221cd.org
 18ji2ldv.com
-333mm-3.com
 333mm.games
 333mm.media
-333mm11.com
-333mm22.com
 333mmapp.net
 333mmpro.com
 3wishes.com
@@ -19,7 +16,7 @@
 about.riot.im
 abs.twimg.com
 account.proton.me
-ace789-e.com
+ace789-c.com
 ace789.co
 ace789.site
 addons.opera.com
@@ -29,6 +26,7 @@ alarmmyanmar.org
 amnesty.org
 amnezia.org
 amp.cloudflare.com
+ananzi.co.za
 andproud.net
 api.directory.signal.org
 api.protonvpn.ch
@@ -61,6 +59,7 @@ burma-projects.org
 burma.ac
 burma.irrawaddy.com
 burmacampaign.org.uk
+burmadictatorwatch.blogspot.com
 burmalibrary.org
 burmamission.org
 burmawatch.org
@@ -119,12 +118,12 @@ fastmail.com
 fbcdn.net
 feminist.com
 feminist.org
-forbes.com
 foursquare.com
 foxnews.com
 freeburmarangers.org
 freeexpression.org
 freemyanmarlyrics.com
+freerohingyacampaign.blogspot.com
 freespeechdebate.com
 friendsoftheearth.uk
 frontiermyanmar.net
@@ -136,21 +135,19 @@ gaylifeformyanmar.blogspot.com
 genderit.org
 generation96.blogspot.com
 getacookrecipe.wordpress.com
+geti2p.net
 getlantern.org
 getoutline.org
 girlsnotbrides.org
-gist.github.com
 globalr2p.org
 glsen.org
+godalone.org
 gov.nugmyanmar.org
-granma.cu
 guerrillagirls.com
 gwa81g7m.com
-h-08.co
 h08.ceo
 h08e.com
 h9rt2kmp.com
-haaretz.com
 health.com
 hiburma.net
 hide.me
@@ -161,7 +158,9 @@ hola.org
 hootsuite.com
 hotspotshield.com
 humanrightsactioncenter.com
+humanrightsfirst.org
 i.instagram.com
+i2p2.de
 icrw.org
 ihrc.org.uk
 iimm.un.org
@@ -179,10 +178,11 @@ irrawaddy.com
 isupportmyanmar.com
 ivpn.net
 ixlbwv5m.com
-j8v2n5m9q4-x7r1z.com
+izapya.com
 janesdueprocess.org
 jmarshall.com
 jobsinmyanmar.com
+jomoti.com
 journals.lww.com
 justassociates.org
 justiceformyanmar.org
@@ -190,7 +190,6 @@ justthepill.com
 jynek2dapy.xyz
 k2mz8q3f7c.com
 k8z32evvtc.xyz
-kachinlandnews.com
 kachinnews.com
 kalay.com.mm
 kantarawaddytimes.org
@@ -203,6 +202,7 @@ khonumthung.org
 khrg.org
 kick.com
 kicnews.org
+kmadu1gb.com
 kmdmart.com
 knapsackforhope.org
 knwo.wordpress.com
@@ -215,7 +215,6 @@ kyaukphrunet.wordpress.com
 kyipaypar.xyz
 l44-svip.com
 l44.city
-l44.cz
 l44good.com
 l44w.com
 lalgbtcenter.org
@@ -224,7 +223,6 @@ lbry.com
 lbry.org
 lgbtvacationplanners.com
 lingo.com
-ll1gnqq9.com
 lookaside.facebook.com
 lrcmyanmar.org
 lslfsy.com
@@ -243,9 +241,9 @@ media.fevn1-1.fna.whatsapp.net
 medicalsharing.website
 medium.com
 megaproxy.com
-merhrom.wordpress.com
 messenger.com
 mgaybook.blogspot.com
+minyekyawswar.blogspot.com
 miro.medium.com
 mizzima.com
 mizzima.tv
@@ -280,17 +278,15 @@ mtmblog.blogspot.com
 mullvad.net
 myanmar-image.com
 myanmar-now.org
-myanmar.anglican.org
 myanmar.savethechildren.net
 myanmarconstitutioncritic.blogspot.com
+myanmargazette.net
 myanmarload.com
 myanmarmpha.org
 myanmarnews.net
-myatthura.blogspot.com
 mydoctor.com.mm
 myehtut.com
 myitkyinanewsjournal.com
-mymetroworld.blogspot.com
 myporngay.com
 n4jrk6pu.com
 n6xi363z.com
@@ -314,7 +310,6 @@ nyilynnseck.blogspot.com
 oceanconservancy.org
 omct.org
 onekyat.com
-ooni.org
 ooni.torproject.org
 opentech.fund
 openvpn.net
@@ -412,6 +407,7 @@ sycbcongress.blogspot.com
 t.co
 teafund.org
 techlore.tech
+test-ipv6.com
 textsecure-service.whispersystems.org
 thanlwintimes.com
 thatinhman.com
@@ -422,9 +418,11 @@ thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
 tipsmyanmarnews.com
+tni.org
 torproject.org
 transequality.org
 trend.lwinpyin.com
+trikone.org
 trueamateurs.com
 trustvpn.me
 tunnelbear.com
@@ -435,6 +433,7 @@ ultimate-anonymity.com
 ultravpn.com
 unfe.org
 upload.twitter.com
+uscampaignforburma.org
 veracrypt.fr
 video.cdninstagram.com
 video.twimg.com
@@ -463,8 +462,8 @@ youporn.com
 yoyarlay.com
 ywcamyanmar.org
 yxnhjc61a0.xyz
-z2w7b2r5j9-k8g6c.com
 zalen.info
 zenvpn.net
+zinaye.blogspot.com
 zzgays.com
 zzn.com

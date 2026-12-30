@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 abpr2.railfan.net
 amp.cloudflare.com
@@ -22,6 +22,7 @@ im0-tub-com.yandex.net
 inetprivacy.com
 jokerlivestream.net
 jokerlivestream.org
+khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -58,6 +59,7 @@ ntc.party
 premaritalsex.info
 presearch.org
 qhnews.com
+radicalparty.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rt.com
@@ -71,6 +73,7 @@ shia.org
 snanews.de
 socom.mil
 speeddater.co.uk
+sputniknews.com
 stikeout.im
 streamcloud.plus
 surfeasy.com

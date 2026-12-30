@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -9,7 +9,6 @@ acwf.or.tz
 adultfriendfinder.com
 advocate.com
 advocatesforyouth.org
-afrointroductions.com
 afterellen.com
 agentprovocateur.com
 aljazeera.com
@@ -23,6 +22,7 @@ betternet.co
 blog.counter-strike.net
 bogus.d2a8n1.rootcanary.net
 bravoporn.com
+briarproject.org
 bridges.torproject.org
 bumble.com
 cannaweed.com
@@ -59,6 +59,7 @@ gotgayporn.com
 grindr.com
 guildwars.com
 hinge.co
+hizb-ut-tahrir.org
 hola.org
 hornet.com
 hotgaylist.com
@@ -158,7 +159,6 @@ thegailygrind.com
 thetrevorproject.org
 thunder.free-signal.com
 tinder.com
-tinyurl.com
 totaljerkface.com
 transequality.org
 transgendermap.com
@@ -169,6 +169,7 @@ tx.me
 upload.twitter.com
 video.twimg.com
 vk.com
+vowotanzania.org
 worldofwarcraft.com
 x.com
 xhamster.com

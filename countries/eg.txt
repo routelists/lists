@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -168,6 +168,7 @@ egyptair.com
 egyptmusic.org
 egyptoil-gas.com
 egyptrev.net
+egypttoday.com
 egyptwindow.net
 egyrep.com
 egysdp.com
@@ -252,7 +253,6 @@ hidebuzz.us
 hideme.be
 hidemyass.com
 hidenseek.org
-hideoxy.com
 hizb-ut-tahrir.info
 hizb-ut-tahrir.org
 hola.org
@@ -268,7 +268,6 @@ hrlibrary.umn.edu
 hsje.org
 http-tunnel.com
 huffpost.com
-humanrightsfirst.org
 humum.net
 hurriyetdailynews.com
 i2p2.de
@@ -381,7 +380,6 @@ movizland.online
 mp3.com
 msftconnecttest.com
 mubasher.aljazeera.net
-muhammadanism.com
 mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
@@ -410,7 +408,6 @@ omamh.com
 oneworld.net
 online-translator.com
 onlybingo.com
-oovoo.com
 opec.org
 openarab.net
 openpgp.org
@@ -421,8 +418,6 @@ originalelf.com
 orthodoxconvert.info
 osce.org
 pacom.mil
-paltalk.com
-pandora.com
 panet.co.il
 partypoker.com
 pcusa.org
@@ -490,7 +485,6 @@ rsf.org
 russia.tv
 rxmarijuana.com
 saadahpress.net
-sabanews.net
 sakhr.com
 samesexmarriage.ca
 sandmonkey.org

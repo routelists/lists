@@ -1,7 +1,6 @@
-# Domains blocked in UA per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UA per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 100kwt.com
 1c-bitrix.ru
-1c.ru
 1prime.ru
 1tv.com
 1tv.ru
@@ -10,6 +9,7 @@
 5-tv.ru
 7ya.ru
 888casino.com
+abpr2.railfan.net
 aeroflot.ru
 afisha.yandex.ru
 aif.ru
@@ -20,7 +20,6 @@ amp.cloudflare.com
 anna-news.info
 antifashist.com
 antimaydan.info
-apn.ru
 artv-news.ru
 auto.ru
 avatars.mds.yandex.net
@@ -70,6 +69,7 @@ events.wmtransfer.com
 exchanger.money
 excite.com
 fairhost.ru
+fast-torrent.ru
 feedtheminds.org
 files.wmtransfer.com
 fondfbr.ru
@@ -232,7 +232,6 @@ socom.mil
 spbu.ru
 speeddater.co.uk
 spinpalace.com
-sputnikglobe.com
 sputniknews.com
 spzh.eu
 surfeasy.com

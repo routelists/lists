@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -33,6 +33,7 @@ adambarfii.com
 adultfriendfinder.com
 advocate.com
 aeenebahai.org
+aejournal.ir
 afghanismailis.com
 afterellen.com
 agentprovocateur.com
@@ -183,7 +184,6 @@ camsoda.com
 cannaweed.com
 cappuccinomag.com
 casino.com
-casinotropez.com
 catbox.moe
 cbsnews.com
 ccel.org
@@ -223,7 +223,6 @@ coreos.com
 cpimlm.org
 cpj.org
 cultdeadcow.com
-currenttime.tv
 cyberfreehost.com
 cyberghostvpn.com
 cyberpolice.ir
@@ -384,6 +383,7 @@ goldenpalace.com
 goldenrivieracasino.com
 googleweblight.com
 gotgayporn.com
+gov.uk
 granma.cu
 graphicriver.net
 greennet.org.uk
@@ -403,7 +403,6 @@ hanes.com
 happiex.com
 hardsextube.com
 hasatoday.com
-heineken.com
 helvetas.ch
 hemid.com
 hengaw.net
@@ -465,7 +464,6 @@ independentpersian.com
 indiatimes.com
 indiewatch.net
 inetprivacy.com
-inminds.co.uk
 insecure.org
 instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
@@ -498,7 +496,6 @@ iranhumanrights.org
 iranian.com
 iranianuk.com
 iranintl.com
-iranjavan.com
 iranmatlab.ir
 iranncr.org
 irannovin.party
@@ -539,6 +536,7 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
+judaismconversion.org
 juof7.com
 justice4iran.org
 jw.org
@@ -580,7 +578,6 @@ last.fm
 lastampa.it
 lds.org
 learningpartnership.org
-leaseweb.com
 lemonde.fr
 lesbiansubmission.com
 lgbt.foundation
@@ -600,7 +597,6 @@ lingo.com
 linktr.ee
 literotica.com
 livejasmin.com
-livejournal.com
 liveleak.com
 livestream.com
 liveuamap.com
@@ -713,7 +709,6 @@ oe24.at
 ohmynews.com
 oikoumene.org
 okcupid.com
-online-dating.org
 onlinegambling.com
 onlybingo.com
 onlyfans.com
@@ -774,7 +769,6 @@ poki.com
 police.ir
 pornhub.com
 positive.org
-postmaster.co.uk
 pps.whatsapp.net
 premaritalsex.info
 presearch.org
@@ -817,7 +811,6 @@ rargb.to
 rasanegar.com
 rasanknews.com
 rawa.org
-razhavaniazha.com
 rbf.org
 reddit.com
 reference.bahai.org
@@ -888,7 +881,6 @@ shazam.com
 sheida.com
 shetabdehi.com
 shia.org
-shoe.org
 shroomery.org
 shura.gov.sa
 shutterstock.com
@@ -909,6 +901,7 @@ socom.mil
 softlayer.com
 sook.ir
 soundcloud.com
+southcom.mil
 sozcu.com.tr
 spa.gov.sa
 spark.com
@@ -926,7 +919,6 @@ static.xx.fbcdn.net
 staticxx.facebook.com
 steam.com
 stirileprotv.ro
-stratcom.mil
 strongvpn.com
 stupidcensorship.com
 subwaysurfersgame.io
@@ -1009,7 +1001,6 @@ ultrasec.org
 ultrasurf.us
 ultravpn.com
 umc.org
-undp.org
 unicef.com
 unico-org.com
 united4iran.org
@@ -1020,7 +1011,6 @@ upload.twitter.com
 uplooder.net
 uproxy.org
 urduvoa.com
-usaid.gov
 ushareit.com
 ushmm.org
 vaislamah.com
@@ -1072,7 +1062,6 @@ wordpress.com
 world.taobao.com
 worldcoalition.org
 worldjewishcongress.org
-worldofwarcraft.com
 worldpulse.com
 wpiran.org
 wrldrels.org

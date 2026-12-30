@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -20,6 +20,7 @@ anfturkce.com
 anonymouse.org
 antakyasokak.e-monsite.com
 antstores.com
+api.protonvpn.ch
 appzplanet.com
 archive.ph
 aseansec.org
@@ -31,7 +32,6 @@ bcc.chat
 beeg.com
 bet-at-home.com
 betfair.com
-betfair.com.au
 bglad.com
 bit.ly
 bitly.com
@@ -72,11 +72,13 @@ firatnews.com
 forum.mhut.org
 fountainmagazine.com
 freespeechdebate.com
+freshpair.com
 fuckingfreemovies.com
 gabile.com
 gambling.com
 gayegypt.com
 gayscape.com
+gaytoday.com
 gazetepatika11.com
 genclgbti.org
 geziyisavunuyoruz.org
@@ -177,6 +179,7 @@ periscope.tv
 pkkonline.com
 planetromeo.com
 playboy.com
+pof.com
 pogo.com
 poker.com
 pokerstars.com
@@ -190,7 +193,6 @@ purevpn.com
 qhnews.com
 radicalparty.org
 riverbelle.com
-rki.de
 roblox.com
 romhaber.com
 royalhoneysepeti.com
@@ -205,6 +207,7 @@ scruff.com
 secfirst.org
 securevpn.com
 sex.com
+shemaleturk.com
 shia.org
 siyahpembe.org
 slotland.com
@@ -229,7 +232,6 @@ tunnelbear.com
 turkeypurge.com
 turkishdirect.com
 umutgazetesi42.org
-use-application-dns.net
 vpn-api.proton.me
 vpnunlimited.com
 weedmaps.com

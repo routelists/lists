@@ -1,31 +1,22 @@
-# Domains blocked in EE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EE per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
-archive.ph
 banthis.tv
-bcc.chat
-cis.minsk.by
 ddosecrets.com
 doh-fi.blahdns.com
-excite.com
-forum.mhut.org
 freespeechdebate.com
 goldenrivieracasino.com
+hightimes.com
+hotgaylist.com
 im0-tub-com.yandex.net
-jsf.mil
 lgbtvacationplanners.com
-libgen.is
-limetorrents.pro
 megaproxy.com
 mnr.gov.cn
-mp3.com
 noblogs.org
 ntc.party
-presearch.org
+pof.com
 radicalparty.org
 secfirst.org
-socom.mil
+slotland.com
 spinpalace.com
 surfeasy.com
-xanga.com
 xxx.lanl.gov
-yandexwebcache.net

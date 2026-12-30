@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -51,6 +51,7 @@ knapsackforhope.org
 laligagate.com
 lenovobatterystore.es
 lgbtvacationplanners.com
+libgen.fun
 libgen.is
 libgen.lc
 libgen.rs
@@ -75,9 +76,9 @@ open-meteo.com
 openlibro.com
 osnews.com
 panties.com
+partypoker.com
 pingomatic.com
 pirateproxy-bay.com
-pirlotv.es
 pirlotvhd.net
 pirlotvhd.online
 pirlotvonline.net
@@ -103,7 +104,6 @@ sansat.net
 savefrom.net
 scenesource.me
 scenetime.com
-search-net.eu
 secfirst.org
 selvatik.es
 shia.org
@@ -115,10 +115,8 @@ sputniknews.com
 surfeasy.com
 systeminformer.io
 tabmega.com
-tamago2000.com
 threedots.tech
 tinygs.com
-todocvcd.co
 todocvcd.com
 tsunamidemocratic.cat
 tsunamidemocratic.github.io
@@ -131,5 +129,4 @@ wincatalog.com
 wow-cms.com
 x1337x.eu
 xxx.lanl.gov
-y2mate.com
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -18,11 +18,11 @@ asiansmaster.com
 asianthumbs.org
 asiantribune.com
 bangkokstreetwhores.com
-banthis.tv
 baykoreans.net
 bcc.chat
 beeg.com
 betfair.com
+bi.org
 bitsnoop.com
 blogmarks.net
 bommin.net
@@ -37,6 +37,7 @@ cnnasiapacific.com
 confuarme.cafe24.com
 coreaone-news.com
 creamasia.com
+cryptome.org
 dns.lavate.ch
 doh-fi.blahdns.com
 dongyoungsang.com
@@ -49,12 +50,14 @@ exmormon.org
 exploitedteensasia.com
 feedtheminds.org
 forum.mhut.org
+freespeechcoalition.com
 freespeechdebate.com
 fridae.com
 friend.com.kp
 fuckingfreemovies.com
 gamespot.co.kr
 gayapatal.com
+gayscape.com
 gaytoday.com
 gnu.rep.kp
 gotgayporn.com
@@ -66,6 +69,7 @@ i-um.com
 ifj-asia.org
 iias.nl
 im0-tub-com.yandex.net
+indianfriendfinder.com
 inetprivacy.com
 k.revi.xyz
 kancc.org
@@ -82,13 +86,13 @@ knic.com.kp
 korea-dpr.com
 korea-htr.com
 korea-np.co.jp
+koreanfriendfinder.com
 koredufund.org.kp
 korelcfund.org.kp
 korfilm.com.kp
 ktu.or.kr
 lgbtvacationplanners.com
 libgen.is
-libgen.lc
 libgen.rs
 libgen.st
 lingo.com
@@ -114,6 +118,7 @@ premaritalsex.info
 presearch.org
 queerty.com
 radicalparty.org
+rki.de
 rodong.rep.kp
 royalvegas-casino-kr.com
 ryongnamsan.edu.kp
@@ -133,7 +138,6 @@ socom.mil
 sp.or.kr
 speeddater.co.uk
 spinpalace.com
-sportingbet.com
 sportsinteraction.com
 sukebei.nyaa.si
 surfeasy.com
@@ -142,6 +146,7 @@ times.hankooki.com
 todayhumor.co.kr
 torrenters.com
 tvpot.daum.net
+tvzil.com
 uriminzokkiri.com
 video.fc2.com
 vok.rep.kp

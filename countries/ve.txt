@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -52,7 +52,6 @@ es.statista.com
 evtv.online
 excite.com
 expressvpn.com
-fardin.net
 feedtheminds.org
 flujotv.la
 flujotvapp.app
@@ -96,6 +95,7 @@ magistv.pro
 magistvmexico.net
 mailinator.com
 mariacorinamundo.com
+mastertv.fun
 megaproxy.com
 miconvive.com
 monitordolarvenezuela.com
@@ -128,6 +128,7 @@ protonvpn.com
 psiphon.ca
 purevpn.com
 pvenezuela.com
+qhnews.com
 quelacreo.com
 radicalparty.org
 rdns.faelix.net
@@ -151,7 +152,6 @@ thunder.free-signal.com
 tor.calyxinstitute.org
 torguard.net
 torproject.org
-transwhiz.com
 tuneloso.com
 tunnelbear.com
 ultravpn.com

@@ -1,14 +1,15 @@
-# Domains blocked in UG per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UG per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 edge-mqtt.facebook.com
 facebook.com
 freespeechdebate.com
-justicewomen.com
 lgbtvacationplanners.com
-lookaside.facebook.com
 ntc.party
 presearch.org
 staticxx.facebook.com
 surfeasy.com
 web.facebook.com
+wikisexguide.com
 witnesstalkradio.org
 worldescortindex.com
+xnxx.com
+xvideos.com

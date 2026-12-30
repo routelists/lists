@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -173,7 +173,6 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
-chinatimes.com
 christianity.com
 christianitytoday.com
 chronicles.media
@@ -273,9 +272,9 @@ eharmony.com
 ehorussia.com
 ej.ru
 ekhokavkaza.com
-electrum.org
 elhosting.ru
 elmundo.es
+eln-voces.net
 elpais.com
 eluniversal.com
 engadget.com
@@ -348,7 +347,6 @@ freevpnplanet.com
 freiheit.org
 fri-gate.org
 fronterafundrgv.org
-fsf.org
 ft.com
 ftchinese.com
 fuckingfreemovies.com
@@ -366,7 +364,6 @@ germanywestcentral.cloudapp.azure.com
 getdrupe.com
 getlantern.org
 getoutline.org
-getpocket.com
 getsession.org
 gijn.org
 girlsnotbrides.org
@@ -406,7 +403,6 @@ gsc-game.com
 guardster.com
 gubernia.media
 guildwars.com
-hackmd.io
 hakikatadalethafiza.org
 hateit.ru
 helpdesk.media
@@ -456,6 +452,7 @@ idsoftware.com
 ifacetimeapp.com
 ifc.org
 ihr.org
+iico.org
 ikhwanonline.com
 ilga-europe.org
 ilga.org
@@ -468,7 +465,6 @@ independent.com.mt
 independent.ie
 ineedana.com
 inetprivacy.com
-infidels.org
 inforeactor.ru
 information.dk
 informator.ua
@@ -499,7 +495,6 @@ jackpotcitycasino1.com
 jahforum.org
 jami.net
 jhr.ca
-jihadwatch.org
 journlab.online
 jsf.mil
 judaism.com
@@ -526,7 +521,6 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
-kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -534,7 +528,6 @@ knapsackforhope.org
 knews.kg
 kosa.media
 kraken.com
-krishna.com
 krymsos.com
 kuzpress.ru
 la-croix.com
@@ -547,7 +540,6 @@ latimes.com
 lb.ua
 lbry.com
 lbry.org
-learningpartnership.org
 lemonde.fr
 lentachel.ru
 leonidvolkov.ru
@@ -589,6 +581,7 @@ lookaside.facebook.com
 looo.ch
 lostfilm.tv
 lotoru.com
+lp-russia.org
 lrt.lt
 lrytas.lt
 lsm.lv
@@ -616,7 +609,6 @@ mbk.news
 mcclgbt.com
 mdif.org
 mdz-rus.github.io
-med2000.ru
 meddaily.ru
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
@@ -685,7 +677,6 @@ news.google.com
 news.liga.net
 newsmaker.md
 newsru.com
-newsweek.com
 newtime.ua
 newtimes.ru
 nextmail.ru
@@ -710,6 +701,7 @@ novayapolsha.eu
 novayapolsha.pl
 nr2.com.ua
 nrc.nl
+nsw2u.com
 ntc.party
 nthlink.com
 nuntiare.org
@@ -788,7 +780,6 @@ postimage.io
 pps.whatsapp.net
 pravda-tv.ru
 pravda.com.ua
-pravda.info
 premaritalsex.info
 presearch.org
 pressorg24.com
@@ -1031,7 +1022,6 @@ torproject.org
 tr.boell.org
 trafficmanager.net
 transequality.org
-transgendermap.com
 transparency.org
 transparency.org.ru
 transwhiz.com
@@ -1070,6 +1060,7 @@ ultravpn.com
 unfe.org
 unian.info
 unian.net
+unicef.org
 uniongang.net
 unn.com.ua
 unredacted.org

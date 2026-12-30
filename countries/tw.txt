@@ -1,8 +1,8 @@
-# Domains blocked in TW per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
-abpr2.railfan.net
+# Domains blocked in TW per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
+apc.gov.tw
+banthis.tv
 bcc.chat
-buylocal.tw
 cga.gov.tw
 ctv.com.tw
 culroc.org.tw
@@ -12,18 +12,16 @@ feedtheminds.org
 fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
-gff.org.tw
-h5play.com.tw
-hi-on.org.tw
+friend.top1069.com
+i-online.tw
 im0-tub-com.yandex.net
 inetprivacy.com
-international.gc.ca
 internationalnewsstation.tw
-ipair.com
 islaminstitut.de
 kairos.news
 kcna.kp
-khilafah.net
+knapsackforhope.org
+lemongame.tw
 lgbtvacationplanners.com
 libgen.lc
 libgen.rs
@@ -33,19 +31,16 @@ lotto.arclink.com.tw
 mart.ibon.com.tw
 megaproxy.com
 mp3.com
-myfone.com.tw
 noblogs.org
-organicshops.cc
 pansci.tw
 presearch.org
 qhnews.com
 radicalparty.org
-rki.de
 secfirst.org
 shopping.friday.tw
-sina.com.tw
 socom.mil
 sojourn.tw
+speeddater.co.uk
 spinpalace.com
 surfeasy.com
 tagv.mohw.gov.tw
@@ -53,6 +48,5 @@ taipeisoir.net
 tssdnews.com.tw
 weedmaps.com
 wutong.org.tw
-xiaohongshu.com
 xxx.lanl.gov
 yandexwebcache.net

@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -6,12 +6,10 @@
 8kun.top
 adenalyoum.com
 adultfriendfinder.com
-ahewar.org
 ahwaa.org
 airvpn.org
 al-qaradawi.net
 alalam.ir
-alalamtv.net
 alarabiya.net
 aletejahtv.com
 alhudhudonline.com
@@ -27,26 +25,20 @@ altamkeen.net
 althawrah.ye
 alukah.net
 amp.cloudflare.com
-ansarweb.net
-answering-islam.org
 anti-cair-net.org
 api.protonvpn.ch
 ara.privateinternetaccess.com
 arabanticorruption.org
 arabatheistbroadcasting.com
-arabi21.com
+arabianbetting.com
 arabicpost.net
-arabseed.me
 arabseed.tv
-archive.is
 asrararabiya.com
 aswatmag.com
 atheists.org
 badoo.com
-bahai-books.org
-bahai-devotions.org
-bahai-readings.org
 bahai-writings.org
+bcc.chat
 beeg.com
 belqees.tv
 betfair.com
@@ -62,7 +54,6 @@ bridges.torproject.org
 bumble.com
 buydutchseeds.com
 casino.com
-casinoar.com
 casinocairo.com
 casinotropez.com
 cawtar.org
@@ -73,6 +64,7 @@ churchofeuthanasia.org
 cima4u.tv
 cocaine.org
 collegehumor.com
+coptic-church.org
 cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
@@ -86,10 +78,9 @@ emiratiaffairs.com
 excite.com
 expressvpn.com
 eztv.ag
-faithfreedom.org
-farfeshplus.com
 feedtheminds.org
 feeld.co
+forum.mhut.org
 freenetproject.org
 freespeechdebate.com
 gambling.com
@@ -99,6 +90,7 @@ geti2p.net
 getlantern.org
 gohod.net
 goldenpalace.com
+gotgayporn.com
 greenbo.co.il
 grindr.com
 grindr.mobi
@@ -119,9 +111,9 @@ ikhwansyria.com
 ikhwantube.com
 ikhwanwiki.com
 ilga.org
+im0-tub-com.yandex.net
 imo.im
 inetprivacy.com
-instaview.me
 instinctmagazine.com
 ipfs.io
 ipvanish.com
@@ -131,7 +123,6 @@ islamic-relief.org
 ivpn.net
 khabaragency.net
 khilafah.net
-kwirmedia.com
 lantern.io
 lgbt.foundation
 lgbtmap.org
@@ -139,15 +130,13 @@ lgbtqnation.com
 literotica.com
 luckynugget.com
 lushstories.com
-mahdi-alumma.com
 masralarabia.com
-meemmagazine.net
 meetme.com
 mepanorama.net
-middleeasteye.net
 motabaat.com
 mousematrix.com
 movizland.online
+mp3.com
 muhammadanism.com
 mullvad.net
 multiproxy.org
@@ -206,8 +195,6 @@ teenhealthfx.com
 textsecure-service-ca.whispersystems.org
 the-good-way.com
 thegailygrind.com
-thekoran.com
-thequran.com
 thereligionofpeace.com
 thetrevorproject.org
 tinder.com
@@ -226,7 +213,6 @@ ultrasurf.us
 vpn-api.proton.me
 vpngate.net
 vpnunlimited.com
-watan.com
 watanserb.com
 weedmaps.com
 wikileaks.org

@@ -1,17 +1,14 @@
-# Domains blocked in KE per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
-8kun.top
+# Domains blocked in KE per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 abcunderwear.com
-abortion.eu
 absinth.com
 africareview.com
 amp.cloudflare.com
 bcc.chat
+bitchute.com
 bogus.d2a8n1.rootcanary.net
 bravoporn.com
 cannaweed.com
-censorship.no
 cis.minsk.by
-crisisgroup.org
 dnsleaktest.com
 doh-fi.blahdns.com
 drugsense.org
@@ -22,11 +19,10 @@ fidh.org
 forum.mhut.org
 freespeechdebate.com
 glbtqarchive.com
-hrea.org
 im0-tub-com.yandex.net
 inetprivacy.com
+ipair.com
 islaminstitut.de
-kenyanporn.blogspot.com
 knapsackforhope.org
 lesbiansubmission.com
 lgbtvacationplanners.com
@@ -47,12 +43,9 @@ pikachakula.com
 pof.com
 premaritalsex.info
 presearch.org
-qhnews.com
 radicalparty.org
 rki.de
-samesexmarriage.ca
 secfirst.org
-sexetc.org
 shia.org
 skilledafricans.com
 socom.mil
@@ -60,9 +53,9 @@ speeddater.co.uk
 spinpalace.com
 surfeasy.com
 teenhealthfx.com
-thegaykenyan.blogspot.com
 time.com
 vibeweekly.com
 whive.com
 xxx.lanl.gov
 yandexwebcache.net
+zanzu.nl

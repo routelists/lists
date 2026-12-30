@@ -1,4 +1,6 @@
-# Domains blocked in MZ per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MZ per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+freespeechdebate.com
+lgbtvacationplanners.com
 qhnews.com
 radicalparty.org
 secfirst.org

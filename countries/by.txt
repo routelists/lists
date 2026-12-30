@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 34mag.net
 888casino.com
 abbabusiness.org
@@ -7,7 +7,6 @@ amp.cloudflare.com
 api.protonvpn.ch
 article19.org
 august2020.info
-avtovopros.by
 babariko.vision
 baj.media
 banthis.tv
@@ -36,7 +35,6 @@ byculture.org
 bymedsol.org
 bypol.org
 casinotropez.com
-censor.net
 charter97.org
 citydog.by
 cpj.org
@@ -47,12 +45,14 @@ devby.io
 digitalskills.by
 dissidentby.com
 doh-fi.blahdns.com
+dw.com
 dze.chat
 ecohome.ngo
 elections2020.spring96.org
 en.ehu.lt
 eu4belarus.info
 euronews.com
+ex-press.live
 feedtheminds.org
 flagshtok.info
 fleegle.mixmin.net
@@ -60,11 +60,11 @@ freebelarus.center
 freedomhouse.org
 gazetaby.com
 girlintim.com
+glavcom.ua
 globalbelarus.info
 goldenpalace.com
 gomelspring.org
 gov.pl
-granma.cu
 honestby.org
 hramada.org
 hrodna.life
@@ -75,7 +75,6 @@ ineedhelpby.org
 isans.org
 kalinouski.org
 katolik.life
-kcna.kp
 khilafah.net
 lawtrend.org
 legin.info
@@ -83,7 +82,6 @@ lens.google.com
 libgen.lc
 lingo.com
 livejournal.com
-mail.yandex.ru
 makeout.space
 media-polesye.com
 mediazonaby.com
@@ -93,6 +91,7 @@ minsk.prostitutki-red.in
 mirror.cyberbits.eu
 mogilev.media
 moladzbel.org
+mostmedia.io
 motolko.help
 nash-dom.info
 nashaniva.com
@@ -137,11 +136,10 @@ regnum.ru
 rferl.org
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rsf.org
-rsml.med.by
 ru.belsat.eu
 safervpn.com
-sbobet.com
 slideshare.net
 spinpalace.com
 spring96.org

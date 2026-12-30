@@ -1,4 +1,4 @@
-# Domains blocked in MA per OONI measurements 2026-11-29..2026-12-29 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MA per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
 adaminstitute.org.il
 amb-rasd.org
 amp.cloudflare.com
@@ -10,7 +10,6 @@ cimaclub.com
 ddosecrets.com
 doh-fi.blahdns.com
 doh.centraleu.pi-dns.com
-faithfreedom.org
 feedtheminds.org
 forum.mhut.org
 freespeechdebate.com
@@ -23,7 +22,6 @@ libgen.is
 libgen.lc
 libgen.rs
 lingo.com
-livejournal.com
 mdn.dz
 megaproxy.com
 menara.ma
