@@ -1,7 +1,6 @@
-# Domains blocked in SY per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 aafaq.org
 alaan.fm
-alasr.ws
 alkawakibi-sy.org
 amin.org
 arabicpost.com
@@ -12,13 +11,11 @@ bulksms.com
 com.cy
 consumeraffairs.org.uk
 dawlaty.org
-faithfreedom.org
 forum.mhut.org
 fraternity-sy.org
 freespeechdebate.com
 giyus.org
 guardianproject.info
-h-alali.net
 haaretz.com
 ikhwanonline.org
 ikhwanpress.com
@@ -28,6 +25,7 @@ knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
 libgen.rs
+libgen.st
 lingo.com
 mailinator.com
 metacrawler.com

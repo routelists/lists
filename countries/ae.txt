@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -38,7 +38,6 @@ aswatmag.com
 atheists.org
 badoo.com
 bahai-writings.org
-bcc.chat
 beeg.com
 belqees.tv
 betfair.com
@@ -54,6 +53,7 @@ bridges.torproject.org
 bumble.com
 buydutchseeds.com
 casino.com
+casinoar.com
 casinocairo.com
 casinotropez.com
 cawtar.org
@@ -69,22 +69,18 @@ cyberghostvpn.com
 dawnmena.org
 detainedindubai.org
 doh-fi.blahdns.com
-dubaiatrandom.blogspot.com
 elbadil.info
 emasc-uae.com
 emiratesleaks.com
 emirati-affairs.com
 emiratiaffairs.com
-excite.com
 expressvpn.com
 eztv.ag
 feedtheminds.org
 feeld.co
 forum.mhut.org
-freenetproject.org
 freespeechdebate.com
 gambling.com
-gaytoday.com
 gc4hr.org
 geti2p.net
 getlantern.org
@@ -114,9 +110,11 @@ ilga.org
 im0-tub-com.yandex.net
 imo.im
 inetprivacy.com
+instaview.me
 instinctmagazine.com
 ipfs.io
 ipvanish.com
+irinn.ir
 islameyat.com
 islamic-relief.com
 islamic-relief.org
@@ -136,12 +134,12 @@ mepanorama.net
 motabaat.com
 mousematrix.com
 movizland.online
-mp3.com
 muhammadanism.com
 mullvad.net
 multiproxy.org
 mykalimag.com
 nasser-yamani.com
+nifty.org
 noblogs.org
 noonpost.net
 nordvpn.com
@@ -167,7 +165,6 @@ proxify.com
 proxy.org
 psiphon.ca
 purevpn.com
-queerty.com
 radicalparty.org
 rapidgator.net
 rassd.com
@@ -175,7 +172,6 @@ reefclubcasino.com
 riverbelle.com
 royalvegas.com
 safervpn.com
-samesexmarriage.ca
 scruff.com
 secure.hi5.com
 series4watch.online
@@ -185,7 +181,6 @@ slotland.com
 spinpalace.com
 stonewall.org.uk
 strongvpn.com
-submission.org
 surfeasy.com
 surfshark.com
 syria.press
@@ -204,6 +199,7 @@ transequality.org
 transfemscience.org
 truecaller.com
 tunnelbear.com
+turk-now.com
 turkeyalaan.net
 uae71.com
 uaedetainees.org

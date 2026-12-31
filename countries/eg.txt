@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -50,6 +50,7 @@ almarjie-paris.com
 almasirah.net
 almayadeen.net
 almesryoon.com
+almodon.com
 almogaz.com
 alquds.co.uk
 alscene.com
@@ -66,14 +67,12 @@ anhri.net
 anonic.org
 anonymizer.secuser.com
 anonymous-proxy-servers.net
-anonymouse.org
 anonymsurfen.com
 ansarweb.net
 aoc.fm
 ape-egypt.com
 ape.org.eg
 api.protonvpn.ch
-apis.google.com
 applepieproxy.xyz
 ar.eohr.org
 arab48.com
@@ -94,7 +93,6 @@ aswatmasriya.com
 atozproxy.com
 auduboninternational.org
 bahai-egypt.org
-bahai.com
 baheyya.blogspot.com
 balkans.aljazeera.net
 barnesandnoble.com
@@ -139,7 +137,6 @@ coquette.com
 coverme.ws
 culturewheel.com
 cwgl.rutgers.edu
-cyber-pirates.org
 cyberdust.com
 cyberghostvpn.com
 dailymail.co.uk
@@ -279,7 +276,6 @@ icrw.org
 ida2at.com
 idsoftware.com
 iea.org
-ifge.org
 ifj.org
 ihr.org
 iico.org
@@ -316,9 +312,7 @@ kabobfest.com
 kcna.kp
 khaberni.com
 khatab38.blogspot.com
-khilafah.net
 khrp.org
-klmty.net
 knapsackforhope.org
 koorabia.com
 korabia.com
@@ -343,7 +337,6 @@ libgen.is
 libgen.li
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 linkmetube.com
 linuxquestions.org
@@ -368,7 +361,6 @@ megaproxy.com
 metal-archives.com
 middleeasteye.net
 miniprox.com
-misrdigital.blogspirit.com
 mizzima.com
 mod.gov.il
 moheet.com
@@ -380,6 +372,7 @@ movizland.online
 mp3.com
 msftconnecttest.com
 mubasher.aljazeera.net
+muhammadanism.com
 mykalimag.com
 na.lisaanmasry.com
 nanoproxy.de
@@ -388,7 +381,6 @@ nature.org
 navy.mil
 nclrights.org
 neonjoint.com
-networkcheck.kde.org
 newipnow.com
 newnownext.com
 nilesports.com
@@ -461,9 +453,11 @@ qatarradio.qa
 qhnews.com
 qtv.qa
 quantico.marines.mil
+quickprox.com
 radicalparty.org
 raseef22.com
 rassd.com
+rawa.org
 raya.com
 rdpegypt.org
 realbeer.com
@@ -525,7 +519,6 @@ sportsinteraction.com
 sputniknews.cn
 spysurfing.com
 square-enix.com
-start.ubuntu.com
 stopstreetharassment.org
 stratcom.mil
 stshenouda.com

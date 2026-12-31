@@ -1,4 +1,4 @@
-# Domains blocked in MY per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
@@ -29,6 +29,7 @@ breached.co
 caghi.com
 casino.com
 casinotropez.com
+ccmalaysia.org
 cdns.grindr.com
 diao.asia
 doh-fi.blahdns.com
@@ -59,7 +60,6 @@ islamsyiah.wordpress.com
 jihadwatch.org
 kat.am
 katcr.to
-kcna.kp
 khilafah.net
 kickasstorrents.to
 knapsackforhope.org
@@ -94,7 +94,6 @@ onlyfans.com
 pakatanharapan.my
 pedang.fun
 planetromeo.com
-playboy.com
 pof.com
 pogo.com
 pokerstars.com
@@ -106,6 +105,7 @@ qhnews.com
 qiqi.world
 radicalparty.org
 rargb.to
+rki.de
 royalvegas.com
 saidila.com
 samudera.my
@@ -127,6 +127,7 @@ surforever.com
 thepiratebay.org
 thereligionofpeace.com
 thesundaily.my
+turbobit.net
 tvpertiwi.com.my
 undp.org.my
 usj.com.my

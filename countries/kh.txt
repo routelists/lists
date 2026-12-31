@@ -1,4 +1,4 @@
-# Domains blocked in KH per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KH per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 abs.twimg.com
 airvpn.org
 amnezia.org
@@ -10,7 +10,6 @@ camnews.org
 ccimcambodia.org
 cdn.fbsbx.com
 change.org
-ddosecrets.com
 discord.com
 doh-fi.blahdns.com
 dtn7.com
@@ -35,7 +34,6 @@ instinctmagazine.com
 janesdueprocess.org
 justassociates.org
 kamnotra.io
-kcna.kp
 khmernote.com
 lalgbtcenter.org
 lantern.io
@@ -59,7 +57,6 @@ postkhmer.com
 prism-break.org
 privatevpn.com
 proton.me
-protonapps.com
 protonvpn.com
 proxytools.sourceforge.net
 psiphon.ca
@@ -82,6 +79,7 @@ static.cdninstagram.com
 static.xx.fbcdn.net
 staticxx.facebook.com
 surfeasy.com
+surfshark.com
 techlore.tech
 theregister.co.uk
 ticambodia.org
@@ -96,4 +94,3 @@ vodkhmer.news
 vpngate.net
 web.facebook.com
 xxx.lanl.gov
-zenvpn.net

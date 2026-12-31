@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -204,7 +204,6 @@ khamenei.ir
 khilafah.net
 knapsackforhope.org
 krishna.com
-kwirmedia.com
 lahjnews.net
 lavaplace.com
 lesbiansubmission.com
@@ -281,7 +280,6 @@ rassd.com
 reefclubcasino.com
 riverbelle.com
 rollitup.org
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rxmarijuana.com
 saadahpress.net
@@ -308,7 +306,6 @@ sexjk.com
 sexsaoy.com
 sfsi.org
 shadowsocks.org
-shehabnews.com
 sheikhcasinos.com
 shia.org
 shiaonlinelibrary.com

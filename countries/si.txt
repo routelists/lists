@@ -1,4 +1,4 @@
-# Domains blocked in SI per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SI per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 bcc.chat
@@ -14,6 +14,7 @@ inetprivacy.com
 international.gc.ca
 ipair.com
 islaminstitut.de
+kcna.kp
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is

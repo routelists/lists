@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -56,7 +56,6 @@ dialogueplatform.eu
 direnisteyiz30.org
 discord.com
 dizimag.pw
-dnsleaktest.com
 doh-fi.blahdns.com
 dunya.tv
 eksisozluk1923.com
@@ -166,6 +165,7 @@ nordvpn.com
 nrc.nl
 o0.ingest.sentry.io
 okcupid.com
+online-dating.org
 onlinegambling.com
 onlyfans.com
 osp.org.tr

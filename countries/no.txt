@@ -1,4 +1,5 @@
-# Domains blocked in NO per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
@@ -6,10 +7,8 @@ bogus.d2a8n1.rootcanary.net
 censorship.no
 ddosecrets.com
 deepseek.ai
-dit.whatsapp.net
 dnsleaktest.com
 doh-fi.blahdns.com
-doh.centraleu.pi-dns.com
 excite.com
 feedtheminds.org
 fondfbr.ru
@@ -23,7 +22,6 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.lol
 limetorrents.pro
 lingo.com
 mask-h2.icloud.com
@@ -31,7 +29,6 @@ mask.icloud.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
-njal.la
 noblogs.org
 partypoker.com
 pingomatic.com

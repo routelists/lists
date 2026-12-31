@@ -1,4 +1,4 @@
-# Domains blocked in HU per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HU per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1tv.ru
 amp.cloudflare.com
 bcc.chat
@@ -14,7 +14,6 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 islaminstitut.de
-justicewomen.com
 kifu.gov.hu
 knapsackforhope.org
 lgbtnewsnow.org
@@ -30,6 +29,7 @@ mnr.gov.cn
 mp3.com
 noblogs.org
 ntc.party
+ntv.ru
 partypoker.com
 pof.com
 pokerstars.eu

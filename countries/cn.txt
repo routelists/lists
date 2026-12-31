@@ -1,4 +1,4 @@
-# Domains blocked in CN per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CN per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 003813.xyz
 0527hmfs.com
 0755kaoshi.com
@@ -85,6 +85,7 @@ advox.globalvoices.org
 af.mil
 agenda.diariovasco.com
 agentprovocateur.com
+agitclub.ru
 aguacateverde1.blogspot.com
 ahajsq.com
 aihuawen.sinchew.com.my
@@ -96,6 +97,7 @@ akhbaralaalam.net
 alexhost.ru
 aljazeera.com
 aljazeera.net
+allamerican.fandom.com
 allunblocked.com
 almayadeen.net
 almohafezeen.com
@@ -110,6 +112,7 @@ amp.cloudflare.com
 and.securly-3351dcb3.nip.io
 android.apis.google.com
 android.googleapis.com
+angry-birds.en.uptodown.com
 anime-portal.ru
 anon.inf.tu-dresden.de
 anonymouse.org
@@ -168,6 +171,7 @@ avatars.mds.yandex.net
 avbase.net
 avizoone.com
 awebproxy.com
+axp.woodtv.com
 azbyka.ru
 azuldelzulia.blogspot.com
 babydiscuss.com
@@ -209,6 +213,7 @@ bigbuttholes.com
 bigcountryhomepage.com
 bigthink.com
 binance.com
+binance.info
 binance.tr
 biqugeguanwang.com
 bit.ly
@@ -228,12 +233,10 @@ bloc8406vn.blogspot.com
 blockchain.com
 blog-imgs-156.fc2.com
 blog-imgs-162.fc2.com
-blog59.fc2.com
 blogeasy.com
 blogger.com
 blogs.voanews.com
 blogs.wsj.com
-blogsome.com
 bloomberg.com
 blue.koin.com
 bluesystem.ru
@@ -261,6 +264,7 @@ bsky.app
 btbit.org
 btguard.com
 buddhist.ru
+bughunters.google.com
 bumingbai.net
 business-humanrights.org
 businessinsider.com
@@ -296,9 +300,11 @@ cdn.aftenposten.no
 cdn.fbsbx.com
 cdn.jsdelivr.net
 cdn.venice.ai
+cdn01.dailycaller.com
 cdn10940717.ahacdn.me
 cdnbus.cyou
 cdns.grindr.com
+cdp1998.org
 cecc.gov
 centcom.mil
 centerkik.ru
@@ -330,7 +336,6 @@ chinese.aljazeera.net
 chinesebookonline.com
 chinesepen.org
 chinesepron.onl
-chrlawyers.hk
 chrome.google.com
 chromewebstore.google.com
 chyoa-com.pornproxy.art
@@ -355,7 +360,6 @@ cluw.org
 cn.blizzard.com
 cn.nytimes.com
 cn.reuters.com
-cn.shafaqna.com
 cna.com.tw
 cnhonkerarmy.com
 cnpolitics.org
@@ -377,14 +381,12 @@ coronavirusvenezuela.info
 covid19classaction.it
 covidcon.org
 cpj.org
-cppc1989.blogspot.com
 cris-unamontanadegente.blogspot.com
 crvnacional.blogspot.com
 cryptonex.org
 cshbd.com
 csis.org
 csmonitor.com
-ctdsb.cnhubei.com
 currybread.com
 cw.com.tw
 cyberghostvpn.com
@@ -437,6 +439,7 @@ disneyfairies.fandom.com
 disqus.com
 dit-inc.us
 dit.whatsapp.net
+diwan.gov.qa
 diwenshuwu.com
 diyin.org
 dlive.tv
@@ -539,6 +542,7 @@ f-droid.org
 f9ba3c1bab12d9.top
 fa.wikibooks.org
 fa.wikipedia.org
+fa.wikisource.org
 facebook.com
 falundafa.org
 family.cloudflare-dns.com
@@ -659,6 +663,7 @@ gov.tw
 govtrack.us
 gqxsyy.com
 graceful-ht.project1content.com
+granma.cu
 greenbean.media
 grindr.com
 groups.google.com
@@ -688,7 +693,6 @@ hfdzdm.com
 hguaw.com
 hide.me
 hidebuzz.us
-hidemebro.com
 hidemyass.com
 hideoxy.com
 himaruya.blog61.fc2.com
@@ -700,7 +704,6 @@ hk.appledaily.com
 hk01.com
 hkbookcity.com
 hkej.com
-hket.com
 hkfront.org
 hkrev.info
 hleb.asia
@@ -714,6 +717,7 @@ hongkongfp.com
 hootsuite.com
 hornymatureporn.com
 hotgaylist.com
+hotindiansexy.com
 hotsexxx.pro
 hotspotshield.com
 hoxx.com
@@ -826,9 +830,11 @@ jav-66.com
 jav-forum.com
 jav037.com
 jav8.pro
+javplay.pro
 jbybit.com
 jdnxr.com
 jdxtmc.com
+jesuistasalope.com
 jihadwatch.org
 jimbakkershow.com
 jinmaiwuzi.com
@@ -842,6 +848,7 @@ jsf.mil
 juof7.com
 justice.gov
 justuseapp.com
+jvhaf.cn
 jw.org
 kairos-ferry.map.kakao.com
 kakaocorp.com
@@ -926,6 +933,7 @@ literotica.com
 live-orisa-edge.play.kakao.com
 live-pornmovies.com
 live-video-call-video-chat-bny.en.softonic.com
+livedoor.biz
 liveinternet.ru
 livejasmin.com
 livejournal.com
@@ -1001,6 +1009,7 @@ mech-arena-robot-showdown.fandom.com
 media-arn2-1.cdn.whatsapp.net
 media.13newsnow.com
 media.fevn1-1.fna.whatsapp.net
+medicalj.ru
 medium.com
 meduza-app.global.ssl.fastly.net
 meendo.net
@@ -1018,6 +1027,7 @@ meme.chat
 meressere.blogspot.com
 meritkinggunceli.com
 messages.google.com
+messagevortex.net
 metacrawler.com
 metalslug.fandom.com
 metro-goldwyn-mayer-cartoons.fandom.com
@@ -1069,7 +1079,6 @@ musasvenezuela.blogspot.com
 music.audiomack.com
 music.youtube.com
 musicvideos.bid
-musixmatch.com
 muslimbangla.com
 mw4.wsj.net
 my.byui.edu
@@ -1247,6 +1256,7 @@ private.canadianshield.cira.ca
 privateinternetaccess.com
 privatelola.com
 privatevpn.com
+professionali.ru
 project-syndicate.org
 project2049.net
 proton.me
@@ -1288,6 +1298,7 @@ quangduc.com
 quantico.marines.mil
 quickprox.com
 quora.com
+quran.com
 quranreflect.com
 qzqasefv.com
 r.tapatalk.com
@@ -1304,7 +1315,6 @@ rakuten.co.jp
 ranginkaman24.online
 ratemy.co
 raw.githubusercontent.com
-realwifestories.com
 red-ara-venezuela.blogspot.com
 redcandlegames.com
 reddit.com
@@ -1321,6 +1331,7 @@ rferl.org
 rfi.fr
 righttodie.ca
 riseup.net
+rki.de
 roblox-mermaid-isle.fandom.com
 rolling-sky.fandom.com
 rosariovampire.fandom.com
@@ -1368,14 +1379,12 @@ rutracker.org
 rutube.ru
 s.pinimg.com
 s20.onanibang.com
-s6.files.wordpress.com
 saaid.net
 safeguarddefenders.com
 safelove.ir
 safervpn.com
 saihate.doorblog.jp
 samimg.com
-samto.my.id
 sanmateorotaryfunrun.org
 satanistsite.narod.ru
 savetibet.org
@@ -1392,6 +1401,7 @@ scontent.cdninstagram.com
 scontent.xx.fbcdn.net
 scribd.com
 scrubs.fandom.com
+sdnjwater.com
 sdny.com.cn
 seahorseplanet.net
 search.aol.com
@@ -1405,6 +1415,7 @@ secure.hi5.com
 securevpn.com
 securityinabox.org
 see-tube.com
+sef.org.tw
 sehuatang.net
 seintcams.com
 sejie80.com
@@ -1416,6 +1427,7 @@ serviciodeinformacionpublica.com
 serz617.icu
 sex-kadr.club
 sex.com
+sexbebin.com
 sexetc.org
 sexpower.nl
 sexuporn.com
@@ -1554,6 +1566,7 @@ theinitium.com
 theins.press
 theins.ru
 theintercept.com
+themoneyprinter.substack.com
 thenewslens.com
 thepiratebay.org
 thereisnoearthb.org
@@ -1628,7 +1641,6 @@ ultimate-anonymity.com
 ultrasurf.us
 ultravpn.com
 unblock123.com
-unblockbook.biz
 unblockdomain.com
 unblockstreaming.com
 uncyclopedia.tw
@@ -1647,6 +1659,7 @@ uscirf.gov
 ushahidi.com
 ushmm.org
 uswebproxy.com
+utorrent.com
 uukanshu.app
 uyghuramerican.org
 uyghurcongress.org
@@ -1717,6 +1730,7 @@ washingtonpost.com
 washingtontimes.com
 watchout.tw
 waze.com
+wcicc.org
 we.riseup.net
 web.archive.org
 web.facebook.com
@@ -1808,6 +1822,7 @@ yuanchuangyuedu.com
 yuanwmp.com
 yuehui.163.com
 yueshu.us
+yufenge.com
 yugioh.fandom.com
 z6dotx17rqtu6wrngq4.com
 zalmos.com

@@ -1,4 +1,4 @@
-# Domains blocked in ID per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ID per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 3wishes.com
@@ -80,7 +80,6 @@ climateone.blogspot.co.id
 coinbase.com
 coinex.com
 cokro.tv
-com.cy
 coquette.com
 corona.jogjaprov.go.id
 covid19.go.id
@@ -173,7 +172,6 @@ ipwp.org
 jackpotcitycasino1.com
 jd.id
 juraganfilm.live
-kabobfest.com
 kasirjudi.online
 kat.am
 kat.sx
@@ -270,7 +268,6 @@ rargb.to
 raymondibrahim.com
 realdoll.com
 riverbelle.com
-rki.de
 rmco.id
 rockettube.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -289,7 +286,6 @@ secfirst.org
 secure.avaaz.org
 seword.com
 sex.com
-sexandu.ca
 sfsi.org
 shia.org
 shoe.org
@@ -326,7 +322,6 @@ trashy.com
 trulyislam.blogspot.com
 tse1.explicit.bing.net
 tubev.sex
-tvmnews.mt
 ulmwp.org
 ultimate-anonymity.com
 uphold.com

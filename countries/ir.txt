@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -88,7 +88,6 @@ app.wire.com
 arablounge.com
 archive.is
 archive.ph
-archive.ubuntu.com
 ariannelingerie.com
 art-ghadimiha.blogspot.com
 arte.tv
@@ -235,7 +234,6 @@ darknet.org.uk
 darsahn.org
 dartcenter.org
 dashjr.org
-date.com
 dating.com
 datpiff.com
 dd-sunnah.net
@@ -372,19 +370,17 @@ giganews.com
 gigfa.com
 gistela.blogspot.com
 glaad.org
-glsen.org
 glwiz.com
 gmhc.org
 go-text.me
 goarch.org
+godalone.org
 godhatesfags.com
 gog.com
 goldenpalace.com
 goldenrivieracasino.com
 googleweblight.com
 gotgayporn.com
-gov.uk
-granma.cu
 graphicriver.net
 greennet.org.uk
 grindr.com
@@ -403,7 +399,6 @@ hanes.com
 happiex.com
 hardsextube.com
 hasatoday.com
-helvetas.ch
 hemid.com
 hengaw.net
 herdict.org
@@ -448,7 +443,6 @@ icq.com
 iew.ir
 ifacetimeapp.com
 ifge.org
-igap.net
 ikwro.org.uk
 ilga-europe.org
 ilga.org
@@ -536,7 +530,6 @@ jihadwatch.org
 joinclubhouse.com
 jonbesh.org
 jsf.mil
-judaismconversion.org
 juof7.com
 justice4iran.org
 jw.org
@@ -545,13 +538,11 @@ kala724.net
 kaleme.com
 kampain.info
 kaosgl.org
-kasr-alsanam.com
 katcr.to
 kayhan.london
 kelisayejame.org
 keriomaker.com
 khanehamn.org
-kharjhome.com
 khers69.wordpress.com
 khilafah.net
 khomainy.com
@@ -709,6 +700,7 @@ oe24.at
 ohmynews.com
 oikoumene.org
 okcupid.com
+omidnameh.com
 onlinegambling.com
 onlybingo.com
 onlyfans.com
@@ -769,6 +761,7 @@ poki.com
 police.ir
 pornhub.com
 positive.org
+postmaster.co.uk
 pps.whatsapp.net
 premaritalsex.info
 presearch.org
@@ -901,7 +894,6 @@ socom.mil
 softlayer.com
 sook.ir
 soundcloud.com
-southcom.mil
 sozcu.com.tr
 spa.gov.sa
 spark.com
@@ -911,7 +903,6 @@ spinpalace.com
 sportingbet.com
 sportsinteraction.com
 spys.one
-ssd.eff.org
 startmail.com
 startpage.com
 static.cdninstagram.com
@@ -1083,7 +1074,6 @@ yarsanmedia.org
 yazdfarda.com
 yekpanjare.blogspot.com
 yekupload.ir
-yesilgazete.org
 ymca.int
 youjizz.com
 youporn.com

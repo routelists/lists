@@ -1,4 +1,4 @@
-# Domains blocked in NL per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 1337x.to
 abpr2.railfan.net
 ad.nl
@@ -11,7 +11,6 @@ allrus.news
 amp.cloudflare.com
 antikor.com.ua
 archive.is
-archive.ph
 arte.tv
 banthis.tv
 bcc.chat
@@ -20,6 +19,7 @@ doh-fi.blahdns.com
 doh.dns.sb
 euobserver.com
 excite.com
+eztv.re
 feedtheminds.org
 fintolk.pro
 forum.mhut.org
@@ -71,4 +71,5 @@ thepiratebay.org
 transwhiz.com
 washingtonpost.com
 wikianime.club
+xxx.lanl.gov
 yandexwebcache.net

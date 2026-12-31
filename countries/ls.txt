@@ -1,0 +1,4 @@
+# Domains blocked in LS per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+inetprivacy.com
+knapsackforhope.org
+megaproxy.com

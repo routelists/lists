@@ -1,13 +1,13 @@
-# Domains blocked in MM per OONI measurements 2026-11-30..2026-12-30 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MM per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
 0jys7zg6.com
 0vtbpi4k.com
 1221cd.org
 18ji2ldv.com
+1fs9f1sh.com
 333mm.games
 333mm.media
 333mmapp.net
 333mmpro.com
-3wishes.com
 5sgel0zp.com
 7day.news
 7fe4uxegrs.com
@@ -17,6 +17,7 @@ about.riot.im
 abs.twimg.com
 account.proton.me
 ace789-c.com
+ace789-d.com
 ace789.co
 ace789.site
 addons.opera.com
@@ -31,7 +32,6 @@ andproud.net
 api.directory.signal.org
 api.protonvpn.ch
 apwld.org
-arabxnxx.org
 arakanarmy.net
 arrka-smaile.blogspot.com
 asianews.it
@@ -43,7 +43,7 @@ ayinepan.com
 bacardi.com
 bahai.org
 bcc.chat
-bestfreetube.xxx
+beyondexgay.com
 bhismasaero.com
 bhrn.org.uk
 birmanie.ch
@@ -67,6 +67,7 @@ burmese.dvb.no
 burmese.kachinnews.com
 burmese.narinjara.com
 business-humanrights.org
+bwv8lscx.com
 carafem.org
 cdmmyanmar.org
 cdn-client.medium.com
@@ -76,14 +77,15 @@ change.org
 channelmyanmar.org
 chinatimes.com
 chinforum.org
+citizensclimatelobby.org
 clintonfoundation.org
 cloudflare-dns.com
-coronavirus.app
+collegehumor.com
+cqk26jqf.com
 creativecommons.org
 crisisgroup.org
 crphmyanmar.org
 cyberghostvpn.com
-dailyporn.club
 deepseek.ai
 degosc.com
 democracyforburma.wordpress.com
@@ -91,6 +93,7 @@ disabilityrightsfund.org
 dit.whatsapp.net
 dl.acm.org
 dm999app.org
+dm999com.org
 dmediag.com
 dmgburmese.com
 dns.adguard.com
@@ -134,7 +137,6 @@ gandawunshwebagan.com
 gaylifeformyanmar.blogspot.com
 genderit.org
 generation96.blogspot.com
-getacookrecipe.wordpress.com
 geti2p.net
 getlantern.org
 getoutline.org
@@ -164,6 +166,7 @@ i2p2.de
 icrw.org
 ihrc.org.uk
 iimm.un.org
+iky2j87b.com
 im0-tub-com.yandex.net
 imgur.com
 ineedana.com
@@ -211,10 +214,10 @@ komoethee.blogspot.com
 koshwehtoo.wordpress.com
 kothink.blogspot.com
 kthwe.blogspot.com
-kyaukphrunet.wordpress.com
 kyipaypar.xyz
 l44-svip.com
 l44.city
+l44.cz
 l44good.com
 l44w.com
 lalgbtcenter.org
@@ -231,7 +234,6 @@ maf1qejce.com
 maharmedianews.com
 mail.proton.me
 mailinator.com
-manporn.xxx
 maranathamedia-myanmar.com
 mariestopes.org.uk
 martus.org
@@ -282,12 +284,12 @@ myanmar.savethechildren.net
 myanmarconstitutioncritic.blogspot.com
 myanmargazette.net
 myanmarload.com
+myanmarmp3.net
 myanmarmpha.org
 myanmarnews.net
 mydoctor.com.mm
 myehtut.com
 myitkyinanewsjournal.com
-myporngay.com
 n4jrk6pu.com
 n6xi363z.com
 narinjara.com
@@ -298,7 +300,6 @@ nebwo2xna.com
 nenow.in
 networkmyanmar.org
 newsvsinformation.com
-newsweek.com
 nktwboev.com
 noblogs.org
 nordvpn.com
@@ -321,6 +322,7 @@ patreon.com
 pbs.twimg.com
 pc12329.com
 pe12329.com
+people.com.cn
 perplexity.ai
 pflag.org
 phothutaw.com
@@ -328,7 +330,6 @@ phpmyadmin.net
 pinkcupid.com
 pinknews.co.uk
 plancpills.org
-pornhub.com
 pps.whatsapp.net
 presearch.com
 presearch.org
@@ -362,8 +363,10 @@ refugeesinternational.org
 reproductiverights.org
 reprolegalhelpline.org
 resurj.org
+revoriz63.com
 rfa.org
 riftgame.com
+rki.de
 rohingya.org
 rohingyakhobor.com
 rohingyanewsbank.com
@@ -383,7 +386,6 @@ scontent.xx.fbcdn.net
 secfirst.org
 securevpn.com
 securevpn.im
-seemygf.com
 seinkhalote.blogspot.com
 sexandu.ca
 shadowsocks.org
@@ -410,10 +412,8 @@ techlore.tech
 test-ipv6.com
 textsecure-service.whispersystems.org
 thanlwintimes.com
-thatinhman.com
 theregister.co.uk
 thestateless.com
-thibi.co
 thithtoolwin.com
 thunder.free-signal.com
 thutazone.org
@@ -423,7 +423,6 @@ torproject.org
 transequality.org
 trend.lwinpyin.com
 trikone.org
-trueamateurs.com
 trustvpn.me
 tunnelbear.com
 twitter.com
@@ -445,25 +444,20 @@ waywaynay-f20f6.web.app
 web.facebook.com
 wfrtds.org
 whatsapp.com
-whynotbi.com
 wjp2wkdx.com
+www333mm.com
 x.com
-xhamster.com
 xinhuanet.com
-xnxx.com
-xvideos.com
 xxx.lanl.gov
-xxx4hindi.com
 yandex.com
 yandexwebcache.net
 yangononlinestore.com
 yelwinoo.com
-youporn.com
 yoyarlay.com
 ywcamyanmar.org
 yxnhjc61a0.xyz
+z2w7b2r5j9-k8g6c.com
 zalen.info
 zenvpn.net
 zinaye.blogspot.com
-zzgays.com
 zzn.com
