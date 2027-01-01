@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -348,6 +348,7 @@ friendfinder.com
 frontend.pri.org
 frontlinedefenders.org
 fuckingfreemovies.com
+furaffinity.net
 gambling.com
 gamesky.ir
 gamespew.com
@@ -463,7 +464,6 @@ instagram.com
 instagram.fsaw1-13.fna.fbcdn.net
 instinctmagazine.com
 int.soccerway.com
-international.gc.ca
 ioas.ac
 ipair.com
 ipetitions.com
@@ -812,7 +812,6 @@ rezapahlavi.org
 rferl.org
 rfi.fr
 riverbelle.com
-rki.de
 rockstargames.com
 rollingstone.com
 rollitup.org
@@ -1034,6 +1033,7 @@ we-change.org
 wearechange.org
 web.archive.org
 web.facebook.com
+wechat.com
 weebly.com
 weedmaps.com
 weibo.com

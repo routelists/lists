@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -63,6 +63,7 @@ forum.mhut.org
 freespeechdebate.com
 friendfinder.com
 fuckingfreemovies.com
+furaffinity.net
 gayegypt.com
 gayscape.com
 gaystarnews.com
@@ -91,6 +92,7 @@ iraqueer.org
 islamicity.com
 katcr.to
 kerkukvakfi.com
+khilafah.net
 kickasstorrents.to
 knapsackforhope.org
 lens.google.com
@@ -156,7 +158,6 @@ sasapost.com
 satp.org
 scribd.com
 scruff.com
-search.aol.com
 secfirst.org
 sex.com
 sexalarab.com
@@ -197,7 +198,6 @@ uruknews.net
 uscg.mil
 video-preview.s3.yandex.net
 w.cima4u.tv
-web.wechat.com
 xhamster.com
 xn--mgbaad5cxb7deyuu.com
 xnxx.com
@@ -207,6 +207,7 @@ xxlmag.com
 xxx.lanl.gov
 xxxnxx.me
 yandexwebcache.net
+yesiraq.com
 yezidisinternational.org
 youporn.com
 zawgaty.com

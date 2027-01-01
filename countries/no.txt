@@ -1,17 +1,15 @@
-# Domains blocked in NO per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NO per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 amp.cloudflare.com
 banthis.tv
 bcc.chat
 bogus.d2a8n1.rootcanary.net
-censorship.no
 ddosecrets.com
 deepseek.ai
 dnsleaktest.com
 doh-fi.blahdns.com
 excite.com
 feedtheminds.org
-fondfbr.ru
 forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
@@ -22,9 +20,9 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.lol
 limetorrents.pro
 lingo.com
-mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
 mnr.gov.cn
@@ -32,24 +30,18 @@ mp3.com
 noblogs.org
 partypoker.com
 pingomatic.com
-poker.com
-pokerstars.com
 premaritalsex.info
 presearch.org
 qhnews.com
-riverbelle.com
+radicalparty.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-royalvegas.com
 secfirst.org
 shia.org
-slotland.com
 socom.mil
 speeddater.co.uk
-spinpalace.com
 surfeasy.com
 thepiratebay.org
-transwhiz.com
 use-application-dns.net
 xxx.lanl.gov
 y2mate.com

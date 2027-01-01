@@ -1,9 +1,13 @@
-# Domains blocked in TH per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
+188-bet.org
 188bet.com
+4online-gambling.com
 888casino.com
 8kun.top
+abcunderwear.com
+adultfriendfinder.com
 amp.cloudflare.com
 asiantribune.com
 av-th.net
@@ -20,13 +24,15 @@ bogus.d2a8n1.rootcanary.net
 bravoporn.com
 casino.com
 casinotropez.com
+censorship.no
+coinex.com
 coquette.com
 covid19.moph.go.th
 dailymail.co.uk
 danbooru.donmai.us
-dateinasia.com
 dekdek.com
 delicates.co.uk
+dlsite.com
 doh-fi.blahdns.com
 dooball66.com
 doomovie-hd.com
@@ -54,7 +60,6 @@ ibcbet.com
 im0-tub-com.yandex.net
 imp.free.fr
 inetprivacy.com
-int.soccerway.com
 isranews.org
 knapsackforhope.org
 ladbrokes.com
@@ -87,6 +92,7 @@ no112.org
 noblogs.org
 onejav.com
 partypoker.com
+pinnacle.com
 planetromeo.com
 pof.com
 poker.com
@@ -131,6 +137,7 @@ walmart.com
 wartani.com
 weareallhuman2.info
 webcache.googleusercontent.com
+williamhill.com
 wishbeer.com
 xhamster.com
 xn--24-3qi4duc3a1a7o.net

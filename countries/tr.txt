@@ -1,4 +1,4 @@
-# Domains blocked in TR per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TR per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 100suzler.org
 306bets10.com
 307bets10.com
@@ -47,12 +47,15 @@ cdns.grindr.com
 charliehebdo.fr
 cherrycasino.com
 cinselsiddetlemucadele.org
+coinbase.com
 coinex.com
 com.cy
+coquette.com
 coronavirus.app
 cyberghostvpn.com
 ddosecrets.com
 dialogueplatform.eu
+direnisteyiz27.org
 direnisteyiz30.org
 discord.com
 dizimag.pw
@@ -88,6 +91,7 @@ grindr.com
 gulenmovement.us
 gunboyugazetesi.com.tr
 haberdar.com
+hacktivismo.com
 hafizagazetesi.com
 halkinsesitv1.org
 haplarlakurtaj.org
@@ -132,7 +136,6 @@ lesbiansubmission.com
 lezce.com
 lgbtvacationplanners.com
 libgen.is
-libgen.lc
 libgen.li
 libgen.me
 libgen.rs

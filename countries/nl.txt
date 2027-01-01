@@ -1,17 +1,9 @@
-# Domains blocked in NL per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in NL per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.to
-abpr2.railfan.net
 ad.nl
 afp.com
-afpforum.com
-agenceurope.eu
-agentura.ru
-alice-vpn.com
-allrus.news
 amp.cloudflare.com
-antikor.com.ua
 archive.is
-arte.tv
 banthis.tv
 bcc.chat
 ddosecrets.com
@@ -27,8 +19,8 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
+katcr.to
 khilafah.net
-kickasstorrents.to
 knapsackforhope.org
 lens.google.com
 lgbtvacationplanners.com
@@ -36,7 +28,6 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
-limetorrents.lol
 limetorrents.pro
 lingo.com
 livejournal.com
@@ -47,7 +38,6 @@ mnr.gov.cn
 mp3.com
 nation-news.ru
 noblogs.org
-ntc.party
 premaritalsex.info
 presearch.org
 qha.com.ua
@@ -63,7 +53,6 @@ rosdep.org
 rtp.pt
 secfirst.org
 shia.org
-socom.mil
 speeddater.co.uk
 spinpalace.com
 surfeasy.com

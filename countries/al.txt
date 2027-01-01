@@ -1,3 +1,12 @@
-# Domains blocked in AL per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AL per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+amp.cloudflare.com
+doh-fi.blahdns.com
+excite.com
 freespeechdebate.com
 inetprivacy.com
+knapsackforhope.org
+megaproxy.com
+presearch.org
+root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+surfeasy.com
+xxx.lanl.gov

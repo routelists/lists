@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -165,7 +165,6 @@ egyptair.com
 egyptmusic.org
 egyptoil-gas.com
 egyptrev.net
-egypttoday.com
 egyptwindow.net
 egyrep.com
 egysdp.com
@@ -217,7 +216,6 @@ gabhasalafia.com
 gamalheshmat.com
 gamaltaha.wordpress.com
 gatherproxy.com
-gawker.com
 gayegypt.com
 gayscape.com
 gaytoday.com
@@ -227,7 +225,6 @@ gimmeproxy.com
 gizlibaglanti.com
 glbtqarchive.com
 globalr2p.org
-gmhc.org
 godalone.org
 goldenfrog.com
 goldenrivieracasino.com
@@ -280,7 +277,6 @@ ifj.org
 ihr.org
 iico.org
 ikhwan.net
-ikhwanonline.com
 ikhwanpress.com
 ikhwantube.com
 ikhwanwiki.com
@@ -337,6 +333,7 @@ libgen.is
 libgen.li
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 linkmetube.com
 linuxquestions.org
@@ -358,9 +355,9 @@ matsda2sh.com
 medanelakhbar.com
 meemmagazine.net
 megaproxy.com
-metal-archives.com
 middleeasteye.net
 miniprox.com
+misrdigital.blogspirit.com
 mizzima.com
 mod.gov.il
 moheet.com
@@ -400,7 +397,6 @@ omamh.com
 oneworld.net
 online-translator.com
 onlybingo.com
-opec.org
 openarab.net
 openpgp.org
 openvpn.net
@@ -452,7 +448,6 @@ qalyubiagate.com
 qatarradio.qa
 qhnews.com
 qtv.qa
-quantico.marines.mil
 quickprox.com
 radicalparty.org
 raseef22.com
@@ -485,9 +480,7 @@ sandmonkey.org
 sasapost.com
 satp.org
 scarleteen.com
-schwarzreport.org
 scientology.org
-sealswcc.com
 secfirst.org
 secure.avaaz.org
 securenym.net
@@ -506,7 +499,6 @@ site2unblock.com
 siyassa.org.eg
 slideshare.net
 slotland.com
-slsknet.org
 smotrim.ru
 socom.mil
 soutalmasreyeen.org
@@ -537,7 +529,6 @@ teensource.org
 thawrah2day.com
 thedailynewsegypt.com
 theepochtimes.com
-thegooddrugsguide.com
 themwl.org
 thenewkhalij.org
 thepeninsulaqatar.com
@@ -604,7 +595,6 @@ webproxy.to
 well.com
 wftucentral.org
 whitepages.com
-winespectator.com
 wix.com
 wluml.org
 wnd.com

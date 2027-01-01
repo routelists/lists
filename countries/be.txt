@@ -1,7 +1,8 @@
-# Domains blocked in BE per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 888casino.com
+adultfriendfinder.com
 amp.cloudflare.com
 bcc.chat
 betfair.com
@@ -17,7 +18,6 @@ freespeechdebate.com
 goldenpalace.com
 im0-tub-com.yandex.net
 inetprivacy.com
-khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.fun
@@ -47,6 +47,7 @@ rtr-planeta.com
 searchindia.com
 secfirst.org
 shia.org
+smotrim.ru
 socom.mil
 speeddater.co.uk
 spinpalace.com

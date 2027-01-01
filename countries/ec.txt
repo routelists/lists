@@ -1,4 +1,4 @@
-# Domains blocked in EC per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EC per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 amoryfortaleza.org
 amp.cloudflare.com
 banthis.tv
@@ -7,5 +7,6 @@ democraciasi.ec
 doh-fi.blahdns.com
 lgbtnewsnow.org
 presearch.org
+scontent.xx.fbcdn.net
 showmb.ec
 vimeo.com

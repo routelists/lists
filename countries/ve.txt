@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -116,7 +116,6 @@ ooni.torproject.org
 pandavpnpro.com
 panties.com
 pbs.org
-pinkcupid.com
 planetavenezuela.com.ve
 plug-mirror.rcac.purdue.edu
 pornhub.com
@@ -164,9 +163,7 @@ vendata.org
 venezuelaaidlive.com
 venezuelaaldia.com
 vpitv.com
-walmart.com
 web.wechat.com
-wechat.com
 windscribe.com
 ww1.6topoder.com
 ww12.quelacreo.com

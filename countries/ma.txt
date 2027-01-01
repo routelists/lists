@@ -1,5 +1,4 @@
-# Domains blocked in MA per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
-76crimes.com
+# Domains blocked in MA per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 adaminstitute.org.il
 amb-rasd.org
 amp.cloudflare.com
@@ -22,16 +21,13 @@ libgen.rs
 libgen.st
 lingo.com
 mdn.dz
-menara.ma
 nazarene.org
 noblogs.org
-ntc.party
 oncf.ma
 permanentrevolution-journal.org
 polisario.e-monsite.com
 presearch.org
 rmdan.tv
-sahab.net
 sasapost.com
 shiaonlinelibrary.com
 surfeasy.com

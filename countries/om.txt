@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 4chan.org
 4online-gambling.com
 888casino.com
@@ -76,7 +76,6 @@ glaad.org
 glas.org
 globalgayz.com
 go-text.me
-godhatesfags.com
 goldenpalace.com
 goldenrivieracasino.com
 gotgayporn.com
@@ -139,7 +138,6 @@ megaproxy.com
 mnr.gov.cn
 mod.gov.il
 monacogoldcasino.com
-mossad.gov.il
 mousematrix.com
 mozilla.cloudflare-dns.com
 mp3.com
@@ -191,7 +189,6 @@ securevpn.com
 securevpn.im
 sex.com
 shadowsocks.org
-sharmota.com
 shia.org
 shoe.org
 shroomery.org

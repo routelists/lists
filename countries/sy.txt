@@ -1,8 +1,8 @@
-# Domains blocked in SY per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SY per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 aafaq.org
+ahraralsham.net
 alaan.fm
 alkawakibi-sy.org
-amin.org
 arabicpost.com
 aramaic-dem.org
 as-ansar.com
@@ -17,6 +17,7 @@ freespeechdebate.com
 giyus.org
 guardianproject.info
 haaretz.com
+haririfoundationusa.org
 ikhwanonline.org
 ikhwanpress.com
 imqq.com
@@ -29,12 +30,14 @@ libgen.st
 lingo.com
 mailinator.com
 metacrawler.com
+mnr.gov.cn
+mp3.com
 panoramasouria.net
-persga.org
 pnf.org.sy
 presearch.org
 radicalparty.org
 slideshare.net
+socom.mil
 spinpalace.com
 strongvpn.com
 surfeasy.com

@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -55,6 +55,7 @@ cricfree.be
 crickethighlights.cricket
 currentaffairspk.com
 cyberhunter.game
+dailymail.co.uk
 dailytimes.com.pk
 dalporn.com
 dawn.com
@@ -67,7 +68,6 @@ download.cnet.com
 dowrycalculator.com
 du-recorder.com
 dubai2020.us
-dunyanews.tv
 dzen.ru
 environicsindia.in
 envis.nic.in
@@ -120,6 +120,7 @@ limetorrents.lol
 limetorrents.pro
 lingo.com
 liveleak.com
+livinghistoriesgoa.com
 loverollers.com
 lushstories.com
 m.gofun88.in
@@ -141,9 +142,10 @@ mstdn.jp
 muskurahat.com
 ncdc.gov.in
 newgrounds.com
+news.sina.com.cn
 njal.la
 noblogs.org
-nsdapao.info
+nutaku.net
 ok.ru
 parallel-app.com
 pb13.org

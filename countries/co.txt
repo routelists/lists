@@ -1,11 +1,10 @@
-# Domains blocked in CO per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CO per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
 antivigilancia.org
 banthis.tv
 bcc.chat
-bicommunitynews.co.uk
 blackjackinfo.com
 casino.com
 casinoencolombia.com
@@ -54,6 +53,7 @@ partypoker.com
 pokerstars.com
 premaritalsex.info
 presearch.org
+qhnews.com
 radicalparty.org
 revistaarcadia.com
 riverbelle.com

@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -15,6 +15,8 @@ arder.co.kr
 arirang.dprkorea.com
 asiabynight.com
 asiamedia.ucla.edu
+asiangirlsnextdoor.com
+asiansexgazette.com
 asiansmaster.com
 asianthumbs.org
 asiantribune.com
@@ -54,6 +56,7 @@ excite.com
 exmormon.org
 exploitedteensasia.com
 feedtheminds.org
+fileguri.com
 forum.mhut.org
 freespeechcoalition.com
 freespeechdebate.com
@@ -98,7 +101,6 @@ koreanfriendfinder.com
 koredufund.org.kp
 korelcfund.org.kp
 korfilm.com.kp
-krbook.net
 ktu.or.kr
 lesbiansubmission.com
 lgbtvacationplanners.com
@@ -121,6 +123,7 @@ naenara.com.kp
 nkzone.org
 noblogs.org
 onairkorean.tv
+openart.or.kr
 ournation-school.com
 out.com
 partypoker.com
@@ -138,12 +141,14 @@ royalvegas-casino-kr.com
 royalvegas.com
 ryongnamsan.edu.kp
 safeabortionpills.org
+scarleteen.com
 sdprk.org.kp
 seapa.org
 seapabkk.org
 secfirst.org
 sex.clinic.co.kr
 sex.com
+sexandu.ca
 sexkorea.net
 shia.org
 shinbiro.com
@@ -156,12 +161,14 @@ speeddater.co.uk
 spinpalace.com
 sportingbet.com
 sportsinteraction.com
+streetmeatasia.com
 sukebei.nyaa.si
 surfeasy.com
 thaichix.com
 thaigirls.net
 times.hankooki.com
 todayhumor.co.kr
+torproject.org
 torrenters.com
 tvpot.daum.net
 tvzil.com

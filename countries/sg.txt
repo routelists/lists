@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1xsinga.com
 22bets.me
 77betsg.com
@@ -6,7 +6,6 @@
 amp.cloudflare.com
 ashleymadison.com
 asiasentinel.com
-banthis.tv
 bcc.chat
 bet365.com
 bet888win.net
@@ -16,10 +15,10 @@ betvictor.com
 casino.com
 chick.com
 cis.minsk.by
-ddosecrets.com
 dit.whatsapp.net
 doh-fi.blahdns.com
 drugs-forum.com
+ectaco.com
 environmentaldefense.org
 erowid.org
 eubetsg.com
@@ -37,9 +36,10 @@ inetprivacy.com
 ipair.com
 islaminstitut.de
 josesho.com
+katcr.co
+kcna.kp
 knapsackforhope.org
 ladbrokes.com
-lausan.hk
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
@@ -62,15 +62,12 @@ pokerstars.com
 pornhub.com
 premaritalsex.info
 presearch.org
-qhnews.com
-radicalparty.org
 relxsg.com
 rki.de
 rollitup.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
-searchindia.com
 secfirst.org
 sexandu.ca
 sgvape9.com

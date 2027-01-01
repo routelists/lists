@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -106,6 +106,7 @@ bcc.chat
 beeg.com
 beer.com
 beers.com
+beintheknow.org
 bellingcat.com
 belsat.eu
 belsat.pl
@@ -173,6 +174,7 @@ cherta.media
 chess.com
 chezasite.com
 chika.aangat.lahat.computer
+christianity.com
 christianitytoday.com
 chronicles.media
 church.ua
@@ -348,6 +350,7 @@ fronterafundrgv.org
 ft.com
 ftchinese.com
 fuckingfreemovies.com
+furaffinity.net
 gagadget.com
 gambling.com
 gandhara.rferl.org
@@ -362,6 +365,7 @@ germanywestcentral.cloudapp.azure.com
 getdrupe.com
 getlantern.org
 getoutline.org
+getpocket.com
 getsession.org
 gijn.org
 girlsnotbrides.org
@@ -480,6 +484,7 @@ ipleak.net
 ipvanish.com
 ipvnews.org
 irishtimes.com
+irna.ir
 is.fi
 islam.plus
 islameyat.com
@@ -519,6 +524,7 @@ kino.pub
 kinogoo.cc
 kinokrad.co
 kinozal.tv
+kippo.com
 kiwifarms.net
 kmoun.info
 knack.be
@@ -636,7 +642,6 @@ minval.az
 miro.medium.com
 mirror.cyberbits.eu
 mmg.whatsapp.net
-mnr.gov.cn
 mombian.com
 motor1.com
 moz.gov.ua
@@ -848,7 +853,6 @@ rightscon.summit.tc
 riseup.net
 risk-inform.com
 riverbelle.com
-rki.de
 rollitup.org
 romb.tv
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
@@ -1114,6 +1118,7 @@ whatsapp.com
 whitepages.com
 wickr.com
 wikianime.club
+wikileaks.org
 witness.org
 womanadvice.ru
 womenfirstdigital.org
@@ -1132,6 +1137,7 @@ wpengine.com
 write.as
 wsjournal.ru
 wsws.org
+wupj.org
 wwf.panda.org
 x.com
 xanga.com
@@ -1162,5 +1168,6 @@ zaxid.net
 zeit.de
 zekovnet.ru
 zenvpn.net
+zhurnal.lib.ru
 zona.media
 zoomshare.com

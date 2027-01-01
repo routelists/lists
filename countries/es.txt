@@ -1,4 +1,4 @@
-# Domains blocked in ES per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in ES per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.st
 acestream.org
 actualidad.rt.com
@@ -25,6 +25,7 @@ doubleclick.net
 elitegol.tv
 elitegoltv.me
 elitegoltv.org
+esrt.online
 excite.com
 eztv.re
 feedtheminds.org
@@ -114,6 +115,7 @@ sputniknews.com
 surfeasy.com
 systeminformer.io
 tabmega.com
+thepiratebay.org
 threedots.tech
 tinygs.com
 todocvcd.com
@@ -128,4 +130,5 @@ wincatalog.com
 wow-cms.com
 x1337x.eu
 xxx.lanl.gov
+y2mate.com
 yandexwebcache.net

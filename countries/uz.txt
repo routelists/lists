@@ -1,11 +1,10 @@
-# Domains blocked in UZ per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 888casino.com
 absinth.com
 adultfriendfinder.com
 adventist.org
 agentura.ru
 amp.cloudflare.com
-anonymouse.org
 api.protonvpn.ch
 archive.is
 azattyk.org
@@ -33,6 +32,7 @@ cloudflare-ech.com
 coinex.com
 currenttime.tv
 cyberghostvpn.com
+ddosecrets.com
 dns.google
 doh-fi.blahdns.com
 douyin.com
@@ -50,6 +50,7 @@ freespeechdebate.com
 fri-gate.org
 fromuz.com
 frontlinedefenders.org
+geo.orthodoxy.ru
 getlantern.org
 getsession.org
 go-text.me
@@ -65,6 +66,7 @@ hotgaylist.com
 hushmail.com
 ikhwanonline.com
 im0-tub-com.yandex.net
+inetprivacy.com
 ipvanish.com
 iskcon.org
 jahonnoma.com
@@ -73,6 +75,7 @@ jmarshall.com
 kavkaz.tv
 kavkazcenter.com
 khilafah.net
+knapsackforhope.org
 kraken.com
 krishna.com
 kucoin.com
@@ -93,10 +96,12 @@ megaproxy.com
 memo.ru
 mp3.com
 netmap.su
+nextmail.ru
 noblockme.ru
 noblogs.org
 nordvpn.com
 ooni.torproject.org
+openrussia.org
 opensocietyfoundations.org
 ozodlik.org
 partypoker.com
@@ -110,8 +115,8 @@ privatevpn.com
 protonvpn.com
 proxify.com
 psyplants.info
+publika.uz
 purevpn.com
-qhnews.com
 quran.com
 radiosvoboda.org
 rferl.org
@@ -119,7 +124,6 @@ riverbelle.com
 royalvegas.com
 ru.krymr.com
 rus.azathabar.com
-rus.ozodi.org
 rus.ozodlik.org
 safervpn.com
 samlib.ru
@@ -127,7 +131,6 @@ scientology.org
 scribd.com
 secfirst.org
 seedjah.com
-sex.com
 shaman.aha.ru
 shia.org
 shram.kiev.ua

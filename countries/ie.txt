@@ -1,4 +1,4 @@
-# Domains blocked in IE per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 casinotropez.com
@@ -9,7 +9,6 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-ipair.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -25,6 +24,7 @@ planetromeo.com
 presearch.org
 qhnews.com
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
+rt.com
 secfirst.org
 shia.org
 socom.mil

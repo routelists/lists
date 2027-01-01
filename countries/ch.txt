@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1bet.com
 22bet.com
 abpr2.railfan.net
@@ -29,7 +29,6 @@ ddosecrets.com
 de.rt.com
 deepseek.ai
 doh-fi.blahdns.com
-doubleclick.net
 excite.com
 expekt.com
 feedtheminds.org
@@ -63,6 +62,7 @@ radicalparty.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rtde.site
+rutube.ru
 secfirst.org
 shia.org
 socom.mil

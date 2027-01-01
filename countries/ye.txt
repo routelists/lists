@@ -1,4 +1,4 @@
-# Domains blocked in YE per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in YE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 ababiil.net
 adenalyoum.com
 al-ahd.net
@@ -46,7 +46,6 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
-limetorrents.pro
 lingo.com
 mailinator.com
 maxmam.net
@@ -95,7 +94,6 @@ yemen.gov.ye
 yemen.net.ye
 yemen.sahafahn.net
 yemendeal.com
-yemenparliament.gov.ye
 yemensaeed.net
 yemenvoice.net
 yipo.gov.ye

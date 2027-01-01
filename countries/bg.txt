@@ -1,4 +1,4 @@
-# Domains blocked in BG per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 76crimes.com
 abpr2.railfan.net
 amp.cloudflare.com
@@ -19,8 +19,6 @@ http-tunnel.com
 i2pforum.net
 im0-tub-com.yandex.net
 inetprivacy.com
-justicewomen.com
-khilafah.net
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
@@ -28,12 +26,14 @@ libgen.lc
 libgen.rs
 libgen.st
 lingo.com
+lokinet.org
 luckynugget.com
 megaproxy.com
 metacrawler.com
 mnr.gov.cn
 mondnr.ru
 mp3.com
+nmcheck.gnome.org
 noblogs.org
 pokerstars.com
 premaritalsex.info
@@ -58,6 +58,5 @@ sputniknews.cn
 sputniknews.com
 surfeasy.com
 thegailygrind.com
-transwhiz.com
 xxx.lanl.gov
 yandexwebcache.net

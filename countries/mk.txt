@@ -1,4 +1,4 @@
-# Domains blocked in MK per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MK per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 888casino.com
 amp.cloudflare.com
 bcc.chat
@@ -15,13 +15,13 @@ lgbtvacationplanners.com
 libgen.is
 libgen.rs
 libgen.st
+lingo.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
 premaritalsex.info
 presearch.org
-qhnews.com
 radicalparty.org
 secfirst.org
 shia.org

@@ -1,4 +1,4 @@
-# Domains blocked in PT per OONI measurements 2026-12-01..2026-12-31 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PT per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
 1337x.to
 amp.cloudflare.com
 bcc.chat
@@ -8,14 +8,12 @@ forum.mhut.org
 freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
-katcr.to
-kickasstorrents.to
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
+libgen.life
 libgen.rs
 libgen.st
-limetorrents.lol
 lingo.com
 megaproxy.com
 mnr.gov.cn
