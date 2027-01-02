@@ -1,11 +1,8 @@
-# Domains blocked in CN per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CN per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 17.live
 2019.ncov.wtf
 2600.com
-2xq.ir
-4everproxy.com
 4shared.com
-51av21.com
 64memo.com
 8kun.top
 97dounai.top
@@ -121,6 +118,7 @@ chromewebstore.google.com
 cia.gov
 citizenlab.ca
 citizenlab.org
+civilmedia.tw
 clb.org.hk
 clients3.google.com
 cloudflare-dns.com
@@ -138,6 +136,7 @@ coinmarketcap.com
 collegehumor.com
 connectivitycheck.android.com
 covid19classaction.it
+covidcon.org
 cpj.org
 csis.org
 csmonitor.com
@@ -195,7 +194,6 @@ email.mg-d1.substack.com
 en.m.wikipedia.org
 en.minghui.org
 en.wikipedia.org
-englandproxy.co.uk
 epochtimes.com
 es.m.wikipedia.org
 es.wikipedia.org
@@ -229,7 +227,6 @@ fr.wikipedia.org
 frc.org
 freedomhouse.org
 freenetproject.org
-freesafeip.com
 freeservers.com
 freespeechdebate.com
 freetibet.org
@@ -268,7 +265,7 @@ groups.google.com
 guardster.com
 gyalwarinpoche.com
 hacg.me
-hardsextube.com
+hackmd.io
 heritage.org
 hide.me
 hidemyass.com
@@ -280,12 +277,10 @@ hkbookcity.com
 hkej.com
 hkrev.info
 hola.org
-home.115.com
 hongkongfp.com
 hootsuite.com
 hotgaylist.com
 hotspotshield.com
-hoxx.com
 hrea.org
 hrichina.org
 hrntt.org
@@ -340,7 +335,6 @@ kh.google.com
 khilafah.net
 khms0.google.com
 khms1.google.com
-kproxy.com
 kraken.com
 laborrights.org
 lalgbtcenter.org
@@ -371,7 +365,6 @@ mac.gov.tw
 mail-archive.com
 mail.google.com
 mail.proton.me
-makeamazonpay.com
 mangmang.run
 map.sogou.com
 maps.gstatic.com
@@ -386,7 +379,6 @@ matrix.org
 media-arn2-1.cdn.whatsapp.net
 media.fevn1-1.fna.whatsapp.net
 medium.com
-meendo.net
 meetme.com
 mega.io
 mega.nz
@@ -411,6 +403,7 @@ msguancha.com
 mstdn.io
 mstdn.jp
 mullvad.net
+musixmatch.com
 myabortionstory.tumblr.com
 mymemory.translated.net
 navy.mil
@@ -420,11 +413,11 @@ nchrd.org
 ndi.org
 ned.org
 newalbumreleases.net
+newpowerparty.tw
 news.google.com
 news.mingjingnews.com
 news.ycombinator.com
 newsweek.com
-nex1music.ir
 ngocn.net
 nifty.org
 nikkei.com
@@ -432,6 +425,7 @@ noblogs.org
 nordvpn.com
 nostr.com
 notifications-pa.googleapis.com
+ntd.com
 ntdtv.com
 ntu.edu.tw
 nypost.com
@@ -464,7 +458,6 @@ perplexity.ai
 persecution.org
 phayul.com
 photos.google.com
-phpmyadmin.net
 pincong.rocks
 pinterest.com
 piratenpartei.ch
@@ -487,12 +480,7 @@ project2049.net
 proton.me
 protonvpn.com
 proxify.com
-proximize.me
-proxy-anywhere.com
 proxy.org
-proxyarab.com
-proxylistpro.com
-proxyserver.com
 psiphon.ca
 pt.m.wikipedia.org
 ptt.cc
@@ -560,7 +548,6 @@ slideshare.net
 smldf.org
 sn.angry.im
 snapchat.com
-sook.ir
 soundcloud.com
 soundofhope.org
 southcom.mil
@@ -633,7 +620,6 @@ transparencyreport.google.com
 trendsmap.com
 tumblr.com
 tunnelbear.com
-tunnello.com
 tunsafe.com
 turbobit.net
 tw.appledaily.com
@@ -647,7 +633,7 @@ uhrp.org
 ultimate-anonymity.com
 ultrasurf.us
 ultravpn.com
-undofilters.com
+uncyclopedia.tw
 unpo.org
 unwatch.org
 upi.com
@@ -657,7 +643,6 @@ usafa.af.mil
 uscg.mil
 uscirf.gov
 ushahidi.com
-ushmm.org
 utorrent.com
 uyghuramerican.org
 uyghurcongress.org
@@ -678,7 +663,6 @@ voatibetanenglish.com
 vonage.com
 vot.org
 vox.com
-voxer.com
 vpn-api.proton.me
 vpngate.net
 wainao.me
@@ -695,7 +679,6 @@ whrdic.org
 wikidata.org
 wikileaks.org
 wikimapia.org
-windscribe.com
 wire.com
 wnd.com
 womany.net
@@ -708,7 +691,6 @@ www3.nhk.or.jp
 x.com
 xanga.com
 xizang-zhiye.org
-xlxx.com
 xnxx.com
 xvideos.com
 xxlmag.com
@@ -720,8 +702,6 @@ youtube.com
 yt3.ggpht.com
 yt4.ggpht.com
 yuehui.163.com
-zello.com
-zend2.com
 zenvpn.net
 zh.amnesty.org
 zh.bitterwinter.org

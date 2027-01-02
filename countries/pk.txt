@@ -1,4 +1,4 @@
-# Domains blocked in PK per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in PK per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.to
 4chan.org
 888casino.com
@@ -7,6 +7,7 @@
 abcunderwear.com
 abpr2.railfan.net
 absinth.com
+account.proton.me
 acidviolence.org
 adultfriendfinder.com
 afghanwarrior.com
@@ -20,7 +21,6 @@ aljazeera.com
 allthefallen.moe
 alt.com
 amp.cloudflare.com
-anonymizer.nntime.com
 anonymouse.org
 api.protonvpn.ch
 archive.is
@@ -40,6 +40,7 @@ beer.com
 beers.com
 betfair.com
 bglad.com
+bi.org
 bibleprobe.com
 bier.com
 biere.com
@@ -83,6 +84,7 @@ eyenewsnetwork.com
 eztv.ag
 factfocus.com
 faithfreedom.org
+fark.com
 fathuljawwad.com
 feedtheminds.org
 firstpost.com
@@ -117,6 +119,7 @@ hightimes.com
 hindustantimes.com
 hizb-pakistan.com
 hizb-ut-tahrir.info
+hizb-ut-tahrir.org
 hola.org
 hornet.com
 hotbot.com
@@ -139,12 +142,12 @@ irib.ir
 islam-watch.org
 jalsasalana.org
 jamatdawa.org
-jihadwatch.org
 khabrain.com
 khyber.org
 knapsackforhope.org
 kproxy.com
 kraken.com
+lb.download.kiwix.org
 lesbiansubmission.com
 lgbtvacationplanners.com
 libgen.is
@@ -156,9 +159,7 @@ liveleak.com
 lushstories.com
 mail.proton.me
 mail.ru
-mashaalradio.com
 megaproxy.com
-michellemalkin.com
 mirror.cyberbits.eu
 mnr.gov.cn
 moeedpirzada.pk
@@ -224,13 +225,13 @@ shia.org
 shoe.org
 siasat.pk
 socom.mil
+speeddater.co.uk
 spinpalace.com
 spysurfing.com
 startmail.com
 stop-block.com
 strongvpn.com
 surfeasy.com
-symbios.pk
 t.me
 talkyou.me
 tango.me
@@ -259,6 +260,7 @@ turbobit.net
 tvmnews.mt
 tx.me
 uksresearch.com
+ultimate-anonymity.com
 ultrasurf.us
 unesco.org.pk
 urdu.tebyan.net

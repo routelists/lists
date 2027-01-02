@@ -1,11 +1,10 @@
-# Domains blocked in MY per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MY per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 32red.com
 4chan.org
 888casino.com
 abpr2.railfan.net
-absinth.com
 admiralmarkets.com
 adultfriendfinder.com
 agendadaily.com
@@ -33,6 +32,7 @@ ccmalaysia.org
 cdns.grindr.com
 diao.asia
 doh-fi.blahdns.com
+e621.net
 excite.com
 eztv.ag
 eztv.re
@@ -51,10 +51,10 @@ historyofjihad.com
 hitb.org
 hizb-ut-tahrir.org
 hotgaylist.com
-hustler.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
+islameyat.com
 islaminstitut.de
 islamsyiah.wordpress.com
 jihadwatch.org
@@ -115,7 +115,6 @@ secfirst.org
 sex.com
 shia.org
 socom.mil
-speeddater.co.uk
 spinpalace.com
 steadyaku47.com
 study-islam.org
@@ -134,6 +133,7 @@ undp.org.my
 usj.com.my
 utopia-asia.com
 x1337x.eu
+xanga.com
 xhamster.com
 xmalay.com
 xnxx.com
@@ -143,3 +143,4 @@ yandexwebcache.net
 youporn.com
 yts.lt
 yts.mx
+zanzu.nl

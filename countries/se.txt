@@ -1,6 +1,4 @@
-# Domains blocked in SE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
-1337x.st
-1337x.to
+# Domains blocked in SE per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 adultfriendfinder.com
 alt.com
@@ -11,6 +9,7 @@ blackhat.be
 bogus.d2a8n1.rootcanary.net
 ddosecrets.com
 doh-fi.blahdns.com
+doubleclick.net
 excite.com
 eztv.re
 feedtheminds.org
@@ -34,7 +33,7 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
-pingomatic.com
+o0.ingest.sentry.io
 premaritalsex.info
 presearch.org
 qhnews.com

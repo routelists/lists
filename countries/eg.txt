@@ -1,4 +1,4 @@
-# Domains blocked in EG per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in EG per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1tv.ru
 26sep.net
 2fastsurfer.com
@@ -104,12 +104,9 @@ betfair.com
 beyondexgay.com
 bglad.com
 bicommunitynews.co.uk
-bitcomet.com
 blackjackinfo.com
-blogeasy.com
 blogmarks.net
 bo7a.blogsome.com
-buddhanet.net
 budweiser.com
 cairoportal.com
 canna.to
@@ -127,7 +124,6 @@ collegehumor.com
 com.cy
 connect.rom.miui.com
 connectivitycheck.android.com
-connectivitycheck.gstatic.com
 coptic-cairo.com
 coptic-history.org
 coptic.net
@@ -142,7 +138,6 @@ cyberghostvpn.com
 dailymail.co.uk
 dailysabah.com
 date.com
-detectportal.firefox.com
 dit-inc.us
 diwan.gov.qa
 doc.aljazeera.net
@@ -154,7 +149,6 @@ dotmsr.com
 droidvpn.com
 drudgereport.com
 drugsense.org
-ebaumsworld.com
 ec-rf.org
 ecequality.org
 ecpps.org
@@ -169,7 +163,6 @@ egyptwindow.net
 egyrep.com
 egysdp.com
 eigportal.com
-el-zamalek.com
 eladl.org
 elbadil.com
 elbadil.net
@@ -189,16 +182,13 @@ etilaf.org
 excite.com
 expressvpn.com
 f-secure.com
-fark.com
 fastusaproxy.com
 feedtheminds.org
 fj-p.com
 fjponline.com
-formercatholic.com
 forum.mhut.org
 free-proxyserver.com
 freeexpression.org
-freehomepage.com
 freenom.link
 freeproxy.ru
 freeproxylists.net
@@ -216,6 +206,7 @@ gabhasalafia.com
 gamalheshmat.com
 gamaltaha.wordpress.com
 gatherproxy.com
+gawker.com
 gayegypt.com
 gayscape.com
 gaytoday.com
@@ -225,7 +216,6 @@ gimmeproxy.com
 gizlibaglanti.com
 glbtqarchive.com
 globalr2p.org
-godalone.org
 goldenfrog.com
 goldenrivieracasino.com
 granma.cu
@@ -256,15 +246,11 @@ hotgaylist.com
 hotspotshield.com
 hrc.org
 hrcap.org
-hrdoegypt.org
-hrea.org
-hrlibrary.umn.edu
 hsje.org
 http-tunnel.com
 huffpost.com
 humum.net
 hurriyetdailynews.com
-i2p2.de
 iaf.org.il
 iaffe.org
 iavi.org
@@ -281,22 +267,17 @@ ikhwanpress.com
 ikhwantube.com
 ikhwanwiki.com
 im0-tub-com.yandex.net
-imdb.com
 imo.im
 indiatimes.com
 inetprivacy.com
 inminds.co.uk
-instinctmagazine.com
 institute.aljazeera.net
 ipjetable.net
 ipvanish.com
 irna.ir
 isa.gov.il
-isiswomen.org
 islameyat.com
-islamicity.com
 islamist-movements.com
-ispunblock.com
 jadaliyya.com
 jeem.me
 jesussaves.cc
@@ -315,13 +296,11 @@ korabia.com
 kremlin.ru
 kwirmedia.com
 laborrightsnow.org
-lambdalegal.org
 latimes.com
 lbry.com
 lchr-eg.org
 learning.aljazeera.net
 learningpartnership.org
-legal-agenda.com
 lemonde.fr
 letsencrypt.org
 lgbtarabic.com
@@ -338,7 +317,6 @@ lingo.com
 linkmetube.com
 linuxquestions.org
 listproxysites.com
-livejournal.com
 luckynugget.com
 mada21.appspot.com
 madamasr.com
@@ -355,9 +333,9 @@ matsda2sh.com
 medanelakhbar.com
 meemmagazine.net
 megaproxy.com
+metal-archives.com
 middleeasteye.net
 miniprox.com
-misrdigital.blogspirit.com
 mizzima.com
 mod.gov.il
 moheet.com
@@ -380,23 +358,19 @@ nclrights.org
 neonjoint.com
 newipnow.com
 newnownext.com
-nilesports.com
 nmrc.org
 no-ip.com
 noblogs.org
 noonpost.org
 nordvpn.com
 novayapolsha.pl
-ntc.party
 nvpn.net
-nwrcegypt.org
 ohmynews.com
 oicc.org
 oikoumene.org
-omamh.com
 oneworld.net
-online-translator.com
 onlybingo.com
+opec.org
 openarab.net
 openpgp.org
 openvpn.net
@@ -427,7 +401,6 @@ primercato.com
 privateinternetaccess.com
 privaterra.org
 propaganda-eg.com
-protest.net
 proton.me
 protonvpn.com
 proxify.co.uk
@@ -448,6 +421,7 @@ qalyubiagate.com
 qatarradio.qa
 qhnews.com
 qtv.qa
+quantico.marines.mil
 quickprox.com
 radicalparty.org
 raseef22.com
@@ -480,7 +454,9 @@ sandmonkey.org
 sasapost.com
 satp.org
 scarleteen.com
+schwarzreport.org
 scientology.org
+sealswcc.com
 secfirst.org
 secure.avaaz.org
 securenym.net
@@ -493,12 +469,12 @@ sharkiaonline.com
 shbabmisr.com
 shia.org
 shinto.org
-siecus.org
 silence.im
 site2unblock.com
 siyassa.org.eg
 slideshare.net
 slotland.com
+slsknet.org
 smotrim.ru
 socom.mil
 soutalmasreyeen.org
@@ -534,7 +510,6 @@ thenewkhalij.org
 thepeninsulaqatar.com
 thepiratebay.org
 theregister.co.uk
-tialsoft.com
 tigervpn.com
 tmz.com
 toktokmag.com
@@ -571,7 +546,6 @@ uproxy.org
 usafa.af.mil
 uscg.mil
 uswebproxy.com
-vatican.va
 vesti.ru
 vibe.com
 videounblocker.net
@@ -594,7 +568,6 @@ webbox.com
 webproxy.to
 well.com
 wftucentral.org
-whitepages.com
 wix.com
 wluml.org
 wnd.com
@@ -620,4 +593,3 @@ zendproxy.com
 zenmate.com
 zenvpn.net
 zeronet.io
-zzn.com

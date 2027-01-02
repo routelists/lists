@@ -1,4 +1,4 @@
-# Domains blocked in RS per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RS per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 amp.cloudflare.com
 bcc.chat
 censorship.no
@@ -12,6 +12,8 @@ inetprivacy.com
 knapsackforhope.org
 lgbtvacationplanners.com
 libgen.is
+libgen.rs
+libgen.st
 lingo.com
 megaproxy.com
 mnr.gov.cn
@@ -20,7 +22,6 @@ noblogs.org
 premaritalsex.info
 presearch.org
 radicalparty.org
-rki.de
 secfirst.org
 shia.org
 socom.mil

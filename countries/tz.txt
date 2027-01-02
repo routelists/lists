@@ -1,4 +1,4 @@
-# Domains blocked in TZ per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TZ per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 3wishes.com
 4chan.org
 888casino.com
@@ -58,7 +58,6 @@ gotgayporn.com
 grindr.com
 guildwars.com
 hinge.co
-hizb-ut-tahrir.org
 hola.org
 hornet.com
 hotgaylist.com
@@ -76,7 +75,6 @@ ipfs.io
 ipvanish.com
 itgetsbetter.org
 joinclubhouse.com
-kcna.kp
 knapsackforhope.org
 lalgbtcenter.org
 lambdalegal.org
@@ -127,6 +125,7 @@ premaritalsex.info
 presearch.org
 pridemedia.com
 privateinternetaccess.com
+protonvpn.com
 queerty.com
 radicalparty.org
 rki.de

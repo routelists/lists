@@ -1,4 +1,4 @@
-# Domains blocked in FR per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in FR per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 1red.com
@@ -6,13 +6,17 @@
 1red24.com
 1tv.ru
 4shared.com
+abpr2.railfan.net
 actualidad.rt.com
 amp.cloudflare.com
 arabic.rt.com
+archive.ubuntu.com
 bcc.chat
+betflip.io
 bogus.d2a8n1.rootcanary.net
 copwatch.org
 cuscocasino.com
+ddosecrets.com
 de.rt.com
 doh-fi.blahdns.com
 excite.com
@@ -31,7 +35,6 @@ khilafah.net
 kickasstorrents.to
 knapsackforhope.org
 lat.rt.rs
-leon.bet
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
@@ -40,10 +43,12 @@ libgen.st
 limetorrents.lol
 limetorrents.pro
 lingo.com
+luckyblock.top
 makrea.com
 megaproxy.com
 mnr.gov.cn
 mp3.com
+ninbet.com
 noblogs.org
 ntv.ru
 premaritalsex.info

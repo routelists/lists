@@ -1,10 +1,11 @@
-# Domains blocked in MD per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MD per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 abpr2.railfan.net
 actiunea2012.ro
 amp.cloudflare.com
 banthis.tv
 basarabia91.net
 beyondexgay.com
+censorship.no
 chisinau.mae.ro
 ddosecrets.com
 deca.md
@@ -20,7 +21,6 @@ ligarus.org
 lingo.com
 love.gay.ru
 mae.ro
-md.sputniknews.com
 mediafax.ro
 mobil.ru
 newsru.com
@@ -29,9 +29,12 @@ pan.md
 pravda.ru
 presearch.org
 publika.md
+qhnews.com
 rg.ru
 searchindia.com
 sitelove.info
 spinpalace.com
+sputnikglobe.com
 surfeasy.com
 transwhiz.com
+vgtrk.ru

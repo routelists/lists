@@ -1,11 +1,11 @@
-# Domains blocked in MA per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in MA per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 adaminstitute.org.il
 amb-rasd.org
 amp.cloudflare.com
+arab-army.com
 cima4up.co
 cimaclub.com
 doh-fi.blahdns.com
-doh.centraleu.pi-dns.com
 faithfreedom.org
 feedtheminds.org
 forum.mhut.org
@@ -14,12 +14,12 @@ inetprivacy.com
 interieur.gov.dz
 k-numbers.com
 lgbtarabic.com
-lgbtvacationplanners.com
 libgen.is
 libgen.lc
 libgen.rs
 libgen.st
 lingo.com
+livejournal.com
 mdn.dz
 nazarene.org
 noblogs.org
@@ -29,7 +29,6 @@ polisario.e-monsite.com
 presearch.org
 rmdan.tv
 sasapost.com
-shiaonlinelibrary.com
 surfeasy.com
 teenhealthfx.com
 vendo.ma

@@ -1,4 +1,4 @@
-# Domains blocked in VE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in VE per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 6topoder.com
 aguacateverde.com
 aguacateverde1.blogspot.com
@@ -10,6 +10,7 @@ amp.cloudflare.com
 api.tunnelbear.com
 apusb.usb.ve
 armando.info
+asambleanacional.gob.ve
 baidu.com
 banthis.tv
 bcc.chat
@@ -81,6 +82,7 @@ itopvpn.com
 ivpn.net
 jp.tiar.app
 laprensademonagas.info
+lens.google.com
 lgbtnewsnow.org
 lgbtvacationplanners.com
 liberal-venezolano.blogspot.com

@@ -1,4 +1,4 @@
-# Domains blocked in TH per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in TH per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 037hdmovie.com
 10bet.com
 188-bet.org
@@ -36,6 +36,7 @@ dlsite.com
 doh-fi.blahdns.com
 dooball66.com
 doomovie-hd.com
+downmerng.blogspot.com
 elect.in.th
 en.wikipedia.org
 enlightened-jurists.com
@@ -110,6 +111,7 @@ riverbelle.com
 rollitup.org
 royalvegas.com
 rxmarijuana.com
+search.aol.com
 search.data.go.th
 secfirst.org
 sex.com
@@ -129,7 +131,6 @@ thaigirls100.net
 tot.co.th
 truemoveh.truecorp.co.th
 tt-torrent.com
-tumblr.com
 ubisoft.com
 ultrasurf.us
 vk.com

@@ -1,4 +1,4 @@
-# Domains blocked in CH per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CH per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1bet.com
 22bet.com
 abpr2.railfan.net
@@ -21,12 +21,9 @@ betworld7.com
 betworld8.com
 betworld9.com
 bogus.d2a8n1.rootcanary.net
-censorship.no
 cis.minsk.by
 cultdeadcow.com
 darknet.org.uk
-ddosecrets.com
-de.rt.com
 deepseek.ai
 doh-fi.blahdns.com
 excite.com
@@ -37,6 +34,7 @@ forum.mhut.org
 forzza.com
 freespeechdebate.com
 fsb.ru
+granma.cu
 hide.me
 hola.org
 im0-tub-com.yandex.net
@@ -55,14 +53,13 @@ megaproxy.com
 mnr.gov.cn
 mp3.com
 noblogs.org
+ntc.party
 partypoker.com
 premaritalsex.info
 presearch.org
 radicalparty.org
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rtde.site
-rutube.ru
 secfirst.org
 shia.org
 socom.mil

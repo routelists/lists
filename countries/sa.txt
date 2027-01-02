@@ -1,4 +1,4 @@
-# Domains blocked in SA per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SA per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 26sep.net
 3arabporn.com
 3wishes.com
@@ -100,7 +100,6 @@ btggaming.com
 buydutchseeds.com
 cannaweed.com
 casino.com
-casinoar.com
 casinoaraby.com
 casinoarbi.com
 casinoelarab.com
@@ -124,6 +123,7 @@ dailysabah.com
 dampress.net
 dardarkom.tv
 date.com
+defcon.org
 delicates.co.uk
 dextroverse.org
 doh-fi.blahdns.com
@@ -220,7 +220,6 @@ lingo.com
 literotica.com
 luckynugget.com
 lushstories.com
-mahjooob.com
 mashrobi.com
 mbsmetoo.org
 mediall1.com
@@ -282,6 +281,7 @@ rassd.com
 reefclubcasino.com
 riverbelle.com
 rollitup.org
+root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 rxmarijuana.com
 saadahpress.net
@@ -329,7 +329,6 @@ submission.org
 sunna.info
 surfeasy.com
 surfshark.com
-syria-dating.com
 syria.press
 tabnak.ir
 tajdeed.org.uk

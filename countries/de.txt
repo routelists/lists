@@ -1,4 +1,4 @@
-# Domains blocked in DE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in DE per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 a-russia.ru
 abpr2.railfan.net
 amp.cloudflare.com
@@ -74,6 +74,7 @@ smotrim.ru
 snanews.de
 socom.mil
 speeddater.co.uk
+sputniknews.com
 stikeout.im
 streamcloud.plus
 surfeasy.com

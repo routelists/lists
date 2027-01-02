@@ -1,4 +1,4 @@
-# Domains blocked in AE per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in AE per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.to
 26sep.net
 4chan.org
@@ -37,6 +37,7 @@ aswatmag.com
 atheists.org
 badoo.com
 bahai-writings.org
+bcc.chat
 beeg.com
 belqees.tv
 betfair.com
@@ -73,11 +74,13 @@ emirates71.org
 emiratesleaks.com
 emirati-affairs.com
 emiratiaffairs.com
+excite.com
 expressvpn.com
 eztv.ag
 feedtheminds.org
 feeld.co
 forum.mhut.org
+freespeechdebate.com
 gambling.com
 gc4hr.org
 geti2p.net
@@ -100,7 +103,6 @@ ibb-press.net
 ihrc.org.uk
 ikhwan.site
 ikhwanpress.com
-ikhwansyria.com
 ikhwantube.com
 ikhwanwiki.com
 ilga.org
@@ -129,6 +131,7 @@ mepanorama.net
 motabaat.com
 mousematrix.com
 movizland.online
+mp3.com
 muhammadanism.com
 mullvad.net
 multiproxy.org
@@ -166,6 +169,7 @@ reefclubcasino.com
 riverbelle.com
 royalvegas.com
 safervpn.com
+sasapost.com
 scruff.com
 secure.hi5.com
 series4watch.online

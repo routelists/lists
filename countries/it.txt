@@ -1,4 +1,4 @@
-# Domains blocked in IT per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IT per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 0dt.net
 0eb.net
 123movies.is
@@ -130,6 +130,7 @@ libgen.gs
 libgen.is
 libgen.lc
 libgen.li
+libgen.life
 libgen.me
 libgen.rs
 libgen.st
@@ -285,6 +286,7 @@ watchserieshd.eu
 wizhdsports.com
 wizhdsports.to
 womenhelp.org
+womenonweb.org
 wrzuta.pl
 x1337x.eu
 xhdstream.com

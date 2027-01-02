@@ -1,5 +1,5 @@
-# Domains blocked in NL per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
-1337x.to
+# Domains blocked in NL per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
+abpr2.railfan.net
 ad.nl
 afp.com
 amp.cloudflare.com
@@ -19,7 +19,6 @@ freespeechdebate.com
 im0-tub-com.yandex.net
 inetprivacy.com
 ipair.com
-katcr.to
 khilafah.net
 knapsackforhope.org
 lens.google.com
@@ -34,30 +33,19 @@ livejournal.com
 mask-h2.icloud.com
 mask.icloud.com
 megaproxy.com
-mnr.gov.cn
 mp3.com
 nation-news.ru
 noblogs.org
 premaritalsex.info
 presearch.org
-qha.com.ua
 qhnews.com
-radiofrance.fr
-rdo.rs
-redkollegia.org
-reporter-ua.com
-riafan.ru
-romb.tv
 root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
-rosdep.org
-rtp.pt
 secfirst.org
 shia.org
 speeddater.co.uk
 spinpalace.com
 surfeasy.com
 thepiratebay.org
-transwhiz.com
 washingtonpost.com
 wikianime.club
 xxx.lanl.gov

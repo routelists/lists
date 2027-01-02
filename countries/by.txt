@@ -1,4 +1,4 @@
-# Domains blocked in BY per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BY per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 34mag.net
 888casino.com
 abbabusiness.org
@@ -24,6 +24,7 @@ belaruswomen.org
 belhelcom.org
 belhumanrights.house
 bellit.info
+belpol.pro
 belprauda.org
 beroc.org
 bgmedia.site
@@ -40,7 +41,6 @@ censor.net
 charter97.org
 citydog.by
 cpj.org
-currenttime.tv
 darpa.mil
 ddosecrets.com
 defendersbelarus.org
@@ -55,6 +55,7 @@ elections2020.spring96.org
 en.ehu.lt
 eu4belarus.info
 euronews.com
+europeanbelarus.org
 ex-press.live
 feedtheminds.org
 fidh.org
@@ -147,11 +148,11 @@ rferl.org
 rfi.fr
 robim.live
 root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 rsf.org
 ru.belsat.eu
 safervpn.com
 sbobet.com
+shockmodels.info
 slideshare.net
 spinpalace.com
 spring96.org
@@ -181,6 +182,7 @@ voiceofbelarus.org
 vot-tak.tv
 vpn-api.proton.me
 wix.com
+wotanjugend.info
 xhamster.com
 xnxx.com
 zbsb.info

@@ -1,4 +1,4 @@
-# Domains blocked in KR per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in KR per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 11st.co.kr
 1koreannews.com
 416family.org
@@ -30,6 +30,7 @@ bi.org
 bitsnoop.com
 blackjackinfo.com
 blogmarks.net
+bogus.d2a8n1.rootcanary.net
 bommin.net
 bravoporn.com
 caramasia.gn.apc.org
@@ -45,11 +46,13 @@ coquette.com
 coreaone-news.com
 creamasia.com
 cryptome.org
+delicates.co.uk
 dns.lavate.ch
 doh-fi.blahdns.com
 dongyoungsang.com
 dprk-book.com
 dprkorea.com
+dweb.link
 e-hentai.org
 elufa.net
 excite.com
@@ -105,6 +108,7 @@ ktu.or.kr
 lesbiansubmission.com
 lgbtvacationplanners.com
 libgen.is
+libgen.lc
 libgen.rs
 libgen.st
 lingo.com

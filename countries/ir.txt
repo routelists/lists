@@ -1,4 +1,4 @@
-# Domains blocked in IR per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IR per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.to
 15min.lt
 1tv.ru
@@ -121,8 +121,8 @@ bahaisofiran.org
 balatarin.com
 balochcampaign.us
 bamdadkhabar.com
-banthis.tv
 barmeister.com
+barnesandnoble.com
 bashariyat.org
 bbc.co.uk
 bbc.com
@@ -171,6 +171,7 @@ bravoporn.com
 briarproject.org
 brick.blogfa.com
 bridges.torproject.org
+browse.library.kiwix.org
 btguard.com
 buddhanet.net
 budweiser.com
@@ -237,6 +238,7 @@ dashjr.org
 dating.com
 datpiff.com
 dd-sunnah.net
+ddosecrets.com
 deathmetal.org
 dehnamaki.blogfa.com
 delbara.com
@@ -567,8 +569,10 @@ lantern.io
 lasenza.com
 last.fm
 lastampa.it
+lb.download.kiwix.org
 lds.org
 learningpartnership.org
+leaseweb.com
 lemonde.fr
 lesbiansubmission.com
 lgbt.foundation
@@ -637,6 +641,7 @@ milfhunter.com
 mirfetros.com
 miro.medium.com
 mirror.cyberbits.eu
+mirror.download.kiwix.org
 mizankhabar.net
 mmg.whatsapp.net
 mmoeeni14.blogspot.com
@@ -700,7 +705,6 @@ oe24.at
 ohmynews.com
 oikoumene.org
 okcupid.com
-omidnameh.com
 onlinegambling.com
 onlybingo.com
 onlyfans.com
@@ -804,6 +808,7 @@ rargb.to
 rasanegar.com
 rasanknews.com
 rawa.org
+razhavaniazha.com
 rbf.org
 reddit.com
 reference.bahai.org
@@ -1074,6 +1079,7 @@ yarsanmedia.org
 yazdfarda.com
 yekpanjare.blogspot.com
 yekupload.ir
+yesilgazete.org
 ymca.int
 youjizz.com
 youporn.com

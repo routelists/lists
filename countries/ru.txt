@@ -1,4 +1,4 @@
-# Domains blocked in RU per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in RU per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 15min.lt
@@ -52,6 +52,7 @@ aljazeera.net
 allout.org
 allrus.news
 allthefallen.moe
+almatinki.com
 americannaziparty.com
 amnesty.org
 amnesty.org.ru
@@ -275,6 +276,7 @@ ekhokavkaza.com
 electrum.org
 elhosting.ru
 elmundo.es
+eln-voces.net
 elpais.com
 eluniversal.com
 engadget.com
@@ -438,7 +440,6 @@ hustler.com
 hypebeast.com
 i.gr-assets.com
 i.instagram.com
-i.ytimg.com
 i2pd.website
 iaffe.org
 iarf.net
@@ -532,7 +533,6 @@ knapsackforhope.org
 knews.kg
 kosa.media
 kraken.com
-krishna.com
 krymsos.com
 kuzpress.ru
 la-croix.com
@@ -605,7 +605,6 @@ marxist.news
 mask-h2.icloud.com
 mask.icloud.com
 mastodon.xyz
-matcha.xyz
 matrix-client.matrix.org
 matrix.to
 mbk-news.appspot.com
@@ -642,6 +641,7 @@ minval.az
 miro.medium.com
 mirror.cyberbits.eu
 mmg.whatsapp.net
+mnr.gov.cn
 mombian.com
 motor1.com
 moz.gov.ua
@@ -762,6 +762,7 @@ piratpartiet.se
 pixabay.com
 planeta.press
 planetromeo.com
+plannedparenthood.org
 play.google.com
 plug-mirror.rcac.purdue.edu
 pn14.info
@@ -783,7 +784,6 @@ postimage.io
 pps.whatsapp.net
 pravda-tv.ru
 pravda.com.ua
-pravda.info
 premaritalsex.info
 presearch.org
 pressorg24.com
@@ -900,7 +900,6 @@ sea-watch.org
 search.aol.com
 searchindia.com
 secfirst.org
-seclists.org
 secondlife.com
 secure.avaaz.org
 securevpn.im
@@ -1156,6 +1155,7 @@ yesilgazete.org
 yle.fi
 yola.com
 youporn.com
+yourls.org
 youtu.be
 youtube.com
 yt3.ggpht.com

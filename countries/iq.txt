@@ -1,4 +1,4 @@
-# Domains blocked in IQ per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IQ per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.to
 3wishes.com
 4chan.org
@@ -28,6 +28,7 @@ archive.ph
 assabeel.net
 astalavista.box.sk
 badoo.com
+barid.com
 bcc.chat
 beeg.com
 beyondexgay.com

@@ -1,4 +1,4 @@
-# Domains blocked in UZ per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in UZ per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 888casino.com
 absinth.com
 adultfriendfinder.com
@@ -55,6 +55,7 @@ getlantern.org
 getsession.org
 go-text.me
 goldenpalace.com
+goldfishka.ru
 guardster.com
 harakat.net
 hide.me
@@ -72,9 +73,9 @@ iskcon.org
 jahonnoma.com
 jesussaves.cc
 jmarshall.com
-kavkaz.tv
 kavkazcenter.com
 khilafah.net
+kinozal.tv
 knapsackforhope.org
 kraken.com
 krishna.com
@@ -87,14 +88,17 @@ libgen.rs
 libgen.st
 lingo.com
 liveleak.com
+livemy.info
 livestream.com
 luckynugget.com
 mask-api.icloud.com
+mask-h2.icloud.com
 media0.giphy.com
 media3.giphy.com
 megaproxy.com
 memo.ru
 mp3.com
+namba.kz
 netmap.su
 nextmail.ru
 noblockme.ru
@@ -110,6 +114,7 @@ perevedem.ru
 phpmyadmin.net
 pokerstars.com
 pornhub.com
+premaritalsex.info
 presearch.org
 privatevpn.com
 protonvpn.com
@@ -118,7 +123,6 @@ psyplants.info
 publika.uz
 purevpn.com
 quran.com
-radiosvoboda.org
 rferl.org
 riverbelle.com
 royalvegas.com
@@ -126,7 +130,6 @@ ru.krymr.com
 rus.azathabar.com
 rus.ozodlik.org
 safervpn.com
-samlib.ru
 scientology.org
 scribd.com
 secfirst.org
@@ -137,6 +140,7 @@ shram.kiev.ua
 slotland.com
 socom.mil
 soundcloud.com
+speeddater.co.uk
 spinpalace.com
 strongvpn.com
 surfeasy.com
@@ -147,7 +151,6 @@ torproject.org
 truecaller.com
 tunnelbear.com
 uzxalqharakati.com
-vozrojdenie.crimea.ua
 vpn-api.proton.me
 vpngate.net
 vpnunlimited.com

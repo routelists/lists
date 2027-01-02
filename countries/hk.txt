@@ -1,4 +1,4 @@
-# Domains blocked in HK per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in HK per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 abortoinfosegura.com
 abpr2.railfan.net
 acp.org.hk
@@ -45,11 +45,12 @@ hkbcf.org
 hkcccu.org.hk
 hkccla.org.hk
 hkcmforum.com
+hkdc.us
 hkimperium.com
+hongkongwatch.org
 hrea.org
 i818.com
 ifeminists.com
-ilga-europe.org
 im0-tub-com.yandex.net
 inetprivacy.com
 ipvanish.com
@@ -70,6 +71,7 @@ lgbt.foundation
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
+libgen.life
 libgen.rs
 libgen.st
 lingo.com
@@ -84,9 +86,7 @@ noblogs.org
 nostraightnews.com
 ntc.party
 nwsc.org.hk
-oneworld.net
 pacom.mil
-piratenpartei.ch
 plug-mirror.rcac.purdue.edu
 premaritalsex.info
 presearch.org
@@ -121,14 +121,12 @@ surfychinaz.com
 telegram.me
 tgr.org.hk
 theglobalobservatory.org
-thepiratebay.org
 thesulisclub.com
 thisav.com
 timway.com
 torproject.org
 usafa.af.mil
 uscg.mil
-warchild.net
 wars.vote4.hk
 web.ttm.org.hk
 wilpf.org

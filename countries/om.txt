@@ -1,4 +1,4 @@
-# Domains blocked in OM per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in OM per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 4chan.org
 4online-gambling.com
 888casino.com
@@ -25,7 +25,6 @@ app.element.io
 app.wire.com
 arabchat.com
 archiveofourown.org
-astalavista.box.sk
 badoo.com
 bcc.chat
 beeg.com
@@ -108,7 +107,6 @@ islameyat.com
 itgetsbetter.org
 jackpotcitycasino1.com
 jihadwatch.org
-kcna.kp
 khilafah.net
 knapsackforhope.org
 lalgbtcenter.org
@@ -136,7 +134,6 @@ matrix.org
 meetme.com
 megaproxy.com
 mnr.gov.cn
-mod.gov.il
 monacogoldcasino.com
 mousematrix.com
 mozilla.cloudflare-dns.com

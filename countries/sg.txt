@@ -1,4 +1,4 @@
-# Domains blocked in SG per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in SG per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1xsinga.com
 22bets.me
 77betsg.com
@@ -28,6 +28,8 @@ feedtheminds.org
 forum.grasscity.com
 forum.mhut.org
 freespeechdebate.com
+friendfinder.com
+fsb.ru
 goldenpalace.com
 ifj.org
 im0-tub-com.yandex.net
@@ -38,6 +40,7 @@ islaminstitut.de
 josesho.com
 katcr.co
 kcna.kp
+khilafah.net
 knapsackforhope.org
 ladbrokes.com
 lgbtvacationplanners.com
@@ -47,7 +50,9 @@ libgen.rs
 libgen.st
 limetorrents.pro
 lingo.com
+livejournal.com
 megaproxy.com
+mnr.gov.cn
 mp3.com
 muslimmatrimonial.com
 noblogs.org
@@ -56,6 +61,7 @@ paddypower.com
 partypoker.com
 penthouse.com
 peoplesvoicesg.com
+pingomatic.com
 playboy.com
 pof.com
 pokerstars.com

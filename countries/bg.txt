@@ -1,5 +1,6 @@
-# Domains blocked in BG per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in BG per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 76crimes.com
+888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
 bcc.chat
@@ -25,6 +26,7 @@ libgen.is
 libgen.lc
 libgen.rs
 libgen.st
+limetorrents.pro
 lingo.com
 lokinet.org
 luckynugget.com
@@ -48,6 +50,7 @@ royalvegas.com
 rt.com
 rtr-planeta.com
 secfirst.org
+securevpn.com
 shia.org
 socom.mil
 speeddater.co.uk
@@ -56,7 +59,10 @@ sportingbet.com
 sportsinteraction.com
 sputniknews.cn
 sputniknews.com
+strongvpn.com
 surfeasy.com
+teenhealthfx.com
 thegailygrind.com
+ultrasurf.us
 xxx.lanl.gov
 yandexwebcache.net

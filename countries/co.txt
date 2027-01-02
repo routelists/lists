@@ -1,10 +1,11 @@
-# Domains blocked in CO per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in CO per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 888casino.com
 abpr2.railfan.net
 amp.cloudflare.com
 antivigilancia.org
 banthis.tv
 bcc.chat
+beyondexgay.com
 blackjackinfo.com
 casino.com
 casinoencolombia.com
@@ -19,7 +20,6 @@ excite.com
 feedtheminds.org
 fiancolombia.org
 forum.mhut.org
-freehomepage.com
 freespeechdebate.com
 gambling.com
 gaytoday.com
@@ -69,7 +69,7 @@ speeddater.co.uk
 spinpalace.com
 sportingbet.com
 surfeasy.com
-transwhiz.com
+vanguardnewsnetwork.com
 webcammedellin.co
 xxx.lanl.gov
 yandexwebcache.net

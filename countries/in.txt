@@ -1,4 +1,4 @@
-# Domains blocked in IN per OONI measurements 2026-12-02..2027-01-01 (https://ooni.org, CC BY 4.0)
+# Domains blocked in IN per OONI measurements 2026-12-03..2027-01-02 (https://ooni.org, CC BY 4.0)
 1337x.st
 1337x.to
 2020sikhreferendum.org
@@ -68,7 +68,6 @@ download.cnet.com
 dowrycalculator.com
 du-recorder.com
 dubai2020.us
-dzen.ru
 environicsindia.in
 envis.nic.in
 estrongs.com
@@ -88,6 +87,7 @@ hdmaza.pk
 helo-app.com
 hinduhumanrights.org
 hindutvawatch.org
+ifge.org
 ihago.net
 ihs.gov
 im0-tub-com.yandex.net
@@ -114,6 +114,7 @@ lalamove.com
 lgbtvacationplanners.com
 libgen.is
 libgen.lc
+libgen.life
 libgen.rs
 libgen.st
 limetorrents.lol
@@ -172,8 +173,6 @@ referendum2020.org
 replaymatches.net
 rj10.org
 rlpindia.org
-root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net
-root-key-sentinel-not-ta-38696.d2a8n3.rootcanary.net
 royalvegas.com
 sadapind.org
 savefrom.net
